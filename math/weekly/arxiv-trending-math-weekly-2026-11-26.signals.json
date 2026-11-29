@@ -12,7 +12,7 @@
   "categories": [
     "math.*"
   ],
-  "generated_at": "2026-11-27T08:12:23Z",
+  "generated_at": "2026-11-29T02:21:24Z",
   "sources": {
     "arxiv": {
       "status": "ok",
@@ -20,15 +20,15 @@
     },
     "huggingface": {
       "status": "ok",
-      "count": 336
+      "count": 342
     },
     "hacker_news": {
       "status": "ok",
-      "count": 67
+      "count": 77
     },
     "arxiv_lookup": {
       "status": "ok",
-      "count": 396
+      "count": 411
     },
     "semantic_scholar": {
       "status": "ok",
@@ -45,7 +45,7 @@
     "cross_lists": 0.25
   },
   "pool_size": 1884,
-  "with_attention": 91,
+  "with_attention": 92,
   "candidates": [
     {
       "arxiv_id": "2611.32426",
@@ -1097,6 +1097,40 @@
       "score_components": {
         "citations": 1.386,
         "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.29087",
+      "version": "1",
+      "title": "The Role of Mathematicians in Mathematics",
+      "authors": [
+        "Carlo Gasbarri"
+      ],
+      "published": "2026-11-21T23:07:54Z",
+      "updated": "2026-11-21T23:07:54Z",
+      "primary_category": "math.HO",
+      "categories": [
+        "math.HO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.29087",
+      "comment": "Comments are highly welcomed",
+      "abstract": "Some reflections on the role of mathematicians in an age of proofs found and verified by machines.",
+      "signals": {
+        "cross_lists": 0,
+        "hn": {
+          "points": 2,
+          "comments": 0,
+          "stories": 1,
+          "url": "https://news.ycombinator.com/item?id=50670596"
+        },
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.648,
+      "score_components": {
+        "hn_points": 1.648
       }
     },
     {
@@ -4674,38 +4708,6 @@
       "abs_url": "https://arxiv.org/abs/2611.28192",
       "comment": "",
       "abstract": "Training Neural Ordinary Differential Equations (Neural ODEs) on chaotic systems is difficult because small changes in model parameters can lead to rapidly growing differences in predictions. A rollout is a trajectory predicted by the model. Choosing its length from a single global Lyapunov time overlooks differences in local instability. We study rollout scheduling for training on one contiguous rollout per sampled state, asking whether adapting its length to local instability improves prediction. We find the schedule that uses the most trajectory data under an instability budget, a limit on how much instability any one rollout may accumulate. Under stated assumptions, we bound the resulting coverage gain and the coverage lost when the instability estimates are in error. Numerical checks illustrate the theory. Training experiments on Lorenz-63, Lorenz-96, and Kuramoto--Sivashinsky compare adaptive and constant schedules at the same instability budgets and maximum rollout lengths. The budgets are computed from the true system's finite-time Lyapunov exponents. Across the tested settings, adaptive schedules increase trajectory coverage at additional computational cost, without showin",
-      "signals": {
-        "cross_lists": 3,
-        "s2": {
-          "citations": 0,
-          "influential_citations": 0
-        }
-      },
-      "score": 0.75,
-      "score_components": {
-        "cross_lists": 0.75
-      }
-    },
-    {
-      "arxiv_id": "2611.27378",
-      "version": "1",
-      "title": "Pairing and modular: Generalized electrons and quasiholes inside the $\\boxtimes$ of topological orders",
-      "authors": [
-        "Yoshiki Fukusumi",
-        "Yuma Furuta"
-      ],
-      "published": "2026-11-20T09:43:29Z",
-      "updated": "2026-11-20T09:43:29Z",
-      "primary_category": "hep-th",
-      "categories": [
-        "hep-th",
-        "cond-mat.str-el",
-        "math-ph",
-        "math.QA"
-      ],
-      "abs_url": "https://arxiv.org/abs/2611.27378",
-      "comment": "11 pages, 1 figure",
-      "abstract": "We study the relationship between the pair creation mechanism in physics and the pairing ($\\boxtimes_{\\mathbf{A}_{\\text{ub}}}$) in mathematics, focusing on the modular and algebraic properties. We provide a way to couple two topologically ordered systems, $\\mathbf{A}$ and $\\mathbf{A'}$ sharing the common (non-group-like) structure $\\mathbf{A}_{\\text{ub}}=\\overline{\\mathbf{A'}_{\\text{ub}}}$, through the nonabelian anyon analog of the pair creation mechanism denoted as $\\mathbf{A}_{\\text{ub},\\boxtimes}=\\mathbf{A}_{\\text{ub}}\\boxtimes \\mathbf{A'}_{\\text{ub}}$. We identify $\\mathbf{A}_{\\text{ub},\\boxtimes}$ as the generalized version of electron operators in general topological orders or hidden current with (half-)integer spin involving the conformal embeddings. We provide a way to construct $\\mathbf{A}_{\\text{ub},\\boxtimes}$ as the hidden topological operator and identify $\\mathbf{A}\\boxtimes_{\\mathbf{A}_{\\text{ub}}}\\mathbf{A'}$, a general class of topoloical orders, as the $\\mathbf{A}_{\\text{ub},\\boxtimes}$-extended symmetry topological field theory. We also conjecture a series of underlying (unexplored) modular invariants, connecting the conformal embedding and the pairing.",
       "signals": {
         "cross_lists": 3,
         "s2": {

@@ -1,0 +1,447 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-11-29",
+  "title": "GitHub Trending Summary - Daily - 2026-11-29",
+  "source_report": "~/.research/github/daily/github-trending-summary-daily-2026-11-29.md",
+  "entry_count": 10,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-11-29 03:20 UTC",
+  "date_range": "2026-11-28 through 2026-11-29 (two-day discovery lookback; ranking uses the 2026-11-29 daily Trending view)",
+  "ranking_basis": "GitHub Trending daily stars gained is the primary ranking signal; the supplied deterministic candidate score (period_gain plus 0.5 times days_trending_30d) selects entries, with Trending rank breaking equal-gain ties.",
+  "ranking_explanation": "Selected the ten highest-scoring candidates from the supplied 16-entry daily signal set; all selected candidates have 9 trending days in 30d. Report order is descending daily stars gained, with Trending rank as tie-breaker. Scores are attention signals, not a measure of project quality or importance.",
+  "global_caveat": "GitHub Search/REST corroboration was blocked by unauthenticated HTTP 403 rate limits; no separate two-day newly-active feed was supplied, so this report remains within the 16 signal candidates. Star snapshots were unavailable because gh authentication was missing. The daily Trending page and repository primary pages were accessible. Snapshot deltas remain null, not zero. The live page showed 76,919 stars for last30days-skill versus 76,918 in the signal capture; gains matched.",
+  "themes": [
+    {
+      "id": "agent-workflows",
+      "title": "Agent workflows move from prompts to repeatable operating procedures",
+      "content": "Claude-BugHunter packages scoped security workflows; Superpowers sequences specification, planning, TDD, and review; CLI-Anything builds structured software interfaces for agents; App Store Compliance inserts a check before submission.",
+      "repo_ids": [
+        "01-elementalsouls-Claude-BugHunter",
+        "02-mjmirza-app-store-compliance",
+        "03-obra-superpowers",
+        "06-HKUDS-CLI-Anything"
+      ]
+    },
+    {
+      "id": "agent-knowledge-retrieval",
+      "title": "Agent knowledge retrieval is becoming a distinct infrastructure layer",
+      "content": "Firecrawl turns web content into local or hosted agent-ready context; last30days-skill spans social, developer, and web signals and synthesizes a source-grounded brief.",
+      "repo_ids": [
+        "04-firecrawl-firecrawl",
+        "07-mvanhorn-last30days-skill"
+      ]
+    },
+    {
+      "id": "media-creator-tools",
+      "title": "Media utilities win alongside developer infrastructure",
+      "content": "Ghost Downloader combines protocol breadth with desktop/browser workflows, while AutoClip automates turning long videos into short-form assets.",
+      "repo_ids": [
+        "05-XiaoYouChR-Ghost-Downloader-3",
+        "08-zhouxiaoka-autoclip"
+      ]
+    },
+    {
+      "id": "knowledge-and-visual-authoring",
+      "title": "Knowledge and visual-authoring tools remain strong non-agent counterpoints",
+      "content": "AFFiNE offers a broad knowledge workspace; diagram-design focuses on producing polished, portable diagrams through coding-agent plugins.",
+      "repo_ids": [
+        "09-toeverything-AFFiNE",
+        "10-cathrynlavery-diagram-design"
+      ]
+    }
+  ],
+  "sources": {
+    "primary_trending": "https://github.com/trending?since=daily",
+    "signals_file": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-11-29.signals.json",
+    "corroboration": "Selected GitHub repository pages and README sections; commit history pages, except Superpowers Atom feed.",
+    "unavailable": [
+      "GitHub Search API / REST API: HTTP 403 unauthenticated rate limit",
+      "two-day newly-active feed: not present in supplied signals; API search unavailable",
+      "star snapshot deltas: gh authentication required"
+    ]
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2026-11-29 03:20 UTC; Scope: Daily; Date range: 2026-11-28 through 2026-11-29 (two-day discovery lookback; ranking uses the 2026-11-29 daily Trending view); Ranking basis: today-view stars gained, with signal score and persistence for candidate selection."
+    },
+    {
+      "id": "01-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Agent-oriented tools dominate the highest attention scores, led by a security skill bundle (+1,367 stars) and a compliance playbook (+908). The same window also surfaced practical download/video utilities and established knowledge and visual-authoring projects."
+    },
+    {
+      "id": "01-elementalsouls-Claude-BugHunter",
+      "kind": "repo",
+      "title": "elementalsouls/Claude-BugHunter",
+      "rank": 1,
+      "trending_rank": 1,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars_gained": 1367,
+      "total_stars": 27444,
+      "default_branch": "main",
+      "default_branch_commit": "f84b3a4d4944350f3428d31e2366ea29cea78db4",
+      "why_notable": "Signal rank #1; score 11.721 = period_gain 7.221 + persistence 4.500, and 9 trending days in 30d. Its README documents a layered, scope-aware workflow spanning methodology, vulnerability-specific skills, enterprise attack matrices, triage, and evidence hygiene.",
+      "signal_score": 11.721,
+      "score_components": {
+        "period_gain": 7.221,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Claude BugHunter",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/elementalsouls/Claude-BugHunter",
+        "https://github.com/elementalsouls/Claude-BugHunter/commit/f84b3a4d4944350f3428d31e2366ea29cea78db4"
+      ]
+    },
+    {
+      "id": "02-mjmirza-app-store-compliance",
+      "kind": "repo",
+      "title": "mjmirza/app-store-compliance",
+      "rank": 2,
+      "trending_rank": 12,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars_gained": 908,
+      "total_stars": 8683,
+      "default_branch": "main",
+      "default_branch_commit": "942dddc7a380b391242469b4490902adb5391a54",
+      "why_notable": "Signal rank #12; score 11.312 = period_gain 6.812 + persistence 4.500, 9 trending days in 30d. README positions it as both a pre-submission scan and a cited playbook; it explicitly says a CLEAR scan is not an approval guarantee.",
+      "signal_score": 11.312,
+      "score_components": {
+        "period_gain": 6.812,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "App Store Compliance",
+      "unique_caveat": "A CLEAR scan is not a guarantee of store approval; README says account/listing and other manual checks remain.",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/mjmirza/app-store-compliance",
+        "https://github.com/mjmirza/app-store-compliance/commit/942dddc7a380b391242469b4490902adb5391a54"
+      ]
+    },
+    {
+      "id": "03-obra-superpowers",
+      "kind": "repo",
+      "title": "obra/superpowers",
+      "rank": 3,
+      "trending_rank": 2,
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_gained": 819,
+      "total_stars": 329223,
+      "default_branch": "main",
+      "default_branch_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "why_notable": "Signal rank #2; score 11.209 = period_gain 6.709 + persistence 4.500, 9 trending days in 30d. The README describes a cross-agent method that turns a request into an approved spec, implementation plan, test-first work, and reviewed subagent tasks.",
+      "signal_score": 11.209,
+      "score_components": {
+        "period_gain": 6.709,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Superpowers",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/obra/superpowers",
+        "https://github.com/obra/superpowers/commit/22f0b463e7a5e579904dd6211a520321035526f7"
+      ]
+    },
+    {
+      "id": "04-firecrawl-firecrawl",
+      "kind": "repo",
+      "title": "firecrawl/firecrawl",
+      "rank": 4,
+      "trending_rank": 6,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "stars_gained": 717,
+      "total_stars": 212376,
+      "default_branch": "main",
+      "default_branch_commit": "73aea360cd271c5b55a24634995c277a61e6a2b9",
+      "why_notable": "Signal rank #6; score 11.076 = period_gain 6.576 + persistence 4.500, 9 trending days in 30d. The README separates local scraping/crawling, cloud search and data access, and self-hosted deployment, making agent-ready web context the differentiator.",
+      "signal_score": 11.076,
+      "score_components": {
+        "period_gain": 6.576,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "agent-knowledge-retrieval"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Firecrawl",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/firecrawl/firecrawl",
+        "https://github.com/firecrawl/firecrawl/commit/73aea360cd271c5b55a24634995c277a61e6a2b9"
+      ]
+    },
+    {
+      "id": "05-XiaoYouChR-Ghost-Downloader-3",
+      "kind": "repo",
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "rank": 5,
+      "trending_rank": 15,
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars_gained": 654,
+      "total_stars": 20574,
+      "default_branch": "main",
+      "default_branch_commit": "8f8de490684a0e4b5e695c82c3f899a4509efd69",
+      "why_notable": "Signal rank #15; score 10.985 = period_gain 6.485 + persistence 4.500, 9 trending days in 30d. Its README documents a multi-protocol downloader with browser handoff, CLI/RPC, and Windows, macOS, Linux, and Android support.",
+      "signal_score": 10.985,
+      "score_components": {
+        "period_gain": 6.485,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "media-creator-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Ghost Downloader 3",
+      "unique_caveat": "README notes Qt 6.6+ does not support CPUs without AVX.",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "https://github.com/XiaoYouChR/Ghost-Downloader-3/commit/8f8de490684a0e4b5e695c82c3f899a4509efd69"
+      ]
+    },
+    {
+      "id": "06-HKUDS-CLI-Anything",
+      "kind": "repo",
+      "title": "HKUDS/CLI-Anything",
+      "rank": 6,
+      "trending_rank": 3,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars_gained": 561,
+      "total_stars": 67612,
+      "default_branch": "main",
+      "default_branch_commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "why_notable": "Signal rank #3; score 10.832 = period_gain 6.332 + persistence 4.500, 9 trending days in 30d. The README combines a CLI-Hub registry/package manager with a seven-phase generator for structured, agent-oriented interfaces to existing software.",
+      "signal_score": 10.832,
+      "score_components": {
+        "period_gain": 6.332,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "CLI-Anything",
+      "unique_caveat": "Some generated CLIs wrap upstream applications that users must install separately.",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/HKUDS/CLI-Anything",
+        "https://github.com/HKUDS/CLI-Anything/commit/34f519533bc175d2fe287ab8316b0dd99bb9cc43"
+      ]
+    },
+    {
+      "id": "07-mvanhorn-last30days-skill",
+      "kind": "repo",
+      "title": "mvanhorn/last30days-skill",
+      "rank": 7,
+      "trending_rank": 10,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars_gained": 513,
+      "total_stars": 76919,
+      "default_branch": "main",
+      "default_branch_commit": "2107c767942af0e3b15c387f6ef3509179c5e91d",
+      "why_notable": "Signal rank #10; score 10.742 = period_gain 6.242 + persistence 4.500, 9 trending days in 30d. README describes a multi-source agent research pipeline that weights public engagement signals and synthesizes a grounded brief; some sources require user-provided credentials or browser sessions.",
+      "signal_score": 10.742,
+      "score_components": {
+        "period_gain": 6.242,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "agent-knowledge-retrieval"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "Last 30 Days",
+      "unique_caveat": "Several source integrations require user-supplied credentials or authenticated browser sessions; the README says core Reddit, HN, Polymarket, and GitHub work without setup.",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/mvanhorn/last30days-skill",
+        "https://github.com/mvanhorn/last30days-skill/commit/2107c767942af0e3b15c387f6ef3509179c5e91d"
+      ]
+    },
+    {
+      "id": "08-zhouxiaoka-autoclip",
+      "kind": "repo",
+      "title": "zhouxiaoka/autoclip",
+      "rank": 8,
+      "trending_rank": 16,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars_gained": 513,
+      "total_stars": 18189,
+      "default_branch": "main",
+      "default_branch_commit": "93d343056b700bf17725263856905f93afeb1383",
+      "why_notable": "Signal rank #16; score 10.742 = period_gain 6.242 + persistence 4.500, 9 trending days in 30d. It pairs local-first long-video clipping and subtitle/asset generation with a desktop app and MCP-facing workflow.",
+      "signal_score": 10.742,
+      "score_components": {
+        "period_gain": 6.242,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "media-creator-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "AutoClip",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/zhouxiaoka/autoclip",
+        "https://github.com/zhouxiaoka/autoclip/commit/93d343056b700bf17725263856905f93afeb1383"
+      ]
+    },
+    {
+      "id": "09-toeverything-AFFiNE",
+      "kind": "repo",
+      "title": "toeverything/AFFiNE",
+      "rank": 9,
+      "trending_rank": 14,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars_gained": 498,
+      "total_stars": 79955,
+      "default_branch": "canary",
+      "default_branch_commit": "5488caab6c905b51ec237d8b0b1e0722fac5bbb1",
+      "why_notable": "Signal rank #14; score 10.713 = period_gain 6.213 + persistence 4.500, 9 trending days in 30d. It stands out as a broad, privacy-oriented workspace combining knowledge management, planning, and visual canvases rather than a narrow agent utility.",
+      "signal_score": 10.713,
+      "score_components": {
+        "period_gain": 6.213,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "knowledge-and-visual-authoring"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "AFFiNE",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/toeverything/AFFiNE",
+        "https://github.com/toeverything/AFFiNE/commit/5488caab6c905b51ec237d8b0b1e0722fac5bbb1"
+      ]
+    },
+    {
+      "id": "10-cathrynlavery-diagram-design",
+      "kind": "repo",
+      "title": "cathrynlavery/diagram-design",
+      "rank": 10,
+      "trending_rank": 9,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_gained": 495,
+      "total_stars": 74997,
+      "default_branch": "main",
+      "default_branch_commit": "795eec47fd376e5dda0b9e056a49520060cd2f13",
+      "why_notable": "Signal rank #9; score 10.707 = period_gain 6.207 + persistence 4.500, 9 trending days in 30d. The README/package describes 52 diagram types delivered as self-contained HTML/SVG for multiple coding agents.",
+      "signal_score": 10.707,
+      "score_components": {
+        "period_gain": 6.207,
+        "days_trending_30d": 4.5
+      },
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "theme_ids": [
+        "knowledge-and-visual-authoring"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Diagram Design",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/cathrynlavery/diagram-design",
+        "https://github.com/cathrynlavery/diagram-design/commit/795eec47fd376e5dda0b9e056a49520060cd2f13"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agent workflows move from prompts to repeatable operating procedures:** Claude-BugHunter packages scoped security workflows; Superpowers sequences specification, planning, TDD, and review; CLI-Anything builds structured software interfaces for agents; App Store Compliance inserts a check before submission.\n- **Agent knowledge retrieval is becoming a distinct infrastructure layer:** Firecrawl turns web content into local or hosted agent-ready context; last30days-skill spans social, developer, and web signals and synthesizes a source-grounded brief.\n- **Media utilities win alongside developer infrastructure:** Ghost Downloader combines protocol breadth with desktop/browser workflows, while AutoClip automates turning long videos into short-form assets.\n- **Knowledge and visual-authoring tools remain strong non-agent counterpoints:** AFFiNE offers a broad knowledge workspace; diagram-design focuses on producing polished, portable diagrams through coding-agent plugins.\n- **Languages:** 5 Python, 2 Shell, 2 TypeScript, 1 HTML among the 10 selected repositories."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today’s signal points to agent workflows becoming operational infrastructure: repeatable development methods, software-facing CLIs, source gathering, and pre-submit checks. But substantial attention also went to conventional desktop and knowledge tools, so the snapshot is not simply an agent-only story. Snapshot deltas are unavailable, and the 30-day trending-day count is persistence context—not a substitute for historical star-gain data."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary: GitHub Trending daily plus the provided signal file. Selected repository pages/READMEs and commits were checked. Search/REST API corroboration failed with HTTP 403 unauthenticated rate limits; no separate two-day newly-active feed was present. Star snapshots were unavailable because gh authentication was missing; all deltas are null, not zero. Daily Trending total stars differ from one captured signal by one star for last30days-skill; gains agree. No prior-window comparison is available."
+    }
+  ]
+}

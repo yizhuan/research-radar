@@ -1,0 +1,339 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "github",
+  "category": "github",
+  "window": "weekly",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T02:31:54Z",
+  "sources": {
+    "trending_daily": {
+      "status": "ok",
+      "count": 16
+    },
+    "trending_weekly": {
+      "status": "ok",
+      "count": 15
+    },
+    "trending_monthly": {
+      "status": "ok",
+      "count": 19
+    },
+    "star_snapshots": {
+      "status": "error",
+      "error": "RuntimeError: gh api graphql failed: To get started with GitHub CLI, please run:  gh auth login\nAlternatively, populate the GH_TOKEN environment variable with a GitHub API authentication token."
+    }
+  },
+  "weights": {
+    "period_gain": 1.0,
+    "snapshot_gain": 1.0,
+    "days_trending_30d": 0.5
+  },
+  "tracked_repositories": 44,
+  "candidates": [
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "rank": 6,
+      "stars_gained": 5043,
+      "stars_total": 76900,
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars_now": 76900,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "score": 13.026,
+      "score_components": {
+        "period_gain": 8.526,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "rank": 15,
+      "stars_gained": 3065,
+      "stars_total": 12320,
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars_now": 12320,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "score": 12.528,
+      "score_components": {
+        "period_gain": 8.028,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "rank": 2,
+      "stars_gained": 2587,
+      "stars_total": 13937,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_now": 13937,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "score": 12.359,
+      "score_components": {
+        "period_gain": 7.859,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "rank": 5,
+      "stars_gained": 2117,
+      "stars_total": 57094,
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "stars_now": 57094,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/alibaba/open-code-review",
+      "score": 12.158,
+      "score_components": {
+        "period_gain": 7.658,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "meta/astryx",
+      "rank": 10,
+      "stars_gained": 2042,
+      "stars_total": 33711,
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars_now": 33711,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/meta/astryx",
+      "score": 12.122,
+      "score_components": {
+        "period_gain": 7.622,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "rank": 3,
+      "stars_gained": 1866,
+      "stars_total": 11631,
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "stars_now": 11631,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "score": 12.032,
+      "score_components": {
+        "period_gain": 7.532,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "rank": 1,
+      "stars_gained": 1487,
+      "stars_total": 15574,
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars_now": 15574,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/backnotprop/plannotator",
+      "score": 11.805,
+      "score_components": {
+        "period_gain": 7.305,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "we-promise/sure",
+      "rank": 12,
+      "stars_gained": 1285,
+      "stars_total": 18347,
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars_now": 18347,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/we-promise/sure",
+      "score": 11.659,
+      "score_components": {
+        "period_gain": 7.159,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "rank": 8,
+      "stars_gained": 1279,
+      "stars_total": 8852,
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars_now": 8852,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "score": 11.655,
+      "score_components": {
+        "period_gain": 7.155,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "dream-num/univer",
+      "rank": 14,
+      "stars_gained": 1163,
+      "stars_total": 32088,
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "language": "TypeScript",
+      "stars_now": 32088,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/dream-num/univer",
+      "score": 11.56,
+      "score_components": {
+        "period_gain": 7.06,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "rank": 7,
+      "stars_gained": 1105,
+      "stars_total": 59735,
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_now": 59735,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "score": 11.509,
+      "score_components": {
+        "period_gain": 7.009,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "rank": 9,
+      "stars_gained": 1105,
+      "stars_total": 22081,
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars_now": 22081,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "score": 11.509,
+      "score_components": {
+        "period_gain": 7.009,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "pookjw/HermesEnabler",
+      "rank": 11,
+      "stars_gained": 277,
+      "stars_total": 2607,
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "language": "Objective-C",
+      "stars_now": 2607,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/pookjw/HermesEnabler",
+      "score": 10.128,
+      "score_components": {
+        "period_gain": 5.628,
+        "days_trending_30d": 4.5
+      }
+    },
+    {
+      "repo": "n8n-io/nod",
+      "rank": 4,
+      "stars_gained": 1695,
+      "stars_total": 4891,
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars_now": 4891,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "first_seen_trending": "2026-11-26",
+      "url": "https://github.com/n8n-io/nod",
+      "score": 9.436,
+      "score_components": {
+        "period_gain": 7.436,
+        "days_trending_30d": 2.0
+      }
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "rank": 13,
+      "stars_gained": 1179,
+      "stars_total": 54647,
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars_now": 54647,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "first_seen_trending": "2026-11-27",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "score": 8.573,
+      "score_components": {
+        "period_gain": 7.073,
+        "days_trending_30d": 1.5
+      }
+    }
+  ],
+  "requested_date": null,
+  "notes": [
+    "stars_gained is GitHub Trending's own figure for the this week view.",
+    "delta_Nd values come from this project's daily snapshots and are null until a snapshot from about N days earlier exists."
+  ]
+}

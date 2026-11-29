@@ -1,0 +1,820 @@
+{
+  "schema": "arxiv-trending-ai/v1",
+  "category": "ai",
+  "window": "weekly",
+  "date": "2026-11-29",
+  "title": "AI on arXiv — weekly signals through 27 November 2026",
+  "source_report": "/home/yizhuan/.research/ai/weekly/arxiv-trending-ai-weekly-2026-11-29.md",
+  "entry_count": 10,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart; ranking is inferred from available attention signals, and citation evidence is limited because Semantic Scholar was unavailable.",
+  "window_start": "2026-11-19T19:00:00Z",
+  "window_end": "2026-11-26T19:00:00Z",
+  "snapshot_utc": "2026-11-29T02:10:01Z",
+  "sections": [
+    {
+      "id": "arxiv:2611.29897",
+      "kind": "paper",
+      "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2611.29897",
+      "arxiv_id": "2611.29897",
+      "arxiv_version": "1",
+      "published": "2026-11-23T01:51:57Z",
+      "updated": "2026-11-23T01:51:57Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Yue Huang",
+        "Tianshan Zhang",
+        "Zeyu Zhang",
+        "Jayeon Kang",
+        "Akide Liu",
+        "Sungjoon Choi",
+        "Dacheng Tao",
+        "Hao Tang"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Efficient inference & systems"
+      ],
+      "abstract": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but bounded attention caches limit access to distant history, while repeated denoising introduces substantial inference overhead. We present Motion Mamba 2.0, a Mamba-based root-body diffusion architecture that integrates local attention, resumable recurrent states, and persistent content memory (PCM) for long-horizon controllable motion generation. PCM transforms compressed motion history from Mamba recurrent states, together with state changes and text-conditioned features, into dynamically updated content slots accessible to local attention. To enable efficient inference, we further develop an execution scheme tailored to this architecture, combining CUDA Graph replay, fused kernels, and execution-flow simplification while preserving the canonical history update. Evaluations on retargeted HiPHI demonstrate accurate terminal control over rollouts of up to 39.52 s, while short-horizon comparisons on BONES Seed and retargeted HumanML3D show that the model also retains strong spatial control and text-motion matching. On an RTX 4090, the optimized execution reduces median complete-window latency from 1685.35 to 276.14 ms, achieving a median paired speedup of 6.138$\\times$ while preserving identical outputs and committed states in the tested rollouts. Moreover, we conduct extensive real-world evaluation on the Unitree G1, demonstrating sequential text-guided action composition, expressive motion, and interactive locomotion through keyboard and mouse control.",
+      "claimed_contribution": "The authors report persistent content memory and optimized execution; on RTX 4090 they report 6.138× median paired speedup and demonstrate motion control on Unitree G1.",
+      "unique_caveat": "The authors say this framework focuses on controllable humanoid motion and does not yet address object manipulation; whole-body loco-manipulation is future work.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 229,
+        "hf_comments": 3,
+        "linked_github_stars": 46,
+        "cross_lists": 1,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 18.489,
+        "score_components": {
+          "hf_upvotes": 16.314,
+          "code_stars": 1.925,
+          "cross_lists": 0.25
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.29897"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.29897"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.34232",
+      "kind": "paper",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2611.34232",
+      "arxiv_id": "2611.34232",
+      "arxiv_version": "1",
+      "published": "2026-11-25T11:55:12Z",
+      "updated": "2026-11-25T11:55:12Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Hui Shen",
+        "Yunta Hsieh",
+        "Jianing Ma",
+        "Zhuoran Yin",
+        "Zhuhan Bao",
+        "Ziyuan Liu",
+        "Qi Han",
+        "Xiuqi Xu",
+        "Xianbang Wang",
+        "Wenhao Chai",
+        "Sihan Xu",
+        "Chenyang Zhao",
+        "Yanheng Shang",
+        "Dongfu Jiang",
+        "Rui Sun",
+        "Xingzhi Li",
+        "Chenqi Yin",
+        "Zesen Zhao",
+        "Boyuan Zheng",
+        "Jisen Li",
+        "Xiaoxia Wu",
+        "Ruoyan Zhang",
+        "Ruiyao Liu",
+        "Jing Xiong",
+        "He Xiao",
+        "Nan Zheng",
+        "Hangxiang Chen",
+        "Shengyang Tao",
+        "Deyang Luorong",
+        "Yifeng Liu",
+        "Jingxuan Zhang",
+        "Chaofan Tao",
+        "Yuren Wang",
+        "Jiaqi Mo",
+        "Rui Hu",
+        "Xing Wei",
+        "Xiaofeng Liu",
+        "Xin Xu",
+        "Han Wu",
+        "Mengyao Wen",
+        "Guobin Zhang",
+        "Shatong Zhu",
+        "Hei Ting Una Chan",
+        "Sicheng Chen",
+        "Kai Zhang",
+        "Mengkang Hu",
+        "Zhongwei Wan",
+        "Xin Wang",
+        "Chuanyang Zheng",
+        "Ziheng Zhang",
+        "Hengyuan Zhang",
+        "Zunhai Su",
+        "Kanzhi Cheng",
+        "Dehan Kong",
+        "Yian Wang",
+        "Hanrong Zhang",
+        "Jiawei Lu",
+        "Yifan Zhang",
+        "Junnan Li",
+        "Changyi Yang",
+        "Jintao Qu",
+        "Wenyao Gao",
+        "Jiaxuan Luo",
+        "Jiaxin Deng",
+        "Yuhao Chen",
+        "Xuesong Ye",
+        "Jingwen Gu",
+        "Yichi Zhang",
+        "Qun Lou",
+        "Shen Yan",
+        "Ben Athiwaratkun",
+        "Qiushi Sun",
+        "Mi Zhang",
+        "Ping Luo",
+        "Wenhu Chen",
+        "Ngai Wong"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
+      "claimed_contribution": "The authors provide a reproducible cross-platform benchmark; on v1 they report the strongest evaluated agent at 68.5% average success versus a 77.3% human reference, with platform-specific gaps.",
+      "unique_caveat": "The first release has 300 tasks and 12 cross-device workflows; the authors say later waves will expand application coverage and task complexity.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 114,
+        "hf_comments": 4,
+        "linked_github_stars": 108,
+        "cross_lists": 0,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 16.581,
+        "score_components": {
+          "hf_upvotes": 14.235,
+          "code_stars": 2.346
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.34232"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.34232"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.31201",
+      "kind": "paper",
+      "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2611.31201",
+      "arxiv_id": "2611.31201",
+      "arxiv_version": "1",
+      "published": "2026-11-23T18:48:54Z",
+      "updated": "2026-11-23T18:48:54Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xiao-Ming Wu",
+        "Kang Liao",
+        "Yuexiao Ma",
+        "Taolin Zhang",
+        "Mingqian Zhou",
+        "Nuo Chen",
+        "Ziming Li",
+        "Yihang Luo",
+        "Rui Li",
+        "Zhonghua Wu",
+        "Tianyu Xie",
+        "Xiawu Zheng",
+        "Zhongang Cai",
+        "Zhi Hou",
+        "Chen Change Loy"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Agents & reasoning"
+      ],
+      "abstract": "Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within closed-loop robotic harnesses. However, the design principles of such harnesses, and the capabilities underlying their strong performance, remain unclear. We present Embo-Harness, a framework for systematically studying frontier-model-as-policy harnesses. We investigate four components of the robotic agentic loop, namely, prompting, planning, action execution, and tool use, and distill six empirical findings into a practical recipe. This recipe prioritizes interfaces that exploit the model's native visual reasoning and tool-use capabilities over handcrafted plans, skills, or action priors, and identifies effective choices for action representation, chunking, reasoning effort, visual observations, short multi-action sequences, and policy refinement. On RoboLab-120, Embo-Harness achieves an 83.3\\% success rate, outperforming the strongest reported baseline by 26.2 percentage points. It also succeeds in 15 of 20 zero-shot trials across four real-world manipulation tasks. Beyond performance, controlled interventions indicate that the studied model depends more strongly on accurate spatial target estimation than on explicit low-level joint or trajectory generation. These results provide both a practical recipe for building strong frontier-model-as-policy harnesses and a clearer account of the capabilities that drive their performance.",
+      "claimed_contribution": "The authors distill six harness design findings; they report 83.3% success on RoboLab-120 and success in 15 of 20 zero-shot trials across four real-world manipulation tasks.",
+      "unique_caveat": "The authors say the findings depend on current frontier-model capabilities; dexterous manipulation, locomotion, and tactile perception require additional low-level and dynamic capabilities.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 107,
+        "hf_comments": 2,
+        "linked_github_stars": 76,
+        "cross_lists": 0,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 16.218,
+        "score_components": {
+          "hf_upvotes": 14.046,
+          "code_stars": 2.172
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.31201"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.31201"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.30013",
+      "kind": "paper",
+      "title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2611.30013",
+      "arxiv_id": "2611.30013",
+      "arxiv_version": "1",
+      "published": "2026-11-23T04:16:51Z",
+      "updated": "2026-11-23T04:16:51Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Bohan Zeng",
+        "Kaixin Zhu",
+        "Yifan Yang",
+        "Dongge Yu",
+        "Zihao Wu",
+        "Yifan Dai",
+        "Zhou Liu",
+        "Junbo Niu",
+        "Xiaochen Ma",
+        "Shiran Ge",
+        "Zimo Meng",
+        "Junzhu Liang",
+        "Huanyao Zhang",
+        "Jinhang Liu",
+        "Tianqi Xiao",
+        "Jinhao Zhang",
+        "Tianyi Bai",
+        "Zhixiong Zeng",
+        "Penghao Zhao",
+        "Yuanbo Peng",
+        "Key Zhang",
+        "Wentao Zhang"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "Animating arbitrary 3D assets from instructions requires both structural inference and motion control, yet existing motion benchmarks mostly cover conventional human or animal skeletons with simple instructions. We introduce DivDynBench, which evaluates rigging and motion generation across six morphology categories, with instructions requiring multi-phase part coordination and explicit timing, angle, repetition, and trajectory constraints. With large language models, we systematically compare three common paradigms: specialized motion generation, video generation followed by motion recovery, and direct agent-driven generation. We analyze their control capabilities, cross-morphology adaptability, and generation costs. Guided by this comparison, we propose an Agentic Motion Framework in which an agent writes compact parametric skeleton and motion programs, and a deterministic executor performs rigging, kinematic solving, and geometric correction. Compact parameter control reduces generation overhead and improves rigging reliability and motion-control accuracy, providing practical guidance for deploying complex 3D motion generation.",
+      "claimed_contribution": "The authors introduce a six-morphology benchmark and report that compact programmatic control improves rigging reliability and motion-control accuracy while reducing generation overhead.",
+      "unique_caveat": "The reported comparison concerns benchmarked 3D-asset rigging and motion-generation paradigms; the abstract does not report physical robot deployment.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 62,
+        "hf_comments": 3,
+        "linked_github_stars": 1432,
+        "cross_lists": 0,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 16.063,
+        "score_components": {
+          "hf_upvotes": 12.429,
+          "code_stars": 3.634
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.30013"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.30013"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.34923",
+      "kind": "paper",
+      "title": "Mixture-of-Loops Transformer",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2611.34923",
+      "arxiv_id": "2611.34923",
+      "arxiv_version": "1",
+      "published": "2026-11-25T18:58:53Z",
+      "updated": "2026-11-25T18:58:53Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Lianghui Zhu",
+        "Shijie Wang",
+        "Xinggang Wang",
+        "Jinze Bai",
+        "Bo Wang",
+        "Xiang Bai"
+      ],
+      "themes": [
+        "Training & adaptation",
+        "Efficient inference & systems"
+      ],
+      "abstract": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at https://github.com/hustvl/MoLT",
+      "claimed_contribution": "The authors report 400B-token pretraining; U-MoLT reaches 1.7× validation cross-entropy token efficiency at 700M parameters and improves selected 3B-MoE results over OLMo3.",
+      "unique_caveat": "The reported pretraining covers 700M/1.5B dense and 3B MoE models, plus a separate 0.8B Qwen adaptation; wider scale transfer is not established by these experiments.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 76,
+        "hf_comments": 2,
+        "linked_github_stars": 114,
+        "cross_lists": 1,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 15.653,
+        "score_components": {
+          "hf_upvotes": 13.031,
+          "code_stars": 2.372,
+          "cross_lists": 0.25
+        }
+      },
+      "continuity": {
+        "appearances": 1,
+        "dates": [
+          "2026-11-26"
+        ],
+        "best_daily_rank": 2
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.34923"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.34923"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.30634",
+      "kind": "paper",
+      "title": "Rewirable Circuits in Transformers with Loom Attention",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2611.30634",
+      "arxiv_id": "2611.30634",
+      "arxiv_version": "2",
+      "published": "2026-11-23T13:00:54Z",
+      "updated": "2026-11-24T08:46:11Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Da Xiao",
+        "Qingye Meng",
+        "Shengping Li",
+        "Xingyuan Yuan"
+      ],
+      "themes": [
+        "Training & adaptation",
+        "Efficient inference & systems"
+      ],
+      "abstract": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its horizontal attention over tokens. We instantiate vertical attention efficiently with normalized and gated linear attention over a per-token matrix memory, which stores the compressed head outputs and serves as a second residual stream. This yields LoomFormer, a dual-stream architecture that splits control and content between the vector and matrix streams. Across model sizes and training token budgets in language modeling and downstream tasks, LoomFormer matches Transformers trained with over 3x compute and recent residual-stream baselines (HC/mHC, MUDDFormer, AttnRes) trained with ~1.7-2.8x. For example, trained on the same 300B tokens with only 2% extra FLOPs, LoomPythia-2.8B achieves ~1.6x the average downstream gain of mHC-Pythia-2.8B over Pythia-2.8B, and matches (0-shot) or surpasses (5-shot) Pythia-12B. Code is available at https://github.com/Caiyun-AI/LoomFormer",
+      "claimed_contribution": "The authors report LoomFormer matching Transformers trained with over 3× compute and, on a 300B-token Pythia comparison, improving downstream gains over the specified residual-stream baseline.",
+      "unique_caveat": "The abstract reports language-modeling and downstream comparisons at the stated model sizes and budgets; performance outside these settings is not established here.",
+      "announcement_type": "revision",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 95,
+        "hf_comments": 3,
+        "linked_github_stars": 23,
+        "cross_lists": 0,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 15.282,
+        "score_components": {
+          "hf_upvotes": 13.693,
+          "code_stars": 1.589
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.30634"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.30634"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.34575",
+      "kind": "paper",
+      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2611.34575",
+      "arxiv_id": "2611.34575",
+      "arxiv_version": "1",
+      "published": "2026-11-25T15:39:45Z",
+      "updated": "2026-11-25T15:39:45Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Sage-Med Team",
+        " :",
+        "Ming Hu",
+        "Cheng Tang",
+        "Wei Li",
+        "Rongbin Li",
+        "Feilong Tang",
+        "Junru Hu",
+        "Hongze Zhu",
+        "Qiujuan Yan",
+        "Huanze Tang",
+        "Shaocong Wei",
+        "Siyuan Yan",
+        "Min Cen",
+        "Zhongxing Xu",
+        "Zhonghua Wang",
+        "Lie Ju",
+        "Zhen Yu",
+        "Wenjie Li",
+        "Shiyan Su",
+        "Jing Hao",
+        "Jingyong Liang",
+        "Diping Song",
+        "Fang Yan",
+        "Chenglong Ma",
+        "Junzhi Ning",
+        "Haochen Xue",
+        "Zanting Ye",
+        "Chenrun Wang",
+        "Jinjie Wei",
+        "Yi Xin",
+        "Jianghan Shen",
+        "Siqi Luo",
+        "Jiyao Liu",
+        "Huidong Xie",
+        "Jun Zhao",
+        "Rulin Zhou",
+        "Longquan Jiang",
+        "Ziyan Huang",
+        "Ying Chen",
+        "Hanxiao Zhang",
+        "Junyang Wu",
+        "Mouxiao Bian",
+        "Jiashi Lin",
+        "Chenyu Wang",
+        "Qi Qin",
+        "Jie Huang",
+        "Yiling Zhou",
+        "Jiawei Chen",
+        "Kefan Wang",
+        "Jingjing Hua",
+        "Yaoyu Liu",
+        "Huihui Xu",
+        "Tianbin Li",
+        "Jin Ye",
+        "Ziyang Chen",
+        "Shujian Gao",
+        "Zilin Lu",
+        "Jiangtao Yan",
+        "Changkai Ji",
+        "Wenhao Tang",
+        "Xinyi Zeng",
+        "Yuxing Chen",
+        "Hongwei Yang",
+        "Rongzhao Zhang",
+        "Jinru Ding",
+        "Yingcheng Wu",
+        "Zhenfei Yin",
+        "Jinzhe Li",
+        "Lu Lu",
+        "Yun Zhong",
+        "Zhishan Lin",
+        "Bingli Wang",
+        "Xiaohan Ren",
+        "Jianmin Qian",
+        "Penghao Zhao",
+        "Zhongbo Tian",
+        "Zhenbang Zhou",
+        "Peiling Dai",
+        "Mengjing Zhao",
+        "Jingyu Zheng",
+        "Pinan Liu",
+        "Shiwei Li",
+        "Victoria Mar",
+        "Cristina Vico-Alonso",
+        "Qiang Wu",
+        "Xianming Liu",
+        "Lingtong Huang",
+        "Dili Song",
+        "Minghui Zhang",
+        "Wenlong Zhang",
+        "Qipeng Guo",
+        "Yuqiang Li",
+        "Nanqing Dong",
+        "Yun Gu",
+        "Qi Duan",
+        "Hongliang Ren",
+        "Hongming Shan",
+        "Yin Xie",
+        "Xiang An",
+        "Benyou Wang",
+        "Yueming Su",
+        "Yefeng Zheng",
+        "Zongyuan Ge",
+        "Chun-Mei Feng",
+        "Jie Xu",
+        "Yu Qiao",
+        "Junjun He",
+        "Yirong Chen"
+      ],
+      "themes": [
+        "Multimodal & vision-language",
+        "Training & adaptation"
+      ],
+      "abstract": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling reasoning modes fails to close this visual gap. To investigate how medical multimodal intelligence scales in practice, we introduce Sage-Med-Preview, a 35B-parameter medical multimodal model with 3B activated parameters, built by combining stage-specific curation over 322.7 million candidate records with a progressive training curriculum spanning medical pretraining, staged supervised fine-tuning, and adaptive reinforcement learning. Across this curriculum, progressive supervised refinement and adaptive reinforcement learning yield consistent stage-wise gains, substantially advancing both specialized visual understanding and medical language capabilities. Evaluated against 77 competing models across 238 clinical tasks spanning 61 public and 13 private multi-center benchmarks in more than 40 modalities, Sage-Med-Preview achieves an average score of 58.26% on the 31 public multimodal benchmarks. It outperforms the state-of-the-art open-source medical model Hulu-Med-235B-A22B at 50.99% and the general scientific model Intern-S2-Preview at 52.24%, and approaches the advanced proprietary model GPT-6.2-Sol across multiple tasks such as comprehensive multimodal understanding, report generation, and visual grounding. Although substantial challenges remain in complex medical reasoning and multi-step clinical workflows, this report provides empirical evidence, actionable data and training recipes, and a rigorous benchmark toward scalable clinical multimodal intelligence.",
+      "claimed_contribution": "The authors report a 58.26% average on 31 public multimodal clinical benchmarks, comparing Sage-Med-Preview with 77 models across 238 clinical tasks.",
+      "unique_caveat": "The authors explicitly note remaining challenges in complex medical reasoning and multi-step clinical workflows.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 83,
+        "hf_comments": 2,
+        "linked_github_stars": 29,
+        "cross_lists": 1,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 15.243,
+        "score_components": {
+          "hf_upvotes": 13.292,
+          "code_stars": 1.701,
+          "cross_lists": 0.25
+        }
+      },
+      "continuity": {
+        "appearances": 1,
+        "dates": [
+          "2026-11-26"
+        ],
+        "best_daily_rank": 1
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.34575"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.34575"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.30844",
+      "kind": "paper",
+      "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2611.30844",
+      "arxiv_id": "2611.30844",
+      "arxiv_version": "1",
+      "published": "2026-11-23T15:27:20Z",
+      "updated": "2026-11-23T15:27:20Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Lernie Li",
+        "Yuanliu Liu",
+        "Pengfei Xiong",
+        "Wei Zhang"
+      ],
+      "themes": [
+        "Efficient inference & systems",
+        "Training & adaptation"
+      ],
+      "abstract": "Diffusion Transformers (DiTs) scale model capacity by increasing both parameter count and computation. Mixture-of-Experts (MoE) variants expand parameter capacity while keeping per-token computation roughly fixed, but still require substantial parameter storage. In this paper, we propose Dynamic Looped MoE DiT (DyLoMo-DiT), which reuses parameters rather than adding them: a weight-shared loop repeatedly applies the middle layers, while sparse experts allocate parameter capacity across tokens. This design deepens the network without adding parameters, freeing the parameter budget for other uses, such as more experts or more distinct layers. It also allocates compute dynamically, varying the number of passes across noise levels. Experiments show that DyLoMo-DiT makes more effective use of parameter and compute budgets, with further gains from assigning more passes to low-noise steps. On ImageNet $256\\times256$, DyLoMo-DiT reduces FID by 11-24% relative to DiT and 36-56% relative to DiT-MoE at matched parameter and compute budgets. For text-to-image generation, a scaled DyLoMo-DiT achieves a higher GenEval score than FLUX.1 (0.714 vs. 0.673), with less than one tenth of its active parameters (1.05B vs. 12B).",
+      "claimed_contribution": "The authors report lower ImageNet 256×256 FID at matched budgets and a 0.714 GenEval score for their scaled text-to-image model, versus 0.673 for FLUX.1.",
+      "unique_caveat": "The abstract reports image-generation evaluations on ImageNet 256×256 and text-to-image; it does not establish results across other modalities or application settings.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 73,
+        "hf_comments": 5,
+        "linked_github_stars": 56,
+        "cross_lists": 1,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 15.184,
+        "score_components": {
+          "hf_upvotes": 12.912,
+          "code_stars": 2.022,
+          "cross_lists": 0.25
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.30844"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.30844"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.34051",
+      "kind": "paper",
+      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2611.34051",
+      "arxiv_id": "2611.34051",
+      "arxiv_version": "1",
+      "published": "2026-11-25T09:30:49Z",
+      "updated": "2026-11-25T09:30:49Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xichong Zhang",
+        "Xixuan Hao",
+        "Zhichen Liu",
+        "Le Zhou",
+        "Zeyu Zhang",
+        "Boyu Chen",
+        "Mingfei Lu",
+        "Zehao Lin",
+        "Bo Tang",
+        "Yonggang Zhang",
+        "Linyun Liu",
+        "Feiyu Xiong",
+        "Jianlin Su",
+        "Zhiyu Li"
+      ],
+      "themes": [
+        "Efficient inference & systems",
+        "Training & adaptation"
+      ],
+      "abstract": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we propose \\model{}, employing symmetric erasure to ensure non-expansive state propagation and decay-regulated residual writing to preserve writing flexibility. Theoretically, we establish an $O(\\sqrt{T})$ upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on ~1.6B parameter models show that \\model{} achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
+      "claimed_contribution": "The authors derive an O(√T) recurrent-state growth bound and report stable training and improved long-context retrieval in experiments on roughly 1.6B-parameter models.",
+      "unique_caveat": "The reported experiments are at approximately 1.6B parameters and use the named retrieval and downstream evaluations; broader scale generalization is not shown in the abstract.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 135,
+        "hf_comments": 4,
+        "linked_github_stars": 0,
+        "cross_lists": 1,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 14.988,
+        "score_components": {
+          "hf_upvotes": 14.738,
+          "cross_lists": 0.25
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.34051"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.34051"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.30989",
+      "kind": "paper",
+      "title": "WorldLeague: Benchmarking Physical Agency",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2611.30989",
+      "arxiv_id": "2611.30989",
+      "arxiv_version": "1",
+      "published": "2026-11-23T16:44:19Z",
+      "updated": "2026-11-23T16:44:19Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xinyang Zhou",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "AI systems can now operate Blender, follow instructions in complex video games, and manipulate objects with robot arms. What range of physical goals can today's AI systems achieve autonomously? Answering this question requires testing systems on tasks that demand different combinations of perception, memory, planning, and action. We introduce \\textbf{WorldLeague}, a benchmark that compares AI systems on a common set of \\textbf{60 simulated robot tasks} by measuring progress toward each task's physical goal from the robot's trajectory. Robots explore scenes to gather evidence in \\textbf{WorldSeek}, rearrange objects in \\textbf{WorldShape}, and adapt to changes in \\textbf{WorldShift}. Tying these goals to a single control interface limits which AI systems can be compared. In WorldLeague, vision-language models (VLMs) choose targets and motions, while vision-language-action models (VLAs) and world-action models (WAMs) use their native controls. For each of six capability dimensions, we measure how much progress a system makes toward its goals (Interactive Score) and how often it achieves them (physical success rate). Together, these measures form the system's \\emph{Physical Agency Profile}. Among 13 representative AI systems, Claude Fable 5.2 achieves 13 of the 60 goals and earns the highest mean Interactive Score (28.58/100). Fable leads in four dimensions, while GPT-6.1-Sol and GPT-6-Astra tie for first on rule-following tasks. Even when VLMs answer every final question correctly, they receive an Interactive Score of zero in 71.8\\% of those episodes. WorldLeague gives Embodied AI, Physical AI, and Agentic AI a shared basis for comparing what AI systems achieve autonomously, from partial progress toward a physical goal to full goal completion. Project Webpage: https://xyangzhou.github.io/WorldLeague",
+      "claimed_contribution": "The authors compare 13 systems and report that correct final answers can coexist with zero interactive progress in 71.8% of those episodes, motivating a separate physical-agency profile.",
+      "unique_caveat": "The benchmark uses 60 simulated tasks and a shared control interface; the authors note that this interface limits which systems can be compared.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-27",
+      "attention_signals": {
+        "hf_upvotes": 86,
+        "hf_comments": 2,
+        "linked_github_stars": 22,
+        "cross_lists": 0,
+        "hacker_news_points": 0,
+        "hacker_news_comments": 0,
+        "collector_score": 14.966,
+        "score_components": {
+          "hf_upvotes": 13.398,
+          "code_stars": 1.568
+        }
+      },
+      "continuity": {
+        "appearances": 0,
+        "dates": [],
+        "best_daily_rank": null
+      },
+      "refs": [
+        {
+          "label": "arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.30989"
+        },
+        {
+          "label": "Hugging Face Papers attention record",
+          "url": "https://huggingface.co/papers/2611.30989"
+        }
+      ]
+    }
+  ]
+}

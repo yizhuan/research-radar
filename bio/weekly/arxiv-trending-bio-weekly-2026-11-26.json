@@ -1,0 +1,406 @@
+{
+  "schema": "arxiv-trending-bio-report/v1",
+  "category": "bio",
+  "window": "weekly",
+  "date": "2026-11-26",
+  "title": "arXiv Biology and Biomedicine — weekly window ending 2026-11-26",
+  "source_report": "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-11-26.md",
+  "entry_count": 10,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart, and its biomedical coverage is incomplete; this is an inferred, relevance-ranked selection from an arXiv-only candidate pool, not a popularity ranking or a survey of biomedical research. Many clinical and experimental preprints appear on bioRxiv or medRxiv.",
+  "date_range": {
+    "start": "2026-11-19T19:00:00Z",
+    "end": "2026-11-26T19:00:00Z"
+  },
+  "announcement_date": "2026-11-27",
+  "announcement_time_utc": "2026-11-27T01:00:00Z",
+  "snapshot_time_utc": "2026-11-29T02:21:06Z",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "rank": null,
+      "url": "",
+      "text": "Ten notable recent papers from the 2026-11-19 19:00 to 2026-11-26 19:00 UTC window, announced through the 2026-11-27 batch. Molecular binding kinetics and computational RNA/genomics methods dominate this relevance-ranked selection. Spoken agenda: DNA–protein binding, RNA design, perturbation models, and translational tissue methods. arXiv has no official trending chart, and its biomedical coverage is incomplete; this is an inferred ranking from a limited arXiv-only corpus, not a popularity chart.",
+      "global_caveat": "arXiv has no official trending chart, and its biomedical coverage is incomplete; this is an inferred, relevance-ranked selection from an arXiv-only candidate pool, not a popularity ranking or a survey of biomedical research. Many clinical and experimental preprints appear on bioRxiv or medRxiv."
+    },
+    {
+      "id": "01-exclusion-and-internal-structure-in-the-association-dissociation-kinetics-of-dna-binding-proteins-in-the-fast-diffusion-limit",
+      "kind": "paper",
+      "title": "Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2611.33740",
+      "arxiv_id": "2611.33740",
+      "arxiv_version": "v1",
+      "published": "2026-11-25T04:01:12Z",
+      "categories": [
+        "q-bio.BM",
+        "cond-mat.soft",
+        "cond-mat.stat-mech",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Xiangting Li",
+        "Tom Chou"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "DNA & genomics",
+        "Molecular & cell biology"
+      ],
+      "abstract": "The authors develop a coarse-grained stochastic model of nonspecific DNA–protein binding in the fast-diffusion regime, incorporating protein footprint size and conformational switching, and fit it to previously measured Replication Protein A (RPA) binding dynamics on single-stranded DNA.",
+      "claimed_contribution": "The preprint reports an effective Markov model and mean-field approximation that reproduce tested full-lattice kinetics and capture facilitated exchange through multisegment binding states, linking high affinity with rapid remodeling.",
+      "unique_caveat": "The reduction depends on fast positional diffusion relative to binding and conformational transitions; it is a model fitted to prior RPA measurements, not a new experimental study, and sequence-specific or slow-diffusion settings remain outside its demonstrated scope.",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Featured in 2 daily editions (2026-11-26 and 2026-11-27), best daily rank 1.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-26",
+      "refs": [
+        "https://arxiv.org/abs/2611.33740"
+      ]
+    },
+    {
+      "id": "02-how-far-can-linear-go-bipert-a-unified-framework-for-single-cell-perturbation-modelling",
+      "kind": "paper",
+      "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2611.31227",
+      "arxiv_id": "2611.31227",
+      "arxiv_version": "v1",
+      "published": "2026-11-23T18:58:32Z",
+      "categories": [
+        "cs.LG",
+        "q-bio.CB",
+        "q-bio.GN",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Abhishek Sharma",
+        "Aleksej Zelezniak"
+      ],
+      "themes": [
+        "RNA & transcriptomics",
+        "Gene regulation & epigenetics",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "BiPert uses a shared linear decomposition of transcriptional responses for both forward prediction of genetic-perturbation effects in unseen cell lines and inverse identification of perturbed genes from single-cell expression profiles.",
+      "claimed_contribution": "The authors report that BiPert outperforms tested methods without external biological knowledge on unseen-line prediction, that BiPert-FS adapts with as few as ten measured perturbations, and that BiPert-ID outperforms tested deep-learning baselines on held-out cell lines and donors.",
+      "unique_caveat": "These are benchmark results on existing perturbation data, not prospective experiments. On the full 34-view ExPert benchmark, ExPert slightly leads overall (top-10 recall 0.482 versus 0.449); BiPert’s clearer gains are concentrated in genuinely new cell-line or donor contexts, so transfer depends on how closely the test context resembles training data.",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Not listed in the supplied daily-edition rollup.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-24",
+      "refs": [
+        "https://arxiv.org/abs/2611.31227"
+      ]
+    },
+    {
+      "id": "03-receptor-abundance-alone-underpredicts-red-blood-cell-adhesion-in-gaucher-disease",
+      "kind": "paper",
+      "title": "Receptor Abundance Alone Underpredicts Red Blood Cell Adhesion in Gaucher Disease",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2611.27960",
+      "arxiv_id": "2611.27960",
+      "arxiv_version": "v1",
+      "published": "2026-11-20T18:39:09Z",
+      "categories": [
+        "physics.bio-ph",
+        "cond-mat.soft",
+        "physics.med-ph",
+        "q-bio.CB"
+      ],
+      "authors": [
+        "Zhaojie Chai",
+        "Pierre A. Buffet",
+        "Melanie Franco",
+        "George Em Karniadakis"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Molecular & cell biology",
+        "Biochemistry & proteins"
+      ],
+      "abstract": "A stochastic red-cell adhesion model calibrated on controls predicts that the 1.3-fold increase in Lutheran/BCAM receptor abundance in Gaucher disease is insufficient to explain reported adhesion, pointing instead to the receptor’s binding-competent state.",
+      "claimed_contribution": "The preprint compares modeled adhesion with measurements on laminin and endothelium, reports a 1.6–1.7-fold prediction shortfall, and finds that a higher active-receptor fraction can reconcile the data; its sickle-cell application is also a model prediction.",
+      "unique_caveat": "This is a model-based interpretation compared with previously collected measurements from 12–23 donors per group, not a clinical outcome study or validated treatment marker; no blood was collected for this work, and the active-receptor explanation remains model-supported.",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Featured in 1 daily edition (2026-11-23), best daily rank 1.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-23",
+      "refs": [
+        "https://arxiv.org/abs/2611.27960"
+      ]
+    },
+    {
+      "id": "04-phm-ensemble-scalable-and-stable-probabilistic-multiresolution-clustering-via-ensemble-density-estimation",
+      "kind": "paper",
+      "title": "PHM-ensemble: Scalable and Stable Probabilistic Multiresolution Clustering via Ensemble Density Estimation",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2611.32945",
+      "arxiv_id": "2611.32945",
+      "arxiv_version": "v1",
+      "published": "2026-11-24T16:47:39Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "authors": [
+        "Ali Turfah",
+        "Xiaoquan Wen"
+      ],
+      "themes": [
+        "Omics & single-cell methods",
+        "Quantitative methods",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "PHM-ensemble pools mixture-density estimates to build multiresolution clusters; on 1.82 million peripheral blood cells from the Human Immune Health Atlas, the authors report higher agreement with expert-curated major cell types than the original Leiden clustering.",
+      "claimed_contribution": "The preprint reports an adjusted Rand index of 0.965 versus 0.789 for Leiden on that atlas, with half the computing time, alongside stability and ground-truth comparisons on simulations and MNIST.",
+      "unique_caveat": "The immune-cell result is an evaluation on one atlas against its expert-curated annotations; it does not establish that finer clusters are independently validated biological cell states or generalize across cohorts.",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Not listed in the supplied daily-edition rollup.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-25",
+      "refs": [
+        "https://arxiv.org/abs/2611.32945"
+      ]
+    },
+    {
+      "id": "05-knitnet-learning-to-search-at-inference-time-for-exact-rna-inverse-design",
+      "kind": "paper",
+      "title": "KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2611.33812",
+      "arxiv_id": "2611.33812",
+      "arxiv_version": "v1",
+      "published": "2026-11-25T05:42:56Z",
+      "categories": [
+        "q-bio.BM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Antonia Panescu",
+        "Xin Wang",
+        "Haoran Xu",
+        "Qingyu Chen",
+        "Carlos Oliver",
+        "Rex Ying"
+      ],
+      "themes": [
+        "RNA & transcriptomics",
+        "Bioinformatics & sequence analysis",
+        "Quantitative methods"
+      ],
+      "abstract": "KnitNet uses folding-verifier feedback and adaptive joint sequence repair to search for RNA sequences whose predicted folds exactly match target structures, reporting improved exact-solve rates across five secondary-structure benchmarks.",
+      "claimed_contribution": "The authors report an average 21-percentage-point gain over continued sampling with 70% less time-to-solve, and 57/57 exact computational matches on OpenKnot57 in one run (56.3/57 averaged over three seeds); they also report improved 3D fold-back self-consistency.",
+      "unique_caveat": "The successes are computational fold-back and self-consistency evaluations, not wet-lab structural or functional validation; the authors identify long-RNA scaling and preserving functional motifs as open issues.",
+      "evidence_for_ranking": "Collector score 0.50, entirely from 2 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Featured in 2 daily editions (2026-11-26 and 2026-11-27), best daily rank 1.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-26",
+      "refs": [
+        "https://arxiv.org/abs/2611.33812"
+      ]
+    },
+    {
+      "id": "06-from-the-deterministic-hook-effect-to-stochastic-reliability-in-ternary-complex-formation",
+      "kind": "paper",
+      "title": "From the Deterministic Hook Effect to Stochastic Reliability in Ternary Complex Formation",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2611.33753",
+      "arxiv_id": "2611.33753",
+      "arxiv_version": "v1",
+      "published": "2026-11-25T04:12:08Z",
+      "categories": [
+        "math.DS",
+        "q-bio.BM",
+        "q-bio.MN"
+      ],
+      "authors": [
+        "Deepak K. Agrawal"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Quantitative methods"
+      ],
+      "abstract": "Deterministic and stochastic models of a minimal ternary-binding network show how a dose that maximizes average complex formation can still fail to produce a required copy number reliably in small compartments.",
+      "claimed_contribution": "The preprint reports that reliability depends on mediator dose, compartment volume, copy-number threshold, and binding kinetics; a catalytic extension also predicts that product output depends on when productive complexes form.",
+      "unique_caveat": "The model assumes a well-mixed mass-action system, omits spatial transport and competing partners, and uses selected rates and success thresholds rather than experimentally measured parameters; the stochastic reliability boundaries have finite-simulation uncertainty.",
+      "evidence_for_ranking": "Collector score 0.50, entirely from 2 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Featured in 2 daily editions (2026-11-26 and 2026-11-27), best daily rank 3.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-26",
+      "refs": [
+        "https://arxiv.org/abs/2611.33753"
+      ]
+    },
+    {
+      "id": "07-bayesian-learning-of-spatially-heterogeneous-causal-structure-in-spatial-transcriptomics",
+      "kind": "paper",
+      "title": "Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2611.33094",
+      "arxiv_id": "2611.33094",
+      "arxiv_version": "v1",
+      "published": "2026-11-24T18:28:56Z",
+      "categories": [
+        "stat.ME",
+        "q-bio.GN",
+        "stat.AP"
+      ],
+      "authors": [
+        "Kyungwook Back",
+        "Junsouk Choi"
+      ],
+      "themes": [
+        "Omics & single-cell methods",
+        "Gene regulation & epigenetics",
+        "Quantitative methods"
+      ],
+      "abstract": "SpaDAG is a Bayesian method for spatially varying causal directed acyclic graphs that can represent regulatory edges whose direction changes across regions of a tissue.",
+      "claimed_contribution": "The authors report identifiability and stronger results than competing methods in simulations; in one spatial section spanning renal cell carcinoma and adjacent kidney, the method infers different regional relationships and a tumor-boundary direction reversal between two genes.",
+      "unique_caveat": "The tissue example is a single section and the inferred graph is a model-based hypothesis, not causal confirmation by intervention; the cancer associations require replication across samples and orthogonal experiments.",
+      "evidence_for_ranking": "Collector score 0.50, entirely from 2 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Not listed in the supplied daily-edition rollup.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-25",
+      "refs": [
+        "https://arxiv.org/abs/2611.33094"
+      ]
+    },
+    {
+      "id": "08-tempering-and-few-shot-calibration-of-pathology-foundation-models-improve-digital-biomarker-reproducibility-across-slide-scanners",
+      "kind": "paper",
+      "title": "Tempering and few-shot calibration of pathology foundation models improve digital biomarker reproducibility across slide scanners",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2611.31536",
+      "arxiv_id": "2611.31536",
+      "arxiv_version": "v1",
+      "published": "2026-11-23T20:44:41Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Frank T Wen",
+        "Kyler Rosen",
+        "Siddhi Ramesh",
+        "Michael Koo",
+        "Sara Kochanny",
+        "Sasha Jain-Liu",
+        "Emma Dyer",
+        "Alexander T Pearson",
+        "James M Dolezal"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "A foundation-model fine-tuning method called tempering is reported to reduce scanner-associated prediction differences across HPV, colorectal MSI, prostate grading, and breast histology tasks.",
+      "claimed_contribution": "The preprint reports 67.5% and 69.3% reductions in cross-scanner differences for HPV and MSI, respectively, and raises prostate-grade agreement from 42.5% to 92.7%; in a fully scanner-confounded HPV setting, AUROC falls from 0.86 to 0.84 with tempering versus 0.80 to 0.68 without it.",
+      "unique_caveat": "The outcomes are retrospective benchmark reproducibility measures, not prospective clinical utility or patient benefit; the abstract does not specify external cohort sizes for each task.",
+      "evidence_for_ranking": "Collector score 0.50, entirely from 2 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Featured in 1 daily edition (2026-11-25), best daily rank 2.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-25",
+      "refs": [
+        "https://arxiv.org/abs/2611.31536"
+      ]
+    },
+    {
+      "id": "09-general-purpose-language-models-are-neurosymbolic-reasoners-able-to-annotate-proteins-from-sequence",
+      "kind": "paper",
+      "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2611.28529",
+      "arxiv_id": "2611.28529",
+      "arxiv_version": "v1",
+      "published": "2026-11-21T03:32:51Z",
+      "categories": [
+        "q-bio.GN",
+        "cs.AI",
+        "q-bio.BM"
+      ],
+      "authors": [
+        "Christopher J. Mungall",
+        "Marcin P. Joachimiak"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "The authors test general-purpose language models on protein-sequence annotation tasks including Pfam domains, catalytic-residue loss, and structure or activity prediction, reporting above-chance results.",
+      "claimed_contribution": "The preprint argues that generalist models can contribute symbolic reasoning to sequence-based protein annotation, while also documenting confident hallucination errors.",
+      "unique_caveat": "The authors did not compare the models with specialized annotation tools, and model predictions are not experimental validation of protein function.",
+      "evidence_for_ranking": "Collector score 0.50, entirely from 2 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Featured in 1 daily edition (2026-11-24), best daily rank 1.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-24",
+      "refs": [
+        "https://arxiv.org/abs/2611.28529"
+      ]
+    },
+    {
+      "id": "10-a-multimodal-foundation-model-for-tissue-proteomics-and-morphology-in-cancer",
+      "kind": "paper",
+      "title": "A multimodal foundation model for tissue proteomics and morphology in cancer",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2611.31451",
+      "arxiv_id": "2611.31451",
+      "arxiv_version": "v1",
+      "published": "2026-11-23T19:25:07Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.CV"
+      ],
+      "authors": [
+        "Benedikt von Querfurth",
+        "Lukas Klein",
+        "Cédric Vincent-Cuaz",
+        "Eeshaan Jain",
+        "Yexiang Cheng",
+        "Johann Wenckstern",
+        "Phil F. Cheng",
+        "Petros Liakopoulos",
+        "Olivier Michielin",
+        "Martina Haberecker",
+        "Andreas Wicki",
+        "Pascal Frossard",
+        "Charlotte Bunne"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Omics & single-cell methods",
+        "Molecular & cell biology"
+      ],
+      "abstract": "VirTues-M2 jointly models H&E histology and spatial proteomics; the authors report tissue signatures that stratify overall survival in a cohort of 1,053 treatment-naive non-small-cell lung cancer patients and an independent validation cohort.",
+      "claimed_contribution": "The preprint presents a multimodal model designed to handle missing or imperfectly paired modalities and variable protein marker panels, with applications including tissue phenotyping, segmentation, virtual staining, biomarker discovery, and marker-panel selection.",
+      "unique_caveat": "This is a preprint-reported retrospective stratification result in NSCLC cohorts, not evidence that the model improves clinical decisions or outcomes; cohort details and external prospective utility require scrutiny beyond the abstract.",
+      "evidence_for_ranking": "Collector score 0.25, entirely from 1 cross-lists; cached Semantic Scholar citations 0 and influential citations 0; no per-paper HF/HN engagement recorded. Featured in 1 daily edition (2026-11-25), best daily rank 1.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-11-25",
+      "refs": [
+        "https://arxiv.org/abs/2611.31451"
+      ]
+    },
+    {
+      "id": "80-trending-research-themes",
+      "kind": "themes",
+      "title": "Trending Research Themes",
+      "rank": null,
+      "url": "",
+      "text": "Stochastic molecular binding and reliability: the DNA–RPA study (2611.33740) and ternary-complex study (2611.33753) model effects of footprint, conformational state, diffusion, and molecule number; one fits earlier RPA measurements, the other is a minimal stochastic model. Adaptive sequence and perturbation computation: KnitNet (2611.33812) uses fold-back feedback for RNA design; BiPert (2611.31227) applies a shared linear framework to forward and inverse single-cell perturbation tasks. Both report benchmark results, not prospective wet-lab validation. Spatial and multimodal tissue analysis: SpaDAG (2611.33094), PHM-ensemble (2611.32945), VirTues-M2 (2611.31451), and pathology tempering (2611.31536) address regional gene relationships, immune-cell clustering, paired morphology/proteomics, and scanner robustness. These distinct methods do not establish clinical utility or a field-wide shift."
+    },
+    {
+      "id": "81-open-problems-and-research-directions",
+      "kind": "opportunities",
+      "title": "Open Problems and Research Directions",
+      "rank": null,
+      "url": "",
+      "text": "The authors of KnitNet explicitly note the need for wet-lab structural and functional validation, preservation of functional motifs, and longer RNA design beyond the evaluated range. A concrete next step is to synthesize a preregistered set of designs, test structure by chemical probing and function in an assay matched to each RNA, and stratify success by sequence length and motif constraints. For the DNA-binding model, measure RPA association, dissociation, and exchange over controlled diffusion and occupancy regimes to test where its fast-diffusion approximation breaks down. For ternary-complex reliability, use a thermodynamically balanced reaction system with measured rates and copy-number thresholds, then compare replicate small-volume outcomes against stochastic predictions. SpaDAG’s one-section renal-cancer example could be tested across independent spatial-transcriptomics cohorts and targeted perturbations; until then, inferred edge reversals remain hypotheses. Finally, external multi-site and scanner-stratified cohorts would clarify whether pathology tempering and multimodal tissue signatures replicate beyond the reported evaluations. These are evidence-linked follow-up proposals, not clinical recommendations."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "rank": null,
+      "url": "",
+      "text": "This week’s strongest cross-list signals cluster around molecular binding and computational sequence or cell-state inference, but they are not accompanied by high per-paper engagement or citation counts in the supplied snapshot. Repeated placement in daily editions adds continuity, not proof of popularity. The most consequential boundary is validation: most claims are computational, model-based, or retrospective, so experimental and independent-cohort tests remain decisive."
+    }
+  ]
+}

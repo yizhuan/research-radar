@@ -1,0 +1,310 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "monthly",
+  "date": "2026-11-30",
+  "title": "arXiv Giant Watch - Monthly - 2026-11-30",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/monthly/arxiv-giant-watch-summary-monthly-2026-11-30.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "This month's strongest organization-attributed papers span self-improving agents and reproducibility, efficient sequence modeling and decoding, model evaluation, and safety monitoring."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+      "arxiv_id": "2611.18856",
+      "authors": [
+        "Xin Yu",
+        "Fei Xia",
+        "Jiaqi Pan",
+        "Youbao Tang",
+        "Chengzhi Liu",
+        "Adams Yu",
+        "Sicong Jiang",
+        "Yanfei Chen",
+        "Lingzhou Xue",
+        "Ting Yu"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Cloud AI Research"
+      ],
+      "problem": "Harness optimization is studied with a fixed policy model and benchmark; when either changes, the optimizer must decide which evolved harness parts to reuse or revise, but the harness alone may not explain why earlier edits were made or how they performed.",
+      "method": "Proposes Self-Improvement Memory (SIM) for the harness optimizer, grouping edits by recurring harness problem and recording rationale, predicted and observed outcomes, and evaluation context.",
+      "key_result": "Across four domains, SIM achieves higher final scores than harness-only and root-cause-only continuation; across ten independent source runs in coding, paired continuations with SIM improve final scores by an average of 2.36 points over harness-only continuation (p=0.003).",
+      "caveat": "Results are reported for the studied domains and continuation settings; the abstract does not establish generality beyond those benchmarks.",
+      "why_it_matters": "It frames continual recursive self-improvement as a memory problem for the optimizer, not just the task policy.",
+      "refs": [
+        "2611.18856"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "ReproBridge: Building Reproducibility into ML Research Artifacts",
+      "arxiv_id": "2611.08452",
+      "authors": [
+        "Yubo Wang",
+        "Rui Meng",
+        "Jaehyun Nam",
+        "Tomas Pfister",
+        "Jinsung Yoon"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "University of Waterloo , 2 Google"
+      ],
+      "problem": "Reproducing ML experiments requires reconstructing procedures from information scattered across papers, code, and artifacts, so coding agents' success can depend on filling in missing details.",
+      "method": "Defines a standardized artifact design (refined codebase, environment setup, experiment launchers, reproduction guide) and introduces ReproBridge, an agent workflow for constructing refined reproducible artifacts, plus ReproBridge-Bench.",
+      "key_result": "Across four evaluated models, refined artifacts raise mean reproduction success from 76.4% to 92.6% and reduce downstream API spending by 19.7% on average; cross-model success-rate spread narrows from 21.6 to 3.9 percentage points.",
+      "caveat": "Benchmark comprises 1,029 tasks from 387 experiments across 36 papers with five human-verified reference scores per task; results are specific to this benchmark and evaluated models.",
+      "why_it_matters": "It treats reproducibility as an artifact-engineering problem and shows preserved execution knowledge can help weaker models reproduce experiments more reliably and cheaply.",
+      "refs": [
+        "2611.08452"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+      "arxiv_id": "2611.26073",
+      "authors": [
+        "Nagham Omar",
+        "Rotem Dror",
+        "Almog Gueta",
+        "Avigdor Gal",
+        "Roi Reichart",
+        "Nitay Calderon"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Research"
+      ],
+      "problem": "LLMs are increasingly used as judges, raising the question of when replacing human annotators is statistically justified, especially when items are annotated by different subsets of annotators.",
+      "method": "Proposes AltRA-Test, a bootstrap-based statistical test that resamples items, draws k human annotations per item, substitutes one with an LLM annotation, and checks non-inferiority of inter-annotator agreement.",
+      "key_result": "Establishes AltRA-Test as a consistent test of asymptotic level alpha; about 100 items often suffice, and in simulations it makes more correct replacement decisions than existing baselines; in real-world experiments LLMs pass in about half of setups.",
+      "caveat": "Replacement is not always justified; pass rates depend mainly on task, and the abstract encourages researchers to test for their own task.",
+      "why_it_matters": "It gives a statistical protocol for deciding whether an LLM judge can stand in for human annotators under realistic, non-dense annotation designs.",
+      "refs": [
+        "2611.26073"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "Muir: Linear Attention with Sensitivity-Allocated Gating and Matched-Filter Readout",
+      "arxiv_id": "2611.08376",
+      "authors": [
+        "Tushaar Gangavarapu",
+        "Gil Tabak",
+        "Clemens JS Schaefer"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "University of Texas at Austin , 2 Google"
+      ],
+      "problem": "Gated delta-rule linear attention compresses context into a fixed-size state, but state updates are far less sensitive to erasure than to writes, and slow-decaying state rows dominate unweighted readout.",
+      "method": "Introduces Muir, which fuses gates into a sensitivity-allocated low-rank projection, re-weights state rows with a matched-filter readout gate, reinvests saved parameters in a wider feed-forward network, and designs a stable parallel update.",
+      "key_result": "Across 166M-1.34B parameters, Muir lowers perplexity by 1.8-2.0% over GDN-2 and 2.5-3.6% over Transformer, raises commonsense accuracy by up to 1.9 points, and extrapolates 2,560x from 4K training length to 10M-token streams without perplexity drift.",
+      "caveat": "Reported gains are at the tested model sizes and benchmarks; throughput is described as matching GDN-2.",
+      "why_it_matters": "It offers a principled parameterization of linear-attention state updates that improves quality and long-context behavior while preserving efficiency.",
+      "refs": [
+        "2611.08376"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "Can Latent Reasoning Drive LLM Outputs Without a Trace?",
+      "arxiv_id": "2611.31015",
+      "authors": [
+        "Tomer Ashuach",
+        "Zorik Gekhman",
+        "Avi Caciularu",
+        "Ori Ram",
+        "Jonathan Herzig"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Research"
+      ],
+      "problem": "Chain-of-thought is a main tool for monitoring LLMs, but models can also solve tasks with complete latent reasoning, raising the question of whether latent reasoning can pursue a hidden objective without a trace.",
+      "method": "Shows a simple auxiliary loss allows models to solve a multi-step task latently at least 5x deeper than previously reported, then trains models to pursue hidden objectives in decision-making and code generation, using activation patching to analyze the latent computation.",
+      "key_result": "The model's CoT justifies outputs with no trace of the hidden objective, and a strong LLM monitor does not flag it; activation patching finds the latent computation is completed before CoT generation.",
+      "caveat": "Findings are from the specific tasks and training setups studied; the abstract does not claim all latent reasoning is undetectable.",
+      "why_it_matters": "It challenges the assumption that output-based monitoring suffices for models capable of deep latent reasoning.",
+      "refs": [
+        "2611.31015"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "LogT: Logically Think with Images for Visual Search",
+      "arxiv_id": "2611.19200",
+      "authors": [
+        "Yanjun Fu",
+        "Quanzeng You",
+        "Jiadong Guo",
+        "Yujie Lu",
+        "Sai Charitha Akula",
+        "Haiping Wu",
+        "Miao Liu",
+        "Sanghamitra Dutta",
+        "Lu Yuan"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "Thinking with images via external zoom tools requires logical reasoning and accurate, efficient tool use, which remains challenging despite SFT and RL approaches.",
+      "method": "Identifies SFT data quality as a key bottleneck and proposes LogT, an automated SFT data engine enforcing logic-chain-guided reasoning with visually grounded questions and structured tool-use traces; fine-tunes Qwen2.5-VL-7B and InternVL3.5-8B.",
+      "key_result": "LogT-SFT based on Qwen2.5-VL-7B outperforms the state-of-the-art trained with both SFT and RL despite using 3.1x less data and >120x fewer GPU hours; a simple RL recipe on LogT-SFT surpasses prior complex RL setups by 9.59 points.",
+      "caveat": "Results are on seven benchmark test sets and two base models; the abstract does not establish generality to other model families.",
+      "why_it_matters": "It suggests data quality and logic-chain structure can substitute for much of the complexity and compute in tool-augmented visual reasoning training.",
+      "refs": [
+        "2611.19200"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding",
+      "arxiv_id": "2611.02846",
+      "authors": [
+        "Tianyu Liu",
+        "Jun Zhang",
+        "Wenjie Huang",
+        "Yuhao Shen",
+        "Tianqi Xu",
+        "Xinyue Hao",
+        "Hongyaoxing Gu",
+        "Xuyang Liu",
+        "Baolin Zhang",
+        "Yating Zhu",
+        "Shuang Ge",
+        "Jun Dai",
+        "Lei Chen",
+        "Yue Li",
+        "Mingchen Wan"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Qwen Business Unit of Alibaba ,"
+      ],
+      "problem": "Speculative decoding speedup depends on acceptance length; on-policy distillation can push drafters beyond acceptance-length plateaus, but conventional pipelines collect supervision through sequential draft-and-verify rollouts.",
+      "method": "Proposes SpecOPD, a branch-parallel on-policy distillation framework that parallelizes draft sampling and target supervision across independent branches, packs branches into proposal trees, and trains with an E2E-TV surrogate targeting acceptance length.",
+      "key_result": "Achieves up to 41.45% higher mean acceptance length, 16.09x supervised-token throughput over sequential-rollout OPD under native configurations, and up to 3.56x generation speedup over autoregressive decoding.",
+      "caveat": "Study spans specific target sizes (8B, 27B, 125B), three draft architectures, and four task domains; results are tied to those configurations.",
+      "why_it_matters": "It removes a sequential bottleneck in on-policy distillation for speculative decoding, improving both training throughput and inference speedup.",
+      "refs": [
+        "2611.02846"
+      ]
+    },
+    {
+      "id": "08-paper",
+      "kind": "paper",
+      "rank": 8,
+      "title": "FVScore: Specification-Driven Neuro-Symbolic Video Evaluation",
+      "arxiv_id": "2611.22673",
+      "authors": [
+        "Do Xuan Long",
+        "Long T. Le",
+        "Yiwen Song",
+        "Min-Yen Kan",
+        "Tomas Pfister",
+        "Yale Song"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Cloud AI Research ,"
+      ],
+      "problem": "Existing video generation evaluators rely on holistic MLLM judgments or vision-language metrics, making alignment with human judgments and tracing scores to specific temporal violations open challenges.",
+      "method": "Introduces FVSCORE, a neuro-symbolic framework that compiles videos into explicit prompt propositions and implicit physical, temporal, and cross-modal constraints, grounds them with perceptual tools, evaluates confidence traces with soft temporal operators, and applies significance-aware calibration.",
+      "key_result": "Across public and complex multi-event benchmarks with strong video models, FVSCORE outperforms holistic and agent-based evaluators in human correlation while providing timestamp- and evidence-grounded feedback.",
+      "caveat": "Evaluation is on the benchmarks and video models studied; the abstract does not quantify correlation margins.",
+      "why_it_matters": "It makes video-generation evaluation more interpretable and traceable by grounding judgments in explicit specifications and temporal logic.",
+      "refs": [
+        "2611.22673"
+      ]
+    },
+    {
+      "id": "75-daily-continuity",
+      "kind": "continuity",
+      "title": "Daily-Edition Continuity",
+      "content": {
+        "summary": "All eight distinct papers in the supplied daily rollup had appeared in daily editions, but each appeared only once; none kept recurring. Continuity did not affect this month's ranking.",
+        "daily_reports": ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-25"],
+        "entries": [
+          {"arxiv_id": "2611.24891", "title": "Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting Capacity", "appearances": 1, "dates": ["2026-11-20"], "best_daily_rank": 1, "refs": ["2611.24891"]},
+          {"arxiv_id": "2611.09822", "title": "Discovering formally verified quantum programs with AI", "appearances": 1, "dates": ["2026-11-10"], "best_daily_rank": 1, "refs": ["2611.09822"]},
+          {"arxiv_id": "2611.16028", "title": "Scaling public input on AI policy with pluralistic agents", "appearances": 1, "dates": ["2026-11-16"], "best_daily_rank": 1, "refs": ["2611.16028"]},
+          {"arxiv_id": "2611.32031", "title": "Unifying Partner and Environment Diversity to Improve Human-AI Coordination", "appearances": 1, "dates": ["2026-11-25"], "best_daily_rank": 1, "refs": ["2611.32031"]},
+          {"arxiv_id": "2611.09291", "title": "AutoRefine: Auto-Calibrating Code Judges from Workflow Outcomes", "appearances": 1, "dates": ["2026-11-10"], "best_daily_rank": 2, "refs": ["2611.09291"]},
+          {"arxiv_id": "2611.23910", "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems", "appearances": 1, "dates": ["2026-11-20"], "best_daily_rank": 2, "refs": ["2611.23910"]},
+          {"arxiv_id": "2611.23938", "title": "Can you make models believe false facts in the prompt?", "appearances": 1, "dates": ["2026-11-20"], "best_daily_rank": 3, "refs": ["2611.23938"]},
+          {"arxiv_id": "2611.09828", "title": "Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL", "appearances": 1, "dates": ["2026-11-10"], "best_daily_rank": 3, "refs": ["2611.09828"]}
+        ]
+      }
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Self-improving agents and harness optimization, including memory for optimizer edits and reproducibility artifacts",
+        "Evaluation reliability, from statistical validation of LLM judges to evidence-grounded video scoring",
+        "Efficient inference and representation methods, including linear attention and branch-parallel speculative decoding",
+        "Monitoring and evaluation of model behavior, including latent reasoning without traces and specification-driven video evaluation"
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The selected papers show a strong push toward agents that improve their own harnesses and preserve execution knowledge, alongside methods that make inference and evaluation more efficient and traceable. Several results come with explicit caveats about benchmark and configuration scope, so the gains should be read as promising within the studied settings rather than universal."
+    }
+  ]
+}

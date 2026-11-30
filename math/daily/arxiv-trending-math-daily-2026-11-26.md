@@ -1,89 +1,87 @@
-# arXiv Mathematics — daily papers, Thursday 26 November 2026
+# Mathematics on arXiv — daily batch dated 26 November 2026
 
 ## Headline
 
-Five papers from the latest populated mathematics-related announcement batch, Thursday 26 November. The dominant pattern among the theorem-led selections is conjecture resolution and structural bounds; the clearest attention outlier is an ambitious mathematical-physics preprint. Spoken agenda: a high-discussion quantum-gravity claim, then finiteness and Bruhat-graph conjectures, edge-ideal regularity, and tensor spectra. Caveat: arXiv has no official trending chart; the supplied signals file contains zero candidates, so this is an inferred selection led by one independently verified Hacker News discussion, with no usable recent citation-momentum data.
+Five notable papers from the latest populated math announcement batch, dated Thursday 26 November; the signal manifest says that batch was announced on 30 November at 01:00 UTC. The selected work ranges from an exact graph-algebra conjecture result and sharper Kloosterman estimates to a new low-order fractional-perimeter singularity. Spoken agenda: edge ideals, exponential sums, nonlocal minimal surfaces, then probabilistic and metric-combinatorial results. Global caveat: arXiv publishes no official trending chart, and the supplied candidate pool has no paper-level attention data, so this is an editorial notable-paper ordering—not a measured popularity ranking; citation evidence for these recent papers is unavailable or sparse.
 
 ## Top papers (ranked)
 
-### 1. [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924)
-- **Abstract:** The author proposes a background-independent quantization of four-dimensional Lorentzian vacuum general relativity using intersecting null cones, claiming convergent path-integral amplitudes, finite causal-diamond state spaces, black-hole entropy results, and one-loop semiclassical equations.
-- **Authors:** Venkatesa Chandrasekaran
-- **arXiv:** `2611.34924v1` (published 2026-11-25T18:58:55Z; categories: `hep-th` [primary], `gr-qc`, `math-ph`)
-- **Evidence for ranking:** The matching Hacker News story had 267 points and 123 comments at 2026-11-29T03:14:39Z; this was the only direct, high-volume paper-level attention match verified for this report. The attention measures discussion, not correctness.
-- **Claimed result:** The author's abstract claims a nonperturbative null-cone quantization with absolutely convergent intermediate-state sums, a finite-dimensional Hilbert space for a macroscopic causal diamond, the Bekenstein–Hawking entropy and its logarithmic correction for marginally trapped surfaces, and one-loop semiclassical Einstein equations.
-- **Assumptions and setting:** Vacuum general relativity on four-dimensional Lorentzian spacetimes, using intersecting null cones and the author's specified reduced phase space and algebra of observables.
-- **Caveat:** The preprint makes broad model-dependent claims and has no journal reference in the checked metadata. The Hacker News discussion includes technical objections to key steps; those comments are not peer review, and I have not assessed their correctness or verified the proof.
-- **Announcement type:** new submission, 2026-11-26 announcement-batch date
-- **Themes:** Mathematical physics
-
-### 2. [The Transverse Finiteness Conjecture for pseudo-Anosov flows via universal circles](https://arxiv.org/abs/2611.33320)
-- **Abstract:** The authors prove Mosher's 1996 conjecture that a taut finite-depth foliation of an atoroidal 3-manifold is almost transverse, up to orbit equivalence, to only finitely many pseudo-Anosov flows, and give a uniqueness result under an additional no-perfect-fits condition.
-- **Authors:** Michael P. Landry, Samuel J. Taylor
-- **arXiv:** `2611.33320v1` (published 2026-11-24T19:07:54Z; categories: `math.GT` [primary], `math.DS`)
-- **Evidence for ranking:** No paper-level attention value for this entry appears in the supplied signal file. Its placement reflects the authors' claimed resolution of a conjecture posed in 1996 and a second rigidity statement linking geometric topology with dynamics.
-- **Claimed result:** The abstract states finiteness up to orbit equivalence; when the foliation is almost transverse to a pseudo-Anosov flow without perfect fits, that flow is unique up to orbit equivalence, and the foliation has a unique minimal universal circle.
-- **Assumptions and setting:** A taut finite-depth foliation of an atoroidal 3-manifold; the uniqueness assertion additionally assumes an almost-transverse pseudo-Anosov flow without perfect fits.
-- **Caveat:** The result is limited to the stated atoroidal, taut, finite-depth setting; the uniqueness conclusion requires the no-perfect-fits hypothesis.
-- **Announcement type:** new submission, 2026-11-26 announcement-batch date
-- **Themes:** Geometry & topology
-
-### 3. [Reflection subgroups and the Lookup Conjecture](https://arxiv.org/abs/2611.33572)
-- **Abstract:** The authors prove the Lookup Conjecture for rational smoothness of Schubert varieties, its extension to affine type `A~n`, and a parabolic version for the type-A affine Grassmannian.
-- **Authors:** Christian Gaetz, Yibo Gao
-- **arXiv:** `2611.33572v1` (published 2026-11-25T00:36:04Z; categories: `math.CO` [primary], `math.AG`, `math.RT`)
-- **Evidence for ranking:** No paper-level attention value for this entry appears in the supplied signal file. The placement reflects two conjecture-level results plus the parabolic strengthening, with cross-listing across combinatorics, algebraic geometry, and representation theory.
-- **Claimed result:** The authors' abstract claims proofs of the original Lookup Conjecture and its affine type-A extension; it also states a parabolic version for the type-A affine Grassmannian, where a stronger Bruhat-graph degree-monotonicity property holds.
-- **Assumptions and setting:** The original criterion concerns rational smoothness of Schubert varieties in the flag variety of a complex reductive group; the affine extension is for type `A~n`, and the parabolic result is specialized to the type-A affine Grassmannian.
-- **Caveat:** The authors say broader Kac–Moody applications require checking rank-three reflection subgroups; the paper establishes the affine type-A case, not the general case.
-- **Announcement type:** new submission, 2026-11-26 announcement-batch date
-- **Themes:** Algebra & number theory; Combinatorics & discrete mathematics
-
-### 4. [A proof of the Nevo-Peeva conjecture: Exact regularity and linear powers of gap-free edge ideals](https://arxiv.org/abs/2611.33501)
-- **Abstract:** For every finite simple gap-free graph and every field, the author proves an exact formula for the regularity of every ordinary power of its edge ideal, resolving two open problems of Nevo and Peeva.
+### 1. [A proof of the Nevo-Peeva conjecture: Exact regularity and linear powers of gap-free edge ideals](https://arxiv.org/abs/2611.33501)
+- **Abstract:** For finite simple gap-free graphs, the author proves an exact formula for the regularity of every ordinary power of the edge ideal, resolving the Nevo-Peeva conjecture for ordinary powers.
 - **Authors:** Luis Alfredo Dupont García
-- **arXiv:** `2611.33501v1` (published 2026-11-24T22:22:05Z; categories: `math.AC` [primary], `math.CO`)
-- **Evidence for ranking:** No paper-level attention value for this entry appears in the supplied signal file. The placement reflects an exact all-powers formula in a broad graph class, resolving two stated problems and connecting commutative algebra with graph combinatorics.
-- **Claimed result:** The author's abstract states that `reg I(G)^q = max{2q, reg I(G)+q−1}` for every `q ≥ 1` when `G` is gap-free; this gives the exact linear-resolution threshold and makes the proposed regularity recurrence an equality.
-- **Assumptions and setting:** `G` is a finite simple graph with at least one edge, `I(G)` is its edge ideal over a field `K`, and the formula assumes `G` is gap-free.
-- **Caveat:** The theorem is restricted to gap-free graphs; it is not a formula for powers of edge ideals of arbitrary graphs.
+- **arXiv:** `2611.33501v1` (published 2026-11-24T22:22:05Z; categories: `math.AC`, `math.CO`)
+- **Evidence for ranking:** No candidate-level score was supplied for this paper. It is placed first as a notable result because the paper states an exact all-powers regularity formula and resolves two named problems; its math.AC/math.CO cross-listing reflects the algebraic and graph-theoretic setting, not an attention measure.
+- **Claimed result:** The author proves `reg I(G)^q = max{2q, reg I(G)+q−1}` for every `q ≥ 1` when `G` is gap-free; the paper says this gives the exact linear-resolution threshold and makes the Nevo-Peeva recurrence an equality.
+- **Assumptions and setting:** `G` is a finite simple graph with at least one edge, `I(G)` is its edge ideal over any field, and the theorem assumes `G` is gap-free (has no induced pair of disjoint edges).
+- **Caveat:** The author explicitly limits the result to ordinary powers; symbolic powers are not addressed, and the initial regularity may depend on the field.
 - **Announcement type:** new submission, 2026-11-26 announcement-batch date
 - **Themes:** Algebra & number theory; Combinatorics & discrete mathematics
 
-### 5. [The asymptotic spectrum of tensors is connected](https://arxiv.org/abs/2611.34664)
-- **Abstract:** The authors prove path-connectedness of the asymptotic spectrum of complex tensors of every fixed order `k ≥ 3`, so the spectrum evaluated at any fixed tensor is a closed interval, answering a question of Strassen.
-- **Authors:** Péter Vrana, Jeroen Zuiddam
-- **arXiv:** `2611.34664v1` (published 2026-11-25T16:35:00Z; categories: `cs.CC` [primary], `math.RT`, `quant-ph`)
-- **Evidence for ranking:** No paper-level attention value for this entry appears in the supplied signal file. The placement reflects an answer to Strassen's question and a general interpolation method, with mathematical cross-listing in representation theory.
-- **Claimed result:** The authors' abstract connects every spectral point by a path to a one-leg-versus-rest flattening rank, making the spectrum at a fixed tensor a closed interval; their interpolation method also yields results for other stated asymptotic problems.
-- **Assumptions and setting:** The main theorem concerns complex tensors of fixed order `k ≥ 3`; the broader interpolation method requires appropriately decomposable Strassen semirings and a cover property for spectral points.
-- **Caveat:** The general method is conditional on those structural properties; the authors do not claim that every asymptotic problem or semiring satisfies them.
+### 2. [Sums of Kloosterman fractions and applications](https://arxiv.org/abs/2611.34917)
+- **Abstract:** The author improves bounds for bilinear and trilinear forms with Kloosterman fractions using automorphic spectral theory, with applications to a twisted second moment of the zeta function and distribution of unbalanced convolutions.
+- **Authors:** Alexandru Pascadi
+- **arXiv:** `2611.34917v1` (published 2026-11-25T18:57:58Z; categories: `math.NT`)
+- **Evidence for ranking:** No candidate-level score was supplied. The placement reflects the abstract's concrete improvements over prior bounds and its applications to zeta moments and arithmetic progressions; this is mathematical-result evidence, not observed readership.
+- **Claimed result:** The author claims improved bilinear/trilinear Kloosterman-fraction estimates, including an asymptotic for a zeta-function second moment with a Dirichlet polynomial of length `T^0.532`, and an improved level of distribution for unbalanced convolutions.
+- **Assumptions and setting:** The estimates concern complex sequences in the parameter ranges of the paper's theorems; the applications impose their own restrictions, including smooth weights and arithmetic-progression hypotheses. The abstract does not state one uniform bound covering all parameter ranges.
+- **Caveat:** The improvements are range-dependent. The introduction also notes a related independent spectral approach by Dong–Robles–Zeindler appearing the same week; the preprints' relative bounds must be compared theorem by theorem.
 - **Announcement type:** new submission, 2026-11-26 announcement-batch date
-- **Themes:** Algebra & number theory; Combinatorics & discrete mathematics
+- **Themes:** Algebra & number theory
+
+### 3. [A singular Lawson cone minimizing the fractional perimeter in dimension seven](https://arxiv.org/abs/2611.33496)
+- **Abstract:** The author proves that a nonlocal Lawson cone in dimension seven minimizes fractional perimeter for all sufficiently small orders, giving a singular minimizing surface below the classical dimension-eight threshold.
+- **Authors:** Giampiero Palatucci
+- **arXiv:** `2611.33496v1` (published 2026-11-24T22:18:05Z; categories: `math.AP`, `math.DG`)
+- **Evidence for ranking:** No candidate-level attention score was supplied. Its position reflects a specific dimension-threshold result that contrasts with classical perimeter minimizers and connects analysis of nonlocal energies with geometry.
+- **Claimed result:** The author's abstract and Theorem 1.1 claim that the cited nonlocal Lawson cone minimizes fractional perimeter for every sufficiently small order `s`; the comparison holds against measurable competitors agreeing with it outside a ball.
+- **Assumptions and setting:** The result is for the particular Lawson cone in ambient dimension seven and for `s` below an existence threshold; it concerns the fractional (nonlocal) perimeter, not classical area.
+- **Caveat:** The claim is restricted to sufficiently small `s`; it does not establish singular minimizers for every fractional order or classify all singular minimizers.
+- **Announcement type:** new submission, 2026-11-26 announcement-batch date
+- **Themes:** Analysis & PDE; Geometry & topology
+
+### 4. [Differentiability of the shape function in the planar corner growth model](https://arxiv.org/abs/2611.33433)
+- **Abstract:** The authors prove differentiability of the shape function for planar directed last-passage percolation with general i.i.d. real weights under moment assumptions, using multiscale path counting and a Lean-formalized, AI-assisted proof adaptation.
+- **Authors:** Christopher Janjigian, Firas Rassoul-Agha, Timo Seppäläinen
+- **arXiv:** `2611.33433v1` (published 2026-11-24T21:01:02Z; categories: `math.PR`)
+- **Evidence for ranking:** No candidate-level score was supplied. The paper is included for a theorem-level regularity result under broad weight distributions and a proof described by the authors as Lean-formalized; neither fact is an attention metric.
+- **Claimed result:** The authors prove differentiability throughout the open first quadrant under a moment of order greater than four on the positive part of the weight and a nearly optimal moment order greater than one on the negative part.
+- **Assumptions and setting:** Planar directed last-passage percolation with general i.i.d. real-valued weights; the stated moment hypotheses apply separately to positive and negative tails, and known results reduce the argument to directions outside the percolation cone.
+- **Caveat:** The theorem is specific to the planar i.i.d. model and its moment assumptions; it does not cover arbitrary dependence or all weight distributions. The authors describe the proof as an AI-assisted adaptation and improvement, with Lean formalization.
+- **Announcement type:** new submission, 2026-11-26 announcement-batch date
+- **Themes:** Probability & statistics
+
+### 5. [Helly complexes are minimal fillings](https://arxiv.org/abs/2611.33548)
+- **Abstract:** The authors show that Helly complexes are universal minimal fillings: a competing simplicial complex with the same boundary and no shorter boundary-vertex distances must have at least as many vertices and no smaller `f`-vector coordinates.
+- **Authors:** Martín Blufstein, Jérémie Chalopin, Victor Chepoi
+- **arXiv:** `2611.33548v1` (published 2026-11-24T23:48:13Z; categories: `math.CO`, `math.MG`)
+- **Evidence for ranking:** No candidate-level score was supplied. The paper is selected as a notable structural theorem linking Helly-type combinatorics to metric and simplicial geometry; its cross-listing is a mathematical-scope signal, not popularity evidence.
+- **Claimed result:** For a Helly complex `X` and a simplicial complex `Y` with isomorphic boundary and boundary-vertex distances at least those induced by `X`, the authors prove `Y` has at least as many vertices and coordinatewise no smaller `f`-vector; they also give a weakened boundary condition when `Y` is dismantlable.
+- **Assumptions and setting:** The main comparison assumes a boundary isomorphism and the stated distance domination. The weakened boundary correspondence applies only to dismantlable `Y` and requires an additional technical condition on boundary edges.
+- **Caveat:** The relaxation of the boundary hypothesis is not asserted for arbitrary competing complexes; outside the dismantlable case the stronger boundary-isomorphism assumption remains.
+- **Announcement type:** new submission, 2026-11-26 announcement-batch date
+- **Themes:** Combinatorics & discrete mathematics; Geometry & topology
 
 ## Trending Research Themes
 
-- **Conjectures and exact criteria:** The selected topology, Schubert-geometry, and edge-ideal papers each prove a named conjecture or open problem under explicit hypotheses (2611.33320, 2611.33572, 2611.33501). They use different methods; this is a pattern in this small selection, not evidence of an archive-wide shift.
-- **Combinatorial structure crossing fields:** Universal circles organize pseudo-Anosov flows (2611.33320); Bruhat graphs encode rational smoothness (2611.33572); graph-combinatorial and homological structure yields the edge-ideal formula (2611.33501). The recurring motif is structural criteria, not a common technique.
-- **Isolated attention outlier:** The null-cone quantization preprint (2611.34924) has the sole directly verified high-volume attention match here. Its discussion volume is not evidence that the mathematical or physical claims have been validated.
-- **Isolated tensor-spectrum result:** Path connectivity for tensor spectra and related asymptotic problems (2611.34664) is a separate bridge between algebraic/combinatorial methods and complexity theory, not a second attention cluster.
+- **Discrete structures crossing into other areas:** Gap-free graphs control regularity of commutative-algebra ideals (2611.33501), while Helly complexes govern metric-minimal fillings and `f`-vectors (2611.33548). This is a shared role for combinatorial structure, not evidence of a common proof technique.
+- **Sharper quantitative statements:** The Kloosterman paper improves bounds in specified arithmetic ranges (2611.34917), while the corner-growth paper gives a polynomial convergence rate for nodal-length distributions in its setting (2611.33433). These are distinct techniques and an observation about this small selection, not an archive-wide trend.
+- **A single geometric-analysis signal:** The dimension-seven fractional-perimeter result (2611.33496) is an isolated selected example of a low-order nonlocal minimizer with a singularity; the sample does not establish a wider shift in geometric analysis.
 
 ## Open Problems and Research Directions
 
-- **Author-stated extension:** The authors of 2611.33572 say their method may extend to broader Kac–Moody groups after checking rank-three reflection subgroups. Carrying out those checks beyond affine type `A` would test that proposed scope.
-- **Proof verification and scope (synthesis):** The central claims in 2611.34924 remain unverified in this report, and its HN discussion contains reader-raised technical objections. An independent derivation or formalization of the null-cone state-space and entropy steps would test the claims; the forum comments themselves are not evidence that the objections are correct.
-- **Method boundary (synthesis):** The interpolation method in 2611.34664 depends on decomposability and a cover property. Identify further asymptotic problems whose semirings satisfy both conditions, then test whether the closed-interval conclusion follows there.
-- **Class boundary (synthesis):** The exact regularity formula in 2611.33501 assumes gap-free graphs. Testing weaker graph conditions is a concrete way to probe how far the recurrence extends.
-- **Flow hypotheses (synthesis):** The rigidity statement in 2611.33320 requires no perfect fits and the finiteness theorem requires a taut finite-depth foliation in an atoroidal 3-manifold. Studying which hypotheses can be weakened would explore the boundary of the result.
+- **Author-stated scope gap:** The author of 2611.33501 excludes symbolic powers and does not claim characteristic-independence of the initial regularity. Studying whether analogous exact formulas or thresholds hold for symbolic powers, or under weaker graph hypotheses, would test how far the result extends.
+- **Parameter-range extension (synthesis):** 2611.34917 gives improvements in specific bilinear/trilinear and application ranges, and notes independent spectral work from the same week. Comparing the estimates across the full overlap and probing parameter ranges not covered by either paper would clarify the boundary of the gains.
+- **Author-motivated open direction:** The introduction to 2611.33496 discusses what can happen to higher-dimensional minimizing boundaries as `s` decreases. The dimension-seven example settles one case for sufficiently small `s`; classifying the corresponding thresholds or singular examples in other dimensions is a concrete follow-up.
+- **Assumption relaxation (synthesis):** For 2611.33433, test whether differentiability persists with weaker tail moments or dependent weights, while preserving explicit control of the percolation-cone boundary.
+- **Boundary relaxation (synthesis):** For 2611.33548, investigate whether the dismantlability condition can be removed from the weaker boundary-correspondence result, or whether counterexamples show it is essential.
 
 ## Takeaway
 
-The only measured attention spike is a high-profile, contested quantum-gravity preprint; the signal file itself yielded no ranked candidates. Separately, the batch contains theorem-driven work on finiteness, Bruhat graphs, edge ideals, and tensor spectra, but the available evidence does not support calling those papers popularity leaders or inferring a field-wide shift.
+The selected batch contains several precise advances: an all-powers formula resolving a graph-algebra conjecture, improved arithmetic estimates, and a singular nonlocal minimizer in dimension seven. The available attention data cannot establish which papers are actually hottest, so these are notable-paper selections based on stated mathematical claims, not a popularity ranking.
 
 ## Method and sources
 
-- **Window and snapshot:** Snapshot `2026-11-29T03:14:39Z`. The latest dated group on `math/recent` was Thursday 26 November; no Friday 27 November group appeared, so this uses the prior populated batch. Submission window `[2026-11-24T19:00:00Z, 2026-11-25T19:00:00Z)`, announcement `2026-11-26T01:00:00Z`. The full 441-entry group was traversed; all five selected abstract pages were verified, and the HTML introductions/results for the first three were inspected. Proofs were not independently checked.
-- **Supplied attention file:** `/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-11-27.signals.json`, generated `2026-11-29T03:10:38Z`: `pool_size: 0`, `with_attention: 0`, `candidates: []`. Source counts were arXiv 0, Hugging Face 141, Hacker News 28, arXiv lookup 168, Semantic Scholar 0; all statuses in that file were `ok`. It contains no selected-paper scores or paper-level attention values.
-- **Additional attention check:** The Hacker News item `https://news.ycombinator.com/item?id=50651863` links directly to 2611.34924 and reported 267 points and 123 comments at the snapshot. The thread includes both interest and skepticism; these counts measure discussion only. No paper-level Hugging Face matches could be recovered from the supplied empty candidate list.
-- **Unavailable sources:** A separate Semantic Scholar Graph API batch request for the five selected papers was rate-limited (HTTP 429), so citation and influential-citation counts were not used. The configured `web_extract` backend was search-only; primary arXiv abstracts were checked directly through the arXiv API and abstract pages instead.
-- **Sources:** arXiv Mathematics recent listing `https://arxiv.org/list/math/recent`; selected canonical arXiv abstract pages linked above; arXiv HTML versions for 2611.34924, 2611.33320, and 2611.33572; Hacker News item 50651863; supplied signals file cited above.
+- **Window and snapshot:** Daily batch dated Thursday 2026-11-26, the latest populated math group on `https://arxiv.org/list/math/recent`; the signal manifest records its announcement as `2026-11-30T01:00:00Z`. Snapshot: `2026-11-30T03:12:26Z`. The manifest's nominal interval is `2026-11-26T19:00:00Z` through `2026-11-27T19:00:00Z`. The math recent listing's 441-entry group was traversed, and the five chosen papers were verified there. Note a date mismatch: their arXiv API first-submission timestamps are 2026-11-24 to 2026-11-25, earlier than that nominal interval; this report follows batch membership in the latest dated listing. The HTML introductions and main-result statements were inspected for the first three entries; proofs were not independently assessed.
+- **Supplied attention signals:** `/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-11-30.signals.json`, generated `2026-11-30T03:12:13Z`. It reports `pool_size: 0`, `with_attention: 0`, and an empty `candidates` array; its arXiv source count is 0, Hugging Face 82, Hacker News 24, arXiv lookup 106, and Semantic Scholar 0 (all statuses marked `ok`). The aggregate Hugging Face/Hacker News counts are not attached to specific papers, so no numeric paper-level score can be cited. A zero score or empty candidate pool is not evidence that a paper is unimportant.
+- **Unavailable attention source:** Per-paper Semantic Scholar citation and influential-citation values could not be retrieved; the sidecar contains no Semantic Scholar records, and direct Graph API requests were rate-limited. Citation counts were not used or inferred.
+- **Verification sources:** The five canonical arXiv abstract pages linked above; arXiv API metadata for versions, timestamps, authors, and categories; arXiv HTML versions for 2611.33501, 2611.34917, and 2611.33496; and the supplied signals JSON. No independent expert discussion or prior-window comparison was established for these five.

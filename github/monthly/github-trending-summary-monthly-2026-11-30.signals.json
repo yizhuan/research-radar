@@ -1,0 +1,419 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "github",
+  "category": "github",
+  "window": "monthly",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T03:33:44Z",
+  "sources": {
+    "trending_daily": {
+      "status": "ok",
+      "count": 16
+    },
+    "trending_weekly": {
+      "status": "ok",
+      "count": 15
+    },
+    "trending_monthly": {
+      "status": "ok",
+      "count": 19
+    },
+    "star_snapshots": {
+      "status": "error",
+      "error": "RuntimeError: gh api graphql failed: To get started with GitHub CLI, please run:  gh auth login\nAlternatively, populate the GH_TOKEN environment variable with a GitHub API authentication token."
+    }
+  },
+  "weights": {
+    "period_gain": 1.0,
+    "snapshot_gain": 1.0,
+    "days_trending_30d": 0.5
+  },
+  "tracked_repositories": 44,
+  "candidates": [
+    {
+      "repo": "pingdotgg/t3code",
+      "rank": 4,
+      "stars_gained": 52556,
+      "stars_total": 84086,
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars_now": 84086,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 15.87,
+      "score_components": {
+        "period_gain": 10.87,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "rank": 2,
+      "stars_gained": 27928,
+      "stars_total": 80159,
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_now": 80159,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "score": 15.237,
+      "score_components": {
+        "period_gain": 10.237,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "rank": 12,
+      "stars_gained": 24980,
+      "stars_total": 119043,
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars_now": 119043,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/pbakaus/impeccable",
+      "score": 15.126,
+      "score_components": {
+        "period_gain": 10.126,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "sherlock-project/sherlock",
+      "rank": 13,
+      "stars_gained": 24380,
+      "stars_total": 119325,
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "stars_now": 119325,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "score": 15.102,
+      "score_components": {
+        "period_gain": 10.102,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "rank": 17,
+      "stars_gained": 22883,
+      "stars_total": 28773,
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars_now": 28773,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "score": 15.038,
+      "score_components": {
+        "period_gain": 10.038,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "rank": 3,
+      "stars_gained": 22104,
+      "stars_total": 29118,
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars_now": 29118,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "score": 15.004,
+      "score_components": {
+        "period_gain": 10.004,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "rank": 1,
+      "stars_gained": 21544,
+      "stars_total": 63058,
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "stars_now": 63058,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/Nutlope/hallmark",
+      "score": 14.978,
+      "score_components": {
+        "period_gain": 9.978,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "anthropics/skills",
+      "rank": 5,
+      "stars_gained": 18120,
+      "stars_total": 202400,
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars_now": 202400,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/anthropics/skills",
+      "score": 14.805,
+      "score_components": {
+        "period_gain": 9.805,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "rank": 16,
+      "stars_gained": 17617,
+      "stars_total": 92806,
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_now": 92806,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 14.777,
+      "score_components": {
+        "period_gain": 9.777,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "rank": 6,
+      "stars_gained": 16982,
+      "stars_total": 120684,
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "language": "TypeScript",
+      "stars_now": 120684,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "score": 14.74,
+      "score_components": {
+        "period_gain": 9.74,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "rank": 10,
+      "stars_gained": 15346,
+      "stars_total": 64337,
+      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "language": "Python",
+      "stars_now": 64337,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "score": 14.639,
+      "score_components": {
+        "period_gain": 9.639,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "rank": 19,
+      "stars_gained": 9951,
+      "stars_total": 54668,
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars_now": 54668,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "score": 14.206,
+      "score_components": {
+        "period_gain": 9.206,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "rank": 14,
+      "stars_gained": 9620,
+      "stars_total": 33343,
+      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+      "language": "Python",
+      "stars_now": 33343,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "score": 14.172,
+      "score_components": {
+        "period_gain": 9.172,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "rank": 18,
+      "stars_gained": 8756,
+      "stars_total": 12713,
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars_now": 12713,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "score": 14.078,
+      "score_components": {
+        "period_gain": 9.078,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "yetone/magpie",
+      "rank": 11,
+      "stars_gained": 18389,
+      "stars_total": 43327,
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars_now": 43327,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 8,
+      "first_seen_trending": "2026-11-23",
+      "url": "https://github.com/yetone/magpie",
+      "score": 13.82,
+      "score_components": {
+        "period_gain": 9.82,
+        "days_trending_30d": 4.0
+      }
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "rank": 7,
+      "stars_gained": 6697,
+      "stars_total": 10438,
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "language": "Python",
+      "stars_now": 10438,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "score": 13.81,
+      "score_components": {
+        "period_gain": 8.81,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "rank": 8,
+      "stars_gained": 5980,
+      "stars_total": 15715,
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars_now": 15715,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/backnotprop/plannotator",
+      "score": 13.696,
+      "score_components": {
+        "period_gain": 8.696,
+        "days_trending_30d": 5.0
+      }
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "rank": 9,
+      "stars_gained": 43076,
+      "stars_total": 90768,
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "language": "JavaScript",
+      "stars_now": 90768,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 6,
+      "first_seen_trending": "2026-11-25",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "score": 13.671,
+      "score_components": {
+        "period_gain": 10.671,
+        "days_trending_30d": 3.0
+      }
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "rank": 15,
+      "stars_gained": 5529,
+      "stars_total": 14401,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_now": 14401,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 10,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "score": 13.618,
+      "score_components": {
+        "period_gain": 8.618,
+        "days_trending_30d": 5.0
+      }
+    }
+  ],
+  "requested_date": null,
+  "notes": [
+    "stars_gained is GitHub Trending's own figure for the this month view.",
+    "delta_Nd values come from this project's daily snapshots and are null until a snapshot from about N days earlier exists."
+  ]
+}

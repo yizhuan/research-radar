@@ -1,0 +1,311 @@
+{
+  "schema": "arxiv-trending-math/v1",
+  "category": "math",
+  "window": "daily",
+  "date": "2026-12-01",
+  "title": "Daily arXiv mathematics — 1 December 2026",
+  "source_report": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-01.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv supplies no official trending chart. Ordering is inferred from cross-list signals and result specificity; no HF/HN-attended papers were recorded among 291 candidates, Semantic Scholar citation data were unavailable, and recent papers have limited citation evidence.",
+  "snapshot_utc": "2026-12-01T03:12:58Z",
+  "window_start": "2026-11-27T19:00:00Z",
+  "window_end": "2026-11-30T19:00:00Z",
+  "announcement_utc": "2026-12-01T01:00:00Z",
+  "sections": [
+    {
+      "id": "2611.38698",
+      "kind": "paper",
+      "title": "Parity obstructions to precompact Ramsey expansions",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2611.38698",
+      "arxiv_id": "2611.38698",
+      "arxiv_version": "1",
+      "published": "2026-11-28T09:51:37Z",
+      "categories": [
+        "math.CO",
+        "cs.DM",
+        "math.DS",
+        "math.GR",
+        "math.LO"
+      ],
+      "primary_category": "math.CO",
+      "authors": [
+        "Sofia Brenner",
+        "Jan Hubička",
+        "Colin Jahel",
+        "Jaroslav Nešetřil"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics",
+        "Logic & foundations"
+      ],
+      "abstract": "The authors construct three Fraïssé classes based on Boolean and binary-linear structures whose limits have no precompact Ramsey expansions, using parity colourings to obtain infinite Ramsey degrees and related automorphism-group consequences.",
+      "claimed_result": "The authors claim that three named classes have no precompact Ramsey expansions; for BANANA they additionally establish coherent EPPA and an amenable automorphism group with ample generics, refuting a conjecture and answering questions negatively.",
+      "assumptions_and_setting": "Finite languages with function symbols; the structures are Boolean algebras/rings or paired F₂-vector spaces with a bilinear form, and the conclusions concern their Fraïssé limits and ages.",
+      "unique_caveat": "The obstruction is established for the three specified classes and related symplectic subspaces; it does not settle the general behavior of all ω-categorical ages.",
+      "evidence_for_ranking": "The signals file assigns score 1.00 solely from cross_lists=4 (0.25 each); it also links an accompanying Lean 4 formalisation. The abstract reports concrete negative answers and structural consequences, used only as a tie-break among equal signal scores.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38698",
+        "https://arxiv.org/html/2611.38698v1",
+        "https://github.com/janhubicka/lean-BANANA/releases/tag/arxiv-v1"
+      ]
+    },
+    {
+      "id": "2611.38488",
+      "kind": "paper",
+      "title": "Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2611.38488",
+      "arxiv_id": "2611.38488",
+      "arxiv_version": "1",
+      "published": "2026-11-28T03:52:22Z",
+      "categories": [
+        "math-ph",
+        "cond-mat.stat-mech",
+        "hep-lat",
+        "hep-th",
+        "math.PR"
+      ],
+      "primary_category": "math-ph",
+      "authors": [
+        "Tejasvi Singh Tomar"
+      ],
+      "themes": [
+        "Mathematical physics",
+        "Probability & statistics"
+      ],
+      "abstract": "For three-dimensional U(1) lattice gauge theory with the Wilson action, the author proves a rectangular Wilson-loop area law uniformly over finite boxes at every coupling, with an explicit weak-coupling lower bound on string tension.",
+      "claimed_result": "The author claims an area law for every coupling, uniform in the finite box, with a quantitative weak-coupling string-tension bound; corollaries cover closed subgroups of U(n) containing scalars under stated Higgs-field restrictions and the Georgi–Glashow model at infinite Higgs coupling.",
+      "assumptions_and_setting": "Three-dimensional lattice, Wilson action, free boundary conditions, and rectangular loops; the main theorem applies to U(1), while the stated corollaries have additional group/Higgs hypotheses.",
+      "unique_caveat": "The explicit lower bound is only supplied in the weak-coupling regime; broader group corollaries require subgroups containing the scalars and Higgs couplings blind to the centre.",
+      "evidence_for_ranking": "The signals file assigns score 1.00 solely from cross_lists=4 (0.25 each); the arXiv abstract page links a Lean 4 formalisation of the main theorem and corollaries. Its claimed resolution of the Wilson-action question breaks the tie among equal cross-list scores.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38488",
+        "https://arxiv.org/html/2611.38488v1",
+        "https://doi.org/10.5281/zenodo.23480809",
+        "https://doi.org/10.5281/zenodo.23749879"
+      ]
+    },
+    {
+      "id": "2611.39174",
+      "kind": "paper",
+      "title": "Representations of Sklyanin-type algebras, the elliptic modular triple and the one-body quantum Ruijsenaars-van Diejen model",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2611.39174",
+      "arxiv_id": "2611.39174",
+      "arxiv_version": "1",
+      "published": "2026-11-29T00:14:29Z",
+      "categories": [
+        "math.QA",
+        "hep-th",
+        "math-ph",
+        "math.RT",
+        "nlin.SI"
+      ],
+      "primary_category": "math.QA",
+      "authors": [
+        "A. Mostovskii",
+        "A. Zotov"
+      ],
+      "themes": [
+        "Algebra & number theory",
+        "Mathematical physics"
+      ],
+      "abstract": "The authors construct elliptic-difference-operator representations and an elliptic modular triple for Sklyanin-type algebras, yielding three pairwise commuting one-body Ruijsenaars–van Diejen Hamiltonians and related quadratic algebra elements.",
+      "claimed_result": "The authors claim closed quadratic relations in a central quotient of the four-dimensional Sklyanin algebra, a one-parameter deformation yielding representations by specialization, and a modular triple extending earlier elliptic modular doubles to three pairwise commuting Hamiltonians.",
+      "assumptions_and_setting": "The constructions concern central quotients of four-dimensional Sklyanin algebras, the BC₁ generalization, and a three-dimensional Sklyanin algebra modulo its central cubic, with elliptic parameters and difference-operator representations.",
+      "unique_caveat": "The abstract states algebraic/operator constructions but does not give analytic domain or spectral conclusions for these operators; parameter specializations matter to the representation results.",
+      "evidence_for_ranking": "The signals file assigns score 1.00 solely from cross_lists=4 (0.25 each); the abstract cross-lists quantum algebra, representation theory, mathematical physics and integrable systems. The commuting-Hamiltonian construction is a significance-based tie-break, not an attention metric.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.39174",
+        "https://arxiv.org/html/2611.39174v1"
+      ]
+    },
+    {
+      "id": "2611.38377",
+      "kind": "paper",
+      "title": "Knot Categorification from Mirror Symmetry, Part III: String Theory Origin",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2611.38377",
+      "arxiv_id": "2611.38377",
+      "arxiv_version": "1",
+      "published": "2026-11-27T23:55:21Z",
+      "categories": [
+        "hep-th",
+        "math.GT",
+        "math.QA",
+        "math.RT",
+        "math.SG"
+      ],
+      "primary_category": "hep-th",
+      "authors": [
+        "Mina Aganagic"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Mathematical physics",
+        "Algebra & number theory"
+      ],
+      "abstract": "The author derives a string-theoretic interpretation of a mirror-symmetry construction categorifying Chern–Simons link invariants, identifies link homology with BPS states, and describes extensions to non-simply-laced Lie algebras and links in open surfaces.",
+      "claimed_result": "The author claims that self-dual strings in the abelianized six-dimensional (2,0) theory provide the origin of the link homology, that its two geometric descriptions are related by T-duality, and that an A-brane category is equivalent to modules over a surface KLRW algebra, categorifying a step of quantum geometric Langlands.",
+      "assumptions_and_setting": "The construction builds on Parts I and II for simply-laced Lie algebras; the stated extensions concern non-simply-laced cases and links in Σ×ℝ for open surfaces Σ.",
+      "unique_caveat": "The stated KLRW-category equivalence is linked to upcoming joint work, so that component depends on a construction not yet available in this preprint series.",
+      "evidence_for_ranking": "The signals file assigns score 1.00 solely from cross_lists=4 (0.25 each), spanning four math categories in addition to hep-th; the claimed bridge between link homology, mirror symmetry and six-dimensional theory is a tie-break, not evidence of measured popularity.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38377",
+        "https://arxiv.org/html/2611.38377v1"
+      ]
+    },
+    {
+      "id": "2611.38525",
+      "kind": "paper",
+      "title": "Asymptotic Spectral Geometry and the Complexity of Tensors",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2611.38525",
+      "arxiv_id": "2611.38525",
+      "arxiv_version": "1",
+      "published": "2026-11-28T04:55:31Z",
+      "categories": [
+        "cs.CC",
+        "cs.DM",
+        "math.CO",
+        "math.MG"
+      ],
+      "primary_category": "cs.CC",
+      "authors": [
+        "Huanyi Zhou"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics",
+        "Algebra & number theory"
+      ],
+      "abstract": "The author develops asymptotic spectral geometry for tensors over arbitrary fields, deriving capacity characterizations, bounds on asymptotic rank and circuit size, a spectrahedral description related to rectangular matrix multiplication, and circuit lower-bound consequences.",
+      "claimed_result": "Among numerous claims, the author states σ₂k(F)=k and σ₂k+1(F)>k, gives an exact asymptotic rank for a binary complete-graph tensor, answers Strassen’s log-convexity question for rectangular matrix multiplication, and proves rank/circuit inequalities for concise tensors.",
+      "assumptions_and_setting": "The work considers nonzero k-th order tensors over arbitrary fields with bounded local dimensions; the rank/circuit inequality specifically assumes concise tensors, meaning one-leg flattening ranks equal local dimensions.",
+      "unique_caveat": "The paper packages many distinct asymptotic and encoding-dependent results; the concise-tensor hypothesis is essential for the reported rank/circuit inequality, and the SAT lower bounds concern specified encodings.",
+      "evidence_for_ranking": "The signals file assigns score 0.75 solely from cross_lists=3 (0.25 each), with math.CO and math.MG cross-lists; its cross-field scope and concrete bounds provide the tie-break within this score tier.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38525",
+        "https://arxiv.org/html/2611.38525v1"
+      ]
+    },
+    {
+      "id": "2611.38482",
+      "kind": "paper",
+      "title": "Local maxima of the rank-two Rankin invariant in dimension four",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2611.38482",
+      "arxiv_id": "2611.38482",
+      "arxiv_version": "1",
+      "published": "2026-11-28T03:37:29Z",
+      "categories": [
+        "math.MG",
+        "math-ph",
+        "math.CO",
+        "math.NT"
+      ],
+      "primary_category": "math.MG",
+      "authors": [
+        "Avi Mehra"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The author classifies, up to similarity, the rank-four Euclidean lattices locally maximizing the least squared area of a rank-two sublattice at fixed covolume, and derives sharp configurations and related bivector-index results.",
+      "claimed_result": "The author claims the local maximizers are A₄, A₄* and D₄; gives a sharp nine-minimum-plane alternative and a unique exceptional eight-plane configuration in D₄; and proves that independent minimum-bivector indices are unbounded as dimension grows.",
+      "assumptions_and_setting": "The main classification is for rank-four Euclidean lattices at fixed covolume and up to similarity; later index statements concern D₅ and Dₙ.",
+      "unique_caveat": "The maximizer classification is dimension four; the higher-dimensional discussion establishes unboundedness in Dₙ but does not classify the local maximizers in general dimension.",
+      "evidence_for_ranking": "The signals file assigns score 0.75 solely from cross_lists=3 (0.25 each), across metric geometry, mathematical physics, combinatorics and number theory; the exact finite classification claim is the tie-break within this tier.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38482",
+        "https://arxiv.org/html/2611.38482v1"
+      ]
+    },
+    {
+      "id": "2611.39065",
+      "kind": "paper",
+      "title": "Research problems on relations of Integrable Systems, Liouville Foliations, and Nijenhuis Geometry",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2611.39065",
+      "arxiv_id": "2611.39065",
+      "arxiv_version": "1",
+      "published": "2026-11-28T19:45:30Z",
+      "categories": [
+        "math.DG",
+        "math-ph",
+        "math.DS",
+        "nlin.SI"
+      ],
+      "primary_category": "math.DG",
+      "authors": [
+        "Alexey V. Bolsinov",
+        "Andrey Yu. Konyaev",
+        "Vladimir S. Matveev"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Mathematical physics"
+      ],
+      "abstract": "The authors survey open problems connecting finite- and infinite-dimensional integrable systems, Liouville foliations, Nijenhuis and Haantjes geometry, and integrable or superintegrable systems.",
+      "claimed_result": "This is a problem survey rather than a theorem paper; the authors organize questions ranging from introductory problems to challenging issues across the stated geometric and dynamical areas.",
+      "assumptions_and_setting": "The scope is the interplay of integrable systems, finite-dimensional Liouville foliations, Nijenhuis/Haantjes geometry, and superintegrability.",
+      "unique_caveat": "The abstract does not enumerate individual questions or their status; the report therefore treats it as a cross-field problem map, not as evidence that any listed problem is new or unresolved independently.",
+      "evidence_for_ranking": "The signals file assigns score 0.75 solely from cross_lists=3 (0.25 each), connecting differential geometry, mathematical physics, dynamical systems and integrable systems; its role as an explicit problem survey breaks a tie in this tier.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.39065"
+      ]
+    },
+    {
+      "id": "2611.38270",
+      "kind": "paper",
+      "title": "Thermal contact resistance in two-phase media with arbitrarily shaped adiabatic fractures",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2611.38270",
+      "arxiv_id": "2611.38270",
+      "arxiv_version": "1",
+      "published": "2026-11-27T20:43:11Z",
+      "categories": [
+        "math.AP",
+        "cond-mat.mtrl-sci",
+        "math-ph",
+        "math.CV"
+      ],
+      "primary_category": "math.AP",
+      "authors": [
+        "Elena Luca",
+        "Jonathan Marshall",
+        "Andreas Chatziafratis"
+      ],
+      "themes": [
+        "Analysis & PDE",
+        "Numerical analysis & computation"
+      ],
+      "abstract": "For two-dimensional periodic two-phase media with adiabatic fractures of general shape, the authors use the Unified Transform Method to produce quasi-analytical temperature fields and effective thermal-resistance calculations.",
+      "claimed_result": "The authors claim a generalized framework for calculating fields and effective resistance across a broad class of fracture geometries, validated against existing exact and approximate solutions and illustrated on several shapes.",
+      "assumptions_and_setting": "Two-dimensional periodic two-phase media with adiabatic fractures; the proposed method is quasi-analytical and uses the Unified Transform Method.",
+      "unique_caveat": "The abstract reports validation on selected known cases and examples, not a universal error estimate or a proof of exact solvability for every admissible fracture geometry.",
+      "evidence_for_ranking": "The signals file assigns score 0.75 solely from cross_lists=3 (0.25 each), with applied-analysis, mathematical-physics and complex-variable links; the general-geometry method and stated validation are a tie-break within this tier.",
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38270"
+      ]
+    }
+  ]
+}

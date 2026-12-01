@@ -1,0 +1,579 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-01",
+  "title": "GitHub Trending Summary - Daily - 2026-12-01",
+  "source_report": "~/.research/github/daily/github-trending-summary-daily-2026-12-01.md",
+  "entry_count": 12,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-01T03:16:31Z",
+  "date_range": {
+    "start": "2026-12-01",
+    "end": "2026-12-01"
+  },
+  "ranking_basis": "Matching GitHub Trending daily-view star gains; candidates sorted by stars gained. Attention score and days_trending_30d are supporting signals, not substitutes for daily gains.",
+  "ranking_explanation": "The 12 highest daily-gain candidates in the supplied signal file were selected, sorted by stars_gained descending. The file also provides the original daily Trending rank, a deterministic score, score components, and days_trending_30d; all selected entries were 11/30 trending days. Zero score was not treated as evidence of unimportance.",
+  "global_caveat": "Trending and star gains are attention signals, not quality or adoption measures. Snapshot deltas are unavailable (null), not zero, because the star_snapshots source failed for lack of GitHub CLI authentication. Total stars use the signal-file snapshot and may differ slightly from later REST reads.",
+  "primary_source": "https://github.com/trending?since=daily",
+  "corroboration": "GitHub REST API repository metadata, README, and default-branch commit endpoints queried for every selected repo.",
+  "themes": [
+    {
+      "id": "agent-skill-ecosystems",
+      "title": "Agent skill ecosystems and software workflows",
+      "content": "Repositories package repeatable, cross-agent task workflows: Superpowers, Claude BugHunter, last30days-skill and Stitch Design Skills.",
+      "supporting_repository_ids": [
+        "obra/superpowers",
+        "elementalsouls/Claude-BugHunter",
+        "mvanhorn/last30days-skill",
+        "google-labs-code/stitch-skills"
+      ]
+    },
+    {
+      "id": "agent-native-tools",
+      "title": "Agent-native interfaces and web/data infrastructure",
+      "content": "CLI-Anything makes existing software callable; Firecrawl gives agents web access; AutoClip exposes creator workflows through MCP.",
+      "supporting_repository_ids": [
+        "HKUDS/CLI-Anything",
+        "firecrawl/firecrawl",
+        "zhouxiaoka/autoclip"
+      ]
+    },
+    {
+      "id": "creative-tooling",
+      "title": "AI-assisted creative and design tools",
+      "content": "AutoClip automates short-form video production, Diagram Design creates editable HTML/SVG diagrams, and Stitch Skills connect agent workflows to design.",
+      "supporting_repository_ids": [
+        "zhouxiaoka/autoclip",
+        "cathrynlavery/diagram-design",
+        "google-labs-code/stitch-skills"
+      ]
+    },
+    {
+      "id": "accessible-model-training",
+      "title": "Accessible model training",
+      "content": "MiniMind stands out as a compact, inspectable path through LLM training stages, including pretraining, fine-tuning and preference optimization.",
+      "supporting_repository_ids": [
+        "jingyaogong/minimind"
+      ]
+    },
+    {
+      "id": "developer-safety",
+      "title": "Developer security and compliance checks",
+      "content": "Claude BugHunter focuses on authorized security testing; App Store Compliance targets pre-submission policy and privacy checks.",
+      "supporting_repository_ids": [
+        "elementalsouls/Claude-BugHunter",
+        "mjmirza/app-store-compliance"
+      ]
+    },
+    {
+      "id": "local-first-productivity",
+      "title": "Local-first and desktop productivity",
+      "content": "Ghost Downloader and AFFiNE represent installable desktop/workspace software alongside cloud-oriented agent infrastructure.",
+      "supporting_repository_ids": [
+        "XiaoYouChR/Ghost-Downloader-3",
+        "toeverything/AFFiNE"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2026-12-01 03:16 UTC\nScope: Daily\nDate range: 2026-12-01 through 2026-12-01\nRanking basis: GitHub Trending daily star gains, with candidate attention scores and 30-day trending persistence as supporting signals."
+    },
+    {
+      "id": "01-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "The strongest signal is a mix of agent workflow packaging and agent-facing tools: Claude BugHunter leads the selected candidates at +1,516 stars, while Superpowers and a multi-protocol downloader follow. Several adjacent projects turn web research, design, video editing and existing software into repeatable or callable agent workflows."
+    },
+    {
+      "id": "02-elementalsouls-claude-bughunter",
+      "kind": "repo",
+      "title": "elementalsouls/Claude-BugHunter",
+      "rank": 1,
+      "trending_rank": 1,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for authorized bug hunting and red-team work, combining vulnerability-class playbooks, report patterns, workflow skills and engagement scaffolding.",
+      "language": "Python",
+      "stars_gained": 1516,
+      "total_stars": 30362,
+      "default_branch": "main",
+      "default_branch_commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "why_notable": "Its +1,516 daily gain leads the selected set; signal score 12.824 (period-gain component 7.324) and 11 trending days in the last 30 make this the clearest momentum leader.",
+      "theme_ids": [
+        "agent-skill-ecosystems",
+        "developer-safety"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Claude BugHunter",
+      "content": "A Claude Code skill bundle for authorized bug hunting and red-team work, combining vulnerability-class playbooks, report patterns, workflow skills and engagement scaffolding. Why notable: Its +1,516 daily gain leads the selected set; signal score 12.824 (period-gain component 7.324) and 11 trending days in the last 30 make this the clearest momentum leader.",
+      "refs": [
+        "elementalsouls/Claude-BugHunter"
+      ],
+      "attention_score": 12.824,
+      "score_components": {
+        "period_gain": 7.324,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "Use only on systems and programs where testing is explicitly authorized.",
+      "enrichment": null
+    },
+    {
+      "id": "03-obra-superpowers",
+      "kind": "repo",
+      "title": "obra/superpowers",
+      "rank": 2,
+      "trending_rank": 2,
+      "url": "https://github.com/obra/superpowers",
+      "description": "A composable skills framework that guides coding agents through specification, design, implementation planning, test-driven development and subagent-led execution.",
+      "language": "Shell",
+      "stars_gained": 911,
+      "total_stars": 330931,
+      "default_branch": "main",
+      "default_branch_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "why_notable": "The second-largest gain (+911) pairs with score 12.316 (period component 6.816) and 11/30 trending days; its README documents a complete workflow rather than a single prompt trick.",
+      "theme_ids": [
+        "agent-skill-ecosystems"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Superpowers",
+      "content": "A composable skills framework that guides coding agents through specification, design, implementation planning, test-driven development and subagent-led execution. Why notable: The second-largest gain (+911) pairs with score 12.316 (period component 6.816) and 11/30 trending days; its README documents a complete workflow rather than a single prompt trick.",
+      "refs": [
+        "obra/superpowers"
+      ],
+      "attention_score": 12.316,
+      "score_components": {
+        "period_gain": 6.816,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "enrichment": null
+    },
+    {
+      "id": "04-xiaoyouchr-ghost-downloader-3",
+      "kind": "repo",
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "rank": 3,
+      "trending_rank": 15,
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "A cross-platform download manager spanning HTTP, magnet/BitTorrent, FTP, streaming formats, YouTube/Bilibili and repository/model mirrors.",
+      "language": "Python",
+      "stars_gained": 823,
+      "total_stars": 22085,
+      "default_branch": "main",
+      "default_branch_commit": "fe38c869cd28d559aaa59d1ba92a7b7da2e94ea3",
+      "why_notable": "Its +823 is the third-highest gain here despite a daily Trending rank of 15; score 12.214 and 11/30 trending days show sustained interest, not just a one-day spike.",
+      "theme_ids": [
+        "local-first-productivity"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Ghost Downloader 3",
+      "content": "A cross-platform download manager spanning HTTP, magnet/BitTorrent, FTP, streaming formats, YouTube/Bilibili and repository/model mirrors. Why notable: Its +823 is the third-highest gain here despite a daily Trending rank of 15; score 12.214 and 11/30 trending days show sustained interest, not just a one-day spike.",
+      "refs": [
+        "XiaoYouChR/Ghost-Downloader-3"
+      ],
+      "attention_score": 12.214,
+      "score_components": {
+        "period_gain": 6.714,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "Download availability and permitted use depend on the source service, content rights and local law.",
+      "enrichment": null
+    },
+    {
+      "id": "05-firecrawl-firecrawl",
+      "kind": "repo",
+      "title": "firecrawl/firecrawl",
+      "rank": 4,
+      "trending_rank": 6,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Web-data infrastructure for agents: search, read and act on web pages, with a local deployment path and a hosted service that adds broader search and data-provider capabilities.",
+      "language": "TypeScript",
+      "stars_gained": 794,
+      "total_stars": 213849,
+      "default_branch": "main",
+      "default_branch_commit": "df77e458c86c98749f42b3c728054496ce67e581",
+      "why_notable": "The +794 gain, rank 6 and score 12.178 (11/30 trending days) put web access for agents among the strongest infrastructure signals today.",
+      "theme_ids": [
+        "agent-native-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Firecrawl",
+      "content": "Web-data infrastructure for agents: search, read and act on web pages, with a local deployment path and a hosted service that adds broader search and data-provider capabilities. Why notable: The +794 gain, rank 6 and score 12.178 (11/30 trending days) put web access for agents among the strongest infrastructure signals today.",
+      "refs": [
+        "firecrawl/firecrawl"
+      ],
+      "attention_score": 12.178,
+      "score_components": {
+        "period_gain": 6.678,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "The README distinguishes local capabilities from additional hosted-service features.",
+      "enrichment": null
+    },
+    {
+      "id": "06-mvanhorn-last30days-skill",
+      "kind": "repo",
+      "title": "mvanhorn/last30days-skill",
+      "rank": 5,
+      "trending_rank": 10,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "An agent skill that researches topics across social platforms, video, Hacker News, prediction markets and the web, then synthesizes a source-grounded report.",
+      "language": "Python",
+      "stars_gained": 763,
+      "total_stars": 78303,
+      "default_branch": "main",
+      "default_branch_commit": "28fc8d4f40f8a9b53278e562075b78fe333ee417",
+      "why_notable": "At +763, rank 10 and score 12.139 (11/30 trending days), it signals demand for multi-source research workflows rather than another standalone chat UI.",
+      "theme_ids": [
+        "agent-skill-ecosystems"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "last30days-skill",
+      "content": "An agent skill that researches topics across social platforms, video, Hacker News, prediction markets and the web, then synthesizes a source-grounded report. Why notable: At +763, rank 10 and score 12.139 (11/30 trending days), it signals demand for multi-source research workflows rather than another standalone chat UI.",
+      "refs": [
+        "mvanhorn/last30days-skill"
+      ],
+      "attention_score": 12.139,
+      "score_components": {
+        "period_gain": 6.639,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "Coverage and freshness depend on the connected source APIs and access available to a given install.",
+      "enrichment": null
+    },
+    {
+      "id": "07-zhouxiaoka-autoclip",
+      "kind": "repo",
+      "title": "zhouxiaoka/autoclip",
+      "rank": 6,
+      "trending_rank": 16,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "A local-first video clipping desktop app that turns long videos, links or streams into short clips with reframing, captions, covers and titles, plus an MCP interface.",
+      "language": "Python",
+      "stars_gained": 741,
+      "total_stars": 19536,
+      "default_branch": "main",
+      "default_branch_commit": "30d9246a806d1f01b95bedca8548c36260bed4f0",
+      "why_notable": "Its +741 gain ranks sixth among these candidates; score 12.109 and 11/30 trending days support a broader creator-automation theme.",
+      "theme_ids": [
+        "agent-native-tools",
+        "creative-tooling"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "AutoClip",
+      "content": "A local-first video clipping desktop app that turns long videos, links or streams into short clips with reframing, captions, covers and titles, plus an MCP interface. Why notable: Its +741 gain ranks sixth among these candidates; score 12.109 and 11/30 trending days support a broader creator-automation theme.",
+      "refs": [
+        "zhouxiaoka/autoclip"
+      ],
+      "attention_score": 12.109,
+      "score_components": {
+        "period_gain": 6.609,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "Generated clips and captions still need human review before publication.",
+      "enrichment": null
+    },
+    {
+      "id": "08-hkuds-cli-anything",
+      "kind": "repo",
+      "title": "HKUDS/CLI-Anything",
+      "rank": 7,
+      "trending_rank": 3,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "A project for giving desktop and professional software agent-usable command-line interfaces, with a hub for browsing and installing community-built CLIs.",
+      "language": "Python",
+      "stars_gained": 723,
+      "total_stars": 68906,
+      "default_branch": "main",
+      "default_branch_commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "why_notable": "Daily Trending rank 3 and score 12.085 accompany +723 stars and 11/30 trending days: a strong signal for turning existing software into agent-callable tools.",
+      "theme_ids": [
+        "agent-native-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "CLI-Anything",
+      "content": "A project for giving desktop and professional software agent-usable command-line interfaces, with a hub for browsing and installing community-built CLIs. Why notable: Daily Trending rank 3 and score 12.085 accompany +723 stars and 11/30 trending days: a strong signal for turning existing software into agent-callable tools.",
+      "refs": [
+        "HKUDS/CLI-Anything"
+      ],
+      "attention_score": 12.085,
+      "score_components": {
+        "period_gain": 6.585,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "enrichment": null
+    },
+    {
+      "id": "09-cathrynlavery-diagram-design",
+      "kind": "repo",
+      "title": "cathrynlavery/diagram-design",
+      "rank": 8,
+      "trending_rank": 9,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "An agent skill for producing brand-aware diagrams as self-contained HTML and SVG, with 52 diagram types.",
+      "language": "HTML",
+      "stars_gained": 683,
+      "total_stars": 76316,
+      "default_branch": "main",
+      "default_branch_commit": "c2ca51da4add9bb0ab0e4f3acecb96567cfb93b2",
+      "why_notable": "Its +683 gain (rank 9; score 12.028; 11/30 trending days) shows design-specific output tools participating in the agent-skills wave.",
+      "theme_ids": [
+        "creative-tooling"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "Diagram Design",
+      "content": "An agent skill for producing brand-aware diagrams as self-contained HTML and SVG, with 52 diagram types. Why notable: Its +683 gain (rank 9; score 12.028; 11/30 trending days) shows design-specific output tools participating in the agent-skills wave.",
+      "refs": [
+        "cathrynlavery/diagram-design"
+      ],
+      "attention_score": 12.028,
+      "score_components": {
+        "period_gain": 6.528,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "enrichment": null
+    },
+    {
+      "id": "10-jingyaogong-minimind",
+      "kind": "repo",
+      "title": "jingyaogong/minimind",
+      "rank": 9,
+      "trending_rank": 4,
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "An educational, compact LLM implementation with end-to-end training code, from pretraining and fine-tuning through preference optimization and tool-use workflows.",
+      "language": "Python",
+      "stars_gained": 681,
+      "total_stars": 73783,
+      "default_branch": "master",
+      "default_branch_commit": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+      "why_notable": "The +681 gain is near the top of the list (rank 4, score 12.025; 11/30 trending days); its differentiator is hands-on model training, not merely consuming hosted inference.",
+      "theme_ids": [
+        "accessible-model-training"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "MiniMind",
+      "content": "An educational, compact LLM implementation with end-to-end training code, from pretraining and fine-tuning through preference optimization and tool-use workflows. Why notable: The +681 gain is near the top of the list (rank 4, score 12.025; 11/30 trending days); its differentiator is hands-on model training, not merely consuming hosted inference.",
+      "refs": [
+        "jingyaogong/minimind"
+      ],
+      "attention_score": 12.025,
+      "score_components": {
+        "period_gain": 6.525,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "The README frames the two-hour figure around a specific small-model training setup; it is not a general LLM training benchmark.",
+      "enrichment": null
+    },
+    {
+      "id": "11-google-labs-code-stitch-skills",
+      "kind": "repo",
+      "title": "google-labs-code/stitch-skills",
+      "rank": 10,
+      "trending_rank": 11,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A collection of Agent Skills and plugins for Google Stitch design workflows, built around the Agent Skills open standard and compatible with several coding agents.",
+      "language": "TypeScript",
+      "stars_gained": 571,
+      "total_stars": 14917,
+      "default_branch": "main",
+      "default_branch_commit": "73941662988b4a04752ad0fe9f44d6a29a42bd3f",
+      "why_notable": "Its +571 gain (rank 11; score 11.849; 11/30 trending days) adds first-party design workflows to the expanding cross-agent skills ecosystem.",
+      "theme_ids": [
+        "agent-skill-ecosystems",
+        "creative-tooling"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Stitch Design Skills",
+      "content": "A collection of Agent Skills and plugins for Google Stitch design workflows, built around the Agent Skills open standard and compatible with several coding agents. Why notable: Its +571 gain (rank 11; score 11.849; 11/30 trending days) adds first-party design workflows to the expanding cross-agent skills ecosystem.",
+      "refs": [
+        "google-labs-code/stitch-skills"
+      ],
+      "attention_score": 11.849,
+      "score_components": {
+        "period_gain": 6.349,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "The skills require a configured Stitch MCP server; the README calls this out as a prerequisite.",
+      "enrichment": null
+    },
+    {
+      "id": "12-mjmirza-app-store-compliance",
+      "kind": "repo",
+      "title": "mjmirza/app-store-compliance",
+      "rank": 11,
+      "trending_rank": 12,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "An open playbook and pre-submission guard for common iOS App Store and Google Play rejection risks, with checks and AI-coding-agent integration.",
+      "language": "Shell",
+      "stars_gained": 538,
+      "total_stars": 9838,
+      "default_branch": "main",
+      "default_branch_commit": "7732af989fe388f4537e707384bf3b2b62906570",
+      "why_notable": "The +538 gain (rank 12; score 11.790; 11/30 trending days) is a practical counterpoint to agent frameworks: developers are also adopting narrow compliance checks.",
+      "theme_ids": [
+        "developer-safety"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 11,
+      "spoken_name": "App Store Compliance",
+      "content": "An open playbook and pre-submission guard for common iOS App Store and Google Play rejection risks, with checks and AI-coding-agent integration. Why notable: The +538 gain (rank 12; score 11.790; 11/30 trending days) is a practical counterpoint to agent frameworks: developers are also adopting narrow compliance checks.",
+      "refs": [
+        "mjmirza/app-store-compliance"
+      ],
+      "attention_score": 11.79,
+      "score_components": {
+        "period_gain": 6.29,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "The project explicitly says its scan cannot guarantee app-store approval.",
+      "enrichment": null
+    },
+    {
+      "id": "13-toeverything-affine",
+      "kind": "repo",
+      "title": "toeverything/AFFiNE",
+      "rank": 12,
+      "trending_rank": 14,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "An open-source workspace combining documents, whiteboards, tables and knowledge management, with local-first data ownership and real-time collaboration.",
+      "language": "TypeScript",
+      "stars_gained": 535,
+      "total_stars": 80904,
+      "default_branch": "canary",
+      "default_branch_commit": "7e27087a5342453dd09f2a602022ff6f4301af6f",
+      "why_notable": "Its +535 gain (rank 14; score 11.784; 11/30 trending days) is a sustained product-level counterpoint to the many single-purpose agent skills.",
+      "theme_ids": [
+        "local-first-productivity"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 12,
+      "spoken_name": "AFFiNE",
+      "content": "An open-source workspace combining documents, whiteboards, tables and knowledge management, with local-first data ownership and real-time collaboration. Why notable: Its +535 gain (rank 14; score 11.784; 11/30 trending days) is a sustained product-level counterpoint to the many single-purpose agent skills.",
+      "refs": [
+        "toeverything/AFFiNE"
+      ],
+      "attention_score": 11.784,
+      "score_components": {
+        "period_gain": 6.284,
+        "days_trending_30d": 5.5
+      },
+      "days_trending_30d": 11,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "unique_caveat": "The README describes local-first data ownership alongside real-time sync; those are complementary modes, not a claim that all collaboration is offline.",
+      "enrichment": null
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- Agent skill ecosystems and software workflows: Repositories package repeatable, cross-agent task workflows: Superpowers, Claude BugHunter, last30days-skill and Stitch Design Skills.\n- Agent-native interfaces and web/data infrastructure: CLI-Anything makes existing software callable; Firecrawl gives agents web access; AutoClip exposes creator workflows through MCP.\n- AI-assisted creative and design tools: AutoClip automates short-form video production, Diagram Design creates editable HTML/SVG diagrams, and Stitch Skills connect agent workflows to design.\n- Accessible model training: MiniMind stands out as a compact, inspectable path through LLM training stages, including pretraining, fine-tuning and preference optimization.\n- Developer security and compliance checks: Claude BugHunter focuses on authorized security testing; App Store Compliance targets pre-submission policy and privacy checks.\n- Local-first and desktop productivity: Ghost Downloader and AFFiNE represent installable desktop/workspace software alongside cloud-oriented agent infrastructure.\n- Languages: Python (6), TypeScript (3), Shell (2), HTML (1) across the 12 selected repositories; Python leads, followed by TypeScript."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today’s snapshot favors practical integration: skills that encode workflows, interfaces that let agents reach tools and data, and local applications with explicit agent hooks. MiniMind and AFFiNE broaden the picture toward accessible model education and user-owned productivity software. Daily star gains and sustained-trending counts are observable signals of attention, not measures of quality or adoption; historical snapshot deltas could not be retrieved."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources-and-method",
+      "title": "Sources and Method",
+      "content": "Primary source: https://github.com/trending?since=daily; dated signal file generated 2026-12-01 03:16:31 UTC.\nCorroboration: GitHub REST API repository metadata, README and current default-branch commit endpoints were queried for all 12 selected repositories; each was non-fork and non-archived.\nMethod: Daily gains and ranks come from the matching Trending-view signal file. Candidate score uses period gain plus 0.5 × days trending in the last 30 days. All selected candidates were listed as trending 11 of the last 30 days. Historical delta_1d, delta_7d and delta_30d are unavailable (null), not zero, because the star-snapshot source failed for lack of GitHub CLI authentication. Total stars shown are signal-file values; later REST reads may differ slightly. No prior-window dataset was available, so no Notable Shifts claim is made. README evidence was sufficient; DeepWiki was not needed."
+    }
+  ]
+}

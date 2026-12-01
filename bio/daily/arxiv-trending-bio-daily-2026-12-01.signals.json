@@ -1,0 +1,311 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-11-27T19:00:00Z",
+    "end": "2026-11-30T19:00:00Z",
+    "announced": "2026-12-01T01:00:00Z",
+    "announcement_date": "2026-12-01"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-01T03:07:48Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 9
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 103
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 28
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 130
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 9,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2611.39213",
+      "version": "1",
+      "title": "Pachinko: Inferring founder-level outcomes of biological interventions from aggregate counts",
+      "authors": [
+        "Shuoshuo Wang"
+      ],
+      "published": "2026-11-29T01:27:19Z",
+      "updated": "2026-11-29T01:27:19Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "math.PR",
+        "q-bio.PE",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39213",
+      "comment": "28 pages, 6 figures, 7 technical appendices; synthetic code and replicate arrays supplied as ancillary files",
+      "abstract": "Biological evolution is not merely movement through a landscape of possibilities; it is a process through which each successful transition may reshape the landscape of subsequent possibilities. Measuring these changes requires distinguishing outcomes of original founders from counts of their descendants. We develop a mathematical foundation for recovering founder outcome distributions from aggregate counts with calibrated references. One identity uses a reference proportional to latent founder intensity under conditional Poisson seeding; a second uses a reference proportional to actual founder number and permits arbitrary seeding distributions. Both allow outcomes within a founder's lineage to be dependent but require independence between founders and a common outcome distribution that does not change with exposure. Joint outcome probabilities can be recovered even when marginal event frequencies are unchanged. Across 5,800 synthetic two-arm experiments we examine finite-sample performance, alternative seeding, within-lineage selection, exposure-dependent response and reference mismatch. We distinguish information supplied by direct founder counts, reference channels and lineage tr",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2611.38426",
+      "version": "1",
+      "title": "Reinforcement Learning for Antibiotic Stewardship in a Simulated Hospital Ward with Coupled Within-Host and Transmission Dynamics",
+      "authors": [
+        "Hsuan-Wei Lee",
+        "Te-Chun Liu"
+      ],
+      "published": "2026-11-28T01:58:53Z",
+      "updated": "2026-11-28T01:58:53Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG",
+        "physics.soc-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38426",
+      "comment": "5 figures. Code and trained model checkpoints available at https://github.com/dukee1213/amr",
+      "abstract": "Antimicrobial resistance is driven in part by how antibiotics are prescribed, which makes stewardship a central but difficult task. Each prescribing decision affects both the patient treated now and the resistance faced by the whole ward later. We study this trade-off with reinforcement learning. We build a virtual hospital ward that couples a dual-channel transmission model to a within-host competition between susceptible and resistant bacteria, where resistant bacteria carry a fitness cost. A prescriber agent, trained with Proximal Policy Optimization, chooses among antibiotics of different kill rate, cost, and residual activity against resistance, and optimizes a multi-objective reward that places treatment efficacy, resistance control, cost, and adverse effects on a common scale. The agent learns a severity-dependent, tiered strategy without a fixed severity-to-drug rule, although the reward's severity-dependent terms favor this pattern. In 50 evaluation episodes of a 200-slot, 30-day simulation, the PPO policy had a lower mean terminal ward-averaged resistant fraction than random prescribing (48.24% versus 62.63%) and a higher model-defined cure rate among ever-infected patien",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2611.38486",
+      "version": "1",
+      "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
+      "authors": [
+        "Liyang Zhu",
+        "Jonathan D. Jou",
+        "Allen C. McBride",
+        "Bruce R. Donald"
+      ],
+      "published": "2026-11-28T03:48:39Z",
+      "updated": "2026-11-28T03:48:39Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.DS",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38486",
+      "comment": "",
+      "abstract": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility for quantitative accuracy. We introduce PACK*, a randomized algorithm that formulates partition function evaluation as a statistical estimation problem to drastically reduce the number of expensive local minimizations. To estimate partition functions via importance sampling, we construct a cheaper distribution called the L-distribution, over RC assignments. Dynamic programming on the branch decomposition exactly computes its normalization constant and enables independent sampling for importance reweighting. PACK* learns the L-distribution and yields finite-sample confidence intervals for the partition functions. The probability of reporting a",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.38715",
+      "version": "1",
+      "title": "PathGeneLink: Constructing Evidence-Grounded Gene-Histomorphology Associations toward Morphology-Grounded Evaluation of Virtual Molecular Predictions",
+      "authors": [
+        "Arjun Beniwal",
+        "David R. Chang",
+        "Cheng-Han Wu",
+        "Xuan Gong",
+        "Kun-Hsing Yu"
+      ],
+      "published": "2026-11-28T10:17:51Z",
+      "updated": "2026-11-28T10:17:51Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38715",
+      "comment": "",
+      "abstract": "Virtual spatial-transcriptomics models that infer gene expression from H&E are typically evaluated using gene-wise correlation and related measures comparing predicted with measured expression. These metrics quantify molecular agreement, but they do not test whether a predicted molecular state is consistent with the H&E-visible morphology expected from prior biological knowledge. We introduce PathGeneLink, an evidence-grounded human-AI pipeline for constructing directional gene-expression-to-histomorphology relationships for morphology-grounded evaluation. PathGeneLink first generates candidate relationships between gene functional classes, expression states, and named histomorphology, grounds them in biomedical literature, verifies the supporting evidence, and subjects them to clinician review. Of 333 assumptions reviewed by clinicians across 33 morphology features, 256 were retained. PathGeneLink then links these reviewed assumptions to individual genes by checking whether the gene's own evidence supports the biological function described in the assumption. We validate this gene-specific linking step against a blinded expert-clinician review of 379 gene-assumption pairs spanning ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.38367",
+      "version": "1",
+      "title": "Mechanistic Modeling of mRNA Precipitation in Batch and Continuous Operation via Population Balance Models (PBMs)",
+      "authors": [
+        "Hasan Al-Mahayni",
+        "Rajan R. Bhawnani",
+        "Younghyeon Kim",
+        "Krystian Ganko",
+        "Maria del Carme Pons Royo",
+        "Allan S. Myerson",
+        "Richard D. Braatz"
+      ],
+      "published": "2026-11-27T23:31:53Z",
+      "updated": "2026-11-27T23:31:53Z",
+      "primary_category": "physics.chem-ph",
+      "categories": [
+        "physics.chem-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38367",
+      "comment": "46 pages, 8 figures; Supplementary Information included",
+      "abstract": "Messenger RNA (mRNA) therapeutics require scalable and cost-effective purification. Precipitation offers a promising alternative to chromatography, but its rational design requires understanding precipitate formation mechanisms. This article develops mechanistic population balance models (PBMs) for mRNA precipitation, calibrated using in-line concentration and chord length measurements for two constructs, COVID and Firefly Luciferase (FLuc). Conventional nucleation-and-growth models required unusually high supersaturation exponents to fit batch data and failed to predict the observed particle size response to reduced feed concentration. Instead, the data support aggregation-driven precipitate formation. A model combining primary nucleation, shear aggregation, and size-dependent breakage provides the best fit for both constructs according to the Akaike information criterion, with well-constrained posteriors for the estimated parameters. Size-dependent breakage improves model performance only together with shear aggregation, and their balance establishes a stable precipitate size. At half the feed concentration, the selected model reduces prediction error three-fold relative to Brown",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.38250",
+      "version": "1",
+      "title": "Broad-spectrum antiviral database (BSA-DB): a curated collection of broad-spectrum antiviral agents assembled by large language model mining and expert curation",
+      "authors": [
+        "Hovhannes Matevosyan",
+        "Narek Petrosyan",
+        "Levon Kharatyan",
+        "Iren Okminyan",
+        "Arman Kharatyan",
+        "Astghik Hakobyan",
+        "Vardan Harutyunyan",
+        "Mher Matevosyan",
+        "Hovakim Zakaryan"
+      ],
+      "published": "2026-11-27T20:07:58Z",
+      "updated": "2026-11-27T20:07:58Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38250",
+      "comment": "Accepted manuscript of the article published in Antiviral Research. 62 pages including supplementary material",
+      "abstract": "Viruses included in the World Health Organization R&D Blueprint priority list pose a continuing epidemic and pandemic threat, highlighting the need for rapidly deployable antiviral discovery resources. Broad-spectrum antivirals (BSAs), which are active against multiple viruses, represent promising starting points for pandemic preparedness, yet relevant bioactivity data remain fragmented across public databases. Here we present BSA-DB, a freely accessible resource comprising 13,194 compounds with reported activity $\\leq$ 10000 nM against at least two of 22 Blueprint viruses spanning 10 virus families (initially 23 viruses were selected, but Hantaan virus yielded no compounds meeting this criterion). BSA-DB was obtained from ChEMBL, PubChem and BindingDB, followed by systematic data curation and standardization of viral annotations. Cheminformatic analysis shows that the collection is chemically diverse rather than dominated by a few known antiviral chemotypes, and identifies recurrent scaffolds, structural clusters with broad virus coverage, and promising starting points for antiviral drug discovery. BSA-DB is available at https://bsadb.denovosciences.ai/ through an interactive web ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.39139",
+      "version": "1",
+      "title": "MedGeomBench-Core: Source-referenced regression testing of quantitative and spatial fidelity in medical image conversion",
+      "authors": [
+        "Yuntao Wang"
+      ],
+      "published": "2026-11-28T22:46:47Z",
+      "updated": "2026-11-28T22:46:47Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39139",
+      "comment": "",
+      "abstract": "Background: Medical image conversion can preserve arrays while changing their physical positions. We developed a source-referenced regression workflow with explicit quantitative and spatial preservation criteria. Methods: Eight retrospectively selected synthetic geometries (40 DICOM files) were reused in native-transport (72 attempts), array-interface (64 conversions), and reindexing (80 comparisons) panels. SimpleITK 2.5.8, VTK 9.6.2, and ImageIO 2.37.3 were assessed using exact represented-value equality and a maximum coordinate-component difference of $10^{-6}$ mm. Verification included separate scalar calculations, complete reruns, and installed-package execution. Seven thresholds were examined post hoc. Results: Native transport returned 52 quantity-exact arrays: 29 met the spatial criterion and 23 did not; 20 attempts were rejected. All 64 array-interface conversions preserved numerical arrays, but only 22 preserved geometry. All 32 plain-array conversions changed geometry without conversion diagnostics. Forty reindexing comparisons preserved complete physical samples, including 32 legitimate reorders that changed indexing. At 0.001 mm, diagnostic-silent discrepancies decreas",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.39080",
+      "version": "1",
+      "title": "PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography",
+      "authors": [
+        "Gangwon Jeong",
+        "Mark A. Anastasio"
+      ],
+      "published": "2026-11-28T20:10:17Z",
+      "updated": "2026-11-28T20:10:17Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39080",
+      "comment": "67 pages, 9 figures",
+      "abstract": "Optimization-based image reconstruction in ultrasound computed tomography (USCT) and photoacoustic computed tomography (PACT) requires accurate signal predictions and parameter gradients. We present PAUSCT, an open-source Python/JAX package that provides a unified discrete-adjoint framework for 2D and 3D reconstruction on GPUs. The forward model applies the k-space pseudospectral time-domain method to established first-order acoustic equations with heterogeneous speed of sound (SOS) and density, power-law acoustic attenuation and dispersion, and cumulative nonlinearity. The model represents finite-aperture transmitters and receivers with spatial or spatiotemporal responses. Explicit gradients of the data-fidelity term with respect to medium parameters, initial pressure, transmit waveforms, and receive-response coefficients are algebraically consistent with this model. Adjoint-based gradients share one adjoint solution per acquisition and objective, with forward quantities stored or recomputed according to the selected parameters. The same adjoint formulation supports a range of differentiable data-fidelity functions. In 2D PACT and USCT tests, selected spatial and temporal gradient",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.38329",
+      "version": "1",
+      "title": "Event timing precision under graded gene activation: an analytical approach",
+      "authors": [
+        "Juan Sebastiaan Hernandez",
+        "Sayeh Rezaee",
+        "Cesar Nieto",
+        "Abhyudai Singh"
+      ],
+      "published": "2026-11-27T22:21:41Z",
+      "updated": "2026-11-27T22:21:41Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38329",
+      "comment": "",
+      "abstract": "The inherent stochasticity of gene expression causes cell-to-cell variability in the timing of events that are triggered when a protein reaches a threshold level. The statistics of this time, known as the first-passage time (FPT), have been characterized for single genes and for gene cascades with switch-like activation. However, real genes respond gradually to their activators, and how this graded activation shapes timing noise has so far been studied only numerically. Here, we characterize this effect analytically for a two-gene timing system. We model gene expression with the stochastic burst-dilution model and describe the activation of the downstream gene with a piecewise-linear function of the upstream protein level, defined by two parameters: a threshold and a slope. This approach reveals nontrivial optimal strategies, the combinations of threshold and slope that minimize timing noise at a fixed mean FPT. Our results, verified by stochastic simulations, show that timing is most precise when the activation saturates before or at the time of the event, and that low activation thresholds are best combined with graded responses, whereas higher thresholds favor responses that app",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

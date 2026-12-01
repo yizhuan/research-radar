@@ -1,0 +1,480 @@
+{
+  "schema": "arxiv-trending-physics/v1",
+  "category": "physics",
+  "window": "daily",
+  "date": "2026-12-01",
+  "title": "arXiv Physics — 1 December 2026: 12 notable papers",
+  "source_report": "/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-01.md",
+  "entry_count": 12,
+  "entry_noun": "papers",
+  "global_caveat": "Inferred ordering; arXiv supplies no official trending chart. External attention was sparse (one direct-attention candidate), and Semantic Scholar citation signals were unavailable; recent-paper citation evidence is limited.",
+  "snapshot_utc": "2026-12-01T03:13:29Z",
+  "announcement_window": {
+    "start": "2026-11-27T19:00:00Z",
+    "end": "2026-11-30T19:00:00Z",
+    "announced": "2026-12-01T01:00:00Z",
+    "announcement_date": "2026-12-01"
+  },
+  "archive_categories": [
+    "physics.*",
+    "astro-ph.*",
+    "cond-mat.*",
+    "gr-qc",
+    "hep-ex",
+    "hep-lat",
+    "hep-ph",
+    "hep-th",
+    "nucl-ex",
+    "nucl-th",
+    "quant-ph"
+  ],
+  "sections": [
+    {
+      "id": "2611.38505",
+      "kind": "paper",
+      "title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2611.38505",
+      "arxiv_id": "2611.38505",
+      "arxiv_version": "1",
+      "published": "2026-11-28T04:24:44Z",
+      "categories": [
+        "cs.LG",
+        "physics.chem-ph"
+      ],
+      "authors": [
+        "Jiaqing Xie",
+        "Yuxin Wang",
+        "Xiaopeng He",
+        "Ben Gao",
+        "Zihao Ye",
+        "Yuqiang Li",
+        "Tong Zhu",
+        "Zheng Ling",
+        "Xipeng Qiu"
+      ],
+      "themes": [
+        "Computational & data methods"
+      ],
+      "abstract": "RxnPFN uses a frozen pretrained tabular network to predict asymmetric-reaction outcomes from reaction structure and measured context, reporting strong held-out performance across 15,226 published reactions.",
+      "claimed_result": "The authors report pooled test R²=0.856 and 96.9% correct favored-enantiomer assignment in hydrogenations; adding four reactions from a withheld study reduced that study’s prediction error by two thirds.",
+      "evidence_type": "computational; benchmarked against 15,226 published asymmetric reactions, with withheld-study adaptation tests.",
+      "unique_caveat": "The authors report accuracy declines when entire ligand families, scaffolds, or publications are withheld, so transfer depends on proximity to training precedents.",
+      "evidence_for_ranking": "Collector score 3.546 (HF component 3.296; cross-list component 0.25); Hugging Face Papers showed 2 upvotes and 1 comment and featured it on 2026-12-01. This is the pool’s only direct external-attention signal; the rest of its placement is not evidence of broad popularity.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38505",
+        "https://huggingface.co/papers/2611.38505"
+      ]
+    },
+    {
+      "id": "2611.38488",
+      "kind": "paper",
+      "title": "Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2611.38488",
+      "arxiv_id": "2611.38488",
+      "arxiv_version": "1",
+      "published": "2026-11-28T03:52:22Z",
+      "categories": [
+        "math-ph",
+        "cond-mat.stat-mech",
+        "hep-lat",
+        "hep-th",
+        "math.PR"
+      ],
+      "authors": [
+        "Tejasvi Singh Tomar"
+      ],
+      "themes": [
+        "Particle, nuclear & high-energy physics"
+      ],
+      "abstract": "A mathematical proof establishes an area law for rectangular Wilson loops in three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling.",
+      "claimed_result": "The author proves confinement of static charges at every coupling, with a uniform finite-box area law and an explicit weak-coupling lower bound on string tension; corollaries cover specified subgroups of U(n) and related models.",
+      "evidence_type": "theoretical; rigorous multiscale and Peierls estimates, with the main theorem and selected corollaries formalized in Lean 4.",
+      "unique_caveat": "The theorem concerns the stated three-dimensional lattice models and action; it is a mathematical result, not an experimental observation or a continuum phenomenology measurement.",
+      "evidence_for_ranking": "Collector score 1.0, entirely from 4 cross-list categories (cond-mat.stat-mech, hep-lat, hep-th, math.PR); no direct social-attention component was recorded. The accompanying Lean formalization and Zenodo supplementary proof scripts are concrete corroborating artifacts.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38488"
+      ]
+    },
+    {
+      "id": "2611.39213",
+      "kind": "paper",
+      "title": "Pachinko: Inferring founder-level outcomes of biological interventions from aggregate counts",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2611.39213",
+      "arxiv_id": "2611.39213",
+      "arxiv_version": "1",
+      "published": "2026-11-29T01:27:19Z",
+      "categories": [
+        "physics.bio-ph",
+        "math.PR",
+        "q-bio.PE",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "authors": [
+        "Shuoshuo Wang"
+      ],
+      "themes": [
+        "Biophysics & soft matter",
+        "Computational & data methods"
+      ],
+      "abstract": "Pachinko derives calibrated-reference identities for recovering founder-level outcome distributions from aggregate biological counts, then studies their behavior in synthetic experiments.",
+      "claimed_result": "The author gives two recovery identities—one under conditional-Poisson seeding and one allowing arbitrary seeding—and evaluates finite-sample behavior across 5,800 synthetic two-arm experiments.",
+      "evidence_type": "theoretical and computational; mathematical identification results plus synthetic experiments.",
+      "unique_caveat": "Identification requires independence between founders and a shared outcome distribution that does not change with exposure; the reported evaluation is synthetic, not a validation on biological intervention data.",
+      "evidence_for_ranking": "Collector score 1.0 from 4 cross-list categories; no direct HF or HN attention was recorded for this candidate. Its placement reflects unusually broad cross-listing and a specific inference method, not readership.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.39213"
+      ]
+    },
+    {
+      "id": "2611.39174",
+      "kind": "paper",
+      "title": "Representations of Sklyanin-type algebras, the elliptic modular triple and the one-body quantum Ruijsenaars-van Diejen model",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2611.39174",
+      "arxiv_id": "2611.39174",
+      "arxiv_version": "1",
+      "published": "2026-11-29T00:14:29Z",
+      "categories": [
+        "math.QA",
+        "hep-th",
+        "math-ph",
+        "math.RT",
+        "nlin.SI"
+      ],
+      "authors": [
+        "A. Mostovskii",
+        "A. Zotov"
+      ],
+      "themes": [
+        "Particle, nuclear & high-energy physics"
+      ],
+      "abstract": "The authors construct elliptic-difference-operator representations of Sklyanin-type algebras and an elliptic modular triple that yields three commuting one-body Ruijsenaars–van Diejen Hamiltonians.",
+      "claimed_result": "The paper derives quadratic relations and deformed representations, then extends the known pair of commuting Ruijsenaars–van Diejen Hamiltonians to a triple with modularly transformed parameters.",
+      "evidence_type": "theoretical; algebraic construction of integrable quantum Hamiltonians.",
+      "unique_caveat": "The abstract establishes algebraic and integrability results; it does not report an experimental realization or numerical test of a physical system.",
+      "evidence_for_ranking": "Collector score 1.0 from 4 cross-list categories (hep-th, math-ph, math.RT, nlin.SI); no direct external-attention score was recorded. The cross-subfield spread and explicit commuting-Hamiltonian construction support its placement among notable theory papers.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.39174"
+      ]
+    },
+    {
+      "id": "2611.39153",
+      "kind": "paper",
+      "title": "Vortex Core-to-Soliton Conversion in a Mesoscopic Superconducting Grain",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2611.39153",
+      "arxiv_id": "2611.39153",
+      "arxiv_version": "1",
+      "published": "2026-11-28T23:19:46Z",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mes-hall",
+        "cond-mat.str-el",
+        "quant-ph"
+      ],
+      "authors": [
+        "A. A. Golubov",
+        "M. Yu. Kupriyanov",
+        "M. M. Khapaev",
+        "A. S. Mel'nikov",
+        "V. S. Stolyarov"
+      ],
+      "themes": [
+        "Condensed matter & materials"
+      ],
+      "abstract": "A two-dimensional Ginzburg–Landau model predicts that weakening a resistive interface can move a vortex core in a superconducting grain to the boundary, where it converts continuously into an interfacial phase soliton.",
+      "claimed_result": "The authors derive a near-transparent-interface stability threshold r₀*≈0.85 and, for small grains, a transition scale Γtr≈4/(3r₀); finite-field circular-cell calculations also find a tricritical change and hysteresis in larger grains.",
+      "evidence_type": "theoretical; two-dimensional Ginzburg–Landau theory with interface conditions derived from Usadel theory.",
+      "unique_caveat": "The analysis is near Tc and uses an idealized circular grain/interface; finite-field behavior is modeled with a circular-cell boundary condition.",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories spanning superconductivity, mesoscopic transport, strong correlations, and quantum physics; no direct HF/HN signal was recorded. The predicted conversion connects vortex topology with Josephson-vortex behavior.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.39153"
+      ]
+    },
+    {
+      "id": "2611.38527",
+      "kind": "paper",
+      "title": "Feasibility study of extracting orbital angular momentum from elastic dijet and dihadron production at the EIC",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2611.38527",
+      "arxiv_id": "2611.38527",
+      "arxiv_version": "1",
+      "published": "2026-11-28T05:04:25Z",
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "nucl-ex",
+        "nucl-th"
+      ],
+      "authors": [
+        "Brandon Manley",
+        "Daniel Adamiak",
+        "Nicholas Baldonado",
+        "G. Zardo Becker",
+        "Benjamin Kegerreis",
+        "Yuri V. Kovchegov",
+        "Ming Li",
+        "W. Melnitchouk",
+        "Daniel Pitonyak",
+        "Nobuo Sato",
+        "Matthew D. Sievert",
+        "Andrey Tarasov"
+      ],
+      "themes": [
+        "Particle, nuclear & high-energy physics",
+        "Instrumentation & detectors"
+      ],
+      "abstract": "An EIC feasibility study uses polarized elastic dijet and dihadron pseudodata to test whether small-x quark and gluon orbital angular momentum distributions can be extracted from proton spin asymmetries.",
+      "claimed_result": "Fits combining projected EIC double-spin asymmetries with existing and projected DIS, SIDIS, and polarized-pp inputs indicate that EIC measurements could directly constrain small-x quark and gluon orbital angular momentum and reduce small-x helicity-PDF uncertainties.",
+      "evidence_type": "computational / forecast-proposal; small-x helicity formalism, generated EIC pseudodata, and global fits to existing plus projected data.",
+      "unique_caveat": "These are feasibility projections based on pseudodata and analysis assumptions, not measurements; the forecast depends on the assumed EIC data and fit framework.",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories (hep-ph, hep-ex, nucl-ex, nucl-th overall); no direct external-attention score was recorded. The proposed EIC observable connects detector-level azimuthal correlations to proton spin structure.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38527"
+      ]
+    },
+    {
+      "id": "2611.38198",
+      "kind": "paper",
+      "title": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2611.38198",
+      "arxiv_id": "2611.38198",
+      "arxiv_version": "1",
+      "published": "2026-11-27T19:19:12Z",
+      "categories": [
+        "physics.plasm-ph",
+        "physics.comp-ph",
+        "physics.data-an",
+        "physics.ins-det"
+      ],
+      "authors": [
+        "Vasily Yu. Kozhevnikov",
+        "Victor F. Tarasenko",
+        "Andrey V. Kozyrev",
+        "Evgenii Kh. Baksht",
+        "Vladislav S. Igumnov"
+      ],
+      "themes": [
+        "Computational & data methods",
+        "Instrumentation & detectors",
+        "Plasma & fluid physics"
+      ],
+      "abstract": "A pair of jointly trained physics-informed networks solves an ill-posed Fredholm inverse problem by reconstructing an energy spectrum while adaptively correcting uncertainty in the measurement kernel.",
+      "claimed_result": "The authors report peak recovery on synthetic spectra with 10% random noise and substantial data sparsification, and apply the method to vacuum-diode attenuation data to infer multi-peak spectra including anomalous high-energy electrons.",
+      "evidence_type": "computational and experimental-data analysis; synthetic validation plus attenuation data from a nanosecond vacuum diode.",
+      "unique_caveat": "The inverse problem remains dependent on the empirical kernel and the reported experimental application is one diagnostic dataset; the abstract gives no uncertainty interval for the inferred spectral features.",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories across plasma physics, computation, data analysis, and instrumentation; no direct HF/HN attention was recorded. Its placement is supported by a concrete diagnostic application, not popularity.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38198"
+      ]
+    },
+    {
+      "id": "2611.38175",
+      "kind": "paper",
+      "title": "Data-taking strategy for dark-photon dark matter searches with FLASH and BabyIAXO",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2611.38175",
+      "arxiv_id": "2611.38175",
+      "arxiv_version": "1",
+      "published": "2026-11-27T19:01:03Z",
+      "categories": [
+        "hep-ph",
+        "astro-ph.HE",
+        "hep-ex",
+        "physics.ins-det"
+      ],
+      "authors": [
+        "Víctor Fonoll",
+        "Maurizio Giannotti",
+        "Giacomo Landini",
+        "Giuseppe Lucente",
+        "Federico Mescia",
+        "Cristian Cogollos",
+        "Igor G. Irastorza",
+        "Alessio Rettaroli",
+        "Simone Tocci"
+      ],
+      "themes": [
+        "Particle, nuclear & high-energy physics",
+        "Instrumentation & detectors"
+      ],
+      "abstract": "A proposed sidereal-phase sampling and cavity-orientation strategy uses Earth’s rotation to recover dark-photon sensitivity in the planned FLASH and BabyIAXO axion experiments.",
+      "claimed_result": "The authors project that sampling each frequency at three or more evenly spaced sidereal phases, and orienting the cavity at 54.7° from Earth’s rotation axis where possible, improves kinetic-mixing sensitivity by about 10× for FLASH and 4× for BabyIAXO without hardware changes.",
+      "evidence_type": "forecast/proposal; sensitivity projections and data-taking/analysis strategy for planned resonant-cavity searches.",
+      "unique_caveat": "The gains are projected rather than measured and depend on the assumed polarization and implementation of the proposed sidereal sampling and orientation.",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories (hep-ph, astro-ph.HE, hep-ex, physics.ins-det overall); no direct external-attention component was recorded. The paper supplies a specific, low-hardware-cost experimental strategy.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38175"
+      ]
+    },
+    {
+      "id": "2611.38160",
+      "kind": "paper",
+      "title": "Fifteen years of the variable infrared sky with the WISE Transients Project (WTP): Processing architecture and public data release",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2611.38160",
+      "arxiv_id": "2611.38160",
+      "arxiv_version": "1",
+      "published": "2026-11-27T19:00:05Z",
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "authors": [
+        "Kishalay De",
+        "Robert Simcoe",
+        "Aaron M. Meisner",
+        "Megan Masterson",
+        "Lynne Hillenbrand",
+        "Christos Panagiotou",
+        "Viraj R. Karambelkar",
+        "Geoffrey Mo",
+        "Anna-Christina Eilers",
+        "Danielle Frostig",
+        "Jacob E. Jencson",
+        "Erin Kara"
+      ],
+      "themes": [
+        "Astrophysics",
+        "Computational & data methods",
+        "Instrumentation & detectors"
+      ],
+      "abstract": "The WISE Transients Project reprocesses the mission’s time-resolved infrared observations with image subtraction to build a transient-alert catalog and long-baseline forced-photometry resource.",
+      "claimed_result": "The authors report about 50 million alerts and 4.6 billion forced-photometry measurements, with injection/recovery tests giving 50% completeness at W1≈19.6 and W2≈18.8 AB mag and sub-0.05-arcsecond astrometry for brighter sources.",
+      "evidence_type": "observational survey-data processing and public data release; WISE/unWISE data with source-injection and recovery simulations.",
+      "unique_caveat": "Detection efficiency falls in crowded regions; the reported completeness limits and astrometric performance are characterized through simulations and vary with source brightness and density.",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories spanning infrared instrumentation, galaxies, high-energy sources, and stellar astrophysics; no direct social-attention score was recorded. The catalog-scale data product and injection/recovery characterization support its research utility.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38160"
+      ]
+    },
+    {
+      "id": "2611.38144",
+      "kind": "paper",
+      "title": "Gravitational-Wave Fingerprints of White Dwarfs Ignited by Primordial Black Holes",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2611.38144",
+      "arxiv_id": "2611.38144",
+      "arxiv_version": "1",
+      "published": "2026-11-27T19:00:01Z",
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO",
+        "astro-ph.HE",
+        "hep-ph"
+      ],
+      "authors": [
+        "Loris Del Grosso",
+        "Alexander Kusenko",
+        "Shing-Chi Leung",
+        "Surjeet Rajendran"
+      ],
+      "themes": [
+        "Cosmology & gravitation",
+        "Astrophysics"
+      ],
+      "abstract": "Hydrodynamical simulations predict distinct gravitational-wave signatures if an asteroid-mass primordial black hole ignites a white dwarf off-center and triggers a Type Ia supernova.",
+      "claimed_result": "The authors predict an off-center-ignition GW memory about ten times stronger than for a central single-degenerate explosion, potentially detectable by DECIGO to roughly 280 kpc; they find the stochastic background undetectable even under an all-PBH-triggered Type Ia scenario.",
+      "evidence_type": "computational; hydrodynamical simulations and forecasted gravitational-wave signatures.",
+      "unique_caveat": "The signal is a model-dependent forecast for a specific ignition channel, not an observed event; the dark-matter implication is explicitly conditional on observing such an event and identifying the channel.",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories across gravity, cosmology, high-energy astrophysics, and phenomenology; no direct HF/HN attention was recorded. The paper specifies a discriminating signal and instrument reach rather than claiming a detection.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38144"
+      ]
+    },
+    {
+      "id": "2611.38346",
+      "kind": "paper",
+      "title": "Theorem for spin-1 photonic pairs and non-Abelian holonomy in Maxwell Hamiltonians",
+      "rank": 11,
+      "url": "https://arxiv.org/abs/2611.38346",
+      "arxiv_id": "2611.38346",
+      "arxiv_version": "1",
+      "published": "2026-11-27T22:59:59Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "authors": [
+        "Todd Van Mechelen",
+        "Wenbo Sun",
+        "Zubin Jacob"
+      ],
+      "themes": [
+        "Quantum information"
+      ],
+      "abstract": "A symmetry argument for Maxwell Hamiltonians establishes protected same-frequency, same-momentum pairs of spin-1 photons and predicts non-Abelian geometric phases under adiabatic evolution.",
+      "claimed_result": "The authors prove a photonic Kramers-type theorem from parity-time anti-commutativity and propose magnetoelectric media to give photon pairs an effective mass while preserving the degeneracy needed for non-Abelian holonomy.",
+      "evidence_type": "theoretical; symmetry analysis of Maxwell Hamiltonians and proposed magnetoelectric media.",
+      "unique_caveat": "The result is a theorem and proposed route to control; the abstract does not report an experimental realization of the symmetry-protected pairs or holonomy.",
+      "evidence_for_ranking": "Collector score 0.5 from 2 cross-list categories (cond-mat.mes-hall and quant-ph); no direct external-attention signal was recorded. The symmetry result links photonics with non-Abelian geometric control.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.38346"
+      ]
+    },
+    {
+      "id": "2611.39241",
+      "kind": "paper",
+      "title": "Towards Control of High-Frequency Instabilities in Sequential-in-Time Neural PDE Solvers",
+      "rank": 12,
+      "url": "https://arxiv.org/abs/2611.39241",
+      "arxiv_id": "2611.39241",
+      "arxiv_version": "1",
+      "published": "2026-11-29T02:14:25Z",
+      "categories": [
+        "physics.comp-ph",
+        "cs.LG",
+        "gr-qc"
+      ],
+      "authors": [
+        "Mikhail Kuvakin",
+        "Luis Lehner",
+        "Di Luo",
+        "Huan Yang"
+      ],
+      "themes": [
+        "Computational & data methods"
+      ],
+      "abstract": "UVNG modifies a sequential-in-time natural-gradient neural PDE solver to suppress ultraviolet instabilities by penalizing changes in the mean squared spatial derivative.",
+      "claimed_result": "For anti-diffusion and Burgers shock-formation tests, the authors report that UVNG suppresses high-frequency artifacts and approximately halves relative error compared with a physics-informed neural network baseline.",
+      "evidence_type": "computational; modal analysis and numerical tests on anti-diffusion and Burgers equations.",
+      "unique_caveat": "The demonstrated comparisons are on two model problems; the method’s usefulness for ill-posed effective-field-theory or general-relativistic evolutions remains to be established.",
+      "evidence_for_ranking": "Collector score 0.5 from 2 cross-list categories (cs.LG and gr-qc); no direct HF/HN attention was recorded. The paper addresses a specific numerical failure mode relevant to sequential PDE evolution.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-01",
+      "refs": [
+        "https://arxiv.org/abs/2611.39241"
+      ]
+    }
+  ]
+}

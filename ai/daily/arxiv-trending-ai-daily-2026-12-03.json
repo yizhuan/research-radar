@@ -1,0 +1,450 @@
+{
+  "schema": "arxiv-trending-ai/v1",
+  "category": "ai",
+  "window": "daily",
+  "date": "2026-12-03",
+  "title": "arXiv Trending AI — Daily — 2026-12-03",
+  "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-03.md",
+  "entry_count": 10,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart; this ordering is inferred. The collector found no selected-paper HF/HN attention values and Semantic Scholar citation data was unavailable, so popularity and citation momentum cannot be established; zero/missing attention signals do not imply unimportance.",
+  "sections": [
+    {
+      "id": "2612.03626",
+      "kind": "paper",
+      "title": "KPG: Kalman Policy Gradient",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.03626",
+      "arxiv_id": "2612.03626",
+      "arxiv_version": "1",
+      "published": "2026-12-02T11:10:33Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.RO",
+        "eess.SY",
+        "stat.ML"
+      ],
+      "authors": [
+        "Hossein Abdi",
+        "Parsa Ghezelbash",
+        "Angelo Cangelosi",
+        "Mingfei Sun"
+      ],
+      "themes": [
+        "Training & adaptation",
+        "Robotics & control"
+      ],
+      "abstract": "KPG uses Kalman-filter recursion to estimate a policy-gradient preconditioner, with the authors reporting equivalence to the Natural Policy Gradient direction, convergence guarantees, and MuJoCo results against established baselines.",
+      "claimed_contribution": "The authors claim the recursive update is mathematically equivalent to the Natural Policy Gradient direction and prove stationary and, under stated regularity assumptions, global convergence bounds; the abstract reports MuJoCo comparisons with TRPO, PPO, K-FAC, and Diagonal Fisher.",
+      "unique_caveat": "The empirical evidence described in the abstract is on MuJoCo benchmarks; generalization to other environments is not established there.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "The collected signal score is 1.00, entirely from 4 cross-lists (weight 0.25 each). No HF-upvote or HN point/comment value was recorded for this paper; the placement therefore reflects cross-list breadth, not measured readership.",
+      "attention_signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.03626"
+      ]
+    },
+    {
+      "id": "2612.03522",
+      "kind": "paper",
+      "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.03522",
+      "arxiv_id": "2612.03522",
+      "arxiv_version": "1",
+      "published": "2026-12-02T09:50:04Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "authors": [
+        "Lufang Chiang",
+        "Yu-Cheng Lin",
+        "Kang-Shuo Li",
+        "Chi-Pin Huang",
+        "Fu-En Yang",
+        "Yu-Chiang Frank Wang"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Multimodal & vision-language",
+        "Efficient inference & systems"
+      ],
+      "abstract": "SnapAct compresses visual anchors and intervening robot actions into visual-action tokens so a VLA policy can use its interaction history with less memory overhead.",
+      "claimed_contribution": "The authors report two long-horizon memory-benchmark experiments, claiming up to 12.8× lower computation and 49× lower storage than state-of-the-art memory methods, with action tokens that can be decoded back into actions.",
+      "unique_caveat": "The abstract reports results on two memory benchmarks; performance outside those settings remains unestablished by the reported evidence.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.75 from 3 cross-lists (0.25 each); no HF/HN activity value was recorded. This is a cross-list/relevance signal, not independent popularity evidence.",
+      "attention_signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.03522"
+      ]
+    },
+    {
+      "id": "2612.03336",
+      "kind": "paper",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.03336",
+      "arxiv_id": "2612.03336",
+      "arxiv_version": "1",
+      "published": "2026-12-02T07:43:06Z",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Conghao Xiong",
+        "Chaofan Tao",
+        "Jierun Chen",
+        "Yuxin Jiang",
+        "Ruoyu Wang",
+        "Sidi Yang",
+        "Xiao-Hui Li",
+        "Lifeng Shang",
+        "Hao Chen",
+        "Joseph J. Y. Sung",
+        "Haoli Bai",
+        "Irwin King"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks",
+        "Data & synthetic data"
+      ],
+      "abstract": "ProgramGen converts real repositories into validated forward- and reverse-engineering tasks and trajectories for training and evaluating long-horizon coding agents.",
+      "claimed_contribution": "The authors report that training with 2,585 trajectories improved Qwen3.8-27B pass rates on NL2Repo and ProgramBench, with additional gains on SWE-related benchmarks.",
+      "unique_caveat": "The abstract quantifies training gains for one model family; it does not establish comparable effects across other agent/model configurations.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.75 from 3 cross-lists (0.25 each); no HF/HN activity value was recorded. The paper is cross-listed across AI, language, and software engineering; attention/popularity was not measured for it in the pool.",
+      "attention_signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.03336"
+      ]
+    },
+    {
+      "id": "2612.03276",
+      "kind": "paper",
+      "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.03276",
+      "arxiv_id": "2612.03276",
+      "arxiv_version": "1",
+      "published": "2026-12-02T06:51:26Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zhifeng Gu",
+        "Ying Chen",
+        "Zhe Hu",
+        "Rui Jiang",
+        "Zhengjie Zhang",
+        "Lei Yi",
+        "Wenwei Zhang",
+        "Yixiao Ge",
+        "Bing Wang"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Robotics & control"
+      ],
+      "abstract": "EmbodiEvo represents experiences and their relations in a graph, then uses execution feedback to compose and jointly revise them as embodied tasks and environments change.",
+      "claimed_contribution": "The authors report higher held-out task success than their strongest baselines by 9.0%, 5.7%, and 10.0% on EB-Habitat, EB-ALFRED, and EmbodiedCLBench, respectively.",
+      "unique_caveat": "The abstract's evidence is benchmark-based; it does not describe validation on physical robots or establish transfer beyond those benchmarks.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.75 from 3 cross-lists (0.25 each); no HF/HN activity value was recorded. Its cross-list breadth spans robotics, AI, vision, and machine learning.",
+      "attention_signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.03276"
+      ]
+    },
+    {
+      "id": "2612.03212",
+      "kind": "paper",
+      "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.03212",
+      "arxiv_id": "2612.03212",
+      "arxiv_version": "1",
+      "published": "2026-12-02T05:48:59Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Haoyun Yang",
+        "Ziheng Huang",
+        "Ruixi Zhou",
+        "Junhao Wu",
+        "Xueyang Zhou",
+        "Yi Ding",
+        "Yongchao Chen"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "Across closed-loop robot-policy task suites, the authors find that perturbations during approach can reduce success more than perturbations at contact, while corrections are hardest to learn near grasping.",
+      "claimed_contribution": "The authors report intervention tests across eight task suites and four benchmarks, finding larger success losses from approach-phase pushes than from contact-phase pushes in six suites, and link this to slow closed-loop recovery and gripper timing.",
+      "unique_caveat": "The causal perturbation evidence is generated through simulator-state branches and policy correction windows; transfer of the measured phase effects to physical deployments is not established by the abstract.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.75 from 3 cross-lists (0.25 each); no HF/HN activity value was recorded. Cross-list breadth and direct relevance to robot-policy reliability support inclusion, not a claim of demonstrated popularity.",
+      "attention_signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.03212"
+      ]
+    },
+    {
+      "id": "2612.02919",
+      "kind": "paper",
+      "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.02919",
+      "arxiv_id": "2612.02919",
+      "arxiv_version": "1",
+      "published": "2026-12-02T00:20:14Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "authors": [
+        "Qin Wang",
+        "Afsoun Owji",
+        "Hang Yin",
+        "Guangyi Liu"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Data & synthetic data",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "The paper synthesizes action-grounded rationales for coding-agent trajectories and tests whether adding them improves language-model measures on held-out real-thinking data.",
+      "claimed_contribution": "The authors report a 20,000-session dataset and an action-grounded rationale synthesis method; on a matched-budget 7B student, synthesized rationales improved held-out action log-probability by 3.9% on average across seed pairs.",
+      "unique_caveat": "The authors explicitly state that the reported metrics are proxies, no downstream benchmark was run, and the rationale-selection step was not tested in isolation.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.75 from 3 cross-lists (0.25 each); no HF/HN activity value was recorded. Its placement uses the collected cross-list breadth only.",
+      "attention_signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.02919"
+      ]
+    },
+    {
+      "id": "2612.02814",
+      "kind": "paper",
+      "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.02814",
+      "arxiv_id": "2612.02814",
+      "arxiv_version": "1",
+      "published": "2026-12-01T21:46:51Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "authors": [
+        "Fatemeh Fardno",
+        "Vishesh Prasad",
+        "Arindam Banerjee"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "The method uses simulated future turns, a user simulator, and a conversation-level value function to select a response based on its expected effect on the dialogue rather than its isolated quality.",
+      "claimed_contribution": "The authors evaluate imagined-conversation planning on PRISM and ColBench against direct sampling and Best-of-K, reporting preliminary evidence that lookahead can improve response selection and that outcomes depend on the planning objective.",
+      "unique_caveat": "Results are described as preliminary and use LLM-based evaluators; effectiveness depends on the selected planning objective and simulated conversational outcomes.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.75 from 3 cross-lists (0.25 each); no HF/HN activity value was recorded. Cross-list breadth is the only per-paper ranking signal available.",
+      "attention_signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.02814"
+      ]
+    },
+    {
+      "id": "2612.02628",
+      "kind": "paper",
+      "title": "Auditing VideoQA Benchmarks",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.02628",
+      "arxiv_id": "2612.02628",
+      "arxiv_version": "1",
+      "published": "2026-12-01T19:08:37Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Hao-Tang Tsui",
+        "Zhiqiu Lin",
+        "Isaac Li",
+        "Jean de Dieu Nyandwi",
+        "Siyuan Cen",
+        "Abrar Anwar",
+        "Rodolfo Corona",
+        "Kewen Wu",
+        "Chancharik Mitra",
+        "Deva Ramanan"
+      ],
+      "themes": [
+        "Evaluation & benchmarks",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "The authors audit VideoQA items for answer correctness and whether video evidence is actually needed, reporting that 20% to over 50% of audited samples fail at least one check and that clean subsets can change model rankings.",
+      "claimed_contribution": "The authors introduce a multi-check audit protocol, report that benchmark leaderboards can change on cleaned subsets, and say their VidCheck model detects problematic samples at 0.77–0.91 AUROC across checks.",
+      "unique_caveat": "The reported failure rates concern the audited benchmark samples; they should not be read as prevalence estimates for all VideoQA data or deployments.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.75 from 3 cross-lists (0.25 each); no HF/HN activity value was recorded. Its placement is supported by cross-category relevance to vision, language, and AI evaluation.",
+      "attention_signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.02628"
+      ]
+    },
+    {
+      "id": "2612.03306",
+      "kind": "paper",
+      "title": "Rethinking Active Perception with Passive VLMs",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.03306",
+      "arxiv_id": "2612.03306",
+      "arxiv_version": "1",
+      "published": "2026-12-02T07:19:59Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "authors": [
+        "Sangoh Lee",
+        "Sangwoo Mo",
+        "Wook-Shin Han"
+      ],
+      "themes": [
+        "Multimodal & vision-language",
+        "Robotics & control",
+        "Agents & reasoning"
+      ],
+      "abstract": "A frozen VLM is prompted to identify missing evidence, predict what camera or interaction actions will reveal, and decide when to answer, without separate active-perception training.",
+      "claimed_contribution": "The authors report results on 17 tasks and 2,420 ESI-Bench questions and a physical mobile manipulator; Qwen reaches 66.9% accuracy on 160 physical questions, compared with 24.4% from the initial view and 71.9% using human-captured oracle views.",
+      "unique_caveat": "The abstract reports a single physical platform and 160 physical questions; it also says many remaining errors occur despite sufficient evidence or because the model stops too early.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.50 from 2 cross-lists (0.25 each); no HF/HN activity value was recorded. This is a lower cross-list tier than ranks 1–8; it is included for its direct relevance to embodied multimodal interaction, not because popularity was demonstrated.",
+      "attention_signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.03306"
+      ]
+    },
+    {
+      "id": "2612.03206",
+      "kind": "paper",
+      "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.03206",
+      "arxiv_id": "2612.03206",
+      "arxiv_version": "1",
+      "published": "2026-12-02T05:39:32Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Hyunjun Jeon",
+        "Dongha Lim",
+        "Kunwoong Kim",
+        "Daewon Choi",
+        "Jinwoo Shin"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks",
+        "Safety & alignment"
+      ],
+      "abstract": "DoG restructures an agent's linear execution trace as a dependency graph linking its answer to intermediate reasoning and tool outputs, then uses that graph to estimate confidence.",
+      "claimed_contribution": "The authors evaluate on GAIA, GPQA, and HLE, reporting calibration competitive with or better than prior methods when the calibrator is fit for each model/tool setting; they also report that trajectory ranking transfers without refitting.",
+      "unique_caveat": "The abstract conditions calibration across backbones and tool settings on fitting the calibrator in each setting; the stated no-refit transfer result concerns ranking trajectories, not calibration.",
+      "announcement_type": "new submission, 2026-12-03 announcement batch",
+      "ranking_evidence": "Signal score 0.50 from 2 cross-lists (0.25 each); no HF/HN activity value was recorded. It ranks below the three-cross-list group and is included for agent-reliability relevance, not a popularity claim.",
+      "attention_signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.03206"
+      ]
+    }
+  ]
+}

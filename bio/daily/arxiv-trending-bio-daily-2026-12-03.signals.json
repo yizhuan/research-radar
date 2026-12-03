@@ -1,0 +1,344 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-01T19:00:00Z",
+    "end": "2026-12-02T19:00:00Z",
+    "announced": "2026-12-03T01:00:00Z",
+    "announcement_date": "2026-12-03"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-03T03:07:35Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 10
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 188
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 17
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 204
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 10,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.03103",
+      "version": "1",
+      "title": "Intermittent Target Search on DNA with Broad Sliding-Time Distributions",
+      "authors": [
+        "Jitin Rajoria",
+        "Arnab Pal"
+      ],
+      "published": "2026-12-02T04:01:32Z",
+      "updated": "2026-12-02T04:01:32Z",
+      "primary_category": "cond-mat.stat-mech",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.soft",
+        "physics.bio-ph",
+        "physics.chem-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03103",
+      "comment": "This work establishes a direct quantitative link between the dynamics of target search on DNA and the well-known framework of stochastic resetting. Our results reveal that broad distributions of sliding times are a characteristic feature of highly efficient search, arising naturally from the slow dynamics of motion along DNA",
+      "abstract": "We investigate the target search process by proteins locating specific target sites along DNA -- a phenomenon fundamental to biological functions such as gene regulation, transcription, replication, recombination, and gene-editing technologies. This process proceeds through a repetitive sequence of stochastic motions: consisting of one-dimensional (1D) sliding along the DNA contour, interspersed with detachment and three-dimensional (3D) excursions in the bulk, and then reattachment to a random location on DNA. Recognizing this sequence of random events as analogous to the resetting processes widely studied in statistical physics, we employ a first-passage-renewal framework and derive general expressions for the mean, and fluctuations of the total search time, which do not depend on the detailed microscopic dynamics of either the 1D or 3D phases. Applying this framework to a generic anomalous and non-Markovian sliding process, we show that intermittent unbinding can always facilitate a search driven by sub-diffusion yielding a finite optimal detachment rate. In contrast, ordinary diffusive sliding does not always exhibit such optimality; its advantage depends sensitively on the rea",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.03343",
+      "version": "1",
+      "title": "HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design",
+      "authors": [
+        "Jae-Won Lee",
+        "Sang-Heon Lee",
+        "Seungjin Choi",
+        "Hyunjin Shin"
+      ],
+      "published": "2026-12-02T07:51:21Z",
+      "updated": "2026-12-02T07:51:21Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03343",
+      "comment": "Presented at the AI for Drug Discovery: Bridging the Translation Gap workshop, NeurIPS 2026. Code: https://github.com/mogam-ai/HydraFlow",
+      "abstract": "Designing 5'UTRs with desired translational properties requires searching a sequence space far larger than any assay can cover. Guided discrete generative models can steer samples toward a target property, but attaining the target does not establish that the samples resemble the sequences that naturally satisfy it. We present HydraFlow, a shared discrete-flow platform built on the RNA-pretrained HydraRNA encoder, and use it to conduct a controlled comparison of three classifier-free and three predictor-guided mechanisms for mRNA 5'UTR design. We test these methods on a 2D benchmark with a closed-form conditional and an MPRA library targeting mean ribosome load (MRL) and minimum free energy (MFE). An exact-posterior diagnostic shows that logit-level classifier-free guidance (Logit-CFG) and posterior-based discrete guidance matching (DGM-post) share the same ideal posterior at $γ$=1, yet DGM-post learns a correction closer to the oracle. In MPRA, predictor-guided methods achieve mean normalized Wasserstein-1 distances of 27% to 30% across MRL, MFE, and GC content, versus approximately 43% for classifier-free methods. These results highlight differences in distributional fidelity and ",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.03627",
+      "version": "1",
+      "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+      "authors": [
+        "Zhenyu He",
+        "Xihao Piao",
+        "Lingwei Zhu",
+        "Zheng Chen"
+      ],
+      "published": "2026-12-02T11:10:46Z",
+      "updated": "2026-12-02T11:10:46Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03627",
+      "comment": "15 pages, 5 figures",
+      "abstract": "Reliable agent-driven bioinformatics requires analytical choices that fit the scientific question and corrective actions that preserve the intended analysis. Overall task scores reveal little about where these decisions fail. Here we introduce VerioBench to assess workflow selection and failure recovery in 290 human-reviewed cases derived from 66 public Snakemake workflows. Decisions are tested in fixed contexts with reviewed answers withheld. Across five agent configurations, none identified the reviewed workflow in more than half of selection tasks, and most first-call errors placed it outside the top five. In recovery, one response in ten matched only the reviewed diagnosis or action. In a separate 121-task cohort run with Verio, 97 tasks completed their submitted targets and 92 met the whole-task criterion. Of 23 recorded non-passes, 18 occurred before target completion. Together, these evaluations distinguish decision failures from execution barriers and scoring-rule mismatches.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.02877",
+      "version": "1",
+      "title": "Certify the decision, not the outcome: Bayesian experimental design on search graphs",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "published": "2026-12-01T23:03:31Z",
+      "updated": "2026-12-01T23:03:31Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02877",
+      "comment": "",
+      "abstract": "An initial action can be optimal without its best continuation being known. Conventional Monte Carlo tree search duplicates shared continuations when unfolding graphs into trees, while naive transposition handling can compromise convergence guarantees. Bayesian optimization typically targets optimal outcomes rather than the commitments that preserve access to them. We introduce Joint Root Certification, a framework for establishing that an initial commitment retains access to an ε-optimal outcome. An exact characterization of decision regret reveals how shared reachability changes which information must be acquired. Combined with correlated uncertainty modeling, this characterization unifies Bayesian experimental design, adaptive graph expansion, and statistical certification, determining what to measure, where to explore, and when to stop. We establish finite-sample guarantees, develop distribution-free validation robust to model misspecification, and prove an exponential separation between decision certification and outcome identification in discovery complexity. Experiments spanning synthetic graphs, protein engineering, agentic workflow optimization, and combinatorial game sear",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.02854",
+      "version": "1",
+      "title": "Distance sampling with acoustic classification confidence scores",
+      "authors": [
+        "Alison Johnston",
+        "Vincent Lostanlen",
+        "Tiago A. Marques",
+        "Oliver Metcalf",
+        "Danielle Harris",
+        "Morgan Ziegenhorn",
+        "Sophie Palmer",
+        "Bronte Stones",
+        "Simon Dobson",
+        "Stephen T. Buckland",
+        "Holger Klinck",
+        "Martin Cox"
+      ],
+      "published": "2026-12-01T22:29:26Z",
+      "updated": "2026-12-01T22:29:26Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02854",
+      "comment": "39 pages, 5 figures, 3 supplementary figures, 4 supplementary tables",
+      "abstract": "Acoustic surveys are increasingly valuable for monitoring biodiversity. However, current analyses typically do not estimate detectability or use information from the machine learning classifier. We present an extension of distance sampling that uses the confidence scores from a machine learning classifier to estimate detectability and density of vocalisations. We model both the probability of detection and the classifier confidence score as functions of distance to the sound source. These functions are then used to define an effective area surveyed similar to traditional distance sampling. We propose a two-stage survey design in which the first survey uses known distances to parameterise the models of detection and classifier confidence score. These estimates are applied to data collected from passive acoustic sensors to estimate the density of species vocalisations. Simulations show that our method produces more precise estimates of vocalisation density than using a threshold on the confidence scores. However, when there is substantial unmodelled heterogeneity in the relationship between confidence score and distance, there is a small negative bias in estimates of vocalisation den",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.02693",
+      "version": "1",
+      "title": "When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and Scaling with cuDDL",
+      "authors": [
+        "Tim Dortmann",
+        "Markus Vieth",
+        "Bertil Schmidt"
+      ],
+      "published": "2026-12-01T20:03:41Z",
+      "updated": "2026-12-01T20:03:41Z",
+      "primary_category": "cs.DC",
+      "categories": [
+        "cs.DC",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02693",
+      "comment": "13 pages, 9 figures, 9 tables. Source code: https://github.com/tdortman/cuDDL/",
+      "abstract": "A GPU shortens all-pairs genome comparison only when it accelerates stages on the end-to-end critical path. At hundreds of thousands of microbial genomes, the largest stage is $O(N)$ gzip inflation, $O(N^2)$ comparison, or $O(N^2)$ durable writes. When CPU and GPU comparators both saturate the drive, GPU compute saves no search time, though faster ingest still cuts wall time. We present cuDDL, an open-source C++20/CUDA library for 16-bit DynamicDemiLog (DDL) sketching, bit-sliced comparison, indexing, and multi-GPU I/O, evaluated on an RTX 5090 workstation, a GH200, and A100 cluster nodes. We report three findings. (1) Model overlap before optimizing kernels. A zero-parameter overlap model calibrated from isolated 100k and storage tests predicts extrapolated local-storage GPU runs within 2.5% total error inside its upfront validity domain, and predicts our matched CPU port within 2% end to end. Upfront checks flag non-interleaved tmpfs and shared Lustre before a run starts (8.4% unfiltered error across all 45 GPU workloads). (2) Shrink output before buying GPU time. On a 1.2-1.5 GB/s NVMe drive, 72- and 128-core CPUs running our bit-sliced comparator tie the GPU on dense search and",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.03643",
+      "version": "1",
+      "title": "EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles",
+      "authors": [
+        "Yannick Vogt",
+        "Kiana Farhadyar",
+        "Mehdi Naouar",
+        "Maria Kalweit",
+        "Gabriel Kalweit"
+      ],
+      "published": "2026-12-02T11:26:58Z",
+      "updated": "2026-12-02T11:26:58Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03643",
+      "comment": "6 pages, 1 figure, 1 table. Submitted to ESANN 2027",
+      "abstract": "In many real-world search problems, obtaining ground-truth labels is expensive. Biological sequence design is one such problem, where the positions governing function are often unknown a priori. Although general active learning methods apply to this setting, the leading approaches on protein design benchmarks rely on hand-designed, domain-specific features. We introduce ExploreByExplaining (EbX), a learned alternative to the alanine scan used by SILO, the strongest method in our comparison. Viewing this scan as a removal-based explanation, EbX replaces its application-specific alanine substitutions with Shapley-based attribution from a learned, mask-aware model. Across 8 protein environments and 11 baselines, without additional hyperparameter tuning, EbX significantly improves on SILO in 3 environments, with significant deterioration in none, for both the best proposed fitness and the mean fitness of the top 100 proposed sequences. A learned, residue-independent removal-based score is therefore a valid replacement for protein-specific alanine scanning, and needs no predefined replacement residue.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.02886",
+      "version": "1",
+      "title": "Leveraging a fine-tuned time-series foundation model for respiratory signal prediction with a limited number of patients: a feasibility study",
+      "authors": [
+        "Changhwan Kim",
+        "Min Cheol Han",
+        "Chae-Seon Hong",
+        "Hojin Kim",
+        "Ho Lee",
+        "Dong Wook Kim",
+        "Jin Sung Kim"
+      ],
+      "published": "2026-12-01T23:18:49Z",
+      "updated": "2026-12-01T23:18:49Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02886",
+      "comment": "17 pages, 4 figures, 4 tables, 2 supplementary tables",
+      "abstract": "Respiratory gating and tracking require the respiratory signal to be predicted several hundred milliseconds or more ahead. Conventional predictors must be trained from scratch on respiratory data collected at each institution, and their accuracy decreases when few patients are available. This study aimed to determine whether fine-tuning a pretrained time-series foundation model provides accurate respiratory signal prediction with a limited number of training patients. Using the public RespDB database with its official patient-separated split (215, 84, and 117 patients for training, validation, and testing), twelve prediction methods were compared at horizons of 480, 920, and 1360 ms: methods without respiratory training (including zero-shot Chronos-2), predictors trained from scratch (including LSTM, GRU, and PatchTST networks), and Chronos-2 fine-tuned on RespDB or trained from random initialization. With all 215 training patients, the fine-tuned model had the lowest root-mean-square error (RMSE) of the twelve methods (0.653, 1.246, and 1.576 mm at the three horizons), which was 30.9, 26.2, and 23.7% lower than that of the zero-shot model, 13.5, 8.7, and 6.9% lower than that of th",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.02798",
+      "version": "1",
+      "title": "Inside the Sphere: The Role of Intracellular Structure in Diffusion MRI Cell-Size Estimation",
+      "authors": [
+        "Erick J. Canales-Rodríguez",
+        "Ekin Taskin",
+        "Juan Manuel Górriz",
+        "Jean-Philippe Thiran",
+        "Jonathan Rafael-Patiño"
+      ],
+      "published": "2026-12-01T21:28:32Z",
+      "updated": "2026-12-01T21:28:32Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02798",
+      "comment": "33 pages , 9 Figures, 5 Tables",
+      "abstract": "Cells in gray matter and tumors contain nuclei and membrane-bounded organelles, yet diffusion MRI models for estimating cell size often assume that intracellular water diffuses within a homogeneous sphere without internal barriers. We assessed how neglecting these structures affects outer cell-radius estimates. Using spectral and finite-element methods, we simulated diffusion signals from homogeneous cells and cells with concentric or displaced nuclei and organelle-like inclusions. Two pulsed-gradient spin-echo (PGSE) acquisitions were considered: one with multiple b-values at a single diffusion time, and another with multiple diffusion times. All simulated signals were fitted with a homogeneous-sphere model, evaluated using the Gaussian phase approximation (GPA) or an accelerated numerical approximation to the Laplacian spectral solution, with diffusivity fixed or jointly estimated with radius. For nuclear and inclusion geometries examined at multiple diffusion times (outer radii 3-5 um), the relative root-mean-square error in radius (RMSE) was generally below 5%. In larger cells (7-9 um) examined at a single diffusion time, joint spectral fitting yielded errors approaching 40% fo",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.02790",
+      "version": "1",
+      "title": "TorchBeam: Cone Beam CT projection simulation in PyTorch",
+      "authors": [
+        "Nikita Moriakov",
+        "Efstratios Gavves",
+        "Jonathan H. Mason",
+        "Carmen Seller-Oria",
+        "Jonas Teuwen",
+        "Jan-Jakob Sonke"
+      ],
+      "published": "2026-12-01T21:22:54Z",
+      "updated": "2026-12-01T21:22:54Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02790",
+      "comment": "",
+      "abstract": "Cone Beam CT (CBCT) is an important imaging modality nowadays, however lower image quality of CBCT compared to more conventional Computed Tomography (CT) remains a limiting factor in CBCT applications. Deep learning reconstruction methods are a promising alternative to classical analytical and iterative reconstruction methods, but applying such methods to CBCT is challenging due to the lack of ground truth data needed for supervised training. In this preprint, we document our CBCT projection simulator framework, which we employ for the development of deep learning-based CBCT reconstruction algorithms. The core component of the framework is a fast CBCT scatter simulator supporting an arbitrary per-voxel water-bone material mix, which relies on quasi-Monte Carlo method for scatter estimation. The simulator is implemented as a PyTorch CUDA extension and has been tested against Geant4.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

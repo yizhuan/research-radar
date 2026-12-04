@@ -1,0 +1,222 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-02T19:00:00Z",
+    "end": "2026-12-03T19:00:00Z",
+    "announced": "2026-12-04T01:00:00Z",
+    "announcement_date": "2026-12-04"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-04T03:07:44Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 6
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 162
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 13
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 172
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 6,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.04584",
+      "version": "1",
+      "title": "Transferability of Spatiotemporal coVariance Neural Networks for Multiscale fMRI Analysis",
+      "authors": [
+        "Saurabh Sihag",
+        "Andrea Cavallo",
+        "Yucheng Zhu",
+        "Elvin Isufi",
+        "Gonzalo Mateos",
+        "Alejandro Ribeiro"
+      ],
+      "published": "2026-12-02T20:06:04Z",
+      "updated": "2026-12-02T20:06:04Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "eess.SP",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04584",
+      "comment": "Presented at Asilomar Conference (2026)",
+      "abstract": "Brain activity measured with functional magnetic resonance imaging (fMRI) can be represented at multiple spatial resolutions via different brain atlases. However, machine learning models are typically designed for a single resolution and cannot process data at other resolutions. We investigate the transference of spatiotemporal coVariance neural networks (STVNNs) across multiscale blood oxygenation level--dependent (BOLD) activity. STVNNs process multivariate time series using polynomials of the spatial covariance matrix combined with temporal convolutions. Because their number of learnable parameters does not depend on the number of regions, an STVNN trained at one resolution can be applied at any other resolution without retraining. Leveraging graphon theory, we show that if the multiscale data and their covariance matrices are discretizations of a common continuous limit, the outputs of an STVNN applied at resolutions $m_1$ and $m_2$ are close, with a bound that decays as $\\mathcal{O}\\big(m_1^{-(3ζ/2-1)} + m_2^{-(3ζ/2-1)}\\big)$ for $ζ\\in(2/3,1]$. On resting-state fMRI from the Human Connectome Project, an STVNN trained to forecast BOLD activity at one resolution retained its per",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.05256",
+      "version": "1",
+      "title": "Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states",
+      "authors": [
+        "Amir Asiaee"
+      ],
+      "published": "2026-12-03T08:42:31Z",
+      "updated": "2026-12-03T08:42:31Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN",
+        "stat.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05256",
+      "comment": "26 pages, 6 figures, 3 tables; supplementary information (10 pages, 4 figures, 5 tables) appended. Code: https://github.com/AsiaeeLab/tcell-context-regulation",
+      "abstract": "Transcriptional coactivators are modeled as uniform activators, yet deleting MED12 raises CD25 (IL2RA) in resting human CD4$^+$ T cells while lowering it after stimulation. Across three human CD4$^+$ T-cell perturbation studies, losing Mediator kinase-module (MED12, CCNC) or SAGA core subunits raises 72 genes at rest yet lowers them after stimulation. This switch spans 42 opposite-direction genes and five surface receptors, including BTLA and TCR$αβ$. Activation matching cut stimulated IL2RA loss by 78.0% while preserving immune-brake contrasts (PTPN22, SLA, BTLA). MED12 and SAGA loss converged on H3K27ac enhancer remodeling ($r=0.702$) and a shift from resting (KLF2/FOXO1) to stimulated (IRF2/CBFB/BATF) transcription factors. CDK8/19 inhibition diverged from MED12 loss, revealing a non-enzymatic role. Switching genes enriched in IL-2/STAT5 and autoimmune loci, while MED12 loss cut Th2/Th17 cytokines, raised CXCL9/CXCL10, and gave fourfold apoptosis resistance. Coactivator perturbations must be tested across cell states, distinct from kinase blockade.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.04555",
+      "version": "1",
+      "title": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
+      "authors": [
+        "Anirban Sarkar",
+        "Alejandra Duran",
+        "Peter K Koo"
+      ],
+      "published": "2026-12-02T19:34:56Z",
+      "updated": "2026-12-02T19:34:56Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN",
+        "cs.AI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04555",
+      "comment": "46 pages, 5 figures, 24 tables, accepted to the 40th Conference on Neural Information Processing Systems (NeurIPS 2026)",
+      "abstract": "Oracle-guided biological sequence design must improve predicted function without moving outside the sequence distribution where the oracle is trustworthy. We introduce Generative Population Annealing (GPA), a test-time sampler for sequence design with a frozen generator and frozen oracle. GPA uses established annealed sequential Monte Carlo machinery in an outer loop over completed sequences. Effective sample size determines the reward increment, after which sequences are reweighted, systematically resampled, and mutated through a model-specific operation supplied by the frozen generator. The terminal population is retained for downstream selection. A reward-tilted prior provides the theoretical reference; practical variants modify the proposal or objective to trade activity, specificity, fidelity, and diversity. Across enhancer and promoter benchmarks, GPA scales to thousands of sequences and is competitive with inference-time samplers, gradient-based editors, tree-search diffusion, and reward-fine-tuned generators. The same inference loop is evaluated with masked discrete-diffusion and autoregressive DNA generators. Within a fixed inference configuration, varying the terminal rew",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.05498",
+      "version": "1",
+      "title": "CFD-Derived versus Uniform Static Pressure Loading in Biomechanical Modelling of Abdominal Aortic Aneurysms",
+      "authors": [
+        "Mohammad Najafidoust",
+        "Benjamin Fritz Zwick",
+        "Mostafa Jamshidian",
+        "Adam Wittek",
+        "Karol Miller"
+      ],
+      "published": "2026-12-03T11:20:25Z",
+      "updated": "2026-12-03T11:20:25Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05498",
+      "comment": "",
+      "abstract": "Determining which Abdominal Aortic Aneurysm (AAA) patients require surgical intervention and which should undergo surveillance represents a significant clinical challenge. Biomechanics contributes to resolving this issue by calculating stress, strain, and wall tension within the aneurysmal wall to evaluate rupture risk. Current computational models assume a constant, uniform hydrostatic blood pressure as the applied load; however, complex haemodynamic patterns may result in non-uniform pressure distributions on the wall surface. To evaluate the validity of the uniform wall pressure assumption, we performed a steady-state computational fluid dynamics (CFD) analysis of blood flow through five patient-specific AAA geometries. We used the finite volume software STAR-CCM+ on domains reconstructed from computed tomography angiography (CTA) datasets. We analysed the resulting pressure distributions acting on the AAA walls using MATLAB, employing descriptive statistics to quantify local pressure deviations and frequency distribution analysis (histograms) to evaluate the overall pressure topology. We then compared the spatially varying pressure fields obtained from the CFD simulations at pe",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.05490",
+      "version": "1",
+      "title": "Assessing Pressure Loading Strategies in Abdominal Aortic Aneurysms: CFD Hemodynamics versus Uniform Static Pressure",
+      "authors": [
+        "Mohammad Najafidoust",
+        "Benjamin Fritz Zwick",
+        "Mostafa Jamshidian",
+        "Adam Wittek",
+        "Karol Miller"
+      ],
+      "published": "2026-12-03T11:15:25Z",
+      "updated": "2026-12-03T11:15:25Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05490",
+      "comment": "",
+      "abstract": "Assessing abdominal aortic aneurysm (AAA) rupture risk often relies on biomechanical analyses that assume a uniform, constant hydrostatic blood pressure. However, patient-specific anatomies induce complex hemodynamics, potentially generating non-uniform wall pressure distributions. To evaluate the validity of the uniform pressure assumption, we performed steady-state computational fluid dynamics (CFD) analyses on two patient-specific AAA geometries using STAR-CCM+. The resulting spatial pressure distributions at peak systole were quantitatively analysed in MATLAB and compared against a standard 120 mmHg uniform baseline. Despite the presence of complex flow patterns like recirculation and jet impingement, the absolute magnitude of spatial pressure variations was extremely low (maximum spatial ranges of 0.32 and 0.15 mmHg). The maximum local pressure deviation relative to the baseline was negligible (0.26% to 0.12%). Therefore, assuming a constant, uniform pressure load in macroscopic AAA biomechanical simulations is justified.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.04736",
+      "version": "1",
+      "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
+      "authors": [
+        "Sasan Azizian",
+        "Elham Rastegari",
+        "Juan Cui"
+      ],
+      "published": "2026-12-02T23:13:47Z",
+      "updated": "2026-12-02T23:13:47Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04736",
+      "comment": "8 pages, 1 figure, 5 tables. Accepted at the 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM 2026)",
+      "abstract": "Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. We present YMiRNet, a supervised multimodal scoring framework that integrates RNA/miRNA nucleotide sequences, protein evolutionary profiles, and protein contact maps. Dedicated encoders feed an attention-guided fusion module and a binary prediction head. The same three-branch architecture is first pretrained on RNA-RNA-binding protein examples and then adapted to a smaller miRNA-associated resource. This scoring formulation complements the candidate discovery and similarity analysis workflow of DeepMiRBP. On the inherited target benchmark, YMiRNet achieves accuracy of 0.862, F1 of 0.868, and ROC-AUC of 0.879. Within-model ablations show absolute ROC-AUC differences of 0.009 for source pretraining, 0.015 for the full input set relative to sequence alone, and 0.004 for attention fusion relative to concatenation. These descriptive results support further investigation of transfer and complementary protein features under limited target supervision. We distinguish held-out-example classification from candidate discove",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

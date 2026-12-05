@@ -3,164 +3,684 @@
   "category": "ai",
   "window": "daily",
   "date": "2026-12-04",
-  "title": "arXiv AI daily: 4 December 2026 — 9 notable papers on agents, grounding, and evaluation",
+  "title": "arXiv AI daily — 4 December 2026: 10 papers on agentic perception, grounded world models, and evaluation",
   "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-04.md",
-  "entry_count": 9,
+  "entry_count": 10,
   "entry_noun": "papers",
-  "global_caveat": "arXiv publishes no official trending chart; ordering is inferred from sparse signals. The supplied pool recorded zero attention-bearing candidates and Semantic Scholar citation signals were unavailable, so this is a notable-recent-paper list, not a demonstrated popularity ranking.",
+  "global_caveat": "arXiv has no official trending chart; this ordering is inferred from corroborated signals, not readership or download counts. Citation evidence is limited for this very recent batch, so the score is an attention heuristic rather than a measure of research quality or importance.",
+  "snapshot_utc": "2026-12-05T03:05:34Z",
+  "announcement_window": {
+    "start": "2026-12-02T19:00:00Z",
+    "end": "2026-12-03T19:00:00Z",
+    "announced": "2026-12-04T01:00:00Z",
+    "announcement_date": "2026-12-04"
+  },
   "sections": [
     {
-      "id": "2612.05317",
+      "id": "2612.05086",
       "kind": "paper",
-      "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
       "rank": 1,
-      "url": "https://arxiv.org/abs/2612.05317",
-      "arxiv_id": "2612.05317",
+      "url": "https://arxiv.org/abs/2612.05086",
+      "arxiv_id": "2612.05086",
       "arxiv_version": "1",
-      "published": "2026-12-03T09:19:27Z",
-      "categories": ["cs.CV", "cs.AI", "cs.LG", "cs.RO"],
-      "authors": ["Jianheng Hu", "Yunpeng Zhang", "Dongfang Xu", "Dalong Du", "Shuai Shen", "Yang Li"],
-      "themes": ["Robotics & control", "Agents & reasoning", "Evaluation & benchmarks"],
-      "abstract": "Pass-Critic classifies proposed VLA action chunks by task phase and reuses online and offline experience to decide whether to execute, defer, skip, or resample them.",
-      "claimed_contribution": "The authors report up to a 15.0 percentage-point success-rate gain for the π0.5 policy across four manipulation benchmarks; dual memory raises a strong controller’s success from 59.0% to 61.1%.",
-      "unique_caveat": "The authors state that the controller cannot recover when the frozen policy produces no successful proposal; frontier estimation is imperfect (86.3% exact match), quantitative evaluation is simulated, hardware evidence is qualitative, and Dual Memory is limited to repeated deployments of the same task.",
-      "refs": ["https://arxiv.org/abs/2612.05317"]
+      "published": "2026-12-03T06:39:10Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Geon Yeong Park",
+        "Gayoung Lee",
+        "Jungho Lee",
+        "Minhyeok Heo",
+        "Minkyung Kwon",
+        "Hyunwook Choi",
+        "Junho Kim",
+        "Jong Chul Ye",
+        "Sujung Kim",
+        "Jin-Hwa Kim"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Multimodal & vision-language",
+        "Data & synthetic data"
+      ],
+      "abstract": "Seoul World Model 2 (SWM2) uses geospatially grounded agent planning and a video world model to simulate a real city from street-level and aerial viewpoints.",
+      "claimed_contribution": "The authors report 27.3% lower street-level FVD and 65.9% lower aerial camera error than SWM1; on their simulation benchmark, success rises from 31.8% to 83.3% when the agent supplies both a simulation draft and caption.",
+      "unique_caveat": "The authors state that their benchmarks do not establish whether simulated outcomes would occur in physical reality; urban dynamics depend on unobserved factors, and retrieved imagery and city records can become outdated.",
+      "ranking_evidence": {
+        "score": 15.383,
+        "score_components": {
+          "hf_upvotes": 13.432,
+          "code_stars": 1.701,
+          "cross_lists": 0.25
+        },
+        "signals": {
+          "cross_lists": 1,
+          "hf": {
+            "upvotes": 87,
+            "comments": 2,
+            "organization": "naver-ai",
+            "organization_fullname": "NAVER AI Lab",
+            "github_stars": 29,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05086"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05086",
+        "https://huggingface.co/papers/2612.05086"
+      ]
+    },
+    {
+      "id": "2612.06322",
+      "kind": "paper",
+      "title": "Agentic Geometric Perception",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.06322",
+      "arxiv_id": "2612.06322",
+      "arxiv_version": "1",
+      "published": "2026-12-03T18:59:57Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen",
+        "Ryo Hachiuma",
+        "Byung-Kwan Lee",
+        "Siyi Chen",
+        "Valts Blukis",
+        "Chiao-An Yang",
+        "Sifei Liu",
+        "Stan Birchfield",
+        "Jan Kautz",
+        "Seungryong Kim",
+        "Yu-Chiang Frank Wang",
+        "Min-Hung Chen"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Multimodal & vision-language",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "Agentic Geometric Perception lets a coding agent choose and execute per-input programs that combine existing vision tools to recover 3D structure and motion.",
+      "claimed_contribution": "Across 12 tasks and 16 reported benchmark settings, the authors report that the minimal agent outperforms the strongest existing method in 15 settings, with gains up to 5.8×.",
+      "unique_caveat": "Large benchmarks use shuffled-seed subsets because each agent run is costly; the authors also report that search is less effective on single-view metric depth, where few independent signals verify a hypothesis.",
+      "ranking_evidence": {
+        "score": 12.995,
+        "score_components": {
+          "hf_upvotes": 12.745,
+          "cross_lists": 0.25
+        },
+        "signals": {
+          "cross_lists": 1,
+          "hf": {
+            "upvotes": 69,
+            "comments": 2,
+            "organization": "nvidia",
+            "organization_fullname": "NVIDIA",
+            "github_stars": 0,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.06322"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.06322",
+        "https://huggingface.co/papers/2612.06322"
+      ]
     },
     {
       "id": "2612.05163",
       "kind": "paper",
       "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "rank": 2,
+      "rank": 3,
       "url": "https://arxiv.org/abs/2612.05163",
       "arxiv_id": "2612.05163",
       "arxiv_version": "1",
       "published": "2026-12-03T07:41:55Z",
-      "categories": ["cs.RO", "cs.AI", "cs.CV", "cs.LG"],
-      "authors": ["Zhe Hu", "Rui Jiang", "Ying Chen", "Zhifeng Gu", "Chunyu Sun", "Weizhen Li", "Lei Yi", "Wenwei Zhang", "Jing Li", "Yixiao Ge"],
-      "themes": ["Robotics & control", "Agents & reasoning", "Multimodal & vision-language"],
-      "abstract": "EviPilot trains a vision-language model to use tools, inspect execution feedback, and revise computations through supervised fine-tuning and agentic reinforcement learning.",
-      "claimed_contribution": "The authors report improvement over the base VLM across 12 visual benchmarks and closed-loop embodied evaluations, with transfer to VIGIL and EmbodiedBench without simulator rollouts during post-training.",
-      "unique_caveat": "Visual inputs remain fixed during EviPilot’s training; the reported transfer is to the tested benchmarks and embodied evaluations, not evidence of broad physical-robot deployment.",
-      "refs": ["https://arxiv.org/abs/2612.05163"]
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zhe Hu",
+        "Rui Jiang",
+        "Ying Chen",
+        "Zhifeng Gu",
+        "Chunyu Sun",
+        "Weizhen Li",
+        "Lei Yi",
+        "Wenwei Zhang",
+        "Jing Li",
+        "Yixiao Ge"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Robotics & control",
+        "Training & adaptation"
+      ],
+      "abstract": "EviPilot trains a vision-language model to acquire visual evidence, compose tools, inspect execution feedback, and revise computations for embodied tasks.",
+      "claimed_contribution": "The authors report improvements over the base VLM using the same harness across 12 visual benchmarks and transfer to VIGIL and EmbodiedBench without simulator rollouts during the main post-training.",
+      "unique_caveat": "Visual inputs remain fixed during the main training; transfer evidence is reported on VIGIL and EmbodiedBench, while additional VIGIL-specific reinforcement learning is evaluated separately.",
+      "ranking_evidence": {
+        "score": 11.741,
+        "score_components": {
+          "hf_upvotes": 10.991,
+          "cross_lists": 0.75
+        },
+        "signals": {
+          "cross_lists": 3,
+          "hf": {
+            "upvotes": 38,
+            "comments": 2,
+            "organization": "xpeng-robotics",
+            "organization_fullname": "xpeng-robotics",
+            "github_stars": 0,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05163"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05163",
+        "https://huggingface.co/papers/2612.05163"
+      ]
     },
     {
-      "id": "2612.04759",
+      "id": "2612.05654",
       "kind": "paper",
-      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-      "rank": 3,
-      "url": "https://arxiv.org/abs/2612.04759",
-      "arxiv_id": "2612.04759",
-      "arxiv_version": "1",
-      "published": "2026-12-03T00:20:18Z",
-      "categories": ["cs.CV", "cs.AI", "cs.GR", "cs.RO"],
-      "authors": ["Guoxi Huang"],
-      "themes": ["Multimodal & vision-language", "Robotics & control", "Efficient inference & systems"],
-      "abstract": "Nostos adds a view-aligned projective memory to streaming video diffusion models so revisited scenes retain static layout while foreground entities continue moving.",
-      "claimed_contribution": "The authors report improved revisit-background PSNR over native Hy-Nomas on game-loop and CARLA tests, better held-out endpoint PSNR, and a module adding 0.115% trainable parameters.",
-      "unique_caveat": "The authors report a single streaming backbone and scripted command trajectories over up to eight segments; full 288-frame rollouts take 1.48× the baseline wall-clock time and 17.4 GB more peak GPU memory, and do not run at interactive frame rates on one GPU.",
-      "refs": ["https://arxiv.org/abs/2612.04759"]
-    },
-    {
-      "id": "2612.04601",
-      "kind": "paper",
-      "title": "The Illusion of Test-Time Reasoning in Multimodal Retrieval",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
       "rank": 4,
-      "url": "https://arxiv.org/abs/2612.04601",
-      "arxiv_id": "2612.04601",
+      "url": "https://arxiv.org/abs/2612.05654",
+      "arxiv_id": "2612.05654",
       "arxiv_version": "1",
-      "published": "2026-12-02T20:28:41Z",
-      "categories": ["cs.IR", "cs.AI", "cs.CV", "cs.LG"],
-      "authors": ["Jianrui Zhang", "Anirudh Sundara Rajan", "Brandon Han", "Soochahn Lee", "Sukanta Ganguly", "Yong Jae Lee"],
-      "themes": ["Evaluation & benchmarks", "Multimodal & vision-language", "Efficient inference & systems"],
-      "abstract": "An analysis of five reasoning embedders finds their retrieval gains small and concentrated, often diminished by mean-centering, while short text prompts outperform their own reasoning traces at lower inference cost.",
-      "claimed_contribution": "The authors compare five open reasoning embedders with and without reasoning across MMEB-V2 and report statistical significance for only three models before centering and two after.",
-      "unique_caveat": "Findings are scoped to five open models and tested MMEB-V2 retrieval tasks; they do not settle the value of test-time reasoning for other tasks or model families.",
-      "refs": ["https://arxiv.org/abs/2612.04601"]
+      "published": "2026-12-03T13:13:12Z",
+      "categories": [
+        "cs.PL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Wei Qiang",
+        "Ganxiang Yang",
+        "Yi Rong",
+        "Ronghui Gu"
+      ],
+      "themes": [
+        "Formal methods & verification",
+        "Efficient inference & systems"
+      ],
+      "abstract": "TensorLean formally checks compiled PTX for production GPU kernels against tensor-level specifications, covering concurrency, functional correctness, and floating-point error.",
+      "claimed_contribution": "The authors mechanize PTX semantics and soundness in Lean 4 and report 1,180 verified-correct kernel instances plus 66 previously unknown correctness bugs in their evaluation.",
+      "unique_caveat": "The evaluation covers 2,078 instances from 143 kernels in the named FlashAttention, DeepSeek DeepGEMM, and LinkedIn Liger projects; this does not establish coverage for all production kernels or specifications.",
+      "ranking_evidence": {
+        "score": 11.71,
+        "score_components": {
+          "hf_upvotes": 6.908,
+          "hn_points": 1.648,
+          "code_stars": 2.654,
+          "cross_lists": 0.5
+        },
+        "signals": {
+          "cross_lists": 2,
+          "hf": {
+            "upvotes": 9,
+            "comments": 2,
+            "organization": "columbia",
+            "organization_fullname": "Columbia University",
+            "github_stars": 201,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05654"
+          },
+          "hn": {
+            "points": 2,
+            "comments": 0,
+            "stories": 1,
+            "url": "https://news.ycombinator.com/item?id=50766254"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05654",
+        "https://huggingface.co/papers/2612.05654",
+        "https://news.ycombinator.com/item?id=50766254"
+      ]
     },
     {
-      "id": "2612.04507",
+      "id": "2612.05524",
       "kind": "paper",
-      "title": "WikiVideoQA: Linking Videos to Encyclopedic Knowledge",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
       "rank": 5,
-      "url": "https://arxiv.org/abs/2612.04507",
-      "arxiv_id": "2612.04507",
+      "url": "https://arxiv.org/abs/2612.05524",
+      "arxiv_id": "2612.05524",
       "arxiv_version": "1",
-      "published": "2026-12-02T19:00:05Z",
-      "categories": ["cs.CV", "cs.AI", "cs.CL", "cs.MM"],
-      "authors": ["Marco Morini", "Tobia Poppi", "Sara Sarto", "Florian Schiffers", "Rita Cucchiara", "Marcella Cornia", "Lorenzo Baraldi"],
-      "themes": ["Retrieval & knowledge", "Multimodal & vision-language", "Evaluation & benchmarks"],
-      "abstract": "WikiVideoQA pairs video questions with controlled Wikipedia corpora to evaluate visual-entity localization and long-tail knowledge retrieval in video question answering.",
-      "claimed_contribution": "The authors introduce a dataset with 108.5k question-answer pairs over 15.5k video-entity pairs and report retrieval enables a 9B model to outperform open models up to 40 times larger.",
-      "unique_caveat": "The authors note that current retrievers remain well below an oracle supplied with the reference page, and retrieval effectiveness on dynamic videos depends strongly on frame selection.",
-      "refs": ["https://arxiv.org/abs/2612.04507"]
+      "published": "2026-12-03T11:44:42Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuchao Gu",
+        "Guian Fang",
+        "Yiren Song",
+        "Junyi Wu",
+        "Lan Chen",
+        "Jingyu Xin",
+        "Yuxin Jiang",
+        "Guanqi Zhan",
+        "Liming Lu",
+        "Junyu Chen",
+        "Wenhang Ge",
+        "Qi Mao",
+        "Yixuan Ye",
+        "Dongyue Lu",
+        "Junchao Huang",
+        "Mike Zheng Shou",
+        "Song Han",
+        "Han Cai"
+      ],
+      "themes": [
+        "Training & adaptation",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "AnyFlow 2.0 distills diffusion models by applying trajectory and distribution supervision to the same on-policy student states through distributional trajectory regression.",
+      "claimed_contribution": "The authors report that this single-stage method outperforms prior trajectory, distribution, and joint-distillation baselines across data-free text-to-image, text-to-video, and omnimodal diffusion models from 5.6B to 33B parameters.",
+      "unique_caveat": "The reported evidence concerns the paper’s evaluated distillation and post-training tasks and model families; the abstract does not establish a universal quality or deployment-cost guarantee.",
+      "ranking_evidence": {
+        "score": 11.141,
+        "score_components": {
+          "hf_upvotes": 11.141
+        },
+        "signals": {
+          "cross_lists": 0,
+          "hf": {
+            "upvotes": 40,
+            "comments": 2,
+            "organization": "nvidia",
+            "organization_fullname": "NVIDIA",
+            "github_stars": 0,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05524"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05524",
+        "https://huggingface.co/papers/2612.05524"
+      ]
     },
     {
-      "id": "2612.05253",
+      "id": "2612.05396",
       "kind": "paper",
-      "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
       "rank": 6,
-      "url": "https://arxiv.org/abs/2612.05253",
-      "arxiv_id": "2612.05253",
+      "url": "https://arxiv.org/abs/2612.05396",
+      "arxiv_id": "2612.05396",
       "arxiv_version": "1",
-      "published": "2026-12-03T08:40:48Z",
-      "categories": ["cs.LG", "cs.AI", "cs.CL"],
-      "authors": ["Jack Hsieh", "Neil Band", "Tengyu Ma", "Tatsunori Hashimoto"],
-      "themes": ["Training & adaptation", "Agents & reasoning"],
-      "abstract": "TRIP alternates reasoning reinforcement learning with continued pretraining, using a reward model first warm-started on next-token prediction, to improve learning from limited text.",
-      "claimed_contribution": "The authors report matching the standard continued-pretraining comparison point with 1.94× fewer tokens; at 8B parameters, they report a 3× unique-token efficiency advantage over standard continued pretraining.",
-      "unique_caveat": "The authors state TRIP incurs extra test-time compute, uses a fixed-interval heuristic for deciding when to think, and leaves downstream transfer to future study; the principal data-constrained corpus is machine-learning papers.",
-      "refs": ["https://arxiv.org/abs/2612.05253"]
+      "published": "2026-12-03T10:08:36Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Kaining Ying",
+        "Hengrui Hu",
+        "Siyu Ren",
+        "Fengjiao Chen",
+        "Xuezhi Cao",
+        "Henghui Ding"
+      ],
+      "themes": [
+        "Evaluation & benchmarks",
+        "Agents & reasoning",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "WBench-Long benchmarks hour-scale interactive world models using 840 first-person navigation sessions across 120 environments, lasting from one minute to one hour.",
+      "claimed_contribution": "In evaluations of 17 open-weight models, the authors report generation-limit, rotation-drift, and revisit-memory failures; even the strongest model’s revisit success falls from 82.52% within two minutes to 19.39% after more than ten minutes.",
+      "unique_caveat": "The evidence is bounded to the benchmark’s first-person navigation tasks, 120 environments, and 17 tested open-weight models; it is not a general evaluation of every interactive world model capability.",
+      "ranking_evidence": {
+        "score": 10.851,
+        "score_components": {
+          "hf_upvotes": 10.302,
+          "code_stars": 0.549
+        },
+        "signals": {
+          "cross_lists": 0,
+          "hf": {
+            "upvotes": 30,
+            "comments": 1,
+            "organization": "meituan-longcat",
+            "organization_fullname": "LongCat",
+            "github_stars": 2,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05396"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05396",
+        "https://huggingface.co/papers/2612.05396"
+      ]
     },
     {
-      "id": "2612.05275",
+      "id": "2612.05675",
       "kind": "paper",
-      "title": "Continual Concept Erasure and Restoration of Diffusion Models",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
       "rank": 7,
-      "url": "https://arxiv.org/abs/2612.05275",
-      "arxiv_id": "2612.05275",
+      "url": "https://arxiv.org/abs/2612.05675",
+      "arxiv_id": "2612.05675",
       "arxiv_version": "1",
-      "published": "2026-12-03T08:57:13Z",
-      "categories": ["cs.AI", "cs.CV", "cs.LG"],
-      "authors": ["Shrikrishna Lolla", "Vemuluri Karthikeya", "Korada Sri Vardhana", "Soma Biswas"],
-      "themes": ["Safety & alignment", "Evaluation & benchmarks", "Training & adaptation"],
-      "abstract": "The paper proposes CORE-Bench and a constrained counter-edit formulation for evaluating repeated concept removal and selective restoration in text-to-image diffusion models.",
-      "claimed_contribution": "The authors formally define selective restoration and report attention-based closed-form editors outperform training-based alternatives on their open-source diffusion-model benchmarks, with minimal leakage.",
-      "unique_caveat": "Evidence is benchmarked on open-source diffusion models; performance outside the tested setting is not established.",
-      "refs": ["https://arxiv.org/abs/2612.05275"]
+      "published": "2026-12-03T13:26:12Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Tong Zheng",
+        "Yanshuo Chen",
+        "Xidong Wu",
+        "Zheng Zhang",
+        "Ruoqiao Wei",
+        "Meiqi Guo",
+        "Huiwen Bao",
+        "Rui Liu",
+        "Yisi Liu",
+        "Hance Su",
+        "Kelin Yu",
+        "Mingtian Tan",
+        "Tianxin Wei",
+        "Guannan Qu",
+        "Xinwu Cheng",
+        "Heng Huang"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "Dream-Folding-Bench measures whether coding agents can predict all-atom protein structures under fixed time budgets, with and without sequence and structure databases.",
+      "claimed_contribution": "Across 12 coding agents on CASP16 targets, the authors report mean GDT_TS of 56.9 for the best agent in the open-book setting and 24.1 closed-book; performance is much weaker when template search finds no close match.",
+      "unique_caveat": "The evaluation is limited to the selected CASP16 targets, 12 agents, fixed time budgets, and the specified open-book/closed-book settings without auxiliary neural networks.",
+      "ranking_evidence": {
+        "score": 10.757,
+        "score_components": {
+          "hf_upvotes": 9.534,
+          "code_stars": 0.973,
+          "cross_lists": 0.25
+        },
+        "signals": {
+          "cross_lists": 1,
+          "hf": {
+            "upvotes": 23,
+            "comments": 2,
+            "organization": "google",
+            "organization_fullname": "Google",
+            "github_stars": 6,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05675"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05675",
+        "https://huggingface.co/papers/2612.05675"
+      ]
     },
     {
-      "id": "2612.04859",
+      "id": "2612.06137",
       "kind": "paper",
-      "title": "Does Inference-Time Reasoning Really Improve Video Understanding?",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
       "rank": 8,
-      "url": "https://arxiv.org/abs/2612.04859",
-      "arxiv_id": "2612.04859",
+      "url": "https://arxiv.org/abs/2612.06137",
+      "arxiv_id": "2612.06137",
       "arxiv_version": "1",
-      "published": "2026-12-03T02:42:37Z",
-      "categories": ["cs.CV", "cs.CL", "cs.LG"],
-      "authors": ["Zhuohao Yu", "Yu Zhou", "Zhecan Wang", "Rui Sun", "Kai-Wei Chang", "Nanyun Peng"],
-      "themes": ["Evaluation & benchmarks", "Multimodal & vision-language", "Agents & reasoning"],
-      "abstract": "By controlling frame sampling and requiring temporal localization, the study finds reasoning gains on existing video benchmarks cluster on shortcut questions and are small or mixed under sparse sampling.",
-      "claimed_contribution": "The authors identify shortcut behavior in three existing benchmarks and introduce TGVMME, a 1,500-question benchmark requiring both correct answers and temporal localization.",
-      "unique_caveat": "Results depend on the tested benchmarks, models, and frame-sampling rates; the reported comparison does not imply a universal effect of inference-time reasoning.",
-      "refs": ["https://arxiv.org/abs/2612.04859"]
+      "published": "2026-12-03T17:38:23Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "authors": [
+        "Tiancheng Zhu",
+        "Mingjie Chen",
+        "Mingxue Zhang",
+        "Tian Gao",
+        "Rui Yang",
+        "Yuxuan Xi",
+        "Chaohui Xu",
+        "Shifeng Peng",
+        "Shuang Huang",
+        "Junhua Liu",
+        "Cong Liu",
+        "Guoping Hu",
+        "Kui Ren"
+      ],
+      "themes": [
+        "Safety & alignment",
+        "Agents & reasoning",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "PrismGuard protects tool-using agents by tracking task intent and execution state, then scoring structured safety questions to support configurable runtime blocking.",
+      "claimed_contribution": "The authors report up to 91.02% F1 on offline action-safety benchmarks and, in closed-loop tests, reducing Qwen3.6 attack success from 36.58% to 8.26% on AgentDojo while retaining 89.41% benign utility.",
+      "unique_caveat": "The reported performance is measured on four offline safety benchmarks and the named AgentDojo and AgentDyn closed-loop settings; it does not demonstrate coverage of arbitrary tool protocols or threat models.",
+      "ranking_evidence": {
+        "score": 10.454,
+        "score_components": {
+          "hf_upvotes": 10.204,
+          "cross_lists": 0.25
+        },
+        "signals": {
+          "cross_lists": 1,
+          "hf": {
+            "upvotes": 29,
+            "comments": 2,
+            "organization": "SparkShieldLab",
+            "organization_fullname": "SparkShieldLab",
+            "github_stars": 0,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.06137"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.06137",
+        "https://huggingface.co/papers/2612.06137"
+      ]
     },
     {
-      "id": "2612.05288",
+      "id": "2612.05501",
       "kind": "paper",
-      "title": "Perdura: The Model Decides, the Runtime Keeps State",
+      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
       "rank": 9,
-      "url": "https://arxiv.org/abs/2612.05288",
-      "arxiv_id": "2612.05288",
+      "url": "https://arxiv.org/abs/2612.05501",
+      "arxiv_id": "2612.05501",
       "arxiv_version": "1",
-      "published": "2026-12-03T09:05:52Z",
-      "categories": ["cs.CL", "cs.AI", "cs.SE"],
-      "authors": ["Haoyu Wang", "Zhen Wang", "Zhiyu Yang", "Hanqing Wang", "Kaichen Huang", "Shuo Wang", "Bo An"],
-      "themes": ["Agents & reasoning", "Efficient inference & systems", "Evaluation & benchmarks"],
-      "abstract": "Perdura is a CodeAct agent harness that keeps task state in its runtime and exposes a projection of that state to the model, rather than relying on the model to reconstruct state from a transcript.",
-      "claimed_contribution": "The authors report a score-cost Pareto frontier in seven of eight model-benchmark settings against four harnesses, and 11–38% higher cost without its state mechanisms at similar scores.",
-      "unique_caveat": "The proposed division of labor is framed for tasks whose actions are code; reported results cover evaluated CodeAct harnesses and benchmarks.",
-      "refs": ["https://arxiv.org/abs/2612.05288"]
+      "published": "2026-12-03T11:23:07Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Merav Keidar",
+        "Tzofi Klinghoffer",
+        "Tomer Borreda",
+        "Or Litany"
+      ],
+      "themes": [
+        "Data & synthetic data",
+        "Multimodal & vision-language",
+        "Robotics & control"
+      ],
+      "abstract": "RadGB jointly generates camera and radar driving sequences from scene descriptions, enabling scenarios to be specified without relying on camera-visible evidence alone.",
+      "claimed_contribution": "On MAN TruckScenes and nuScenes, the authors report that camera-radar detectors trained on real data retain 70% and 84% of real-data mAP, respectively, on RadGB scenes, compared with 29% and 52% for the cited generator cascade.",
+      "unique_caveat": "The reported comparisons use two datasets and detector evaluations on generated scenes; the paper does not establish real-world sensor performance from synthetic data alone.",
+      "ranking_evidence": {
+        "score": 9.63,
+        "score_components": {
+          "hf_upvotes": 7.695,
+          "citations": 1.386,
+          "code_stars": 0.549
+        },
+        "signals": {
+          "cross_lists": 0,
+          "hf": {
+            "upvotes": 12,
+            "comments": 1,
+            "organization": null,
+            "organization_fullname": null,
+            "github_stars": 2,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05501"
+          },
+          "s2": {
+            "citations": 1,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05501",
+        "https://huggingface.co/papers/2612.05501"
+      ]
+    },
+    {
+      "id": "2612.05986",
+      "kind": "paper",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.05986",
+      "arxiv_id": "2612.05986",
+      "arxiv_version": "1",
+      "published": "2026-12-03T16:04:50Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Fan Jiang",
+        "Zhaoxu Sun",
+        "Mengchao Wang",
+        "Ziyu Zhu",
+        "Chiyu Wang",
+        "Yunpeng Zhang",
+        "Xue Zheng",
+        "Wenlin Liu",
+        "Yun Wang",
+        "Junfeng Ni",
+        "Mingju Gao",
+        "Hongyu Pan",
+        "Yilun Chen",
+        "Zhongxu Sun",
+        "Yandan Yang",
+        "Fei Yu",
+        "Zengye Ge",
+        "Mingchao Sun",
+        "Yu Liu",
+        "Yongchang Zhang",
+        "Zhicheng Liu",
+        "Zhe Gao",
+        "Tingbing Xu",
+        "Jiacheng Sui",
+        "Junnan Lai",
+        "Nianfei Fan",
+        "Shufeng Liu",
+        "Yuan Liu",
+        "Fei Lu",
+        "Mu Xu",
+        "Ning Guo"
+      ],
+      "themes": [
+        "Multimodal & vision-language",
+        "Robotics & control",
+        "Training & adaptation"
+      ],
+      "abstract": "ABot-World-0.5 studies how interaction-data scale and model capacity affect physical reliability in action-conditioned audiovisual world models.",
+      "claimed_contribution": "The authors report that scaling data from 150K to 1.2M samples more than doubles physical reliability for Iris-5B and Halo-30B, while multi-agent response and long-term memory require the larger model in their experiments.",
+      "unique_caveat": "The scaling evidence is reported for the paper’s two model configurations and interaction-data pipeline; it does not establish the same scaling behavior across other architectures or deployment settings.",
+      "ranking_evidence": {
+        "score": 9.523,
+        "score_components": {
+          "hf_upvotes": 9.273,
+          "cross_lists": 0.25
+        },
+        "signals": {
+          "cross_lists": 1,
+          "hf": {
+            "upvotes": 21,
+            "comments": 2,
+            "organization": "acvlab",
+            "organization_fullname": "Alibaba AMAP CV Lab",
+            "github_stars": 0,
+            "featured_on": "2026-12-04",
+            "url": "https://huggingface.co/papers/2612.05986"
+          },
+          "s2": {
+            "citations": 0,
+            "influential_citations": 0
+          }
+        }
+      },
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05986",
+        "https://huggingface.co/papers/2612.05986"
+      ]
     }
   ]
 }

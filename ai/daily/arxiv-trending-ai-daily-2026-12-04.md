@@ -1,125 +1,133 @@
-# arXiv AI daily: 4 December 2026 — 9 notable papers on agents, grounding, and evaluation
+# arXiv AI daily — 4 December 2026: 10 papers on agentic perception, grounded world models, and evaluation
 
-Today’s verified batch points to a recurring emphasis on agents that keep actions grounded in evidence, environment state, or task progress, alongside papers testing whether reasoning and retrieval actually improve multimodal performance. This report looks at embodied control, video understanding, world memory, pretraining, and model governance. The ordering is inferred: arXiv has no official trending chart, and this batch has no recorded external-attention hits; very recent papers also have limited citation evidence.
+The selected ten papers are dominated by agentic systems that use tools or evidence to act, simulate, or evaluate; the agenda here moves from embodied and geometric agents through world models, safety, and systems verification. This is an inferred ranking: arXiv publishes no official trending chart, and very recent papers have limited citation evidence.
 
 ## Top papers (ranked)
 
-### 1. [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317)
-- **Abstract:** Pass-Critic classifies proposed VLA action chunks by task phase and reuses online and offline experience to decide whether to execute, defer, skip, or resample them.
-- **Authors:** Jianheng Hu, Yunpeng Zhang, Dongfang Xu, Dalong Du, Shuai Shen, Yang Li
-- **arXiv:** `2612.05317v1` (published 2026-12-03 09:19:27 UTC; categories: `cs.CV`, `cs.AI`, `cs.LG`, `cs.RO`)
-- **Evidence for ranking:** The supplied signal file assigns 0.75, entirely from three core-category cross-lists (0.25 each; `cross_lists=3`). It records no Hugging Face, Hacker News, or citation attention for this candidate; cross-list breadth is relevance, not popularity.
-- **Claimed contribution:** The authors report up to a 15.0 percentage-point success-rate gain for the π0.5 policy across four manipulation benchmarks; their dual memory raises a strong controller’s success from 59.0% to 61.1%.
-- **Caveat:** The authors state that the controller cannot recover when the frozen policy produces no successful proposal; frontier estimation is imperfect (86.3% exact match), quantitative evaluation is simulated, hardware evidence is qualitative, and Dual Memory is limited to repeated deployments of the same task.
+### 1. [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)
+- **Abstract:** Seoul World Model 2 (SWM2) uses geospatially grounded agent planning and a video world model to simulate a real city from street-level and aerial viewpoints.
+- **Authors:** Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, et al.
+- **arXiv:** `2612.05086v1` (published 2026-12-03T06:39:10Z; categories: `cs.CV`, `cs.LG`)
+- **Evidence for ranking:** The supplied candidate score is 15.383 (score components: hf_upvotes 13.432, code_stars 1.701, cross_lists 0.250); underlying observed signals: 87 Hugging Face Papers upvotes, 29 GitHub stars, 1 core-category cross-list(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05086).
+- **Claimed contribution:** The authors report 27.3% lower street-level FVD and 65.9% lower aerial camera error than SWM1; on their simulation benchmark, success rises from 31.8% to 83.3% when the agent supplies both a simulation draft and caption.
+- **Caveat:** The authors state that their benchmarks do not establish whether simulated outcomes would occur in physical reality; urban dynamics depend on unobserved factors, and retrieved imagery and city records can become outdated.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Robotics & control; Agents & reasoning; Evaluation & benchmarks
+- **Themes:** Agents & reasoning; Multimodal & vision-language; Data & synthetic data
 
-### 2. [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)
-- **Abstract:** EviPilot trains a vision-language model to use tools, inspect execution feedback, and revise computations through supervised fine-tuning and agentic reinforcement learning.
-- **Authors:** Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun et al.
-- **arXiv:** `2612.05163v1` (published 2026-12-03 07:41:55 UTC; categories: `cs.RO`, `cs.AI`, `cs.CV`, `cs.LG`)
-- **Evidence for ranking:** Signal-file score 0.75 from three core-category cross-lists (`cross_lists=3`); no candidate-level external attention is recorded. The selection also reflects its direct fit to the day’s agent-and-grounding cluster, not a measured popularity lead.
-- **Claimed contribution:** The authors report improvement over the base VLM across 12 visual benchmarks and closed-loop embodied evaluations, with transfer to VIGIL and EmbodiedBench without simulator rollouts during post-training.
-- **Caveat:** Visual inputs remain fixed during EviPilot’s training; the reported transfer is to the tested benchmarks and embodied evaluations, not evidence of broad physical-robot deployment.
+### 2. [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)
+- **Abstract:** Agentic Geometric Perception lets a coding agent choose and execute per-input programs that combine existing vision tools to recover 3D structure and motion.
+- **Authors:** Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen, et al.
+- **arXiv:** `2612.06322v1` (published 2026-12-03T18:59:57Z; categories: `cs.CV`, `cs.AI`)
+- **Evidence for ranking:** The supplied candidate score is 12.995 (score components: hf_upvotes 12.745, cross_lists 0.250); underlying observed signals: 69 Hugging Face Papers upvotes, 1 core-category cross-list(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.06322).
+- **Claimed contribution:** Across 12 tasks and 16 reported benchmark settings, the authors report that the minimal agent outperforms the strongest existing method in 15 settings, with gains up to 5.8×.
+- **Caveat:** Large benchmarks use shuffled-seed subsets because each agent run is costly; the authors also report that search is less effective on single-view metric depth, where few independent signals verify a hypothesis.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Robotics & control; Agents & reasoning; Multimodal & vision-language
+- **Themes:** Agents & reasoning; Multimodal & vision-language; Evaluation & benchmarks
 
-### 3. [Nostos: Towards Place Permanence in Interactive World Generation](https://arxiv.org/abs/2612.04759)
-- **Abstract:** Nostos adds a view-aligned projective memory to streaming video diffusion models so revisited scenes retain static layout while foreground entities continue moving.
-- **Authors:** Guoxi Huang
-- **arXiv:** `2612.04759v1` (published 2026-12-03 00:20:18 UTC; categories: `cs.CV`, `cs.AI`, `cs.GR`, `cs.RO`)
-- **Evidence for ranking:** Signal-file score 0.75 from three core-category cross-lists (`cross_lists=3`); no recorded candidate-level HF/HN/citation attention. The placement reflects cross-field relevance and the concrete world-memory result, not observed readership.
-- **Claimed contribution:** The authors report improved revisit-background PSNR over native Hy-Nomas on game-loop and CARLA tests, and better held-out endpoint PSNR; their module adds 0.115% trainable parameters.
-- **Caveat:** The authors report a single streaming backbone and scripted command trajectories over up to eight segments; full 288-frame rollouts take 1.48× the baseline wall-clock time and 17.4 GB more peak GPU memory, and do not run at interactive frame rates on one GPU.
+### 3. [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)
+- **Abstract:** EviPilot trains a vision-language model to acquire visual evidence, compose tools, inspect execution feedback, and revise computations for embodied tasks.
+- **Authors:** Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun, et al.
+- **arXiv:** `2612.05163v1` (published 2026-12-03T07:41:55Z; categories: `cs.RO`, `cs.AI`, `cs.CV`, `cs.LG`)
+- **Evidence for ranking:** The supplied candidate score is 11.741 (score components: hf_upvotes 10.991, cross_lists 0.750); underlying observed signals: 38 Hugging Face Papers upvotes, 3 core-category cross-list(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05163).
+- **Claimed contribution:** The authors report improvements over the base VLM using the same harness across 12 visual benchmarks and transfer to VIGIL and EmbodiedBench without simulator rollouts during the main post-training.
+- **Caveat:** Visual inputs remain fixed during the main training; transfer evidence is reported on VIGIL and EmbodiedBench, while additional VIGIL-specific reinforcement learning is evaluated separately.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Multimodal & vision-language; Robotics & control; Efficient inference & systems
+- **Themes:** Agents & reasoning; Robotics & control; Training & adaptation
 
-### 4. [The Illusion of Test-Time Reasoning in Multimodal Retrieval](https://arxiv.org/abs/2612.04601)
-- **Abstract:** An analysis of five reasoning embedders finds their retrieval gains small and concentrated, often diminished by mean-centering, while short text prompts outperform their own reasoning traces at lower inference cost.
-- **Authors:** Jianrui Zhang, Anirudh Sundara Rajan, Brandon Han, Soochahn Lee, Sukanta Ganguly, Yong Jae Lee
-- **arXiv:** `2612.04601v1` (published 2026-12-02 20:28:41 UTC; categories: `cs.IR`, `cs.AI`, `cs.CV`, `cs.LG`)
-- **Evidence for ranking:** Signal-file score 0.75 from three core-category cross-lists (`cross_lists=3`). No external-attention values are recorded for this candidate; placement reflects its unusually clear controlled comparison and relevance to the reasoning-evaluation theme.
-- **Claimed contribution:** The authors compare each of five open reasoning embedders with and without reasoning across MMEB-V2 and report that the gains are statistically significant for only three models before centering and two after.
-- **Caveat:** Findings are scoped to five open models and the tested MMEB-V2 retrieval tasks; they do not settle the value of test-time reasoning for other tasks or model families.
+### 4. [TensorLean: Formal Verification of Production GPU Kernels](https://arxiv.org/abs/2612.05654)
+- **Abstract:** TensorLean formally checks compiled PTX for production GPU kernels against tensor-level specifications, covering concurrency, functional correctness, and floating-point error.
+- **Authors:** Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu
+- **arXiv:** `2612.05654v1` (published 2026-12-03T13:13:12Z; categories: `cs.PL`, `cs.DC`, `cs.LG`)
+- **Evidence for ranking:** The supplied candidate score is 11.710 (score components: hf_upvotes 6.908, hn_points 1.648, code_stars 2.654, cross_lists 0.500); underlying observed signals: 9 Hugging Face Papers upvotes, 2 Hacker News points (0 comments), 201 GitHub stars, 2 core-category cross-list(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05654), [Hacker News](https://news.ycombinator.com/item?id=50766254).
+- **Claimed contribution:** The authors mechanize PTX semantics and soundness in Lean 4 and report 1,180 verified-correct kernel instances plus 66 previously unknown correctness bugs in their evaluation.
+- **Caveat:** The evaluation covers 2,078 instances from 143 kernels in the named FlashAttention, DeepSeek DeepGEMM, and LinkedIn Liger projects; this does not establish coverage for all production kernels or specifications.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Evaluation & benchmarks; Multimodal & vision-language; Efficient inference & systems
+- **Themes:** Formal methods & verification; Efficient inference & systems
 
-### 5. [WikiVideoQA: Linking Videos to Encyclopedic Knowledge](https://arxiv.org/abs/2612.04507)
-- **Abstract:** WikiVideoQA pairs video questions with controlled Wikipedia corpora to evaluate visual-entity localization and long-tail knowledge retrieval in video question answering.
-- **Authors:** Marco Morini, Tobia Poppi, Sara Sarto, Florian Schiffers, Rita Cucchiara et al.
-- **arXiv:** `2612.04507v1` (published 2026-12-02 19:00:05 UTC; categories: `cs.CV`, `cs.AI`, `cs.CL`, `cs.MM`)
-- **Evidence for ranking:** Signal-file score 0.75 from three core-category cross-lists (`cross_lists=3`), with no candidate-level external-attention values recorded. Its dataset and controlled retrieval setup support its inclusion as a notable benchmark contribution, not as an attention leader.
-- **Claimed contribution:** The authors introduce a dataset with 108.5k question-answer pairs over 15.5k video-entity pairs and report that retrieval enables a 9B model to outperform open models up to 40 times larger.
-- **Caveat:** The authors note that current retrievers remain well below an oracle supplied with the reference page, and retrieval effectiveness on dynamic videos depends strongly on frame selection.
+### 5. [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524)
+- **Abstract:** AnyFlow 2.0 distills diffusion models by applying trajectory and distribution supervision to the same on-policy student states through distributional trajectory regression.
+- **Authors:** Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, et al.
+- **arXiv:** `2612.05524v1` (published 2026-12-03T11:44:42Z; categories: `cs.CV`)
+- **Evidence for ranking:** The supplied candidate score is 11.141 (score components: hf_upvotes 11.141); underlying observed signals: 40 Hugging Face Papers upvotes. Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05524).
+- **Claimed contribution:** The authors report that this single-stage method outperforms prior trajectory, distribution, and joint-distillation baselines across data-free text-to-image, text-to-video, and omnimodal diffusion models from 5.6B to 33B parameters.
+- **Caveat:** The reported evidence concerns the paper’s evaluated distillation and post-training tasks and model families; the abstract does not establish a universal quality or deployment-cost guarantee.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Retrieval & knowledge; Multimodal & vision-language; Evaluation & benchmarks
+- **Themes:** Training & adaptation; Multimodal & vision-language
 
-### 6. [Thoughtful Prediction for Data-Efficient Pretraining](https://arxiv.org/abs/2612.05253)
-- **Abstract:** TRIP alternates reasoning reinforcement learning with continued pretraining, using a reward model first warm-started on next-token prediction, to improve learning from limited text.
-- **Authors:** Jack Hsieh, Neil Band, Tengyu Ma, Tatsunori Hashimoto
-- **arXiv:** `2612.05253v1` (published 2026-12-03 08:40:48 UTC; categories: `cs.LG`, `cs.AI`, `cs.CL`)
-- **Evidence for ranking:** Signal-file score 0.50 from two core-category cross-lists (`cross_lists=2`); no candidate-level HF/HN/citation attention is recorded. It is included for the reported data-efficiency comparison and thematic coverage, not claimed popularity.
-- **Claimed contribution:** The authors report matching the standard continued-pretraining comparison point with 1.94× fewer tokens; at 8B parameters, they report a 3× unique-token efficiency advantage over standard continued pretraining.
-- **Caveat:** The authors state TRIP incurs extra test-time compute, uses a fixed-interval heuristic for deciding when to think, and leaves downstream transfer to future study; the principal data-constrained corpus is machine-learning papers.
+### 6. [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396)
+- **Abstract:** WBench-Long benchmarks hour-scale interactive world models using 840 first-person navigation sessions across 120 environments, lasting from one minute to one hour.
+- **Authors:** Kaining Ying, Hengrui Hu, Siyu Ren, Fengjiao Chen, Xuezhi Cao, Henghui Ding
+- **arXiv:** `2612.05396v1` (published 2026-12-03T10:08:36Z; categories: `cs.CV`)
+- **Evidence for ranking:** The supplied candidate score is 10.851 (score components: hf_upvotes 10.302, code_stars 0.549); underlying observed signals: 30 Hugging Face Papers upvotes, 2 GitHub stars. Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05396).
+- **Claimed contribution:** In evaluations of 17 open-weight models, the authors report generation-limit, rotation-drift, and revisit-memory failures; even the strongest model’s revisit success falls from 82.52% within two minutes to 19.39% after more than ten minutes.
+- **Caveat:** The evidence is bounded to the benchmark’s first-person navigation tasks, 120 environments, and 17 tested open-weight models; it is not a general evaluation of every interactive world model capability.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Training & adaptation; Agents & reasoning
+- **Themes:** Evaluation & benchmarks; Agents & reasoning; Multimodal & vision-language
 
-### 7. [Continual Concept Erasure and Restoration of Diffusion Models](https://arxiv.org/abs/2612.05275)
-- **Abstract:** The paper proposes CORE-Bench and a constrained counter-edit formulation for evaluating repeated concept removal and selective restoration in text-to-image diffusion models.
-- **Authors:** Shrikrishna Lolla, Vemuluri Karthikeya, Korada Sri Vardhana, Soma Biswas
-- **arXiv:** `2612.05275v1` (published 2026-12-03 08:57:13 UTC; categories: `cs.AI`, `cs.CV`, `cs.LG`)
-- **Evidence for ranking:** Signal-file score 0.50 from two core-category cross-lists (`cross_lists=2`); no candidate-level attention is recorded. Inclusion reflects the governance problem and benchmark contribution, rather than popularity evidence.
-- **Claimed contribution:** The authors formally define selective restoration and report that attention-based closed-form editors outperform training-based alternatives on their open-source diffusion-model benchmarks, with minimal leakage.
-- **Caveat:** The evidence is benchmarked on open-source diffusion models and the paper itself identifies the lack of a standardized protocol as the motivating gap; performance outside the tested setting is not established here.
+### 7. [Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?](https://arxiv.org/abs/2612.05675)
+- **Abstract:** Dream-Folding-Bench measures whether coding agents can predict all-atom protein structures under fixed time budgets, with and without sequence and structure databases.
+- **Authors:** Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei, et al.
+- **arXiv:** `2612.05675v1` (published 2026-12-03T13:26:12Z; categories: `cs.AI`, `cs.CL`)
+- **Evidence for ranking:** The supplied candidate score is 10.757 (score components: hf_upvotes 9.534, code_stars 0.973, cross_lists 0.250); underlying observed signals: 23 Hugging Face Papers upvotes, 6 GitHub stars, 1 core-category cross-list(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05675).
+- **Claimed contribution:** Across 12 coding agents on CASP16 targets, the authors report mean GDT_TS of 56.9 for the best agent in the open-book setting and 24.1 closed-book; performance is much weaker when template search finds no close match.
+- **Caveat:** The evaluation is limited to the selected CASP16 targets, 12 agents, fixed time budgets, and the specified open-book/closed-book settings without auxiliary neural networks.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Safety & alignment; Evaluation & benchmarks; Training & adaptation
+- **Themes:** Agents & reasoning; Evaluation & benchmarks
 
-### 8. [Does Inference-Time Reasoning Really Improve Video Understanding?](https://arxiv.org/abs/2612.04859)
-- **Abstract:** By controlling frame sampling and requiring temporal localization, the study finds that reasoning gains on existing video benchmarks cluster on shortcut questions and are small or mixed under sparse sampling.
-- **Authors:** Zhuohao Yu, Yu Zhou, Zhecan Wang, Rui Sun, Kai-Wei Chang, Nanyun Peng
-- **arXiv:** `2612.04859v1` (published 2026-12-03 02:42:37 UTC; categories: `cs.CV`, `cs.CL`, `cs.LG`)
-- **Evidence for ranking:** Signal-file score 0.50 from two core-category cross-lists (`cross_lists=2`); no candidate-level external-attention values are recorded. Ranked among the lower tied-score group; included for its direct benchmark evidence on multimodal reasoning.
-- **Claimed contribution:** The authors identify shortcut behavior in three existing benchmarks and introduce TGVMME, a 1,500-question benchmark requiring both correct answers and temporal localization.
-- **Caveat:** Results depend on the tested benchmarks, models, and frame-sampling rates; the reported comparison does not imply a universal effect of inference-time reasoning.
+### 8. [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](https://arxiv.org/abs/2612.06137)
+- **Abstract:** PrismGuard protects tool-using agents by tracking task intent and execution state, then scoring structured safety questions to support configurable runtime blocking.
+- **Authors:** Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao, Rui Yang, et al.
+- **arXiv:** `2612.06137v1` (published 2026-12-03T17:38:23Z; categories: `cs.CR`, `cs.AI`)
+- **Evidence for ranking:** The supplied candidate score is 10.454 (score components: hf_upvotes 10.204, cross_lists 0.250); underlying observed signals: 29 Hugging Face Papers upvotes, 1 core-category cross-list(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.06137).
+- **Claimed contribution:** The authors report up to 91.02% F1 on offline action-safety benchmarks and, in closed-loop tests, reducing Qwen3.6 attack success from 36.58% to 8.26% on AgentDojo while retaining 89.41% benign utility.
+- **Caveat:** The reported performance is measured on four offline safety benchmarks and the named AgentDojo and AgentDyn closed-loop settings; it does not demonstrate coverage of arbitrary tool protocols or threat models.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Evaluation & benchmarks; Multimodal & vision-language; Agents & reasoning
+- **Themes:** Safety & alignment; Agents & reasoning; Evaluation & benchmarks
 
-### 9. [Perdura: The Model Decides, the Runtime Keeps State](https://arxiv.org/abs/2612.05288)
-- **Abstract:** Perdura is a CodeAct agent harness that keeps task state in its runtime and exposes a projection of that state to the model, rather than relying on the model to reconstruct state from a transcript.
-- **Authors:** Haoyu Wang, Zhen Wang, Zhiyu Yang, Hanqing Wang, Kaichen Huang et al.
-- **arXiv:** `2612.05288v1` (published 2026-12-03 09:05:52 UTC; categories: `cs.CL`, `cs.AI`, `cs.SE`)
-- **Evidence for ranking:** Signal-file score 0.50 from two core-category cross-lists (`cross_lists=2`); no candidate-level external-attention values are recorded. It rounds out the tied lower-score group with an agent-systems contribution; no popularity claim is implied.
-- **Claimed contribution:** The authors report a score-cost Pareto frontier in seven of eight model-benchmark settings against four harnesses, and 11–38% higher cost without the state mechanisms at similar scores.
-- **Caveat:** The proposed division of labor is framed for tasks whose actions are code; the reported results cover the evaluated CodeAct harnesses and benchmarks.
+### 9. [RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine](https://arxiv.org/abs/2612.05501)
+- **Abstract:** RadGB jointly generates camera and radar driving sequences from scene descriptions, enabling scenarios to be specified without relying on camera-visible evidence alone.
+- **Authors:** Merav Keidar, Tzofi Klinghoffer, Tomer Borreda, Or Litany
+- **arXiv:** `2612.05501v1` (published 2026-12-03T11:23:07Z; categories: `cs.CV`)
+- **Evidence for ranking:** The supplied candidate score is 9.630 (score components: hf_upvotes 7.695, citations 1.386, code_stars 0.549); underlying observed signals: 12 Hugging Face Papers upvotes, 2 GitHub stars, 1 current Semantic Scholar citation(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05501).
+- **Claimed contribution:** On MAN TruckScenes and nuScenes, the authors report that camera-radar detectors trained on real data retain 70% and 84% of real-data mAP, respectively, on RadGB scenes, compared with 29% and 52% for the cited generator cascade.
+- **Caveat:** The reported comparisons use two datasets and detector evaluations on generated scenes; the paper does not establish real-world sensor performance from synthetic data alone.
 - **Announcement type:** new submission, 2026-12-04 batch
-- **Themes:** Agents & reasoning; Efficient inference & systems; Evaluation & benchmarks
+- **Themes:** Data & synthetic data; Multimodal & vision-language; Robotics & control
+
+### 10. [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986)
+- **Abstract:** ABot-World-0.5 studies how interaction-data scale and model capacity affect physical reliability in action-conditioned audiovisual world models.
+- **Authors:** Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, et al.
+- **arXiv:** `2612.05986v1` (published 2026-12-03T16:04:50Z; categories: `cs.CV`, `cs.AI`)
+- **Evidence for ranking:** The supplied candidate score is 9.523 (score components: hf_upvotes 9.273, cross_lists 0.250); underlying observed signals: 21 Hugging Face Papers upvotes, 1 core-category cross-list(s). Sources: [Hugging Face Papers](https://huggingface.co/papers/2612.05986).
+- **Claimed contribution:** The authors report that scaling data from 150K to 1.2M samples more than doubles physical reliability for Iris-5B and Halo-30B, while multi-agent response and long-term memory require the larger model in their experiments.
+- **Caveat:** The scaling evidence is reported for the paper’s two model configurations and interaction-data pipeline; it does not establish the same scaling behavior across other architectures or deployment settings.
+- **Announcement type:** new submission, 2026-12-04 batch
+- **Themes:** Multimodal & vision-language; Robotics & control; Training & adaptation
 
 ## Trending Research Themes
 
-- **Grounded, stateful agents:** Pass-Critic uses task-phase judgments and experience reuse; EviPilot learns to inspect tools and execution feedback; Perdura moves state persistence into the runtime. Together these are concrete examples of work focusing on action reliability and state management, not evidence that one agent architecture has won.
-- **Testing reasoning rather than assuming its value:** The Illusion of Test-Time Reasoning finds limited retrieval gains from reasoning traces, while Does Inference-Time Reasoning reports video reasoning gains concentrate on shortcut cases and vary with frame density. Both motivate evaluations that control inputs and measure grounding.
-- **Retrieval and memory as complements to model scale:** WikiVideoQA reports retrieval can help a smaller model compete with much larger open models, though an oracle gap remains. Nostos instead retrieves and reprojects past views to preserve spatial consistency in generated worlds.
-- **Data- and policy-efficient adaptation:** TRIP tests reasoning as a way to extract more learning from limited pretraining text; CORE-Bench extends evaluation from one-off erasure to repeated removal and selective restoration. These are distinct problems, but both place emphasis on the process and constraints of continued model change.
+- **Agentic tool use is moving from text to perception and action.** Agentic Geometric Perception searches over per-sample inference programs; EviPilot trains a model to gather visual evidence and respond to feedback; PrismGuard monitors multi-step tool workflows. These papers show a shared method—adaptive tool composition and state tracking—not evidence that general agents have been solved.
+- **World models are being pushed toward grounded, longer-horizon interaction.** Seoul World Model 2 plans scenes from geospatial records and street/aerial imagery; WBench-Long exposes hour-scale drift and memory failures; ABot-World-0.5 studies scaling of physical interaction and audiovisual generation.
+- **Evaluation is becoming more adversarial to shortcut or short-horizon success.** WBench-Long tests long sessions and revisits; Dream-Folding-Bench separates database-assisted from closed-book protein folding; Agentic Geometric Perception reports that search gains depend on having verifiable evidence.
+- **Generation and systems reliability form two complementary tracks.** AnyFlow 2.0 targets diversity and teacher alignment in few-step diffusion; RadGB adds radar to driving-scene synthesis; TensorLean applies formal proof to GPU kernels. Together these are distinct methods for generation fidelity and implementation correctness, not a single common breakthrough.
+- **Category mix:** 6 of these 10 ranked papers have primary category `cs.CV`; the shortlist is therefore visually heavy. This is a property of the selected top-score papers, not a claim that the full 744-paper pool has the same distribution.
 
 ## Open Problems and Research Directions
 
-- **Open problem (reported by Pass-Critic):** VLA action chunks can be premature, redundant, or infeasible, and the authors test their critic on four manipulation benchmarks. **Research direction (synthesis):** evaluate whether phase labels and stored experience remain reliable over longer tasks, unseen manipulation routines, and distribution shifts; report recovery failures as well as task success.
-- **Open problem (reported by Does Inference-Time Reasoning):** answer accuracy can be achieved without locating temporal evidence, and measured reasoning gains vary with frame density. **Research direction (synthesis):** test temporal-grounding metrics under matched frame budgets across more model families, and separate gains from increased visual evidence versus longer reasoning.
-- **Open problem (reported by WikiVideoQA):** current retrievers leave a substantial gap to an oracle and dynamic-video performance depends on frame selection. **Research direction (synthesis):** jointly evaluate entity localization, retrieval recall, and frame selection under controlled occlusion and viewpoint changes.
-- **Open problem (reported by Nostos):** monocular warping can introduce texture errors while moving foreground objects must remain coherent. **Research direction (synthesis):** measure long-horizon revisit fidelity separately for static geometry and dynamic entities under camera trajectories not used in training.
-- **Open problem (reported by TRIP):** The authors note that generating thoughts adds test-time compute, use a fixed-interval heuristic for where to think, and leave downstream transfer uncharacterized; the main data-constrained corpus is machine-learning papers. **Research direction (synthesis):** replicate on distinct text domains while controlling compute and unique-token counts, and compare adaptive thought placement or distillation against the fixed-interval method.
-- **Open problem (reported by CORE-Bench):** repeated erasure and selective restoration lack a common evaluation protocol, motivating the authors’ benchmark. **Research direction (synthesis):** test longer, varied erase/restore sequences and quantify collateral changes to both restored and still-restricted concepts.
+- **Open problem (reported):** SWM2’s visual and temporal benchmarks do not establish physical validity, while city records may be stale. **Research direction (synthesis):** test scenarios against observed historical events and validated physical simulators, and quantify sensitivity to record age. ([SWM2](https://arxiv.org/abs/2612.05086))
+- **Open problem (reported):** Agentic geometric search is costly and loses leverage when evidence cannot distinguish competing hypotheses; WBench-Long finds large revisit-memory and rotation failures over time. **Research direction (synthesis):** evaluate adaptive compute with calibrated uncertainty and verification on long-duration tasks, measuring both task success and wall-clock/token cost. ([Agentic Geometric Perception](https://arxiv.org/abs/2612.06322); [WBench-Long](https://arxiv.org/abs/2612.05396))
+- **Open problem (reported):** EviPilot’s main training holds visual inputs fixed, while its transfer tests cover only selected embodied benchmarks; Dream-Folding-Bench finds a sharp drop without database access or close templates. **Research direction (synthesis):** run controlled transfer tests with changing observations and unseen environments, and evaluate protein agents on held-out targets stratified by template availability and equalized compute. ([EviPilot](https://arxiv.org/abs/2612.05163); [Dream-Folding-Bench](https://arxiv.org/abs/2612.05675))
+- **Open problem (reported):** PrismGuard’s safety results are benchmark-bounded, and TensorLean’s proof coverage is limited to its specified PTX kernels and contracts. **Research direction (synthesis):** test safety-question coverage on unseen tool protocols and extend proof automation to larger, independently specified kernel suites, reporting false negatives and proof failures. ([PrismGuard](https://arxiv.org/abs/2612.06137); [TensorLean](https://arxiv.org/abs/2612.05654))
+- **Open problem (reported):** RadGB evaluates generated radar-camera scenes with downstream detectors, but that does not establish real-world sensor fidelity; ABot-World-0.5’s scaling evidence uses two model configurations. **Research direction (synthesis):** validate synthetic sensor distributions against real adverse-weather data and replicate interaction-data scaling across independent architectures. ([RadGB](https://arxiv.org/abs/2612.05501); [ABot-World-0.5](https://arxiv.org/abs/2612.05986))
 
 ## Takeaway
 
-The strongest cross-cutting idea in this batch is disciplined grounding: systems should track task state, cite evidence in perception, or prove that reasoning improves a controlled task rather than merely a benchmark score. The supplied attention signals do not establish what was most popular today, so these are notable recent papers selected from a broad candidate pool; their empirical claims remain preprint results with scope-specific limits.
+The strongest attention signals cluster around agents that use evidence and tools, alongside grounded world models and benchmarks designed to expose long-horizon or shortcut failures. The most consequential uncertainty is whether these benchmark gains persist under physical validation, unseen environments, and realistic inference costs.
 
 ## Method and sources
 
-- **Window:** Daily arXiv announcement batch covering first submissions/revisions from 2026-12-02 19:00:00 UTC through 2026-12-03 19:00:00 UTC; announced 2026-12-04 01:00 UTC. This is today’s batch, not a prior-batch substitution.
-- **Snapshot:** 2026-12-04 03:05:41 UTC. Signal file generated at 2026-12-04 03:05:02 UTC.
-- **Scope/query:** Core AI categories `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, and `cs.MA`; candidate pool collected across the configured categories, including relevant cross-lists. The supplied collector returned 413 arXiv candidates.
-- **Inference method:** The signal file shows 0 candidates with recorded attention and the selected papers’ scores are solely cross-list components: 0.75 for three core cross-lists or 0.50 for two. It reports no attention values for selected entries; a zero score is not evidence of unimportance. Semantic Scholar was unavailable in the supplied run, so citation counts could not corroborate recency momentum. The ordering within tied scores is an editorial relevance-and-coverage choice, not an arXiv popularity ranking. Therefore this is a “notable recent papers” list rather than a demonstrated hotness ranking.
-- **Primary verification:** The selected papers’ arXiv abstract pages were checked: [2612.05317](https://arxiv.org/abs/2612.05317), [2612.05163](https://arxiv.org/abs/2612.05163), [2612.04759](https://arxiv.org/abs/2612.04759), [2612.04601](https://arxiv.org/abs/2612.04601), [2612.04507](https://arxiv.org/abs/2612.04507), [2612.05253](https://arxiv.org/abs/2612.05253), [2612.05275](https://arxiv.org/abs/2612.05275), [2612.04859](https://arxiv.org/abs/2612.04859), and [2612.05288](https://arxiv.org/abs/2612.05288). The announcement histories identify each as v1 and provide UTC submission timestamps and categories; full arXiv HTML introductions, results, and limitations were reviewed for the top three.
-- **Unavailable/omitted sources:** Semantic Scholar citation signals were unavailable in the supplied signal run. The candidate record for `2612.05412` did not resolve to an arXiv abstract page, so it was excluded. No selected-paper claims rely on it. Hugging Face and Hacker News collectors were available, but the pool recorded no attention-bearing candidates (`with_attention=0`).
-- **Signal source:** `/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-04.signals.json`.
+- **Window:** daily arXiv announcement batch submitted 2026-12-02 19:00:00 UTC through 2026-12-03 19:00:00 UTC; announced 2026-12-04 01:00:00 UTC. Snapshot time: 2026-12-05 03:05:34 UTC. This uses the prior batch relative to the report date (2026-12-05).
+- **Categories queried:** `cs.AI OR cs.LG OR stat.ML OR cs.CL OR cs.CV OR cs.RO OR cs.NE OR cs.MA`. The signal collector reported 744 arXiv candidates, 51 with external attention, and status `ok` for arXiv, Hugging Face, Hacker News, arXiv lookup, and Semantic Scholar.
+- **Inference method:** candidates and deterministic scores from the supplied signal file were the primary ranking evidence. The collector describes scores as log1p-damped weighted sums using weights: Hugging Face upvotes 3.0, Hacker News points 1.5, Hacker News comments 1.0, Semantic Scholar citations 2.0, influential citations 1.0, code stars 0.5, and core-category cross-lists 0.25. The list follows the supplied scores; values are transparent heuristics, not official rankings. Citation totals are current totals, not citations gained during this window. A zero score means no external attention was found, not that a paper is unimportant.
+- **Verification:** all ten canonical arXiv abstract pages returned HTTP 200 and their titles matched the batched arXiv API records. The top three papers’ full arXiv HTML was inspected for methods, evaluation results, and author-stated limitations. The configured `web_extract` wrapper was unavailable because its backend was search-only; direct arXiv HTML and the arXiv API were used instead. No signal provider was reported unavailable.
+- **Sources:** arXiv abstract pages for every selected paper are linked above. Corroborating attention sources are linked in each evidence field where available; the supplied signal file is `/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-04.signals.json`.

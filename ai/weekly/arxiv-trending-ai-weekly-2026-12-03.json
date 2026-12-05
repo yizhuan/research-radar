@@ -1,0 +1,675 @@
+{
+  "schema": "arxiv-trending-ai/v1",
+  "category": "ai",
+  "window": "weekly",
+  "date": "2026-12-03",
+  "title": "arXiv Trending AI — Weekly — 2026-11-26 to 2026-12-03",
+  "source_report": "/home/yizhuan/.research/ai/weekly/arxiv-trending-ai-weekly-2026-12-03.md",
+  "entry_count": 10,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart; this ordering is inferred from the available attention signals. Citation evidence is limited because Semantic Scholar was unavailable and the papers are recent.",
+  "window_bounds": {
+    "start": "2026-11-26T19:00:00Z",
+    "end": "2026-12-03T19:00:00Z",
+    "announced": "2026-12-04T01:00:00Z",
+    "announcement_date": "2026-12-04"
+  },
+  "snapshot_time_utc": "2026-12-05T13:29:46Z",
+  "sections": [
+    {
+      "id": "arxiv:2612.02442",
+      "kind": "paper",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.02442",
+      "arxiv_id": "2612.02442",
+      "arxiv_version": "1",
+      "published": "2026-12-01T18:59:11Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Efficient inference & systems"
+      ],
+      "abstract": "Freehand gives frontier models a shell, memory, and a usage meter while leaving workflow choices to the model; the authors report better, cheaper, and faster results than comparison harnesses across 11 settings.",
+      "claimed_contribution": "The authors introduce a general-purpose, low-prescription agent harness and report it outperforming first-party harnesses in all 11 tested settings, with lower average cost and runtime (arXiv abstract).",
+      "unique_caveat": "The reported advantage is specific to five domains and three frontier model families; the abstract says first-party harnesses win again with lower-tier models.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 23.969,
+      "score_components": {
+        "hf_upvotes": 15.579,
+        "hn_points": 3.454,
+        "hn_comments": 0.693,
+        "code_stars": 3.743,
+        "cross_lists": 0.5
+      },
+      "ranking_evidence": "Collector score 23.969 (HF component 15.579, HN points 3.454, HN comments 0.693, code stars 3.743, cross-lists 0.500); raw signals: 179 HF upvotes, 1,783 linked-code stars, 9 HN points/1 comment, 2 cross-list categories. [HF signal](https://huggingface.co/papers/2612.02442) · [HN discussion](https://news.ycombinator.com/item?id=50749174).",
+      "signals": {
+        "cross_lists": 2,
+        "hf": {
+          "upvotes": 179,
+          "comments": 4,
+          "organization": "MicrosoftResearch",
+          "organization_fullname": "Microsoft Research",
+          "github_stars": 1783,
+          "featured_on": "2026-12-02",
+          "url": "https://huggingface.co/papers/2612.02442"
+        },
+        "hacker_news": {
+          "points": 9,
+          "comments": 1,
+          "stories": 3,
+          "url": "https://news.ycombinator.com/item?id=50749174"
+        }
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.02442"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.02442"
+        },
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50749174"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.03907",
+      "kind": "paper",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.03907",
+      "arxiv_id": "2612.03907",
+      "arxiv_version": "1",
+      "published": "2026-12-02T14:25:40Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Wenjun Feng",
+        "Yifei Shen",
+        "Hao Liu",
+        "Jinbo Sun",
+        "Haoxiang Guan",
+        "Guang Liang",
+        "Xiaoqian Cheng",
+        "Zhouchen Lin",
+        "Bin Shao",
+        "Jiyan He"
+      ],
+      "themes": [
+        "Training & adaptation",
+        "Efficient inference & systems"
+      ],
+      "abstract": "Recurloop combines shared-weight depth and cross-token loops using gated feedback and two-stream multiplexing, with the authors reporting improved matched-compute results across models from 113M to 1.3B parameters.",
+      "claimed_contribution": "The authors propose a recurrent transformer architecture that preserves a token pathway while fusing carried history, reporting up to 2.39× FLOP efficiency and 1.64×–1.85× H100 training speedups in their tested setting (arXiv abstract).",
+      "unique_caveat": "Evaluations span 113M–1.3B parameters and matched-token/FLOP comparisons; the abstract does not establish scaling behavior beyond that range.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 18.939,
+      "score_components": {
+        "hf_upvotes": 14.461,
+        "hn_points": 2.414,
+        "code_stars": 2.064
+      },
+      "ranking_evidence": "Collector score 18.939 (HF 14.461, HN points 2.414, code stars 2.064); raw signals: 123 HF upvotes, 61 linked-code stars, 4 HN points/0 comments. [HF signal](https://huggingface.co/papers/2612.03907) · [HN discussion](https://news.ycombinator.com/item?id=50765898).",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 123,
+          "comments": 1,
+          "organization": "zgcagi",
+          "organization_fullname": "ZGCAGI",
+          "github_stars": 61,
+          "featured_on": "2026-12-04",
+          "url": "https://huggingface.co/papers/2612.03907"
+        },
+        "hacker_news": {
+          "points": 4,
+          "comments": 0,
+          "stories": 1,
+          "url": "https://news.ycombinator.com/item?id=50765898"
+        }
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.03907"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.03907"
+        },
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50765898"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.41659",
+      "kind": "paper",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2611.41659",
+      "arxiv_id": "2611.41659",
+      "arxiv_version": "2",
+      "published": "2026-11-30T17:14:17Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Chenhao Dang",
+        "Jiahe Song",
+        "Tonghan Wang",
+        "Xiaoce Wang",
+        "Li Meng",
+        "Chuang Wang",
+        "Hengrui Kang",
+        "Zhutao Lv",
+        "Junyan Ye",
+        "Conghui He",
+        "Weijia Li"
+      ],
+      "themes": [
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "The paper introduces a human-time-referenced GUI grounding benchmark and metric, finding that agents approach human efficiency on simple tasks but remain substantially behind on small targets, complex interfaces, and stringent response-time tasks.",
+      "claimed_contribution": "The authors present ScreenSpot-Efficiency (9,160 tasks) and H-GATE, evaluating accuracy and latency against human completion times across five benchmarks and 87 inference configurations (arXiv abstract).",
+      "unique_caveat": "The authors report unresolved gaps on small targets, complex interfaces, and time-sensitive interaction; the most efficient model also varies by hardware.",
+      "announcement_type": "revision; updated 2026-12-03T13:22:00Z; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 18.853,
+      "score_components": {
+        "hf_upvotes": 16.784,
+        "code_stars": 1.819,
+        "cross_lists": 0.25
+      },
+      "ranking_evidence": "Collector score 18.853 (HF 16.784, code stars 1.819, cross-lists 0.250); raw signals: 268 HF upvotes, 37 linked-code stars, 1 cross-list category. [HF signal](https://huggingface.co/papers/2611.41659).",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 268,
+          "comments": 9,
+          "organization": "opendatalab",
+          "organization_fullname": "OpenDataLab",
+          "github_stars": 37,
+          "featured_on": "2026-12-04",
+          "url": "https://huggingface.co/papers/2611.41659"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2611.41659"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2611.41659"
+        }
+      ],
+      "updated": "2026-12-03T13:22:00Z"
+    },
+    {
+      "id": "arxiv:2612.04362",
+      "kind": "paper",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.04362",
+      "arxiv_id": "2612.04362",
+      "arxiv_version": "1",
+      "published": "2026-12-02T18:59:55Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su",
+        "Anqi Li",
+        "Haowen Sun",
+        "Kui Wu",
+        "Li Lin",
+        "Yiming Shi",
+        "Jinshan Ren",
+        "Fengrui Tian",
+        "Chenhao Li",
+        "Maximilian Schmitz"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "EmbodiVerse evaluates physical-AI models on 1,000 tasks across 143 embodiments, including missing configuration information and sensor or actuator faults, and reports continuing difficulty with reliable contact control and dynamic stabilization.",
+      "claimed_contribution": "The authors introduce a real-to-sim benchmark for open-world embodiments and report tests of embodiment awareness and online identification under deployment-like disruptions (arXiv abstract).",
+      "unique_caveat": "The authors specifically identify precise contact control and continuous dynamic stabilization as unresolved; benchmark evidence alone does not establish reliable real-world deployment.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 18.462,
+      "score_components": {
+        "hf_upvotes": 16.126,
+        "code_stars": 2.336
+      },
+      "ranking_evidence": "Collector score 18.462 (HF 16.126, code stars 2.336); raw signals: 215 HF upvotes and 106 linked-code stars. [HF signal](https://huggingface.co/papers/2612.04362).",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 215,
+          "comments": 2,
+          "organization": "MirroS-Lab",
+          "organization_fullname": "MirroS",
+          "github_stars": 106,
+          "featured_on": "2026-12-03",
+          "url": "https://huggingface.co/papers/2612.04362"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.04362"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.04362"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.00725",
+      "kind": "paper",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.00725",
+      "arxiv_id": "2612.00725",
+      "arxiv_version": "1",
+      "published": "2026-12-01T02:03:56Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Ran Chen",
+        "Haodong Wang",
+        "Haojian Huang"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "In a 94-level interactive 3D escape-room benchmark, the authors find that six frontier MLLMs solve localized-clue tasks far more often than tasks combining extensive exploration and complex puzzles, and test an evidence-grounded memory method.",
+      "claimed_contribution": "The authors introduce PuzzleMixEscape and CoordMem; they report that selectively surfaced task-relevant memory raises escape rate by 4.2%, whereas dumping the full memory yields no gain (arXiv abstract).",
+      "unique_caveat": "Results are on a constructed escape-room benchmark with six tested MLLMs; transfer to open-world physical tasks is not established by the abstract.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 17.275,
+      "score_components": {
+        "hf_upvotes": 16.379,
+        "code_stars": 0.896
+      },
+      "ranking_evidence": "Collector score 17.275 (HF 16.379, code stars 0.896); raw signals: 234 HF upvotes and 5 linked-code stars. [HF signal](https://huggingface.co/papers/2612.00725).",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 234,
+          "comments": 3,
+          "organization": null,
+          "organization_fullname": null,
+          "github_stars": 5,
+          "featured_on": "2026-12-04",
+          "url": "https://huggingface.co/papers/2612.00725"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.00725"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.00725"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.02428",
+      "kind": "paper",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.02428",
+      "arxiv_id": "2612.02428",
+      "arxiv_version": "1",
+      "published": "2026-12-01T18:57:01Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Xinye Li",
+        "Liuzhou Zhang",
+        "Te Sun",
+        "Shipeng Luo",
+        "Lingshuai Lin",
+        "Yijie Jin",
+        "Zirui Lang",
+        "Guian Fang",
+        "Haoqin Hong",
+        "Xuyang Liu",
+        "Yuxuan Tian",
+        "Chaoran Feng"
+      ],
+      "themes": [
+        "Multimodal & vision-language"
+      ],
+      "abstract": "This survey argues that video generation is moving from open-ended invention toward conditional rendering guided by references or externally constructed structure, and organizes the design space into a specification ladder.",
+      "claimed_contribution": "The authors synthesize more than 340 works and compare 72 representative systems, proposing a specification ladder and reviewing interfaces, proxy interpretation, training, streaming, and adherence evaluation (arXiv abstract).",
+      "unique_caveat": "This is a synthesis and systems comparison, not a controlled causal test of the claimed field-wide shift; the framework is based on the surveyed works and selected systems.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 17.171,
+      "score_components": {
+        "hf_upvotes": 14.461,
+        "code_stars": 2.46,
+        "cross_lists": 0.25
+      },
+      "ranking_evidence": "Collector score 17.171 (HF 14.461, code stars 2.460, cross-lists 0.250); raw signals: 123 HF upvotes, 136 linked-code stars, 1 cross-list category. [HF signal](https://huggingface.co/papers/2612.02428).",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 123,
+          "comments": 4,
+          "organization": "CUHKUni",
+          "organization_fullname": "The Chinese University of Hong Kong",
+          "github_stars": 136,
+          "featured_on": "2026-12-02",
+          "url": "https://huggingface.co/papers/2612.02428"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.02428"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.02428"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.38800",
+      "kind": "paper",
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2611.38800",
+      "arxiv_id": "2611.38800",
+      "arxiv_version": "1",
+      "published": "2026-11-28T12:55:42Z",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Pengfei Zhou",
+        "Yixing Ma",
+        "Weidong Tang",
+        "Hexin Wang",
+        "Shuo Liang",
+        "Yi Zhang",
+        "Ruizhi Qiu",
+        "Meng Luo",
+        "Yanlin Li",
+        "Hongzhan Lin",
+        "Bowen Li",
+        "Jiancheng Pan"
+      ],
+      "themes": [
+        "Evaluation & benchmarks",
+        "Agents & reasoning"
+      ],
+      "abstract": "AAAWorld evaluates generated games with human play-before-judge ratings and reports results from 11,794 qualified evaluations, including cases where player feedback outperforms automated-report-guided self-improvement.",
+      "claimed_contribution": "The authors present a human-grounded benchmark of 1,001 games, a Reference Attainment measure, and an evaluation protocol that uses gameplay evidence and human ratings (arXiv abstract).",
+      "unique_caveat": "The reported comparisons cover the benchmark's game/genre sample, eight models, and five harnesses; they do not establish performance across all game-development settings.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 16.782,
+      "score_components": {
+        "hf_upvotes": 14.182,
+        "code_stars": 2.35,
+        "cross_lists": 0.25
+      },
+      "ranking_evidence": "Collector score 16.782 (HF 14.182, code stars 2.350, cross-lists 0.250); raw signals: 112 HF upvotes, 109 linked-code stars, 1 cross-list category. [HF signal](https://huggingface.co/papers/2611.38800).",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 112,
+          "comments": 2,
+          "organization": "NationalUniversityofSingapore",
+          "organization_fullname": "National University of Singapore",
+          "github_stars": 109,
+          "featured_on": "2026-12-01",
+          "url": "https://huggingface.co/papers/2611.38800"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2611.38800"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2611.38800"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.03216",
+      "kind": "paper",
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.03216",
+      "arxiv_id": "2612.03216",
+      "arxiv_version": "1",
+      "published": "2026-12-02T05:53:48Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Yiqian Zhang",
+        "Xiangzhao Hao",
+        "Yi Song",
+        "Yichen Zhang",
+        "Zhenyu Zhang",
+        "Shijie Wang",
+        "Jiaxu Miao",
+        "Shuohuan Wang",
+        "Jun Yu",
+        "Junchi Yan"
+      ],
+      "themes": [
+        "Multimodal & vision-language",
+        "Training & adaptation"
+      ],
+      "abstract": "Beers keeps a pretrained VLM's visual and language backbones in an end-to-end model for image understanding, pixel-space generation, and editing, with the authors reporting comparable-scale generation results while preserving much of the VLM's understanding ability.",
+      "claimed_contribution": "The authors propose a dimension bottleneck in a gated detail-residual pathway and progressive training with masked reconstruction and instruction-based editing (arXiv abstract).",
+      "unique_caveat": "The abstract frames the performance comparison among unified multimodal models of comparable scale; it does not establish superiority over all image-generation systems.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 15.97,
+      "score_components": {
+        "hf_upvotes": 14.101,
+        "code_stars": 1.869
+      },
+      "ranking_evidence": "Collector score 15.970 (HF 14.101, code stars 1.869); raw signals: 109 HF upvotes and 41 linked-code stars. [HF signal](https://huggingface.co/papers/2612.03216).",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 109,
+          "comments": 4,
+          "organization": "ernie-research",
+          "organization_fullname": "ernie-research",
+          "github_stars": 41,
+          "featured_on": "2026-12-03",
+          "url": "https://huggingface.co/papers/2612.03216"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.03216"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.03216"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.01413",
+      "kind": "paper",
+      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.01413",
+      "arxiv_id": "2612.01413",
+      "arxiv_version": "2",
+      "published": "2026-12-01T09:44:50Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Yifan Yang",
+        "Bohan Zeng",
+        "Kaixin Zhu",
+        "Tianqi Xiao",
+        "Yuanyi Yan",
+        "Jinhang Liu",
+        "Dongge Yu",
+        "Zhou Liu",
+        "Chengyu Shen",
+        "Zeli Su",
+        "Mingkun Chang",
+        "Daili Hua"
+      ],
+      "themes": [
+        "Evaluation & benchmarks",
+        "Agents & reasoning"
+      ],
+      "abstract": "3AGameFactory-GameBench evaluates game production across construction, asset generation, and playtesting/refinement, with the authors reporting weak reference consistency and integration failures despite high-quality standalone assets.",
+      "claimed_contribution": "The authors propose a full-cycle benchmark that separates white-box construction, standalone assets, and iterative playtesting while retaining integrated game quality as the end target (arXiv abstract).",
+      "unique_caveat": "The paper's own results show current systems remain unreliable at complete game production; evidence is bounded to the benchmark's constructed cases and evaluated systems.",
+      "announcement_type": "revision; updated 2026-12-02T07:55:53Z; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 15.921,
+      "score_components": {
+        "hf_upvotes": 12.233,
+        "code_stars": 3.688
+      },
+      "ranking_evidence": "Collector score 15.921 (HF 12.233, code stars 3.688); raw signals: 58 HF upvotes and 1,597 linked-code stars. [HF signal](https://huggingface.co/papers/2612.01413).",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 58,
+          "comments": 2,
+          "organization": "PekingUniversity",
+          "organization_fullname": "Peking University",
+          "github_stars": 1597,
+          "featured_on": "2026-12-03",
+          "url": "https://huggingface.co/papers/2612.01413"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.01413"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.01413"
+        }
+      ],
+      "updated": "2026-12-02T07:55:53Z"
+    },
+    {
+      "id": "arxiv:2612.05086",
+      "kind": "paper",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.05086",
+      "arxiv_id": "2612.05086",
+      "arxiv_version": "1",
+      "published": "2026-12-03T06:39:10Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Geon Yeong Park",
+        "Gayoung Lee",
+        "Jungho Lee",
+        "Minhyeok Heo",
+        "Minkyung Kwon",
+        "Hyunwook Choi",
+        "Junho Kim",
+        "Jong Chul Ye",
+        "Sujung Kim",
+        "Jin-Hwa Kim"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "SWM2 uses geospatial records and an agentic workflow to choose scenario constraints and camera routes for street-level and aerial city simulations, reporting improvements over SWM1 on street-level FVD and aerial camera error.",
+      "claimed_contribution": "The authors combine a query-driven agent, geospatial constraints, reference editing, and joint street/aerial video modeling; they report 27.3% lower street-level FVD and 65.9% lower aerial camera error versus SWM1 (arXiv abstract).",
+      "unique_caveat": "Evidence is centered on Seoul and its geospatial/reference-video pipeline; generalization to other cities and settings is not established by the abstract.",
+      "announcement_type": "new submission; individual daily batch date not supplied in the weekly signal file.",
+      "collector_score": 15.737,
+      "score_components": {
+        "hf_upvotes": 13.63,
+        "code_stars": 1.857,
+        "cross_lists": 0.25
+      },
+      "ranking_evidence": "Collector score 15.737 (HF 13.630, code stars 1.857, cross-lists 0.250); raw signals: 93 HF upvotes, 40 linked-code stars, 1 cross-list category. [HF signal](https://huggingface.co/papers/2612.05086).",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 93,
+          "comments": 3,
+          "organization": "naver-ai",
+          "organization_fullname": "NAVER AI Lab",
+          "github_stars": 40,
+          "featured_on": "2026-12-04",
+          "url": "https://huggingface.co/papers/2612.05086"
+        },
+        "hacker_news": {}
+      },
+      "refs": [
+        {
+          "source": "arXiv primary abstract",
+          "url": "https://arxiv.org/abs/2612.05086"
+        },
+        {
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.05086"
+        }
+      ]
+    }
+  ]
+}

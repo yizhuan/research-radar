@@ -1,0 +1,2794 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "weekly",
+  "arxiv_window": {
+    "start": "2026-11-26T19:00:00Z",
+    "end": "2026-12-03T19:00:00Z",
+    "announced": "2026-12-04T01:00:00Z",
+    "announcement_date": "2026-12-04"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-05T13:31:07Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 84
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 480
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 90
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 559
+    },
+    "semantic_scholar": {
+      "status": "ok",
+      "count": 84
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 84,
+  "with_attention": 4,
+  "candidates": [
+    {
+      "arxiv_id": "2612.00782",
+      "version": "1",
+      "title": "MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules",
+      "authors": [
+        "Shangqian Chen",
+        "Guojiang Zhao",
+        "Jiawen Wang",
+        "Jiankun Wang",
+        "Hongshuai Wang",
+        "Zhifeng Gao",
+        "Linfeng Zhang"
+      ],
+      "published": "2026-12-01T02:39:16Z",
+      "updated": "2026-12-01T02:39:16Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "physics.chem-ph",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00782",
+      "comment": "14 pages, 5 figures, 7 tables",
+      "abstract": "Equivariant flow-matching models co-evolving nuclear coordinates with discrete atom types, formal charges, and bond graphs have become a leading paradigm for 3D molecular generation. Yet existing architectures remain restricted to narrow main-group vocabularies, omit transition-metal coordinate bonding, rely on heavy graph libraries, and train task-specific models from scratch at high cost. Here we introduce MolGPF, a standalone pure-PyTorch $SE(3)$-equivariant continuous-discrete flow model spanning all 118 periodic-table elements, 11 formal-charge states, and 6 explicit bond classes including dative bonds. Pre-trained on a unified five-source corpus of 4.86M conformers across organic and transition-metal domains, MolGPF combines a periodic-table bilinear readout, size-adaptive chirality-preserving Kabsch coupling, geometry-guarded mixed-precision self-conditioning, and an overshoot-free Heun and annealed CTMC solver. Scaling capacity from 4.23M to 40.19M parameters yields monotonic validation gains across every modality and domain, steepest on transition-metal complexes, while retaining high validity under unconstrained 118-element sampling in 25 steps. On zero-leakage conditiona",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 1,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.886,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.36789",
+      "version": "2",
+      "title": "Weakly reversible stochastic mass-action systems are positive recurrent",
+      "authors": [
+        "Sibo Peng",
+        "Chen Deng",
+        "Yuntao Zou",
+        "Ruixuan Li"
+      ],
+      "published": "2026-11-27T01:54:09Z",
+      "updated": "2026-12-03T10:58:14Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.DS",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.36789",
+      "comment": "18 pages. Added Ruixuan Li as a coauthor",
+      "abstract": "We prove that every finite weakly reversible reaction network, modelled as a continuous-time Markov chain with stochastic mass-action kinetics, is positive recurrent on each of its communicating classes for every choice of positive rate constants. The minimal chain is non-explosive, every state has a finite mean return time, and on each infinite class the stationary distribution $π$ has factorial-type tails: for every $δ>0$ there is $C_δ<\\infty$ with $x!\\,π(x)\\le C_δ\\exp\\big(δ\\, m(x)\\log(2+m(x))\\big)$, where $m(x)=\\max_i x_i$. This resolves a conjecture of Anderson and Kim. The proof constructs a Lyapunov function for the embedded jump chain from local potentials, one for each logarithmic direction in which the class is unbounded. Each local potential is defined through minimal-peak levels of the network projected onto its direction and is controlled by a layered Poisson sampling argument. The local potentials are glued by an affine approximation lemma with arbitrary tolerances, and the resulting shell drift, combined with a pointwise return estimate, gives a factorial bound on the occupation measure of an excursion. The factorial occupation bound and the finiteness of the mean ret",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 1,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.886,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.37060",
+      "version": "1",
+      "title": "Biophysical Scaling Laws of Radiation Cell Death: Chromosome-Arm Targets, Genome-Size Amplification, Apparent Biphasic Recovery, and Multiscale Hierarchy",
+      "authors": [
+        "Yuichiro Manabe",
+        "Yukitoshi Hirota",
+        "Yoko Akiyama",
+        "Fuminobu Sato"
+      ],
+      "published": "2026-11-27T08:22:14Z",
+      "updated": "2026-11-27T08:22:14Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.37060",
+      "comment": "21 pages, 10 figures",
+      "abstract": "Shibata et al. (J. Theor. Biol. 637, 112620, 2026) added first-order sub-lethal damage recovery to the multi-target cell-killing model, reproducing the Elkind and Sutton (1960) V79 split-dose data with one parameter set ($n=5$, $α=0.716$ Gy$^{-1}$, $β=0.00596$ min$^{-1}$). Reformulating this ODE system analytically without new fitting parameters, we address four open questions in radiobiology (calibrated primarily on V79 and published model data). First, correcting for redundant hits onto already-damaged targets---averaging $nH_5=11.42$ hits before lethality (efficiency $1/H_5\\approx 43.8$%)---gives an effective target DNA length $L_1\\approx 90$--$140$ Mbp (9.0--17.9% of the genome), consistent with a V79 chromosome arm (~109 Mbp). This predicts that the genome-size ($G$) scaling of terminal slope $1/D_0$ amplifies from high-dose-rate Sparrow scaling ($G^1$) to a $G^n$ law (up to 32-fold when $G$ doubles for $n=5$) below $γ_*=β/α\\approx 0.50$ Gy/h. Second, because $D_q(τ)=α^{-1}\\ln[U(τ)/S(D_1)]$, even a single repair rate $β$ ($t_{1/2}=116.3$ min) produces a 2.40-fold initial acceleration and apparent biphasic recovery (27.1 min [35.4%] + 106.5 min [64.6%]) via logarithmic concavit",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 1,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.636,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.38107",
+      "version": "2",
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "authors": [
+        "Shangqian Chen",
+        "Guojiang Zhao",
+        "Yu Zeng",
+        "Xinye Li",
+        "Hongshuai Wang",
+        "Zhifeng Gao",
+        "Linfeng Zhang"
+      ],
+      "published": "2026-11-27T03:38:19Z",
+      "updated": "2026-12-03T08:20:40Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38107",
+      "comment": "20 pages, 10 figures, 8 tables",
+      "abstract": "Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors that cannot be retrained per campaign, out-of-distribution surrogate errors trigger reward hacking in reinforcement learning, and point-cloud generators suffer cross-scale gradient interference and charge artifacts. Here we introduce Loom, a composable framework weaving reusable property predictors, hot-swappable interatomic potentials, and 3D generators into a physics-grounded recursive self-improvement loop without modifying external predictor weights. First, a unified asset protocol and declarative critic bus mount differentiable 3D networks, QSAR ensembles, chemistry rules, and force fields behind applicability-domain and mechanical strain gates. Second, a heteroscedastic Gaussian-process atlas separates generator dispersion from epistemic uncertainty, confining inner reinforcement learning to trusted regimes while routing blindspot scaffolds to quantum calibration via zero-retrain Bayesian residual wrappers. Third, scale-decouple",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 1,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.636,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.03103",
+      "version": "1",
+      "title": "Intermittent Target Search on DNA with Broad Sliding-Time Distributions",
+      "authors": [
+        "Jitin Rajoria",
+        "Arnab Pal"
+      ],
+      "published": "2026-12-02T04:01:32Z",
+      "updated": "2026-12-02T04:01:32Z",
+      "primary_category": "cond-mat.stat-mech",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.soft",
+        "physics.bio-ph",
+        "physics.chem-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03103",
+      "comment": "This work establishes a direct quantitative link between the dynamics of target search on DNA and the well-known framework of stochastic resetting. Our results reveal that broad distributions of sliding times are a characteristic feature of highly efficient search, arising naturally from the slow dynamics of motion along DNA",
+      "abstract": "We investigate the target search process by proteins locating specific target sites along DNA -- a phenomenon fundamental to biological functions such as gene regulation, transcription, replication, recombination, and gene-editing technologies. This process proceeds through a repetitive sequence of stochastic motions: consisting of one-dimensional (1D) sliding along the DNA contour, interspersed with detachment and three-dimensional (3D) excursions in the bulk, and then reattachment to a random location on DNA. Recognizing this sequence of random events as analogous to the resetting processes widely studied in statistical physics, we employ a first-passage-renewal framework and derive general expressions for the mean, and fluctuations of the total search time, which do not depend on the detailed microscopic dynamics of either the 1D or 3D phases. Applying this framework to a generic anomalous and non-Markovian sliding process, we show that intermittent unbinding can always facilitate a search driven by sub-diffusion yielding a finite optimal detachment rate. In contrast, ordinary diffusive sliding does not always exhibit such optimality; its advantage depends sensitively on the rea",
+      "signals": {
+        "cross_lists": 4,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2611.41441",
+      "version": "1",
+      "title": "Shear No-Go Theorem and Poiseuille Focusing of Chiral Active Particles",
+      "authors": [
+        "Yating Wang",
+        "Hao Wu"
+      ],
+      "published": "2026-11-30T15:45:09Z",
+      "updated": "2026-11-30T15:45:09Z",
+      "primary_category": "physics.flu-dyn",
+      "categories": [
+        "physics.flu-dyn",
+        "cond-mat.soft",
+        "cond-mat.stat-mech",
+        "physics.bio-ph",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41441",
+      "comment": "9 pages, 7 figures",
+      "abstract": "Chiral active particles are widely expected to separate laterally in shear flow, but the symmetry requirements for such a current remain elusive. We prove a strict no-go theorem for uniform linear shear: the angular speed is $π$ periodic while the transverse swimming velocity is antiperiodic, forbidding any net transverse displacement over a complete orientational cycle. Constant intrinsic spin and symmetric noise preserve this cancellation. We show that pressure-driven Poiseuille flow breaks this symmetry and generates a non-conservative focusing mechanism for mirror enantiomers. Crucially, this system exhibits a self-similar structure: despite the multi-parameter nature of the geometry and flow, the microscopic details undergo parameter decoupling and collapse into a single scaling combination. This yields a universal scaling law for the fixed-point position, $y_{*}^{(χ)} \\sim ω^{1/(n-1)}$, defining a universality class governed solely by the local curvature of the flow profile. A striking data collapse unifies various flow geometries and rates. An Ornstein--Uhlenbeck analysis provides the noise-limited bandwidth, while three-dimensional hydrodynamic calculations confirm the requ",
+      "signals": {
+        "cross_lists": 4,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2611.39213",
+      "version": "1",
+      "title": "Pachinko: Inferring founder-level outcomes of biological interventions from aggregate counts",
+      "authors": [
+        "Shuoshuo Wang"
+      ],
+      "published": "2026-11-29T01:27:19Z",
+      "updated": "2026-11-29T01:27:19Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "math.PR",
+        "q-bio.PE",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39213",
+      "comment": "28 pages, 6 figures, 7 technical appendices; synthetic code and replicate arrays supplied as ancillary files",
+      "abstract": "Biological evolution is not merely movement through a landscape of possibilities; it is a process through which each successful transition may reshape the landscape of subsequent possibilities. Measuring these changes requires distinguishing outcomes of original founders from counts of their descendants. We develop a mathematical foundation for recovering founder outcome distributions from aggregate counts with calibrated references. One identity uses a reference proportional to latent founder intensity under conditional Poisson seeding; a second uses a reference proportional to actual founder number and permits arbitrary seeding distributions. Both allow outcomes within a founder's lineage to be dependent but require independence between founders and a common outcome distribution that does not change with exposure. Joint outcome probabilities can be recovered even when marginal event frequencies are unchanged. Across 5,800 synthetic two-arm experiments we examine finite-sample performance, alternative seeding, within-lineage selection, exposure-dependent response and reference mismatch. We distinguish information supplied by direct founder counts, reference channels and lineage tr",
+      "signals": {
+        "cross_lists": 4,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.06012",
+      "version": "1",
+      "title": "True Random Numbers as a Free By-Product of Routine DNA Sequencing",
+      "authors": [
+        "Puru Sharma",
+        "Gary Yipeng Goh",
+        "Bin Gao",
+        "Milica Djuric-Jovicic",
+        "Djordje Jevdjic"
+      ],
+      "published": "2026-12-03T16:23:09Z",
+      "updated": "2026-12-03T16:23:09Z",
+      "primary_category": "cs.IT",
+      "categories": [
+        "cs.IT",
+        "cs.CR",
+        "q-bio.BM",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.06012",
+      "comment": "",
+      "abstract": "True random numbers underpin digital privacy, but they must be drawn from an unpredictable physical process whose random aspects can be privately observed. We show that DNA sequencing protocols already produce vast quantities of observable randomness as a free by-product of routine experiments. The uncertainty lies not within the molecules themselves, but in where and when each of N well-mixed molecules is observed: its spatial position on a flow cell, the well it occupies, or the moment it threads a nanopore. Reading this observation order as a random permutation of a run's N sequences relative to their lexicographic order, worth up to log(N!) bits, we construct generators for major platforms and library types. Their outputs pass the standard randomness tests on every sequencing technology we tested, and for short-read sequencing the yield can exceed the information content of the genome reconstructed from the same run. Because statistical tests cannot establish unpredictability, we develop a physical model of the source in the context of whole-genome sequencing and identify molecular mass and instrument-induced duplication as key mechanisms of bias and dependence. Using a simple ",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.04304",
+      "version": "1",
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "authors": [
+        "Saar Shoer",
+        "Etowah Adams",
+        "Robert Steele",
+        "Mohammed AlQuraishi"
+      ],
+      "published": "2026-12-02T18:38:22Z",
+      "updated": "2026-12-02T18:38:22Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.BM",
+        "q-bio.PE"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04304",
+      "comment": "40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshops: AI for Drug Discovery - Bridging the Translation Gap (AI4DD), and Generative and Experimental Perspectives for Biomolecular Design (GEM)",
+      "abstract": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.03943",
+      "version": "1",
+      "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
+      "authors": [
+        "Yoann Boget",
+        "Alexandros Kalousis"
+      ],
+      "published": "2026-12-02T14:47:31Z",
+      "updated": "2026-12-02T14:47:31Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.QM",
+        "stat.ML"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03943",
+      "comment": "",
+      "abstract": "Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. At finite step size, this incurs two approximations: an Euler discretization of the conditional flow and averaging conditional vector fields over the posterior. We show that neither is necessary. The exact conditional flow reduces to a Beta quantile map, which is faster to evaluate than the vector field and remains stable where the vector field collapses. Sampling an endpoint from the posterior and transporting toward it yields a sampler that preserves the per-position path marginals for any step size under the true posterior. This sampler belongs to a two-parameter design space of training-free samplers that also contains the deterministic transport map and the independent resampling. It also includes a corrector sampler on the simplex that contracts per-position errors. On DNA sequence design and molecular graph generation, a light corrector improves or matches DFM on all benchmarks, with large gains on molecular graphs.",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.03846",
+      "version": "1",
+      "title": "G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity",
+      "authors": [
+        "Thomas Gosney",
+        "Marios Impraimakis"
+      ],
+      "published": "2026-12-02T13:46:44Z",
+      "updated": "2026-12-02T13:46:44Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SP",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03846",
+      "comment": "27 pages, 12 figures. Accepted manuscript published in Measurement Science and Technology",
+      "abstract": "The artificial intelligence introduction to signal processing is constrained by the scarcity of labelled data, particularly for gait analysis which has a great impact in bio-measurement and progressive neurological conditions such as Parkinson's disease. Synthetic data augmentation, in which artificial training samples are generated to expand the effective dataset, offers a route around this constraint. This study develops a novel gait multi-conditional Wasserstein generative adversarial network (G2AN) with gradient penalty to generate synthetic vertical ground reaction force gait signals conditioned on Hoehn & Yahr severity stage and evaluate them as augmentation for downstream Parkinson's disease classification. Synthetic-data augmentation raised binary Parkinson's disease detection accuracy from 65% to 85% and four-class severity staging accuracy from 32% to 76%, with the largest gains observed on the most under-represented severity class. The approach suggests that generative augmentation may offer a tractable route to improving severity classification on extremely small gait datasets.",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.03664",
+      "version": "1",
+      "title": "Automated Platelet Subpopulation Analysis Using Deep Learning and Stability-Aware Clustering: Preliminary Study in Hemodialysis Patients",
+      "authors": [
+        "Michael Selasi Dzamesi-Fiagbenu",
+        "Aras Yurtman",
+        "Mandy Degasperi",
+        "Alexandre Rousseau",
+        "Anh Ho",
+        "Serge Treille",
+        "Bernard Gosselin",
+        "Anne-Sophie Bridoux",
+        "Karim Zouaoui Boudjeltia"
+      ],
+      "published": "2026-12-02T11:40:00Z",
+      "updated": "2026-12-02T11:40:00Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03664",
+      "comment": "",
+      "abstract": "Structural abnormalities of platelets, visible in microscopy images, could serve as biomarkers. Existing studies quantify such abnormalities with automated image analysis, but treat each subject's platelets as a single population, which may hide clinically relevant differences confined to subpopulations. To address this, we present a new stability-aware framework that discovers platelet subpopulations in phase-contrast microscopy images without using the diagnosis. The framework segments platelets using deep learning, extracts their morphological and textural features, and clusters them into subpopulations with k-means and Leiden algorithms. Unlike common clustering practice, which often chooses hyperparameters arbitrarily, the framework selects the clustering granularity systematically to maximize clustering quality and stability, and evaluates its finding on unseen subjects through circular cross-validation. Applied to 18 hemodialysis patients and 18 healthy volunteers, low-granularity clustering (k-means, k = 2) yields subpopulation proportions that differ significantly between the groups in most test sets. High-granularity clustering (k-means, k = 8; Leiden, r = 0.6) reveals fe",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2611.40991",
+      "version": "1",
+      "title": "GlycoGen: Glycan Structure Prediction with Crystallizing Flows",
+      "authors": [
+        "Romain Lacombe"
+      ],
+      "published": "2026-11-30T12:02:33Z",
+      "updated": "2026-11-30T12:02:33Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40991",
+      "comment": "Accepted at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026). 23 pages, 6 figures. Project page: https://romainlacombe.com/glycogen. Code and benchmark: https://github.com/rlacombe/GlycoGen",
+      "abstract": "Glycosylation is among the most abundant post-translational modifications in biology, governing cellular signaling and the foundational mechanisms of immunity. Because glycans cannot be sequenced from a genetic template, their structure must be inferred directly from tandem mass spectrometry (MS/MS). Modern instruments acquire 100 to 200 spectra per second, yet the prior open-vocabulary state of the art, GlycoBART, is a 207M autoregressive transformer whose sequential decoding precludes live acquisition and large-scale glycomics. Discrete Flow Matching and masked diffusion remove this sequential bottleneck by generating all token positions in parallel, provided a low-step sampler preserves structural accuracy. We introduce GlycoGen, a 50M-parameter Discrete Flow Matching model over fragment spectra, paired with Crystallizing Flows, a deterministic sampler that runs out-of-the-box via mixture embeddings with no retraining. Crystallizing Flows integrate per-token distributions on the simplex, snap each position to a one-hot vector once its argmax leaves the mask, and exit early once all positions crystallize. On the 76,774-spectrum CandyCrunch v2 benchmark, GlycoGen reaches 92.67% to",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2611.39907",
+      "version": "1",
+      "title": "Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet",
+      "authors": [
+        "Abhishek Sharma",
+        "Aleksej Zelezniak"
+      ],
+      "published": "2026-11-29T17:28:42Z",
+      "updated": "2026-11-29T17:28:42Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.CB",
+        "q-bio.GN",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39907",
+      "comment": "10 pages, 2 figures",
+      "abstract": "Conditional generative models that learn velocity fields over cell states to predict intervention effects have recently emerged across several areas of biology, including gene perturbation prediction, drug-treated cell imaging, protein dynamics, and cell reprogramming. However, their evaluations lack strong, interpretable baselines, which makes it difficult to establish what these models learn and where progress is needed. In gene-perturbation prediction, mean and linear models have become essential benchmarks for evaluating new methods. We extend this principle to conditional generative models, introducing interpretable baselines and three diagnostics. Our results show that simple baselines compete with or exceed published models on several of their own benchmarks. Moreover, although some models improve over condition-blind baselines, their predictions for unseen conditions are often closer to the outcomes of other conditions than to the intended ones. A model-free analysis reveals a potential common limitation: distances between condition descriptors are uncorrelated with distances between their corresponding observed outcomes.",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2611.38426",
+      "version": "1",
+      "title": "Reinforcement Learning for Antibiotic Stewardship in a Simulated Hospital Ward with Coupled Within-Host and Transmission Dynamics",
+      "authors": [
+        "Hsuan-Wei Lee",
+        "Te-Chun Liu"
+      ],
+      "published": "2026-11-28T01:58:53Z",
+      "updated": "2026-11-28T01:58:53Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG",
+        "physics.soc-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38426",
+      "comment": "5 figures. Code and trained model checkpoints available at https://github.com/dukee1213/amr",
+      "abstract": "Antimicrobial resistance is driven in part by how antibiotics are prescribed, which makes stewardship a central but difficult task. Each prescribing decision affects both the patient treated now and the resistance faced by the whole ward later. We study this trade-off with reinforcement learning. We build a virtual hospital ward that couples a dual-channel transmission model to a within-host competition between susceptible and resistant bacteria, where resistant bacteria carry a fitness cost. A prescriber agent, trained with Proximal Policy Optimization, chooses among antibiotics of different kill rate, cost, and residual activity against resistance, and optimizes a multi-objective reward that places treatment efficacy, resistance control, cost, and adverse effects on a common scale. The agent learns a severity-dependent, tiered strategy without a fixed severity-to-drug rule, although the reward's severity-dependent terms favor this pattern. In 50 evaluation episodes of a 200-slot, 30-day simulation, the PPO policy had a lower mean terminal ward-averaged resistant fraction than random prescribing (48.24% versus 62.63%) and a higher model-defined cure rate among ever-infected patien",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.05830",
+      "version": "1",
+      "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
+      "authors": [
+        "Keniel Peart",
+        "Joanna Grundy"
+      ],
+      "published": "2026-12-03T14:43:14Z",
+      "updated": "2026-12-03T14:43:14Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.GN",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05830",
+      "comment": "24 pages, 14 figures, 14 tables. Code, trained models and analysis outputs: https://github.com/keniel123/pathway-tracing",
+      "abstract": "Gene-level attribution is widely used to interpret transcriptomic cancer classifiers, yet the biological relevance of attribution-derived gene sets is difficult to separate from the effects of expression abundance. We present Prediction-to-Pathway Tracing, a framework that evaluates gene-level explanations through functional enrichment, expression-based comparisons, model randomisation and feature perturbation. A convolution-and-attention classifier trained on all 60,660 annotated gene features of TCGA RNA-seq profiles reaches 93.1% test accuracy over 33 tumour types. Gradient x input recovers established tissue-of-origin markers such as KLK3, ALB, TG and SFTPB and gives 54 associations with MSigDB perturbation signatures at FDR < 0.05, compared with a mean of 14.9 for expression-matched random gene sets; plain saliency gives none. Mean-expression rankings and attributions of untrained networks, however, also yield significant, type-specific and tissue-concordant associations above the same null. Feature perturbation distinguishes the trained attribution rankings from these controls: replacing the ten highest-ranked genes per tumour type lowers the classification margin by 28.6 and",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.05696",
+      "version": "1",
+      "title": "SVIPE: Sequentially Verified Prior Elicitation for Guaranteed Knowledge-Driven Bayesian Inference",
+      "authors": [
+        "Giulia Foroni",
+        "Olivier Humbert",
+        "Marco Lorenzi"
+      ],
+      "published": "2026-12-03T13:41:29Z",
+      "updated": "2026-12-03T13:41:29Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05696",
+      "comment": "",
+      "abstract": "Prior elicitation from large language models offers a scalable alternative to expert driven Bayesian workflow, but no existing framework offers formal guarantees that elicited knowledge will not degrade downstream Bayesian inference. We introduce Sequentially Verified Prior Elicitation (SVIPE), an agentic framework in which a Querying Agent, an Expert Agent, and a Verifier Agent interact in a closed loop: each knowledge claim generated by the Expert Agent must pass a calibrated evidence threshold enforced by the Verifier before it can update the prior distribution. We prove that SVIPE terminates in finite steps, monotonically improves the elicitation objective, and yields a prior that provably reduces labeled sample complexity relative to an uninformative baseline, while ensuring robustness to erroneous inputs. Experiments on real-world survival analysis benchmarks in oncology and cardiovascular disease confirm these theoretical properties and demonstrate consistent gains over unverified elicitation baselines, particularly in the low-data regime where prior quality most directly governs posterior behavior. SVIPE provides the first formal framework for knowledge-driven Bayesian infe",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.04584",
+      "version": "1",
+      "title": "Transferability of Spatiotemporal coVariance Neural Networks for Multiscale fMRI Analysis",
+      "authors": [
+        "Saurabh Sihag",
+        "Andrea Cavallo",
+        "Yucheng Zhu",
+        "Elvin Isufi",
+        "Gonzalo Mateos",
+        "Alejandro Ribeiro"
+      ],
+      "published": "2026-12-02T20:06:04Z",
+      "updated": "2026-12-02T20:06:04Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "eess.SP",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04584",
+      "comment": "Presented at Asilomar Conference (2026)",
+      "abstract": "Brain activity measured with functional magnetic resonance imaging (fMRI) can be represented at multiple spatial resolutions via different brain atlases. However, machine learning models are typically designed for a single resolution and cannot process data at other resolutions. We investigate the transference of spatiotemporal coVariance neural networks (STVNNs) across multiscale blood oxygenation level--dependent (BOLD) activity. STVNNs process multivariate time series using polynomials of the spatial covariance matrix combined with temporal convolutions. Because their number of learnable parameters does not depend on the number of regions, an STVNN trained at one resolution can be applied at any other resolution without retraining. Leveraging graphon theory, we show that if the multiscale data and their covariance matrices are discretizations of a common continuous limit, the outputs of an STVNN applied at resolutions $m_1$ and $m_2$ are close, with a bound that decays as $\\mathcal{O}\\big(m_1^{-(3ζ/2-1)} + m_2^{-(3ζ/2-1)}\\big)$ for $ζ\\in(2/3,1]$. On resting-state fMRI from the Human Connectome Project, an STVNN trained to forecast BOLD activity at one resolution retained its per",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.04269",
+      "version": "1",
+      "title": "A Compact Rooted-Tree ILP Formulation for the Balanced Minimum Evolution Problem",
+      "authors": [
+        "Brandon Leahy",
+        "Pavel Skums"
+      ],
+      "published": "2026-12-02T18:11:01Z",
+      "updated": "2026-12-02T18:11:01Z",
+      "primary_category": "q-bio.PE",
+      "categories": [
+        "q-bio.PE",
+        "math.OC",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04269",
+      "comment": "10 pages, 2 figures, 2 tables",
+      "abstract": "Balanced Minimum Evolution (BME) is a distance-based criterion for phylogenetic tree reconstruction whose exact optimization is NP-hard and computationally challenging. We introduce an integer linear programming formulation based on a binary encoding of rooted phylogenetic trees. Each taxon is represented by a root-to-leaf binary path and an attachment depth, allowing distances between pairs of leaves to be expressed in terms of their depths and those of their most recent common ancestors. Although the constraints are defined for rooted trees, the objective function represents the BME objective value of the corresponding unrooted tree. The resulting model uses $\\mathcal{O}(n^2L)$ variables for a prescribed maximum depth $L$, where $n$ is the number of taxa, and therefore requires $\\mathcal{O}(n^2\\log n)$ variables when $L=\\mathcal{O}(\\log n)$. This improves upon a previous unrooted formulation requiring $\\mathcal{O}(n^3)$ variables regardless of tree depth. Computational experiments on noisy additive, Euclidean, and biological data show that the proposed formulation is competitive on smaller instances and provides increasingly strong solutions relative to the existing formulation a",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.03343",
+      "version": "1",
+      "title": "HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design",
+      "authors": [
+        "Jae-Won Lee",
+        "Sang-Heon Lee",
+        "Seungjin Choi",
+        "Hyunjin Shin"
+      ],
+      "published": "2026-12-02T07:51:21Z",
+      "updated": "2026-12-02T07:51:21Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03343",
+      "comment": "Presented at the AI for Drug Discovery: Bridging the Translation Gap workshop, NeurIPS 2026. Code: https://github.com/mogam-ai/HydraFlow",
+      "abstract": "Designing 5'UTRs with desired translational properties requires searching a sequence space far larger than any assay can cover. Guided discrete generative models can steer samples toward a target property, but attaining the target does not establish that the samples resemble the sequences that naturally satisfy it. We present HydraFlow, a shared discrete-flow platform built on the RNA-pretrained HydraRNA encoder, and use it to conduct a controlled comparison of three classifier-free and three predictor-guided mechanisms for mRNA 5'UTR design. We test these methods on a 2D benchmark with a closed-form conditional and an MPRA library targeting mean ribosome load (MRL) and minimum free energy (MFE). An exact-posterior diagnostic shows that logit-level classifier-free guidance (Logit-CFG) and posterior-based discrete guidance matching (DGM-post) share the same ideal posterior at $γ$=1, yet DGM-post learns a correction closer to the oracle. In MPRA, predictor-guided methods achieve mean normalized Wasserstein-1 distances of 27% to 30% across MRL, MFE, and GC content, versus approximately 43% for classifier-free methods. These results highlight differences in distributional fidelity and ",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.02317",
+      "version": "1",
+      "title": "GPU-parallel flicker spectroscopy of red blood cell populations",
+      "authors": [
+        "Jorge Barcenilla González",
+        "Sandra Montalvo-Quirós",
+        "Claudia Varela-Guisasola",
+        "Carlos del Pozo-Rojas",
+        "Lorena Álvarez Pérez",
+        "Jose M. Sánchez Velázquez",
+        "Fernando Díaz de María",
+        "Francisco Monroy",
+        "Diego Herráez-Aguilar"
+      ],
+      "published": "2026-12-01T17:51:53Z",
+      "updated": "2026-12-01T17:51:53Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "cond-mat.soft",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02317",
+      "comment": "33 pages, 6 figures, 2 tables. Includes Supporting Material (5 figures, 3 tables)",
+      "abstract": "The spontaneous membrane fluctuations of red blood cells (RBCs), known as flickering, provide access to membrane mechanics within Helfrich's curvature-elasticity framework. However, contour-based flicker spectroscopy has remained predominantly a single-cell technique, limiting its applicability to population-scale studies. Here, we introduce GPU-parallel flicker spectroscopy to interrogate simultaneously all eligible RBCs within a conventional brightfield recording. Combining deep-learning-based cell selection with GPU-batched sub-pixel contour tracking and motion correction, the method preserves the spatial, temporal and modal structure of individual membrane fluctuations. Increasing the number of tracked cells from one to seven increases the tracking time by only 11%. An instrument-corrected, confined Helfrich model yields cell-resolved estimates of effective bending rigidity, tension and cytoskeletal confinement, complemented by spatially resolved descriptors of membrane dynamics. This multiscale representation transforms conventional videomicroscopy into mechanical maps of cell populations. We demonstrate the method on 4,729 RBCs from six healthy donors, resolving donor-depende",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.02191",
+      "version": "1",
+      "title": "Simulation to Experiment Generalization in Reconstruction-Free Electrical Impedance Tomography: Machine Learning Predictions of Object Properties from Voltage Measurements",
+      "authors": [
+        "Yasna Hajikarimian",
+        "Zahra Karimi",
+        "Natalie Verdugo",
+        "Joseph H Schwab",
+        "Hamid Ghaednia"
+      ],
+      "published": "2026-12-01T16:45:10Z",
+      "updated": "2026-12-01T16:45:10Z",
+      "primary_category": "eess.SP",
+      "categories": [
+        "eess.SP",
+        "physics.med-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02191",
+      "comment": "",
+      "abstract": "Electrical impedance tomography (EIT) is a noninvasive technique for estimating internal electrical conductivity distributions based on boundary voltage measurements. However, conventional image reconstruction continues to be challenging because the inverse problem is ill-posed. This study evaluates a deep learning method for direct localization and electrical characterization of inclusions without image reconstruction. A finite element model of a circular tank with 16 electrodes was used to generate 1 million numerical samples incorporating variations in inclusion position, size, conductivity contrast, background conductivity, excitation current, electrode contact impedance, and measurement noise. A two-branch one-dimensional convolutional neural network (1D-CNN) was trained exclusively on numerical inclusion data using 256 normalized differential voltage features to predict the inclusion's spatial region and logarithmic conductivity ratio. Evaluation on the held-out numerical test dataset yielded a region classification accuracy of 94.15% and a conductivity estimation coefficient of determination (R2) of 0.9261. When applied to experimental measurements at 100 kHz without retrain",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.01857",
+      "version": "1",
+      "title": "Tone transfer, not bit depth, governs the lesion-detectability cost of presentation processing in simulated for-processing mammograms: bit depth is free, the tone curve is not",
+      "authors": [
+        "Rana Saad",
+        "Achraf Toufah",
+        "Moulay Youssef El Hafidi"
+      ],
+      "published": "2026-12-01T14:09:15Z",
+      "updated": "2026-12-01T14:09:15Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01857",
+      "comment": "21 pages, 1 figure, 10 tables. Submitted to the Journal of the Royal Society Interface. Code and data: https://doi.org/10.5281/zenodo.23978515",
+      "abstract": "Mammography artificial intelligence is almost always trained on FOR PRESENTATION images, because FOR PROCESSING images are rarely retained, and the resulting loss is commonly attributed to reduced dynamic range. We tested that attribution on a 1,200-case simulated for-processing cohort (M-SYNTH) with a frozen 352-case test split, presenting identical exposures to a fixed feature bank with a gradient-boosted classifier as 16-bit detector-linear counts and as a presentation chain (logarithmic attenuation, percentile windowing, 8-bit requantisation). The area under the curve (AUC) was 0.7551 raw against 0.5476 processed, a paired difference of +0.2075 (95% CI +0.1334 to +0.2815; DeLong p = 4.0e-08), about twice the minimum detectable effect at the realised split. In an exploratory decomposition, bit depth had no detectable cost (8-bit linear 0.7739), while the logarithmic transfer alone cost 0.1777; inverting it restored 0.7551 exactly, and inverting from an 8-bit logarithm returned 0.7573. The logarithmic transfer removes no information this reader uses, only its readability, and recovery requires knowledge of the transfer function; the windowing step was not inverted. Simulated quan",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.01287",
+      "version": "1",
+      "title": "Light and living matter: from the optics of tissue to laser surgery",
+      "authors": [
+        "Giancarlo Reali"
+      ],
+      "published": "2026-12-01T08:49:17Z",
+      "updated": "2026-12-01T08:49:17Z",
+      "primary_category": "physics.optics",
+      "categories": [
+        "physics.optics",
+        "physics.bio-ph",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01287",
+      "comment": "37 pages, 16 figures. Companion to arXiv:2611.10171. Ancillary files: three animations and the Python codes that produce the figures",
+      "abstract": "A companion essay (arXiv:2611.10171) told how light interacts with transparent matter in the language of oscillating dipoles and retarded fields. Living tissue is a harder case: it is disordered on every scale from nanometres to millimetres, it contains strongly absorbing molecules, and it reacts to the energy it absorbs -- it warms, changes chemically, breaks. This text follows light into tissue with the same tools. Disorder turns the sideways scattering that cancels in glass into the dominant process, and order on a scale smaller than the wavelength explains why cornea and lens are transparent. The chromophores -- hemoglobin, melanin, water, the proteins and the nucleic acids -- are oscillators with broad bands; their spectra, together with scattering, fix how deep light of each colour penetrates and open the \"optical window\" of the red and near infrared. Laser light adds two controls that sunlight lacks, time and intensity, and with them the classical map of laser-tissue interactions: photochemical, photothermal, photoablative, photomechanical and plasma-mediated -- each reduced to a comparison of a few lengths and times. Ultrashort pulses end before the energy thermalizes, and ",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.00935",
+      "version": "2",
+      "title": "Commitment depth and the lifetime of nearly irreversible decisions in stochastic reaction networks",
+      "authors": [
+        "Sibo Peng",
+        "Chen Deng",
+        "Yuntao Zou",
+        "Ruixuan Li"
+      ],
+      "published": "2026-12-01T04:31:28Z",
+      "updated": "2026-12-03T11:04:56Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.DS",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00935",
+      "comment": "22 pages. Added Ruixuan Li as a coauthor",
+      "abstract": "Models of biochemical decisions often contain irreversible reactions, although the underlying chemistry is reversible. We add to every irreversible reaction of a stochastic mass-action network its reverse, with rate constant $\\varepsilon$ times a fixed positive number, and ask how long a state closed for the unperturbed dynamics survives. The commitment depth $k$ is the least number of reverse reactions on a path leaving a neighbourhood of a closed class $C$. When the neighbourhood is finite, the mean exit time is of order $\\varepsilon^{-k}$, a special case of Freidlin-Wentzell theory. We extend the law to infinite state spaces of gene-regulatory models. If a finite switch modulates a weakly reversible expression network with rates bounded above and below, and switch reactions do not change expression counts, then the mean exit time from every committed state is of order $\\varepsilon^{-k}$. The proof makes the shell construction from our proof of the Anderson-Kim conjecture uniform in $\\varepsilon$. Without the switch structure, weak reversibility inside $C$ and polynomial excursion bounds give the same scale for typical exit times, and a polynomial Lyapunov condition extends it to",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.00417",
+      "version": "1",
+      "title": "PathoInvariant-PD: Mechanism-Guided, Domain-Invariant Learning for Early Parkinson's Disease Detection from Blood Transcriptomes",
+      "authors": [
+        "Yassine Himeur",
+        "Khadija Slimani",
+        "Mohammad Abbadi",
+        "Shadi Atalla"
+      ],
+      "published": "2026-11-30T21:53:59Z",
+      "updated": "2026-11-30T21:53:59Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00417",
+      "comment": "11 pages, 5 figures, 2 tables. Accepted at the 2026 Artificial Intelligence and Cloud Computing Conference (AICCC 2026), Tokyo, Japan, December 18-21, 2026",
+      "abstract": "Blood gene-expression signatures of Parkinson's disease (PD) rarely reproduce across laboratories: effects are small, batches are diagnosis-unbalanced, whole blood is a cell mixture, and gene lists are unstable. We propose PathoInvariant-PD, a biologically constrained, domain-invariant neural network whose hidden layer is restricted to Reactome pathways (64,572 weights instead of $1.2\\times10^7$), with a gradient-reversal domain discriminator removing batch and site information, a cross-cohort consistency loss, a graph-smoothed pathway read-out, and Monte-Carlo-dropout ensembles for uncertainty. We re-process the 558 raw CEL files of GSE99039 (205 idiopathic PD, 233 controls, 37 batches) and harmonise two older-array cohorts (GSE72267, GSE6613). On the authors' partition PathoInvariant-PD reaches AUC 0.78, reproducing published results, but this regime is partly batch-driven: within-batch centring sends every baseline to chance. Holding out whole batches or sites, all methods fall to AUC of about 0.6 (PathoInvariant-PD 0.60; linear SVM 0.65). Externally, however, only PathoInvariant-PD does not degrade (AUC 0.68 and 0.69 vs. 0.57 for the SVM on GSE6613). Neuroinflammation/immune pa",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.00401",
+      "version": "1",
+      "title": "OpenNeuroPD: Uncertainty-Aware Differential Diagnosis of Parkinson's Disease from Blood Transcriptomes with Disentangled Representations and Conformal Abstention",
+      "authors": [
+        "Yassine Himeur",
+        "Khadija Slimani",
+        "Mohammad Abbadi",
+        "Shadi Atalla"
+      ],
+      "published": "2026-11-30T21:33:16Z",
+      "updated": "2026-11-30T21:33:16Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00401",
+      "comment": "11 pages, 4 figures, 8 tables. Accepted at the 2026 Artificial Intelligence and Cloud Computing Conference (AICCC 2026), Tokyo, Japan, December 18-21, 2026",
+      "abstract": "Blood transcriptomic signatures can separate idiopathic Parkinson's disease (PD) from healthy controls, but the largest study's signature also scored other neurodegenerative disorders (NDDs), namely Huntington's disease (HD), multiple system atrophy (MSA) and progressive supranuclear palsy (PSP), like PD ($p=0.58$). These mimics drive misdiagnosis, so such a biomarker answers the wrong question. We present OpenNeuroPD, a hierarchical open-world system that (i) learns a shared neurodegeneration latent and a PD-specific latent, decorrelated by a cross-covariance penalty; (ii) composes two calibrated stages (is the profile pathological? is the evidence PD-specific?) into a three-way differential; and (iii) abstains through split conformal prediction when evidence is insufficient. On GSE99039 (233 controls, 205 PD, 47 other NDD), under repeated cross-batch and within-batch validation, we reproduce the specificity failure of closed-world classifiers (PD-vs-NDD AUROC 0.49-0.56). OpenNeuroPD matches the best baseline on PD-versus-control AUROC (0.61 cross-batch, 0.70 within-batch) while raising PD-vs-NDD AUROC to 0.56 and 0.63 ($p=0.001$), halving the NDD false-positive rate at 90% contro",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.41579",
+      "version": "1",
+      "title": "DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion",
+      "authors": [
+        "Hyoungseo Son",
+        "Seungmoon Song"
+      ],
+      "published": "2026-11-30T16:37:50Z",
+      "updated": "2026-11-30T16:37:50Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.GR",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41579",
+      "comment": "25 pages, 5 figures. Project page: https://diffneusim.neumove.org/",
+      "abstract": "Neuromechanical simulation can advance research in human biomechanics and motor control, but detailed models remain computationally expensive. We present DiffNeuSim, a GPU-accelerated differentiable simulator of full-body musculoskeletal dynamics with 356 Hill-type muscles, elastic tendons, skeletal dynamics and ground contact. Across 4,096 parallel worlds, one RTX 4090 runs simulations at approximately 8,800 times real time in aggregate, or 3,800 times with gradients. We used a common gradient-based policy learning algorithm and neural network architecture across all muscle-driven tasks. Imitation policies learned diverse recorded motions from scratch within minutes, and generalist imitation achieved 93.5% success in 14.2 min, surpassing a model-free reinforcement learning benchmark with an estimated 1,300-fold training speedup while matching its tracking accuracy. Walking and running emerged within about 18-30 min without prescribed gait patterns or engineered control structures, enabling an LLM-assisted search of 42 reward settings within half a day. Predictive locomotion reproduced human-like walking kinematics, kinetics and muscle activations, a U-shaped walking cost-of-transp",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.40192",
+      "version": "1",
+      "title": "Deep Image Prior for Ill-Posed CT Reconstruction With Case-Specific and Patch-Group Priors",
+      "authors": [
+        "Ziyu Shu",
+        "Xin Qian",
+        "Zhixin Pan",
+        "Shuang Zhou",
+        "Liuxing Shen",
+        "Jingxuan Zhu",
+        "Zhaozheng Yin",
+        "Tiezhi Zhang"
+      ],
+      "published": "2026-11-30T00:21:49Z",
+      "updated": "2026-11-30T00:21:49Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "cs.LG",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40192",
+      "comment": "",
+      "abstract": "Background: Deep image prior (DIP) enables computed tomography (CT) reconstruction without offline training but is sensitive to network input and incomplete measurements. DIP may retain artifacts from reference-image inputs. Purpose: To develop prior-information-enhanced DIP (PIE-DIP) for sparse-view and limited-angle CT using measurement-derived structure and selective local reference information. Methods: PIE-DIP constructs a case-specific input from measured projections, combining the linear prior of back-projection with DIP's nonlinear architectural prior. A collaborative patch-group constraint exploits reconstruction self-similarity and optional position-independent matching to reference patches. A scheduled dictionary progressively shifts from reference-derived to reconstruction-derived patches to limit reference artifacts. Evaluation used the FORBILD phantom, simulated projections of LIDC-IDRI patient CT images, measured cheese and walnut CT data from the Finnish Inverse Problems Society, and SPARE Challenge Monte Carlo-simulated and clinical Varian raw projections for single-phase few-view reconstruction. Comparators included iterative, reference-guided, and DIP-based metho",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.38486",
+      "version": "1",
+      "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
+      "authors": [
+        "Liyang Zhu",
+        "Jonathan D. Jou",
+        "Allen C. McBride",
+        "Bruce R. Donald"
+      ],
+      "published": "2026-11-28T03:48:39Z",
+      "updated": "2026-11-28T03:48:39Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.DS",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38486",
+      "comment": "",
+      "abstract": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility for quantitative accuracy. We introduce PACK*, a randomized algorithm that formulates partition function evaluation as a statistical estimation problem to drastically reduce the number of expensive local minimizations. To estimate partition functions via importance sampling, we construct a cheaper distribution called the L-distribution, over RC assignments. Dynamic programming on the branch decomposition exactly computes its normalization constant and enables independent sampling for importance reweighting. PACK* learns the L-distribution and yields finite-sample confidence intervals for the partition functions. The probability of reporting a",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.37759",
+      "version": "1",
+      "title": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+      "authors": [
+        "Zhiyu Wang",
+        "Jinling Yuan",
+        "Bingxin Zhou",
+        "Jin Li"
+      ],
+      "published": "2026-11-27T17:00:53Z",
+      "updated": "2026-11-27T17:00:53Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.37759",
+      "comment": "30 pages (10 pages of main text), 10 figures, 19 tables",
+      "abstract": "Autoresearch systems, which run experiments and improve their own results, have advanced mostly where every attempt can be scored quickly and cheaply, in runs of days and with no people after launch. Real research differs on all three counts, since it runs for months, its true evaluation is expensive and rare, and people take part throughout. We therefore ask whether autoresearch can keep improving over a month and what sustains it, whether it can work when true evaluation is scarce, and what human involvement it needs. To study these questions, we propose human-steered recursive improvement and implement it in Praxist-RA, a research assistant that couples a general human-interaction harness with the Praxist autoresearch harness. A human team steers and edits both harnesses, while the agent harness manages an evolving local proxy that stands in for the scarce official evaluation. We ran this system for a month on the Virtual Cell Challenge 2026, which has a hidden validation grader that allows two submissions a day and a held-out test grader that scores each team's final entry once, when the challenge closes. The resulting model, VenusCell, raised the official validation score from",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.37221",
+      "version": "1",
+      "title": "MKC: Exact k-mer Counting into a Compact Cache-Line Cuckoo Index",
+      "authors": [
+        "Kamila Szewczyk"
+      ],
+      "published": "2026-11-27T10:39:36Z",
+      "updated": "2026-11-27T10:39:36Z",
+      "primary_category": "cs.DS",
+      "categories": [
+        "cs.DS",
+        "cs.PF",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.37221",
+      "comment": "",
+      "abstract": "Querying the counts of individual k-mers is an essential step of assembly evaluation and metagenomic classification. Disk-based counters such as KMC 3 count in bounded memory but write sorted lists that are slow to query, whereas hash-based counters such as Hackgap hold large in-memory tables for all distinct k-mers. In this paper, we propose an exact canonical k-mer counter called MKC for k <= 32, which builds a static hash table of counts in the manner of a disk-based counter. MKC distributes the k-mers into bins by minimizer and counts each bin by sorting the hashes of its k-mers in cache. Subsequently, it assembles a two-choice cuckoo table of 64-byte buckets, in which each record stores a quotient of an invertible hash and a count field of variable width, and buckets of mostly unique k-mers store their quotients via Elias-Fano coding. We apply MKC on ten genomes and read sets. The results show that the index of a human genome takes 37.4-42.5 bits per distinct 31-mer, counts included, and that most lookups read one cache line. With 16 threads, MKC builds its index 1.6-8.0 times faster than KMC 3 and 5.6-42.4 times faster than Hackgap, indexes a human genome in 8.9 s with a peak",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.36810",
+      "version": "1",
+      "title": "ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching",
+      "authors": [
+        "Ruoyu Wang",
+        "Xinyu Wang",
+        "Tiejun Li"
+      ],
+      "published": "2026-11-27T02:32:01Z",
+      "updated": "2026-11-27T02:32:01Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.36810",
+      "comment": "50 pages, 13 figures, 12 tables",
+      "abstract": "Biological population dynamics are often unbalanced, involving simultaneous changes in cellular states and population abundance. Existing unbalanced flow-matching methods typically rely on cone geometry-based loss formulations. While mathematically consistent, these formulations often induce biologically unfavorable state evolutions. We propose Extended Space Flow Matching (ESFM), which lifts unbalanced dynamics into conservative transport in an extended space of state and log mass. This jointly models state transitions and abundance changes as a single conservative process, enabling prescribed conditional paths to be integrated with compatible endpoint couplings and simulation-free flow matching objectives. For linear interpolation of state and log mass, ESFM admits an analytical reduction to a tractable optimal transport formulation. On synthetic and real single-cell snapshot datasets, ESFM accurately predicts both state and abundance dynamics. Extended space formulations thus offer a flexible, biologically preferred framework for unbalanced flow matching.",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2611.36648",
+      "version": "1",
+      "title": "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
+      "authors": [
+        "Moonseong Jeong",
+        "Prateek Anand",
+        "Simon A. Lee",
+        "Sungjoo Han",
+        "Zhengtong Liu",
+        "Sriram Sankararaman"
+      ],
+      "published": "2026-11-26T21:05:31Z",
+      "updated": "2026-11-26T21:05:31Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM",
+        "stat.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.36648",
+      "comment": "Accepted to the Machine Learning for Health (ML4H) 2026 Proceedings track; to appear in PMLR volume 346. 28 pages (9 main text), 5 figures, 27 tables. Code: https://github.com/bronsonj98/recognition-delay",
+      "abstract": "A condition can be present for years before its diagnosis enters the electronic health record, so machine learning models trained and evaluated on diagnosis codes may learn who is recognized rather than who has the disease. We measured this recognition delay in 186,449 UK Biobank participants whose blood was assayed at enrollment regardless of clinical need. Between 19% (diabetes) and 62% (anemia) of participants with values in the disease range had no diagnosis or treatment record, and for chronic kidney disease and anemia, recording caught up slowly. Recording was also selective, as it could be predicted from the pre-enrollment record. Anemia was recognized more often in the most deprived and in non-white participants after adjustment for severity. In case finding, the task of choosing which people without a diagnosis to test, gradient-boosting models trained on recorded diagnoses found about a quarter fewer people with disease-range values than models trained on the enrollment assays. Among anemia boosting models trained on different labels, the one that best predicted later diagnoses had the lowest AUROC for anemia-range hemoglobin at enrollment. Recorded diagnoses are therefor",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.06250",
+      "version": "1",
+      "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
+      "authors": [
+        "Andrey Zakharov"
+      ],
+      "published": "2026-12-03T18:42:49Z",
+      "updated": "2026-12-03T18:42:49Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "physics.bio-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.06250",
+      "comment": "pages 17-29, in Russian",
+      "abstract": "In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in the intracellular and extracellular environment (potassium, organic anions, sodium, and chlorine) and corresponding electrical potential. The main attention is paid to the conservativeness of the numerical scheme required for the correct description of the transition between physiological and pathological equilibria in limited extracellular space conditions which remain poorly investigated both experimentally and theoretically. The created model provides high efficiency and accuracy due to the compactness of the numerical scheme and the choice of the optimal method of coupling flows at the interfaces (cytoplasm-membrane, membrane-extracellular medium) and at the outer boundaries of the simulated space. The conservation of matter in the system is achieved through the implementation of a balance-based approach for the Nernst-Planck-Poisson equations with discontinuous coefficients. The model allows calculating not only equilibrium potentials but also detailed dynamics of ion concentrations and potentials during shor",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.05256",
+      "version": "1",
+      "title": "Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states",
+      "authors": [
+        "Amir Asiaee"
+      ],
+      "published": "2026-12-03T08:42:31Z",
+      "updated": "2026-12-03T08:42:31Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN",
+        "stat.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05256",
+      "comment": "26 pages, 6 figures, 3 tables; supplementary information (10 pages, 4 figures, 5 tables) appended. Code: https://github.com/AsiaeeLab/tcell-context-regulation",
+      "abstract": "Transcriptional coactivators are modeled as uniform activators, yet deleting MED12 raises CD25 (IL2RA) in resting human CD4$^+$ T cells while lowering it after stimulation. Across three human CD4$^+$ T-cell perturbation studies, losing Mediator kinase-module (MED12, CCNC) or SAGA core subunits raises 72 genes at rest yet lowers them after stimulation. This switch spans 42 opposite-direction genes and five surface receptors, including BTLA and TCR$αβ$. Activation matching cut stimulated IL2RA loss by 78.0% while preserving immune-brake contrasts (PTPN22, SLA, BTLA). MED12 and SAGA loss converged on H3K27ac enhancer remodeling ($r=0.702$) and a shift from resting (KLF2/FOXO1) to stimulated (IRF2/CBFB/BATF) transcription factors. CDK8/19 inhibition diverged from MED12 loss, revealing a non-enzymatic role. Switching genes enriched in IL-2/STAT5 and autoimmune loci, while MED12 loss cut Th2/Th17 cytokines, raised CXCL9/CXCL10, and gave fourfold apoptosis resistance. Coactivator perturbations must be tested across cell states, distinct from kinase blockade.",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.04555",
+      "version": "1",
+      "title": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
+      "authors": [
+        "Anirban Sarkar",
+        "Alejandra Duran",
+        "Peter K Koo"
+      ],
+      "published": "2026-12-02T19:34:56Z",
+      "updated": "2026-12-02T19:34:56Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN",
+        "cs.AI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04555",
+      "comment": "46 pages, 5 figures, 24 tables, accepted to the 40th Conference on Neural Information Processing Systems (NeurIPS 2026)",
+      "abstract": "Oracle-guided biological sequence design must improve predicted function without moving outside the sequence distribution where the oracle is trustworthy. We introduce Generative Population Annealing (GPA), a test-time sampler for sequence design with a frozen generator and frozen oracle. GPA uses established annealed sequential Monte Carlo machinery in an outer loop over completed sequences. Effective sample size determines the reward increment, after which sequences are reweighted, systematically resampled, and mutated through a model-specific operation supplied by the frozen generator. The terminal population is retained for downstream selection. A reward-tilted prior provides the theoretical reference; practical variants modify the proposal or objective to trade activity, specificity, fidelity, and diversity. Across enhancer and promoter benchmarks, GPA scales to thousands of sequences and is competitive with inference-time samplers, gradient-based editors, tree-search diffusion, and reward-fine-tuned generators. The same inference loop is evaluated with masked discrete-diffusion and autoregressive DNA generators. Within a fixed inference configuration, varying the terminal rew",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.04168",
+      "version": "1",
+      "title": "High-speed digital holography reveals propagating Doppler patterns on human skin",
+      "authors": [
+        "Zacharie Auray",
+        "Yann Fischer",
+        "Maxime Boy-Arnould",
+        "Léo Puyo",
+        "Guilhem Baechler",
+        "Basile Malbois",
+        "Jules Guillou",
+        "Adrien Gordon",
+        "Michael Atlan",
+        "Michael Atlan"
+      ],
+      "published": "2026-12-02T16:59:28Z",
+      "updated": "2026-12-02T16:59:28Z",
+      "primary_category": "physics.optics",
+      "categories": [
+        "physics.optics",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04168",
+      "comment": "",
+      "abstract": "Ultrahigh-speed digital holography reveals sharply delineated, propagating dark ridges on human periocular skin, a few millimetres thick under the reported imaging conditions. Interferograms acquired at approximately 16,000 frames/s were analyzed in 32-frame windows with a stride of 16 frames. Directional laser Doppler holography (LDH) composites encode positive and negative zeroth spectral moments in red and blue, respectively. Recordings of three volunteers including eyelid opening reveal curved fronts with opposite Doppler spectral asymmetries on either side, compatible with Rayleigh-type surface motion or more complex superpositions of mechanical waves. Dark ridges may result from low-frequency signal rejection near projected-velocity nodes or from attenuation of broadened Doppler spectra during rapid tissue motion and deformation. The maximum visually estimated apparent ridge speed is approximately 5 m/s and need not correspond to a mechanical-wave velocity. Repeated brief pencil-tip contacts in Volunteer 3 systematically produced a localized dark fringe centered on the contact point. These observations motivate wave-based and deformation-sensitive optical elastography.",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.03922",
+      "version": "1",
+      "title": "A Multifidelity Monte Carlo Framework for Estimating Expectations of Photon Dose Functionals Under Uncertainty",
+      "authors": [
+        "Catharine H. Clark",
+        "Dániel K. Hajnal",
+        "Mohammad Hussein",
+        "Ana Lourenço",
+        "Tristan Pryer"
+      ],
+      "published": "2026-12-02T14:33:49Z",
+      "updated": "2026-12-02T14:33:49Z",
+      "primary_category": "math.NA",
+      "categories": [
+        "math.NA",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03922",
+      "comment": "27 pages, 6 figures",
+      "abstract": "Assessing photon radiotherapy plans under uncertain delivery requires estimates of expected target irradiation, target coverage and dose to sensitive organs. These quantities are functionals of a spatial dose field, and nonlinear coverage statistics must be evaluated for each physical input. Repeated high-fidelity Monte Carlo transport calculations can make this expectation-estimation problem expensive. We combine them with correlated, less costly collapsed cone convolution--superposition calculations through an independently piloted multifidelity estimator. The pilot learns a control coefficient and selects the sampling allocation, while additional collapsed cone observations estimate the control expectation. An exact conditional variance decomposition accounts jointly for the learned coefficient and allocation; averaging over the pilot gives the unconditional variance. Independent estimation samples also provide an unbiased variance estimator. Paired clinical dose-engine responses demonstrate substantial gains in estimation efficiency for target and organ-at-risk summaries, including nonlinear dose-volume measures. Numerical benchmarks with exact reference expectations connect th",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.03627",
+      "version": "1",
+      "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+      "authors": [
+        "Zhenyu He",
+        "Xihao Piao",
+        "Lingwei Zhu",
+        "Zheng Chen"
+      ],
+      "published": "2026-12-02T11:10:46Z",
+      "updated": "2026-12-02T11:10:46Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03627",
+      "comment": "15 pages, 5 figures",
+      "abstract": "Reliable agent-driven bioinformatics requires analytical choices that fit the scientific question and corrective actions that preserve the intended analysis. Overall task scores reveal little about where these decisions fail. Here we introduce VerioBench to assess workflow selection and failure recovery in 290 human-reviewed cases derived from 66 public Snakemake workflows. Decisions are tested in fixed contexts with reviewed answers withheld. Across five agent configurations, none identified the reviewed workflow in more than half of selection tasks, and most first-call errors placed it outside the top five. In recovery, one response in ten matched only the reviewed diagnosis or action. In a separate 121-task cohort run with Verio, 97 tasks completed their submitted targets and 92 met the whole-task criterion. Of 23 recorded non-passes, 18 occurred before target completion. Together, these evaluations distinguish decision failures from execution barriers and scoring-rule mismatches.",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.02877",
+      "version": "1",
+      "title": "Certify the decision, not the outcome: Bayesian experimental design on search graphs",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "published": "2026-12-01T23:03:31Z",
+      "updated": "2026-12-01T23:03:31Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02877",
+      "comment": "",
+      "abstract": "An initial action can be optimal without its best continuation being known. Conventional Monte Carlo tree search duplicates shared continuations when unfolding graphs into trees, while naive transposition handling can compromise convergence guarantees. Bayesian optimization typically targets optimal outcomes rather than the commitments that preserve access to them. We introduce Joint Root Certification, a framework for establishing that an initial commitment retains access to an ε-optimal outcome. An exact characterization of decision regret reveals how shared reachability changes which information must be acquired. Combined with correlated uncertainty modeling, this characterization unifies Bayesian experimental design, adaptive graph expansion, and statistical certification, determining what to measure, where to explore, and when to stop. We establish finite-sample guarantees, develop distribution-free validation robust to model misspecification, and prove an exponential separation between decision certification and outcome identification in discovery complexity. Experiments spanning synthetic graphs, protein engineering, agentic workflow optimization, and combinatorial game sear",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.02854",
+      "version": "1",
+      "title": "Distance sampling with acoustic classification confidence scores",
+      "authors": [
+        "Alison Johnston",
+        "Vincent Lostanlen",
+        "Tiago A. Marques",
+        "Oliver Metcalf",
+        "Danielle Harris",
+        "Morgan Ziegenhorn",
+        "Sophie Palmer",
+        "Bronte Stones",
+        "Simon Dobson",
+        "Stephen T. Buckland",
+        "Holger Klinck",
+        "Martin Cox"
+      ],
+      "published": "2026-12-01T22:29:26Z",
+      "updated": "2026-12-01T22:29:26Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02854",
+      "comment": "39 pages, 5 figures, 3 supplementary figures, 4 supplementary tables",
+      "abstract": "Acoustic surveys are increasingly valuable for monitoring biodiversity. However, current analyses typically do not estimate detectability or use information from the machine learning classifier. We present an extension of distance sampling that uses the confidence scores from a machine learning classifier to estimate detectability and density of vocalisations. We model both the probability of detection and the classifier confidence score as functions of distance to the sound source. These functions are then used to define an effective area surveyed similar to traditional distance sampling. We propose a two-stage survey design in which the first survey uses known distances to parameterise the models of detection and classifier confidence score. These estimates are applied to data collected from passive acoustic sensors to estimate the density of species vocalisations. Simulations show that our method produces more precise estimates of vocalisation density than using a threshold on the confidence scores. However, when there is substantial unmodelled heterogeneity in the relationship between confidence score and distance, there is a small negative bias in estimates of vocalisation den",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.02693",
+      "version": "1",
+      "title": "When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and Scaling with cuDDL",
+      "authors": [
+        "Tim Dortmann",
+        "Markus Vieth",
+        "Bertil Schmidt"
+      ],
+      "published": "2026-12-01T20:03:41Z",
+      "updated": "2026-12-01T20:03:41Z",
+      "primary_category": "cs.DC",
+      "categories": [
+        "cs.DC",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02693",
+      "comment": "13 pages, 9 figures, 9 tables. Source code: https://github.com/tdortman/cuDDL/",
+      "abstract": "A GPU shortens all-pairs genome comparison only when it accelerates stages on the end-to-end critical path. At hundreds of thousands of microbial genomes, the largest stage is $O(N)$ gzip inflation, $O(N^2)$ comparison, or $O(N^2)$ durable writes. When CPU and GPU comparators both saturate the drive, GPU compute saves no search time, though faster ingest still cuts wall time. We present cuDDL, an open-source C++20/CUDA library for 16-bit DynamicDemiLog (DDL) sketching, bit-sliced comparison, indexing, and multi-GPU I/O, evaluated on an RTX 5090 workstation, a GH200, and A100 cluster nodes. We report three findings. (1) Model overlap before optimizing kernels. A zero-parameter overlap model calibrated from isolated 100k and storage tests predicts extrapolated local-storage GPU runs within 2.5% total error inside its upfront validity domain, and predicts our matched CPU port within 2% end to end. Upfront checks flag non-interleaved tmpfs and shared Lustre before a run starts (8.4% unfiltered error across all 45 GPU workloads). (2) Shrink output before buying GPU time. On a 1.2-1.5 GB/s NVMe drive, 72- and 128-core CPUs running our bit-sliced comparator tie the GPU on dense search and",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.01185",
+      "version": "1",
+      "title": "Simulation-based evaluation of 4D track reconstruction performance for a prototype time-of-flight ion Computed Tomography setup using Corryvreckan",
+      "authors": [
+        "Harald Handerkas",
+        "Tetyana Galatyuk",
+        "Yevhen Kozymka",
+        "Julia Müllner",
+        "Jerzy Pietraszko",
+        "Thomas Bergauer",
+        "Albert Hirtl",
+        "Felix Ulrich-Pur"
+      ],
+      "published": "2026-12-01T07:36:07Z",
+      "updated": "2026-12-01T07:36:07Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "physics.ins-det"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01185",
+      "comment": "Preprint submitted to Frontiers in Detector Science and Technology. Frontiers is not responsible for any errors or omissions in this version of the manuscript or any version derived from it",
+      "abstract": "Ion computed tomography offers the potential to reduce range uncertainties in ion beam therapy by directly measuring the relative stopping power, thereby avoiding uncertainties associated with the conversion of Hounsfield units to relative stopping power in conventional X-ray-based imaging approaches. Within this work, a simulation framework based on OpenGATE was established for a prototype time-of-flight ion computed tomography setup. The framework incorporates single- particle track reconstruction capabilities using Corryvreckan, a reconstruction framework for test beam data. Simulations for particle rates ranging from 1E6 to 1E8 Hz have been performed for the case without material present in the system as well as for 5 cm thick phantoms consisting of water, bone and lung. From the time-of-flight of the reconstructed tracks, the corresponding water equivalent thickness of the simulated phantoms was evaluated. For particle rates up to 5E7 Hz, more than 89 % of reconstructed tracks were shown to be correctly reconstructed from a single primary particle. At particle rates exceeding 5E7 Hz, the time window defining the set of potential hits for track reconstruction in Corryvreckan in",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.01058",
+      "version": "1",
+      "title": "Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry",
+      "authors": [
+        "Zixin Zhuang",
+        "Benjamin S. Mashford",
+        "T. Daniel Andrews"
+      ],
+      "published": "2026-12-01T06:08:51Z",
+      "updated": "2026-12-01T06:08:51Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01058",
+      "comment": "Accepted at NeurIPS 2026",
+      "abstract": "Flow cytometry is the primary assay for single-cell immune profiling, yet cross-study modelling remains under-explored. The challenge is two-fold: Studies measure different marker panels, inducing feature-space inconsistency, while batch effects shift signals even on shared markers, making transfer harder than in vision or language where input spaces are stable. We conduct a large-scale empirical study, pretraining an encoder on 89,324 samples from 112 public studies spanning 525 distinct marker panels. We evaluate it frozen --- isolating representation quality from task-specific adaptation, on five clinical tasks under a taxonomy of panel-overlap conditions, including three panel-zero-shot tasks whose marker panels were unseen during pretraining, and one negative control with no expected discriminative signal. We further characterise transfer across scaling axes and probe robustness to marker removal at test time. Despite heterogeneity that disrupts direct transfer, the frozen encoder matches or exceeds in-distribution specialist encoders on 4 of 5 tasks, including all three novel-panel tasks, and behaves as expected on the negative control. Scaling analyses reveal saturation in b",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.00791",
+      "version": "1",
+      "title": "Inference-time Steering in Biological Design with Multimodal Meta Flow Maps",
+      "authors": [
+        "Ulrik Unneberg",
+        "Shiyi Wang",
+        "Dinko Franceschi",
+        "Ziyu Xiong",
+        "Boris Kozinsky",
+        "Ellen D. Zhong",
+        "Michael S. Albergo"
+      ],
+      "published": "2026-12-01T02:47:27Z",
+      "updated": "2026-12-01T02:47:27Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00791",
+      "comment": "52 pages (14 main text), 12 figures, 34 tables. Project page: https://tullebulle.github.io/projects/multimfm",
+      "abstract": "Biological design problems naturally have continuous (e.g. molecular structures), discrete (e.g. DNA residue types) and often both modalities (e.g. protein structure-sequence co-design). Diffusion and CTMC-based methods have been developed for multimodal generation, and, for cross-modal tasks, the two are typically combined. However, it remains challenging to adapt these methods at inference-time to fulfill design constraints. Recent developments of one-shot samplers such as Meta Flow Maps (MFM) have demonstrated high controllability for image generation, showcasing the power of inference-time steering with accurately estimated reward gradients. Here, we adapt Meta Flow Maps to biological domains, and develop an MFM framework both in discrete (dMFM) and multimodal settings (multiMFM). We demonstrate dMFM by designing DNA sequences with a target mechanical property. MultiMFM trained on the molecular datasets QM9 and GEOM-Drugs are applied to design molecules of a given physical property. Once distilled, a single sampler can steer its base generator toward new design objectives without retraining. On QM9, the same multiMFM sampler achieves lower mean absolute error than the published",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.00570",
+      "version": "1",
+      "title": "Claustrum identity-defined molecular templates of HAP constituents align with individual MRI-defined human brain connectomes in 1,135 people",
+      "authors": [
+        "Gennadi Glinsky"
+      ],
+      "published": "2026-11-30T23:49:36Z",
+      "updated": "2026-11-30T23:49:36Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00570",
+      "comment": "16 pages; 4 figures",
+      "abstract": "Identifying molecular processes associated with human brain connectivity would connect macroscale imaging phenotypes with mechanisms of regional differentiation and synaptic organization. Recent studies of hybrid assembly pathways (HAP) of endogenous multiprotein complexes nominate transcription-factor and protein-interaction networks as candidate contributors. Individual-by-individual analyses of MRI-derived structural connectomes from 1135 individuals were conducted, comprising 1065 Human Connectome Project (HCP) and 70 Lausanne project participants. An extensive search across global transcriptomic representations and protein-protein interactions focused on consensus templates of HAP constituents defined by identity to claustrum-referenced expression profiles in six cerebral lobes. Individual 68-parcel cortical connectomes were summarized as 15 between-lobe connectivity (BLC) categories. A panel of 63 HAP constituents was identified as molecular correlates of BLC. Connectomes of every participant in both cohorts had a positive raw Pearson alignment with every identity to claustrum-defined HAP template; all remained positive after fixed-distance adjustment. Alignment varied along ",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.40569",
+      "version": "1",
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "published": "2026-11-30T06:50:04Z",
+      "updated": "2026-11-30T06:50:04Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40569",
+      "comment": "",
+      "abstract": "Masked language modeling (MLM) has transformed biological sequence modeling by learning conditional token distributions. However, continuous biological measurements are often modeled through pointwise regression or numerical tokenization, limiting structured probabilistic inference. We introduce Probabilistic Output-Space Multimodal Alignment (POMA), a framework that unifies categorical MLM and mean squared error as special cases of a generalized masked likelihood objective over native observation spaces. By retaining predictive distributions, POMA connects heterogeneous pretrained foundation models through unit-invariant, reference-centered likelihood ratios. The statistical structure of these distributions naturally enables correlation-aware scoring, analytical conditioning, and Bayesian evidence propagation across biological candidates, supporting concurrent prediction, experimental acquisition, and property-conditioned generation. Extensive evaluations across molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics demonstrate the versatility of this framework. POMA thus establishes native predictive distributions as a reus",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.40524",
+      "version": "1",
+      "title": "Information-theoretic bounds and costs of antithetic control",
+      "authors": [
+        "Gašper Tkačik",
+        "Praful Gagrani",
+        "Mustafa Khammash"
+      ],
+      "published": "2026-11-30T06:03:55Z",
+      "updated": "2026-11-30T06:03:55Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40524",
+      "comment": "7 pages, 4 figures",
+      "abstract": "Biological feedback must control a fluctuating system with a fluctuating controller. We study antithetic integral feedback, whose performance depends primarily on the speed of relaxation and recovery after external perturbations. We show that, in the linear-noise approximation, this speed is bounded by directed information transmission rates from the system to the controller (sensing) and from the controller to the system (actuation); an optimal controller jointly minimizes both flows at each prescribed speed. At even smaller copy numbers, discrete sensing and rare actuator jumps produce different information scaling. Molecular and flux costs impose distinct constraints; in the slow limit, fixing these costs selects an optimal allocation between controller species. This work showcases deep connections between stochastic control and information flows in chemical reaction networks.",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.40065",
+      "version": "1",
+      "title": "From Algebraic Curves to Chemical Limit Cycles",
+      "authors": [
+        "Tomislav Plesa",
+        "Radek Erban",
+        "Armengol Gasull",
+        "Gheorghe Craciun"
+      ],
+      "published": "2026-11-29T21:03:40Z",
+      "updated": "2026-11-29T21:03:40Z",
+      "primary_category": "math.DS",
+      "categories": [
+        "math.DS",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40065",
+      "comment": "",
+      "abstract": "Algebraic limit cycles in planar chemical dynamical systems are investigated through their connection with real algebraic curves. General constructions are established for realizing algebraic ovals as hyperbolic algebraic limit cycles of chemical dynamical systems. This framework is used to construct a cubic chemical system with two algebraic limit cycles, a quartic system with four algebraic limit cycles, and a family of systems in which the number of algebraic limit cycles grows quadratically with the system degree. The framework is then specialized to chemical dynamical systems admitting reversible reaction-network realizations. In particular, the framework yields reversible cubic chemical systems with an algebraic limit cycle, a reversible quartic system with two algebraic limit cycles, and a family of reversible systems with quadratically many algebraic limit cycles relative to their degree. These results improve upon existing lower bounds for the maximal number of algebraic limit cycles in chemical dynamical systems of a given degree. Moreover, this work identifies special subclasses of polynomials and Harnack M-curves, and establishes connections between the topology of real",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.38715",
+      "version": "1",
+      "title": "PathGeneLink: Constructing Evidence-Grounded Gene-Histomorphology Associations toward Morphology-Grounded Evaluation of Virtual Molecular Predictions",
+      "authors": [
+        "Arjun Beniwal",
+        "David R. Chang",
+        "Cheng-Han Wu",
+        "Xuan Gong",
+        "Kun-Hsing Yu"
+      ],
+      "published": "2026-11-28T10:17:51Z",
+      "updated": "2026-11-28T10:17:51Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38715",
+      "comment": "",
+      "abstract": "Virtual spatial-transcriptomics models that infer gene expression from H&E are typically evaluated using gene-wise correlation and related measures comparing predicted with measured expression. These metrics quantify molecular agreement, but they do not test whether a predicted molecular state is consistent with the H&E-visible morphology expected from prior biological knowledge. We introduce PathGeneLink, an evidence-grounded human-AI pipeline for constructing directional gene-expression-to-histomorphology relationships for morphology-grounded evaluation. PathGeneLink first generates candidate relationships between gene functional classes, expression states, and named histomorphology, grounds them in biomedical literature, verifies the supporting evidence, and subjects them to clinician review. Of 333 assumptions reviewed by clinicians across 33 morphology features, 256 were retained. PathGeneLink then links these reviewed assumptions to individual genes by checking whether the gene's own evidence supports the biological function described in the assumption. We validate this gene-specific linking step against a blinded expert-clinician review of 379 gene-assumption pairs spanning ",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.38367",
+      "version": "1",
+      "title": "Mechanistic Modeling of mRNA Precipitation in Batch and Continuous Operation via Population Balance Models (PBMs)",
+      "authors": [
+        "Hasan Al-Mahayni",
+        "Rajan R. Bhawnani",
+        "Younghyeon Kim",
+        "Krystian Ganko",
+        "Maria del Carme Pons Royo",
+        "Allan S. Myerson",
+        "Richard D. Braatz"
+      ],
+      "published": "2026-11-27T23:31:53Z",
+      "updated": "2026-11-27T23:31:53Z",
+      "primary_category": "physics.chem-ph",
+      "categories": [
+        "physics.chem-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38367",
+      "comment": "46 pages, 8 figures; Supplementary Information included",
+      "abstract": "Messenger RNA (mRNA) therapeutics require scalable and cost-effective purification. Precipitation offers a promising alternative to chromatography, but its rational design requires understanding precipitate formation mechanisms. This article develops mechanistic population balance models (PBMs) for mRNA precipitation, calibrated using in-line concentration and chord length measurements for two constructs, COVID and Firefly Luciferase (FLuc). Conventional nucleation-and-growth models required unusually high supersaturation exponents to fit batch data and failed to predict the observed particle size response to reduced feed concentration. Instead, the data support aggregation-driven precipitate formation. A model combining primary nucleation, shear aggregation, and size-dependent breakage provides the best fit for both constructs according to the Akaike information criterion, with well-constrained posteriors for the estimated parameters. Size-dependent breakage improves model performance only together with shear aggregation, and their balance establishes a stable precipitate size. At half the feed concentration, the selected model reduces prediction error three-fold relative to Brown",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.38250",
+      "version": "1",
+      "title": "Broad-spectrum antiviral database (BSA-DB): a curated collection of broad-spectrum antiviral agents assembled by large language model mining and expert curation",
+      "authors": [
+        "Hovhannes Matevosyan",
+        "Narek Petrosyan",
+        "Levon Kharatyan",
+        "Iren Okminyan",
+        "Arman Kharatyan",
+        "Astghik Hakobyan",
+        "Vardan Harutyunyan",
+        "Mher Matevosyan",
+        "Hovakim Zakaryan"
+      ],
+      "published": "2026-11-27T20:07:58Z",
+      "updated": "2026-11-27T20:07:58Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38250",
+      "comment": "Accepted manuscript of the article published in Antiviral Research. 62 pages including supplementary material",
+      "abstract": "Viruses included in the World Health Organization R&D Blueprint priority list pose a continuing epidemic and pandemic threat, highlighting the need for rapidly deployable antiviral discovery resources. Broad-spectrum antivirals (BSAs), which are active against multiple viruses, represent promising starting points for pandemic preparedness, yet relevant bioactivity data remain fragmented across public databases. Here we present BSA-DB, a freely accessible resource comprising 13,194 compounds with reported activity $\\leq$ 10000 nM against at least two of 22 Blueprint viruses spanning 10 virus families (initially 23 viruses were selected, but Hantaan virus yielded no compounds meeting this criterion). BSA-DB was obtained from ChEMBL, PubChem and BindingDB, followed by systematic data curation and standardization of viral annotations. Cheminformatic analysis shows that the collection is chemically diverse rather than dominated by a few known antiviral chemotypes, and identifies recurrent scaffolds, structural clusters with broad virus coverage, and promising starting points for antiviral drug discovery. BSA-DB is available at https://bsadb.denovosciences.ai/ through an interactive web ",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.37729",
+      "version": "1",
+      "title": "PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners",
+      "authors": [
+        "Wojciech Zdeb",
+        "Mateusz Bała",
+        "Beatrix C. Hiesmayr",
+        "Konrad Klimaszewski",
+        "Michał Obara",
+        "Lech Raczyński",
+        "Roman Y. Shopa",
+        "Wojciech Krzemien"
+      ],
+      "published": "2026-11-27T16:44:44Z",
+      "updated": "2026-11-27T16:44:44Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "physics.ins-det"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.37729",
+      "comment": "26 pages, 8 figures",
+      "abstract": "The sensitivity of a positron emission tomography (PET) scanner depends on the source position, yet closed-form results for the two-photon geometric efficiency exist only on the scanner axis, and the off-centre behaviour remains debated. We present PET-GeoM, an exact method for the two-photon geometric efficiency at an arbitrary source position. For a cylindrical scanner, the resulting surface integral reduces analytically to a one-dimensional integral. The method, released as an open-source Python library, was validated against a geometric Monte Carlo (MC) model, compared with GATE simulations and an independent exact model, and applied to point and line sources and to organ-like regions in four clinical scanner geometries. PET-GeoM agrees with the MC reference within its statistical uncertainty and with the independent exact model to $5\\times10^{-9}$, at about 50 $μ$s per evaluation. For a point source, the efficiency depends jointly on the transaxial and axial position: in the central plane it decreases with transaxial offset, by 12% at 10 cm for a scanner with the dimensions of the Philips Vereos. The reported increase for line sources is due to axial averaging. For organ-like ",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.37495",
+      "version": "1",
+      "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+      "authors": [
+        "Jun Huo",
+        "Junjie Pang",
+        "Kai Liao",
+        "Ruofan Jin",
+        "Chuan Wang",
+        "Yue Wang",
+        "Xiaofeng Shi",
+        "Di Wang",
+        "Qiuyi Li",
+        "Yuan He",
+        "Yan Gao",
+        "Xiaorong Zhang"
+      ],
+      "published": "2026-11-27T14:09:28Z",
+      "updated": "2026-11-27T14:09:28Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.37495",
+      "comment": "",
+      "abstract": "We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model parameters across bioinformatics algorithm development and open-ended bioinformatics inquiry. During a multi-stage investigation, retrieved literature and empirical outcomes continually reshape how hypotheses, computational methods, and analytical workflows are judged and revised, separating whether a result was produced from whether it is admissible to support a conclusion. A central main agent sustains this self-correcting loop over a persistent research state through three coupled mechanisms: multi-branch evolution in explicit candidate search spaces that decouples branch selection from critique-guided revision; evidence-based control spanning pre-execution checks, layered post-execution review, completion gating, and independent outer-loop meta-review; and isolated subagent execution paired with a revisable timeline, hierarchical provenance-linked memory, and on-demand domain skills that update superseded interpretations while accumulating reusable experience. CytoCoScientist reduced three",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.37044",
+      "version": "1",
+      "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+      "authors": [
+        "Mo Chen",
+        "Junjie Pang",
+        "Adi Lin",
+        "Erpai Luo",
+        "Zhen Li",
+        "Yuxiang Li",
+        "Tao Qin",
+        "Haiguang Liu",
+        "Xuegong Zhang",
+        "Shaoshuai Li",
+        "Lei Wei",
+        "Qijin Yin"
+      ],
+      "published": "2026-11-27T08:07:36Z",
+      "updated": "2026-11-27T08:07:36Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.37044",
+      "comment": "",
+      "abstract": "Tissue function emerges from the spatial organization of cells across multiple scales. Local interactions shape the state of each cell, and their collective effects give rise to multicellular structures. Spatial transcriptomics (ST) now profiles millions of cells at known coordinates, making it possible to learn this organization from data. Most existing pre-training methods, however, focus on masked reconstruction at fixed masking rates to learn representations. Others generate cells autoregressively along an order that tissue does not have. Here we present SUDOKU, a spatial foundation model that learns tissue organization through spatial discrete denoising. SUDOKU represents cell states with a hierarchical vocabulary, and learns the distribution of hidden cell states given spatial context across a full masking range. This conditional formulation captures dependencies from local cellular interactions to coherent multicellular configurations without imposing a predefined order, and naturally unifies representation and generation as two inference regimes under full and partial observation. Pre-trained on a rigorously quality-controlled corpus of 49 million cells from 12 organs acros",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2611.36700",
+      "version": "1",
+      "title": "Multiway Analysis and Uncertainty Quantification of Muscle Activation Patterns",
+      "authors": [
+        "Elizabeth Newman",
+        "Andrea Arnold",
+        "Daniela Calvetti",
+        "Erkki Somersalo"
+      ],
+      "published": "2026-11-26T22:34:41Z",
+      "updated": "2026-11-26T22:34:41Z",
+      "primary_category": "math.NA",
+      "categories": [
+        "math.NA",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.36700",
+      "comment": "28 pages, 10 Figures",
+      "abstract": "The muscle recruitment problem in biomechanics characterizes all possible muscle activation patterns that correspond to an observed locomotion. Due to the inherent redundancy of the musculoskeletal system, the ensemble of possible activations defines a high-dimensional manifold that can be explored by stochastic sampling methods such as Markov chain Monte Carlo (MCMC). It has been hypothesized that the central nervous system (CNS) does not control each muscle separately, but for standard movements such as level walking, key muscles are activated in few synergetic groups, using the redundancy for fine tuning the motion and balance. In this work, we propose a low-rank tensor decomposition approach to extract muscle activation pattens from MCMC sample data that corresponds to given observed dynamics. The computed low-rank features capture the dominant dynamics and exhibit lower variability that the full MCMC realization of a specific component. This corroborates the current uncontrolled manifold hypothesis of how the CNS controls the skeletomuscular system. We further leverage the tensor approximations to design an efficient low-rank emulator of the MCMC sampler. We demonstrate the ap",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.05822",
+      "version": "1",
+      "title": "Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver",
+      "authors": [
+        "Yanglei Wu",
+        "Hossein S. Aghamiry",
+        "Jakob Schattenfroh",
+        "Carsten Warmuth",
+        "Yikun Wang",
+        "Lynn Savic",
+        "Rolf Reiter",
+        "Jing Guo",
+        "Ingolf Sack"
+      ],
+      "published": "2026-12-03T14:39:23Z",
+      "updated": "2026-12-03T14:39:23Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05822",
+      "comment": "",
+      "abstract": "Purpose: To improve the anatomical fidelity of multifrequency liver magnetic resonance elastography (MRE) by suppressing blood signal and reducing artifacts at vessel-parenchyma interfaces. Methods: We used a numerical liver phantom to investigate artifacts caused by shear vibrations in major hepatic vessels. Fifteen healthy volunteers underwent multifrequency liver MRE with and without blood signal suppression using delay alternating with nutation for tailored excitation (DANTE). Frequency-averaged maps of shear wave speed (SWS), a proxy for stiffness, and loss angle ($φ$) of the complex shear modulus were analyzed separately at low (10-25 Hz) and high (30-60 Hz) vibration frequencies. We assessed agreement between acquisitions after excluding vessel-affected voxels and quantified the extent of vessel-related artifacts. Results: In simulations, blood signal suppression reduced reconstruction artifacts near vessel-parenchyma interfaces. Blood-related SWS errors decreased at all simulated frequencies, with the largest absolute reduction at 10 Hz. In vivo, DANTE-MRE significantly reduced vessel-affected areas by 29.6% at high frequencies and 25.9% at low frequencies. SWS and $φ$ were",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.05808",
+      "version": "1",
+      "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014",
+      "authors": [
+        "Minjun Park"
+      ],
+      "published": "2026-12-03T14:31:06Z",
+      "updated": "2026-12-03T14:31:06Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05808",
+      "comment": "Previously posted on Research Square (Version 1): https://doi.org/10.21203/rs.3.rs-9238576/v1",
+      "abstract": "Wrist actigraphy can describe nocturnal rest-activity organization beyond average activity, but within-night state transitions remain under-studied in population samples. Using NHANES 2013-2014, we examined whether nocturnal rest-to-activity transition probability (P01), a movement-defined temporal statistic, was cross-sectionally associated with depressive symptom burden. P01 was calculated from complete, clock-aligned 10-minute blocks within a fixed 22:00 to 06:00 window; a transition required exact temporal adjacency, and states were defined by each participant's median block activity. P01 is not a circadian phase, period, or amplitude measure. PHQ-9 was scored from all nine items. HC3 ordinary least-squares models adjusted for age, sex, and BMI (Model 1; N=4,508) and additionally for poverty-income ratio, self-reported weekday sleep duration, and an actigraphy-derived WASO proxy (Model 2; N=4,048). P01 was positively associated with PHQ-9 in Model 1 (beta=10.12663, 95% CI 7.35564 to 12.89762) and Model 2 (beta=5.72278, 95% CI 2.47934 to 8.96622). Survey-weighted Model 2 was directionally consistent (beta=5.86690, p=0.0200). In exploratory five-fold cross-validation, adding P01 ",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.05806",
+      "version": "1",
+      "title": "In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions",
+      "authors": [
+        "Yanglei Wu",
+        "Yishi Wang",
+        "Jakob Schattenfroh",
+        "Tom Meyer",
+        "Carsten Warmuth",
+        "Jakob Ludwig",
+        "Michael Fedders",
+        "Mehrgan Shahryari",
+        "Melanie Estrella",
+        "Guillaume Fle",
+        "Lynn Savic",
+        "Ingolf Sack"
+      ],
+      "published": "2026-12-03T14:30:09Z",
+      "updated": "2026-12-03T14:30:09Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05806",
+      "comment": "",
+      "abstract": "MRI-derived measures of tissue volume, water diffusivity, myelin-associated macromolecular properties, and viscoelasticity provide complementary information about brain tissue. The limited spatial resolution of conventional magnetic resonance elastography (MRE) has hindered its integration with high-resolution multiparametric MRI. We developed a multifrequency 3D MRE sequence on a clinical 3 T scanner and combined it with T1-weighted, diffusion-weighted, and inhomogeneous magnetization transfer imaging. All four sequences used 3D acquisitions with 1-mm isotropic resolution and whole-brain coverage. We applied the protocol in 28 healthy volunteers (8 female) aged 23-62 years. Older age was associated with lower global shear wave speed ($β= -0.011$ m/s per decade, $q_{\\mathrm{BH}} = 0.046$) and phase angle ($β= -0.012$ per decade, $q_{\\mathrm{BH}} < 0.001$). We clustered interregional correlation matrices for each imaging measure across 14 brain regions and combined the clustering assignments in co-association matrices. Three region pairs showed mean co-association values above 0.70: cerebellar cortex and cerebellar white matter, hippocampus and amygdala, and putamen and pallidum. Th",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.05790",
+      "version": "1",
+      "title": "ARUS: A Real-Time Ultrasound Simulator",
+      "authors": [
+        "Cindy M. Solano-Cordero",
+        "Nerea Encina-Baranda",
+        "Mailyn Pérez-Liva",
+        "Robert J. Paneque-Yunta",
+        "Fernando Arias-Valcayo",
+        "Sara Gaitán-Domínguez",
+        "Javier G. Muñoz",
+        "Alejandro Ariza-Carrasco",
+        "Pablo Martínez-Martínez",
+        "José M. Udías",
+        "Joaquin L. Herraiz"
+      ],
+      "published": "2026-12-03T14:24:25Z",
+      "updated": "2026-12-03T14:24:25Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05790",
+      "comment": "21 pages, 6 figures, 4 tables",
+      "abstract": "Transthoracic echocardiography requires finding acoustic windows between the ribs and lungs, a skill that is difficult to learn. We present ARUS, a simulator that renders B-mode images of a beating heart from patient computed tomography (CT) at interactive frame rates for arbitrary probe poses. Thin cardiac walls are reconstructed from the CT, valve leaflets are added as geometric models, and cardiac motion is transferred from a statistical heart model. Millions of moving point scatterers are summed coherently on a graphics processing unit using depth-dependent broadband point-spread functions, and attenuation through ribs and lungs is computed along each acoustic path, so that speckle and acoustic shadows change with the probe position. Against element-level SIMUS simulations in a homogeneous medium, the root-mean-square difference in the myocardial depth profiles was 0.68 dB, and the contrast of an anechoic cyst agreed within 2.4 dB. The complete simulation ran at about 46 frames per second on an NVIDIA RTX 5090. In a library of 64 dynamic models built from CT studies, automatically computed standard views passed anatomical checks in 86-100% of the cases. ARUS provides images wit",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.05498",
+      "version": "1",
+      "title": "CFD-Derived versus Uniform Static Pressure Loading in Biomechanical Modelling of Abdominal Aortic Aneurysms",
+      "authors": [
+        "Mohammad Najafidoust",
+        "Benjamin Fritz Zwick",
+        "Mostafa Jamshidian",
+        "Adam Wittek",
+        "Karol Miller"
+      ],
+      "published": "2026-12-03T11:20:25Z",
+      "updated": "2026-12-03T11:20:25Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05498",
+      "comment": "",
+      "abstract": "Determining which Abdominal Aortic Aneurysm (AAA) patients require surgical intervention and which should undergo surveillance represents a significant clinical challenge. Biomechanics contributes to resolving this issue by calculating stress, strain, and wall tension within the aneurysmal wall to evaluate rupture risk. Current computational models assume a constant, uniform hydrostatic blood pressure as the applied load; however, complex haemodynamic patterns may result in non-uniform pressure distributions on the wall surface. To evaluate the validity of the uniform wall pressure assumption, we performed a steady-state computational fluid dynamics (CFD) analysis of blood flow through five patient-specific AAA geometries. We used the finite volume software STAR-CCM+ on domains reconstructed from computed tomography angiography (CTA) datasets. We analysed the resulting pressure distributions acting on the AAA walls using MATLAB, employing descriptive statistics to quantify local pressure deviations and frequency distribution analysis (histograms) to evaluate the overall pressure topology. We then compared the spatially varying pressure fields obtained from the CFD simulations at pe",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.05490",
+      "version": "1",
+      "title": "Assessing Pressure Loading Strategies in Abdominal Aortic Aneurysms: CFD Hemodynamics versus Uniform Static Pressure",
+      "authors": [
+        "Mohammad Najafidoust",
+        "Benjamin Fritz Zwick",
+        "Mostafa Jamshidian",
+        "Adam Wittek",
+        "Karol Miller"
+      ],
+      "published": "2026-12-03T11:15:25Z",
+      "updated": "2026-12-03T11:15:25Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05490",
+      "comment": "",
+      "abstract": "Assessing abdominal aortic aneurysm (AAA) rupture risk often relies on biomechanical analyses that assume a uniform, constant hydrostatic blood pressure. However, patient-specific anatomies induce complex hemodynamics, potentially generating non-uniform wall pressure distributions. To evaluate the validity of the uniform pressure assumption, we performed steady-state computational fluid dynamics (CFD) analyses on two patient-specific AAA geometries using STAR-CCM+. The resulting spatial pressure distributions at peak systole were quantitatively analysed in MATLAB and compared against a standard 120 mmHg uniform baseline. Despite the presence of complex flow patterns like recirculation and jet impingement, the absolute magnitude of spatial pressure variations was extremely low (maximum spatial ranges of 0.32 and 0.15 mmHg). The maximum local pressure deviation relative to the baseline was negligible (0.26% to 0.12%). Therefore, assuming a constant, uniform pressure load in macroscopic AAA biomechanical simulations is justified.",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.04736",
+      "version": "1",
+      "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
+      "authors": [
+        "Sasan Azizian",
+        "Elham Rastegari",
+        "Juan Cui"
+      ],
+      "published": "2026-12-02T23:13:47Z",
+      "updated": "2026-12-02T23:13:47Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04736",
+      "comment": "8 pages, 1 figure, 5 tables. Accepted at the 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM 2026)",
+      "abstract": "Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. We present YMiRNet, a supervised multimodal scoring framework that integrates RNA/miRNA nucleotide sequences, protein evolutionary profiles, and protein contact maps. Dedicated encoders feed an attention-guided fusion module and a binary prediction head. The same three-branch architecture is first pretrained on RNA-RNA-binding protein examples and then adapted to a smaller miRNA-associated resource. This scoring formulation complements the candidate discovery and similarity analysis workflow of DeepMiRBP. On the inherited target benchmark, YMiRNet achieves accuracy of 0.862, F1 of 0.868, and ROC-AUC of 0.879. Within-model ablations show absolute ROC-AUC differences of 0.009 for source pretraining, 0.015 for the full input set relative to sequence alone, and 0.004 for attention fusion relative to concatenation. These descriptive results support further investigation of transfer and complementary protein features under limited target supervision. We distinguish held-out-example classification from candidate discove",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.04326",
+      "version": "1",
+      "title": "A proof-of-concept simulation study of detector-scattered coincidences for attenuation map estimation in plastic scintillator PET",
+      "authors": [
+        "Satyam Tiwari",
+        "Sushil Sharma",
+        "Ermias Yitayew Beyene",
+        "Neha Chug",
+        "Eryk Czerwiński",
+        "Catalina Curceanu",
+        "Manish Das",
+        "Kavya Valsan Eliyan",
+        "Sharareh Jalali",
+        "Krzysztof Kacprzak",
+        "Tevfik Kaplanoglu",
+        "Łukasz Kapłon"
+      ],
+      "published": "2026-12-02T18:49:25Z",
+      "updated": "2026-12-02T18:49:25Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.04326",
+      "comment": "Submitted to IEEE Transactions on Radiation and Plasma Medical Sciences (Manuscript ID: TRPMS-2026-0370)",
+      "abstract": "Quantitative positron emission tomography (PET) requires attenuation correction, which in clinical practice relies on a computed tomography (CT) scan that adds radiation dose and must be converted to 511 keV. In plastic scintillators, Compton scattering is the dominant interaction at 511 keV, and inter-detector scatter events (DS-Coincidences), conventionally suppressed as noise, make up an estimated 50% of the detected prompt coincidences in the Modular Jagiellonian PET scanner. Those photons that cross the patient between their two interactions carry line-integral attenuation information. We propose to use them as a transmission-like source. A simplified (2D) Monte Carlo model of a plastic scintillator ring was benchmarked against a full-physics simulation and used to simulate 100 million annihilations for each of four activity distributions in a phantom with four inserts in air (attenuation coefficients 0.6 to 1.2 times that of water). Attenuation maps were reconstructed by filtered back-projection and converted to 511 keV with a scaling factor computed from tabulated cross-sections, without ground truth, and an empirical background offset. The mean line integrals of the model a",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.03643",
+      "version": "1",
+      "title": "EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles",
+      "authors": [
+        "Yannick Vogt",
+        "Kiana Farhadyar",
+        "Mehdi Naouar",
+        "Maria Kalweit",
+        "Gabriel Kalweit"
+      ],
+      "published": "2026-12-02T11:26:58Z",
+      "updated": "2026-12-02T11:26:58Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.03643",
+      "comment": "6 pages, 1 figure, 1 table. Submitted to ESANN 2027",
+      "abstract": "In many real-world search problems, obtaining ground-truth labels is expensive. Biological sequence design is one such problem, where the positions governing function are often unknown a priori. Although general active learning methods apply to this setting, the leading approaches on protein design benchmarks rely on hand-designed, domain-specific features. We introduce ExploreByExplaining (EbX), a learned alternative to the alanine scan used by SILO, the strongest method in our comparison. Viewing this scan as a removal-based explanation, EbX replaces its application-specific alanine substitutions with Shapley-based attribution from a learned, mask-aware model. Across 8 protein environments and 11 baselines, without additional hyperparameter tuning, EbX significantly improves on SILO in 3 environments, with significant deterioration in none, for both the best proposed fitness and the mean fitness of the top 100 proposed sequences. A learned, residue-independent removal-based score is therefore a valid replacement for protein-specific alanine scanning, and needs no predefined replacement residue.",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.02886",
+      "version": "1",
+      "title": "Leveraging a fine-tuned time-series foundation model for respiratory signal prediction with a limited number of patients: a feasibility study",
+      "authors": [
+        "Changhwan Kim",
+        "Min Cheol Han",
+        "Chae-Seon Hong",
+        "Hojin Kim",
+        "Ho Lee",
+        "Dong Wook Kim",
+        "Jin Sung Kim"
+      ],
+      "published": "2026-12-01T23:18:49Z",
+      "updated": "2026-12-01T23:18:49Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02886",
+      "comment": "17 pages, 4 figures, 4 tables, 2 supplementary tables",
+      "abstract": "Respiratory gating and tracking require the respiratory signal to be predicted several hundred milliseconds or more ahead. Conventional predictors must be trained from scratch on respiratory data collected at each institution, and their accuracy decreases when few patients are available. This study aimed to determine whether fine-tuning a pretrained time-series foundation model provides accurate respiratory signal prediction with a limited number of training patients. Using the public RespDB database with its official patient-separated split (215, 84, and 117 patients for training, validation, and testing), twelve prediction methods were compared at horizons of 480, 920, and 1360 ms: methods without respiratory training (including zero-shot Chronos-2), predictors trained from scratch (including LSTM, GRU, and PatchTST networks), and Chronos-2 fine-tuned on RespDB or trained from random initialization. With all 215 training patients, the fine-tuned model had the lowest root-mean-square error (RMSE) of the twelve methods (0.653, 1.246, and 1.576 mm at the three horizons), which was 30.9, 26.2, and 23.7% lower than that of the zero-shot model, 13.5, 8.7, and 6.9% lower than that of th",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.02798",
+      "version": "1",
+      "title": "Inside the Sphere: The Role of Intracellular Structure in Diffusion MRI Cell-Size Estimation",
+      "authors": [
+        "Erick J. Canales-Rodríguez",
+        "Ekin Taskin",
+        "Juan Manuel Górriz",
+        "Jean-Philippe Thiran",
+        "Jonathan Rafael-Patiño"
+      ],
+      "published": "2026-12-01T21:28:32Z",
+      "updated": "2026-12-01T21:28:32Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02798",
+      "comment": "33 pages , 9 Figures, 5 Tables",
+      "abstract": "Cells in gray matter and tumors contain nuclei and membrane-bounded organelles, yet diffusion MRI models for estimating cell size often assume that intracellular water diffuses within a homogeneous sphere without internal barriers. We assessed how neglecting these structures affects outer cell-radius estimates. Using spectral and finite-element methods, we simulated diffusion signals from homogeneous cells and cells with concentric or displaced nuclei and organelle-like inclusions. Two pulsed-gradient spin-echo (PGSE) acquisitions were considered: one with multiple b-values at a single diffusion time, and another with multiple diffusion times. All simulated signals were fitted with a homogeneous-sphere model, evaluated using the Gaussian phase approximation (GPA) or an accelerated numerical approximation to the Laplacian spectral solution, with diffusivity fixed or jointly estimated with radius. For nuclear and inclusion geometries examined at multiple diffusion times (outer radii 3-5 um), the relative root-mean-square error in radius (RMSE) was generally below 5%. In larger cells (7-9 um) examined at a single diffusion time, joint spectral fitting yielded errors approaching 40% fo",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.02790",
+      "version": "1",
+      "title": "TorchBeam: Cone Beam CT projection simulation in PyTorch",
+      "authors": [
+        "Nikita Moriakov",
+        "Efstratios Gavves",
+        "Jonathan H. Mason",
+        "Carmen Seller-Oria",
+        "Jonas Teuwen",
+        "Jan-Jakob Sonke"
+      ],
+      "published": "2026-12-01T21:22:54Z",
+      "updated": "2026-12-01T21:22:54Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.02790",
+      "comment": "",
+      "abstract": "Cone Beam CT (CBCT) is an important imaging modality nowadays, however lower image quality of CBCT compared to more conventional Computed Tomography (CT) remains a limiting factor in CBCT applications. Deep learning reconstruction methods are a promising alternative to classical analytical and iterative reconstruction methods, but applying such methods to CBCT is challenging due to the lack of ground truth data needed for supervised training. In this preprint, we document our CBCT projection simulator framework, which we employ for the development of deep learning-based CBCT reconstruction algorithms. The core component of the framework is a fast CBCT scatter simulator supporting an arbitrary per-voxel water-bone material mix, which relies on quasi-Monte Carlo method for scatter estimation. The simulator is implemented as a PyTorch CUDA extension and has been tested against Geant4.",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.01936",
+      "version": "1",
+      "title": "Full-wave simulation of nonlinear heterogeneous attenuating media designed at the discrete symbol for low-points-per-wavelength propagation",
+      "authors": [
+        "Gianmarco Pinton"
+      ],
+      "published": "2026-12-01T14:42:21Z",
+      "updated": "2026-12-01T14:42:21Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01936",
+      "comment": "",
+      "abstract": "Full-wave simulations of ultrasound underlie imaging, transcranial focusing, treatment planning and machine learning. Their cost is set by the points per wavelength (ppw) at which the field is sampled and by the memory stored in each cell, and in three dimensions it grows as the fourth power of the ppw. Here we reduce both quantities in a finite-difference time-domain solver by calibrating the stencil, the attenuation and the absorbing boundary against the discrete dispersion relation of the scheme at the operating sampling. Re-optimized stencil coefficients lower the required sampling from 8 to 5.75 ppw at unchanged stencil width, which is 3.75 times fewer operations in three dimensions. Power-law attenuation is reformulated as a spatial operator with four coefficients per material and no stored state, which replaces relaxation mechanisms that need six full-grid fields each in three dimensions, at a cost of 0.9% per time step in two dimensions and 3.4% in three. The absorbing layer is rebuilt without stored state and its profiles are optimized by gradient descent through a differentiable twin of the solver. It improves on a sponge of equal footprint by 36.9 dB in two dimensions an",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.01907",
+      "version": "1",
+      "title": "Dual-Loop Active Learning for Low-Data De Novo Molecular Generation under CNS and Docking Constraints",
+      "authors": [
+        "Shahzeb Khan",
+        "Chiara Pallara",
+        "Barbara Monti",
+        "Isaac Filella-Merce",
+        "Victor Guallar",
+        "Alexis Molina"
+      ],
+      "published": "2026-12-01T14:26:47Z",
+      "updated": "2026-12-01T14:26:47Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01907",
+      "comment": "",
+      "abstract": "In drug discovery, designing new molecules for CNS targets is challenging when target-specific data is scarce and desirable properties cannot be reduced to a single reward. We study whether a pretrained chemical language model can be adapted under a constrained regime using nested active learning (AL). Starting with $138$ Salt-Inducible Kinase~3 (SIK3) related molecules, the inner loop filters new chemical entities (NCEs) for drug-likeness, synthetic accessibility (SA), novelty, and BBB-relevant descriptors; an outer loop uses Glide Standard Precision docking to select molecules and write them back into the training corpus. Across six iterations, the model repeatedly improves within fixed constraint levels: property-filter pass rates increase from $54.3\\%$ to $60.9\\%$ and docking-hit rates from $6.4\\%$ to $7.4\\%$ in the first iteration pair, with analogous recovery under stricter cutoffs. A fixed-corpus control does not show this recovery, supporting a role for iterative training corpus updating in guiding the search toward the desired chemical space. An alternative Chemformer setup with beam search decoding loses diversity under the same schedule. We therefore present AL as a prom",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.01903",
+      "version": "1",
+      "title": "Orientation-Selective Microwave Temporal Interference Fields for Noninvasive Deep Brain Stimulation",
+      "authors": [
+        "Mika Söderström",
+        "Mariana Dalarsson"
+      ],
+      "published": "2026-12-01T14:25:31Z",
+      "updated": "2026-12-01T14:25:31Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01903",
+      "comment": "Submitted to IEEE JERM",
+      "abstract": "Microwave temporal interference (TI) has been demonstrated as a method for noninvasive deep brain stimulation. Existing TI formulations, however, rely on scalar envelope metrics that neglect the orientational dependence of neuronal activation. In this work, we present an orientation-selective extension of microwave TI. The proposed framework introduces orientation-selective envelope formulations together with an orientation-selective TI optimization. The resulting field-shaping framework enables simultaneous control of the spatial localization and dominant orientation of the generated envelope field. Numerical simulations in a realistic anatomical head model demonstrate that spatially localized envelope fields can be aligned with prescribed target directions. High alignment ratios were obtained for all investigated directions, while maintaining focality values comparable to or better than those achieved using scalar envelope optimization. The proposed framework extends microwave TI from conventional spatial envelope shaping to joint spatial and orientational envelope shaping, enabling envelope orientation to be both quantified and controlled, providing an additional degree of selec",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.01608",
+      "version": "1",
+      "title": "SPM 26: Advances in neuroimaging analysis and computational modelling",
+      "authors": [
+        "Pranay S. Yadav",
+        "Nicholas A. Alexander",
+        "John Ashburner",
+        "Yael Balbastre",
+        "Gareth Barnes",
+        "Yulia Bezsudnova",
+        "Martina Callaghan",
+        "Barbara Dymerska",
+        "Korbinian Eckstein",
+        "Karl Friston",
+        "Chetan Gohil",
+        "Olivia S. Kowalczyk"
+      ],
+      "published": "2026-12-01T11:49:00Z",
+      "updated": "2026-12-01T11:49:00Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.01608",
+      "comment": "",
+      "abstract": "Statistical Parametric Mapping (SPM) is an open-source software package for analysing neuroimaging data and testing hypotheses about the structure and function of the central nervous system. Developed over more than 30 years (Zeidman et al., 2025), SPM supports magnetic resonance imaging (MRI), positron emission tomography (PET), electroencephalography (EEG) and magnetoencephalography (MEG), including recordings from optically pumped magnetometers (OPMs). It also provides methods for Bayesian inference and generative modelling of neuronal dynamics and behaviour. This paper describes SPM 26, released in October 2026. Advances since SPM 25 (Tierney et al., 2025) include improvements in MRI distortion correction, calibration and interference reduction for OP-MEG, and further developments in M/EEG analysis. Extensions to dynamic causal modelling (DCM) and the dynamic expectation maximisation (DEM) toolbox provide new methods for inference using generative models of brain dynamics, learning and behaviour. We have also expanded numerical regression testing, introduced interoperability with Julia, and improved automated testing of compiled and containerised distributions. Together, these ",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.00998",
+      "version": "1",
+      "title": "MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping",
+      "authors": [
+        "Yuling Yang",
+        "Wei Xie",
+        "Paul C. Whitford"
+      ],
+      "published": "2026-12-01T05:27:12Z",
+      "updated": "2026-12-01T05:27:12Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00998",
+      "comment": "18 pages, 3 figures",
+      "abstract": "Molecular dynamics (MD) simulations often employ coarse-grained (CG) models to access larger spatial and temporal scales. However, recovering all-atom (AA) structures from CG representations, commonly referred to as backmapping, remains critical for accurate energetic, thermodynamic, and kinetic analyses. Existing generative backmapping methods struggle to simultaneously satisfy CG constraints, generalize across CG resolutions, and preserve physical realism. We introduce MRes-PIFM, a physics-informed, SE(3)-equivariant flow-matching framework for molecular backmapping that generates AA structures directly on the CG constraint manifold induced by a null-space decomposition of the CG mapping operator. By decoupling resolution-specific CG mappings from a shared full-space velocity field, MRes-PIFM rigorously enforces CG constraints throughout the generative process while naturally enabling transfer across diverse CG resolutions. We further derive manifold-conditioned probability densities and score functions that yield both supervised and unsupervised physics-informed learning objectives for aligning flow dynamics with molecular energetics. Experiments on fast-folding proteins and DNA",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.41654",
+      "version": "1",
+      "title": "An open-source treatment planning system for preclinical and clinical electron ultra-high dose rate radiotherapy",
+      "authors": [
+        "Dixin Chen",
+        "Joseph B. Schulz",
+        "Angela Corvino",
+        "Hamza Salman",
+        "Zi Yang",
+        "Stavros Melemenidis",
+        "Lawrie B. Skinner",
+        "Billy W. Loo",
+        "M. Ramish Ashraf"
+      ],
+      "published": "2026-11-30T17:12:07Z",
+      "updated": "2026-11-30T17:12:07Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41654",
+      "comment": "",
+      "abstract": "We developed an open-source treatment planning system (TPS) for electron ultra-high dose rate (UHDR) radiotherapy on a clinical linear accelerator (linac) and evaluated its planning-to-delivery workflow in mouse and anthropomorphic head phantoms. FLASH TPS is a Python application that integrates CT import, contouring and target selection, beam's-eye-view collimator design, Monte Carlo (MC) dose calculation, reference-point normalization, and plan evaluation in a single workflow. The MC beam model represents a clinical linac in UHDR configuration with a reusable phase space scored below the treatment head. Simulated depth-dose curves and lateral profiles were validated against EBT-XD film measurements in solid water using local gamma analysis. Two end-to-end tests were performed: an anatomically realistic mouse phantom irradiated through a TPS-designed bilateral-lung collimator, and an anthropomorphic RANDO head phantom with bolus irradiated through a nose-conformal collimator. Beam validation in solid water local gamma passing rates pooled over seven depths were 97.6%, 99.4%, and 99.8% at 2%/2 mm, 3%/3 mm, and 4%/4 mm. Passing rates were 95.5% at 1%/1 mm and 100% at 2%/2 mm for the",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.41590",
+      "version": "2",
+      "title": "ORCHID: A Semantic Extension of mCODE for Radiomics and Dosiomics in Radiotherapy",
+      "authors": [
+        "Odette Rios-Ibacache",
+        "Gaetan Butault",
+        "Amal Zouaq",
+        "John Kildea"
+      ],
+      "published": "2026-11-30T16:42:21Z",
+      "updated": "2026-12-02T01:38:59Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41590",
+      "comment": "Submitted to the Medical Physics Journal Updated verison: Fixed typo and Supplementary Material added",
+      "abstract": "This project aimed to develop ORCHID (Ontology for Radiomics, Health, and Imaging Data), an ontology built based on the Minimal Common Oncology Data Elements (mCODE(R)) framework and designed to support the standardized semantic representation of clinical oncology data alongside medical imaging, radiomics, and dosiomics, with particular emphasis on data elements relevant to quantitative imaging and radiotherapy research. We first identified essential data elements for medical imaging, radiomics, and dosiomics and used them to propose a possible mCODE extension linking these data to patients' EHRs. A literature review identified key parameters affecting radiomics feature extraction and reproducibility. Next, we developed our ontology following the five stages of METHONTOLOGY: domain specification, ontology reuse, conceptualization, implementation, and evaluation. We built our ontology using the software Protégé, and evaluated logical consistency and quality assurance using the HermiT reasoner and ROBOT (a command-line tool for ontology development), respectively. Finally, we created ten random instances with clinical information taken from mCODE-based Synthea Synthetic Data, and que",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.41135",
+      "version": "1",
+      "title": "A Comparative Study of Antennas for Microwave Intracranial Haemorrhage Detection Based on Power Flow and Sensitivity Metrics",
+      "authors": [
+        "August Ekman",
+        "Mikael Persson",
+        "Andreas Fhager"
+      ],
+      "published": "2026-11-30T13:09:05Z",
+      "updated": "2026-11-30T13:09:05Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41135",
+      "comment": "24 pages, 15 figures. Submitted to IEEE Transactions on Antennas and Propagation",
+      "abstract": "Microwave diagnostics has shown promise for applications such as intracranial haemorrhage detection, but system performance is often limited by multipath interference caused by electromagnetic energy propagating around, rather than through, the target tissue. Existing antenna evaluation methods based primarily on S-parameters provide limited information about this phenomenon. This work introduces the Power Flow Ratio (PFR), a simulation-based metric that quantifies the proportion of transmitted power passing through the target volume relative to the total transmitted power. Four antennas intended for microwave stroke diagnostics were investigated: a monopole antenna with lossy gel backing, an open ridged-waveguide antenna, a dielectric rod antenna, and a dielectric-loaded Vivaldi antenna. The antennas were assessed using simulations and measurements of reflection and transmission coefficients, transmitted power, PFR, and sensitivity to haemorrhage-induced perturbations. The results demonstrate that PFR provides information complementary to conventional antenna metrics and offers an indirect measure of the potential susceptibility to external propagation and multipath interference. ",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.41096",
+      "version": "1",
+      "title": "Adaptive BML",
+      "authors": [
+        "Travis Gagie"
+      ],
+      "published": "2026-11-30T12:53:06Z",
+      "updated": "2026-11-30T12:53:06Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41096",
+      "comment": "",
+      "abstract": "Maximal exact matches (MEMs) between a pattern and a text are widely used in bioinformatics, and for tasks such as classifying reads it can be enough to know the few longest MEMs of each read. Boyer--Moore--Li (BML) finds all the MEMs of length at least a given threshold $L$ while ignoring much of the pattern, and $k$-mer based breaking (KeBaB) lets BML ignore even more, but both need $L$ to be chosen in advance. We describe adaptive BML (ABML), which is given a parameter $τ$ instead, raises $L$ as it runs and returns $τ$ longest MEMs. ABML combines naturally with KeBaB and the early-stopping rule proposed with it, which had not been implemented. ABML is simple: our implementation is a small patch to Li's {\\tt ropebwt3}. On about 580,000 Oxford Nanopore reads and an index of about 5,900 bacterial genomes, finding 5 longest MEMs of each read with KeBaB and ABML took 11 minutes on one thread of an old desktop, against 1.9 hours for finding all the MEMs of length at least 40 with BML and 8.0 hours with forward--backward.",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.40391",
+      "version": "1",
+      "title": "Ovarian cancer dissemination reveals a convergent immune ecosystem",
+      "authors": [
+        "Yangyang Zhang",
+        "Zilong Wang",
+        "Stéphanie Nougaret",
+        "Zhihao Zhang",
+        "Yongqi Chen",
+        "Chu Han",
+        "Ya Zhang",
+        "Xiang Zhang",
+        "Xuxia Zhang",
+        "Xingfa Chen",
+        "Xiaochun Wan",
+        "Zijing Lin"
+      ],
+      "published": "2026-11-30T04:11:57Z",
+      "updated": "2026-11-30T04:11:57Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40391",
+      "comment": "",
+      "abstract": "Advanced ovarian cancer disseminates extensively across diverse anatomical sites, forming lesions with varied morphologies. However, the organisation of this dissemination remains poorly understood. Here we systematically mapped metastatic sites and lesion morphologies in 5,587 patients, identifying a miliary-diffuse dissemination pattern (MDP) associated with shorter survival even after complete macroscopic resection (adjusted overall-survival hazard ratio, 1.96). Molecular profiling revealed that MDP-high primary tumours exhibited attenuated interferon-response and HLA antigen-presentation programmes despite heterogeneous genomic backgrounds. Inferred HLA-I allele-copy loss in whole-genome doubling (WGD)-negative tumours and WGD-associated epigenetic alterations suggest potentially distinct routes to this shared immune phenotype. Single-cell and spatial analyses localised this attenuation to malignant cells within a tumour microenvironment characterised by vascular-stromal remodelling and reduced intratumoural CD8+ T-cell infiltration. Although defined by multisite dissemination, MDP could be predicted preoperatively from primary-tumour MRI, with external validation across four c",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.40324",
+      "version": "1",
+      "title": "PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network",
+      "authors": [
+        "Qi Chen",
+        "Kai Wang",
+        "Hongliang Zhang",
+        "Wei Xiong",
+        "Yuan-nong Ye",
+        "Bin Zhao"
+      ],
+      "published": "2026-11-30T03:04:28Z",
+      "updated": "2026-11-30T03:04:28Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40324",
+      "comment": "12 pages, 5 figures, 2 tables",
+      "abstract": "A complete characterization of a gene regulatory relationship requires determining its existence, direction, and activating or repressive effect. Existing single-cell gene regulatory network (GRN) inference methods often rely on static expression features, model direction and sign separately, and restrict candidate regulators to predefined transcription factors (TFs). Incomplete reference networks and TF catalogues may therefore exclude potential regulators. We propose PSD-GRN, a pseudotime-enhanced signed directed graph learning framework that partitions cells into consecutive pseudotime stages, extracts stage-specific expression features, and sequentially integrates gene representations. A prior graph is constructed from partially observed regulatory relationships, and magnetic Laplacian spectral convolution encodes regulatory direction and activating or repressive effects. PSD-GRN evaluates ordered gene pairs within the selected gene set and identifies potential regulatory sources beyond predefined TF lists. It supports both directed edge-existence prediction and signed directed regulatory relationship prediction. Across single-cell RNA-seq benchmarks, PSD-GRN achieves comparabl",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.39139",
+      "version": "1",
+      "title": "MedGeomBench-Core: Source-referenced regression testing of quantitative and spatial fidelity in medical image conversion",
+      "authors": [
+        "Yuntao Wang"
+      ],
+      "published": "2026-11-28T22:46:47Z",
+      "updated": "2026-11-28T22:46:47Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39139",
+      "comment": "",
+      "abstract": "Background: Medical image conversion can preserve arrays while changing their physical positions. We developed a source-referenced regression workflow with explicit quantitative and spatial preservation criteria. Methods: Eight retrospectively selected synthetic geometries (40 DICOM files) were reused in native-transport (72 attempts), array-interface (64 conversions), and reindexing (80 comparisons) panels. SimpleITK 2.5.8, VTK 9.6.2, and ImageIO 2.37.3 were assessed using exact represented-value equality and a maximum coordinate-component difference of $10^{-6}$ mm. Verification included separate scalar calculations, complete reruns, and installed-package execution. Seven thresholds were examined post hoc. Results: Native transport returned 52 quantity-exact arrays: 29 met the spatial criterion and 23 did not; 20 attempts were rejected. All 64 array-interface conversions preserved numerical arrays, but only 22 preserved geometry. All 32 plain-array conversions changed geometry without conversion diagnostics. Forty reindexing comparisons preserved complete physical samples, including 32 legitimate reorders that changed indexing. At 0.001 mm, diagnostic-silent discrepancies decreas",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.39080",
+      "version": "1",
+      "title": "PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography",
+      "authors": [
+        "Gangwon Jeong",
+        "Mark A. Anastasio"
+      ],
+      "published": "2026-11-28T20:10:17Z",
+      "updated": "2026-11-28T20:10:17Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39080",
+      "comment": "67 pages, 9 figures",
+      "abstract": "Optimization-based image reconstruction in ultrasound computed tomography (USCT) and photoacoustic computed tomography (PACT) requires accurate signal predictions and parameter gradients. We present PAUSCT, an open-source Python/JAX package that provides a unified discrete-adjoint framework for 2D and 3D reconstruction on GPUs. The forward model applies the k-space pseudospectral time-domain method to established first-order acoustic equations with heterogeneous speed of sound (SOS) and density, power-law acoustic attenuation and dispersion, and cumulative nonlinearity. The model represents finite-aperture transmitters and receivers with spatial or spatiotemporal responses. Explicit gradients of the data-fidelity term with respect to medium parameters, initial pressure, transmit waveforms, and receive-response coefficients are algebraically consistent with this model. Adjoint-based gradients share one adjoint solution per acquisition and objective, with forward quantities stored or recomputed according to the selected parameters. The same adjoint formulation supports a range of differentiable data-fidelity functions. In 2D PACT and USCT tests, selected spatial and temporal gradient",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.38329",
+      "version": "1",
+      "title": "Event timing precision under graded gene activation: an analytical approach",
+      "authors": [
+        "Juan Sebastiaan Hernandez",
+        "Sayeh Rezaee",
+        "Cesar Nieto",
+        "Abhyudai Singh"
+      ],
+      "published": "2026-11-27T22:21:41Z",
+      "updated": "2026-11-27T22:21:41Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38329",
+      "comment": "",
+      "abstract": "The inherent stochasticity of gene expression causes cell-to-cell variability in the timing of events that are triggered when a protein reaches a threshold level. The statistics of this time, known as the first-passage time (FPT), have been characterized for single genes and for gene cascades with switch-like activation. However, real genes respond gradually to their activators, and how this graded activation shapes timing noise has so far been studied only numerically. Here, we characterize this effect analytically for a two-gene timing system. We model gene expression with the stochastic burst-dilution model and describe the activation of the downstream gene with a piecewise-linear function of the upstream protein level, defined by two parameters: a threshold and a slope. This approach reveals nontrivial optimal strategies, the combinations of threshold and slope that minimize timing noise at a fixed mean FPT. Our results, verified by stochastic simulations, show that timing is most precise when the activation saturates before or at the time of the event, and that low activation thresholds are best combined with graded responses, whereas higher thresholds favor responses that app",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2611.37650",
+      "version": "1",
+      "title": "Tissue-Aware Digital Twins for Fluence and Skin Tone Modeling in Photoacoustic Imaging",
+      "authors": [
+        "Moritz Schillinger",
+        "Maja Schlereth",
+        "Felix Wachter",
+        "Jérémie Gillet",
+        "Guillaume Zahnd",
+        "Adrian Buehler",
+        "Niklas Holzwarth",
+        "Ferdinand Knieling",
+        "Ulrich Rother",
+        "Katharina Breininger"
+      ],
+      "published": "2026-11-27T15:53:32Z",
+      "updated": "2026-11-27T15:53:32Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.37650",
+      "comment": "18 pages, 5 figures, 2 tables",
+      "abstract": "Quantitative photoacoustic imaging (PAI) remains challenging because light fluence decays with depth and varies with wavelength, introducing strong biases in measured signal intensities. These effects distort chromophore estimates, obscure deeper structures, and cause skin-type-dependent variability, which can compromise diagnostic reliability. To address these limitations, we present a subject-specific, physics-informed framework for fluence correction using anatomical information from co-registered ultrasound scans. A deep neural network segments key tissues to construct individualized digital twins with spatially varying optical parameter maps. Monte Carlo simulations generate in silico fluence estimates, which are used to correct the reconstructed in vivo photoacoustic image. Epidermal melanin content is estimated from the segmented epidermis and incorporated into the model to account for inter-subject variation in skin pigmentation. Evaluated on simulations and clinical datasets, our method reduces depth-related bias and skin-type-associated signal variation while maintaining or improving diagnostic performance. This enables large-scale, automated, and more equitable quantitat",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

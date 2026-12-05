@@ -1,0 +1,496 @@
+{
+  "schema": "arxiv-trending-bio-report/v1",
+  "category": "bio",
+  "window": "weekly",
+  "date": "2026-12-03",
+  "title": "arXiv Biology & Biomedicine — Weekly window ending 3 December 2026",
+  "source_report": "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-03.md",
+  "entry_count": 12,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart; this inferred ranking uses sparse attention evidence and incomplete biomedical coverage and is not a readership ranking or a representative survey of biology, medicine, bioRxiv, medRxiv, or clinical evidence.",
+  "window_start": "2026-11-26T19:00:00Z",
+  "window_end": "2026-12-03T19:00:00Z",
+  "announcement_at": "2026-12-04T01:00:00Z",
+  "snapshot_at": "2026-12-05T13:35:43Z",
+  "used_prior_announcement_batch": false,
+  "signals_source": "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-03.signals.json",
+  "continuity_source": "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-05.rollup.json",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "rank": null,
+      "url": "",
+      "content": "The 4 December 2026 announcement covers the weekly 26 November–3 December biology/biomedicine window: 84 candidates and 12 notable selections, led by computational molecular generation and design, with stochastic biochemical theory, DNA search, sequencing, and human T-cell regulation also represented. The spoken agenda moves from 3D molecular and protein models through DNA/RNA design and sequencing to glycan prediction and cell-state-dependent transcription. arXiv has no official trending chart; this is an inferred ranking from sparse attention signals and incomplete biomedical coverage, not a readership chart or a representative view of biology/medicine."
+    },
+    {
+      "id": "01-molgpf-periodic-table-wide-3d-molecules",
+      "kind": "paper",
+      "title": "MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.00782",
+      "arxiv_id": "2612.00782",
+      "arxiv_version": "v1",
+      "published": "2026-12-01T02:39:16Z",
+      "updated": "2026-12-01T02:39:16Z",
+      "categories": [
+        "cs.AI",
+        "physics.chem-ph",
+        "q-bio.BM"
+      ],
+      "authors": [
+        "Shangqian Chen",
+        "Guojiang Zhao",
+        "Jiawen Wang",
+        "Jiankun Wang",
+        "Hongshuai Wang",
+        "Zhifeng Gao",
+        "Linfeng Zhang"
+      ],
+      "themes": [
+        "Molecular generative modeling",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors present an equivariant continuous–discrete flow model for generating 3D molecules across all 118 elements, including transition-metal bonding, trained on 4.86 million conformers.",
+      "claimed_contribution": "Across computational benchmarks, the authors report monotonic scaling gains, improved conditional generation for organometallic complexes and QM9 properties, and reduced inference cost versus selected baselines.",
+      "unique_caveat": "Evidence is computational (benchmark and quantum-chemistry evaluations), not experimental synthesis or biological activity; the authors note limitations for large organometallic complexes, incomplete element coverage in training data, and quadratic attention scaling.",
+      "refs": [
+        "https://arxiv.org/abs/2612.00782",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.00782"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 1.886 (citations component 1.386 + cross-list component 0.500); Semantic Scholar recheck: 1 total citation and 0 influential citations; 2 cross-lists. No HF upvotes, HN points/comments, or code-star component was recorded."
+    },
+    {
+      "id": "02-weakly-reversible-stochastic-mass-action",
+      "kind": "paper",
+      "title": "Weakly reversible stochastic mass-action systems are positive recurrent",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2611.36789",
+      "arxiv_id": "2611.36789",
+      "arxiv_version": "v2",
+      "published": "2026-11-27T01:54:09Z",
+      "updated": "2026-12-03T10:58:14Z",
+      "categories": [
+        "math.PR",
+        "math.DS",
+        "q-bio.MN"
+      ],
+      "authors": [
+        "Sibo Peng",
+        "Chen Deng",
+        "Yuntao Zou",
+        "Ruixuan Li"
+      ],
+      "themes": [
+        "Molecular & cell biology",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors prove positive recurrence, non-explosion, and factorial-type stationary-tail bounds for finite weakly reversible stochastic mass-action reaction networks on each communicating class.",
+      "claimed_contribution": "The theorem resolves a conjecture of Anderson and Kim; the authors also report Lean 4 formal verification of the factorial occupation bound and finite mean return time.",
+      "unique_caveat": "This is a mathematical result under the stated network and rate assumptions, not an empirical study of biochemical systems; the v2 comment says a coauthor was added, not that the theorem changed.",
+      "refs": [
+        "https://arxiv.org/abs/2611.36789",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.36789"
+      ],
+      "announcement_type": "revision",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 1.886 (citations component 1.386 + cross-list component 0.500); Semantic Scholar recheck: 1 total citation and 0 influential citations; 2 cross-lists. No HF upvotes, HN points/comments, or code-star component was recorded."
+    },
+    {
+      "id": "03-molecular-loom-self-improving",
+      "kind": "paper",
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2611.38107",
+      "arxiv_id": "2611.38107",
+      "arxiv_version": "v2",
+      "published": "2026-11-27T03:38:19Z",
+      "updated": "2026-12-03T08:20:40Z",
+      "categories": [
+        "cs.AI",
+        "q-bio.BM"
+      ],
+      "authors": [
+        "Shangqian Chen",
+        "Guojiang Zhao",
+        "Yu Zeng",
+        "Xinye Li",
+        "Hongshuai Wang",
+        "Zhifeng Gao",
+        "Linfeng Zhang"
+      ],
+      "themes": [
+        "Molecular generative modeling",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors introduce Loom, a modular molecular-design loop combining generators, property predictors, interatomic potentials, uncertainty estimates, and quantum-chemistry calibration.",
+      "claimed_contribution": "On scaffold-disjoint OE62 and other computational evaluations, the authors report improved calibration, less surrogate reward hacking, and gains in blind hit yield during inner- and outer-loop optimization.",
+      "unique_caveat": "Evaluation includes benchmark and quantum-chemistry calculations, not synthesized compounds or measured biological activity; results depend on the selected predictors, quantum reference calculations, and generator benchmarks.",
+      "refs": [
+        "https://arxiv.org/abs/2611.38107",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.38107"
+      ],
+      "announcement_type": "revision",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 1.636 (citations component 1.386 + cross-list component 0.250); Semantic Scholar recheck: 1 total citation and 0 influential citations; 1 cross-list. No HF upvotes, HN points/comments, or code-star component was recorded."
+    },
+    {
+      "id": "04-biophysical-radiation-cell-death",
+      "kind": "paper",
+      "title": "Biophysical Scaling Laws of Radiation Cell Death: Chromosome-Arm Targets, Genome-Size Amplification, Apparent Biphasic Recovery, and Multiscale Hierarchy",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2611.37060",
+      "arxiv_id": "2611.37060",
+      "arxiv_version": "v1",
+      "published": "2026-11-27T08:22:14Z",
+      "updated": "2026-11-27T08:22:14Z",
+      "categories": [
+        "physics.bio-ph",
+        "physics.med-ph"
+      ],
+      "authors": [
+        "Yuichiro Manabe",
+        "Yukitoshi Hirota",
+        "Yoko Akiyama",
+        "Fuminobu Sato"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors analytically reformulate a multi-target radiation cell-killing model to derive DNA-target length, genome-size scaling, and apparent recovery patterns from a single repair rate.",
+      "claimed_contribution": "The analysis reuses a parameterization previously fitted to V79 split-dose data and published models, deriving proposed chromosome-arm-scale targets and predictions across radiobiological regimes without new fitting parameters.",
+      "unique_caveat": "This is a theoretical model analysis calibrated primarily against published V79 and model data, not a new cell experiment, animal study, or clinical radiotherapy evaluation; the proposed scaling predictions need independent experimental tests.",
+      "refs": [
+        "https://arxiv.org/abs/2611.37060",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.37060"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 1.636 (citations component 1.386 + cross-list component 0.250); Semantic Scholar recheck: 1 total citation and 0 influential citations; 1 cross-list. No HF upvotes, HN points/comments, or code-star component was recorded."
+    },
+    {
+      "id": "05-intermittent-target-search-dna",
+      "kind": "paper",
+      "title": "Intermittent Target Search on DNA with Broad Sliding-Time Distributions",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.03103",
+      "arxiv_id": "2612.03103",
+      "arxiv_version": "v1",
+      "published": "2026-12-02T04:01:32Z",
+      "updated": "2026-12-02T04:01:32Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.soft",
+        "physics.bio-ph",
+        "physics.chem-ph",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Jitin Rajoria",
+        "Arnab Pal"
+      ],
+      "themes": [
+        "DNA & genomics",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors use a first-passage renewal framework to analyze protein target search on DNA, showing theoretically how sliding-time distributions and unbinding affect search efficiency.",
+      "claimed_contribution": "The model derives mean and fluctuation relations independent of microscopic details and predicts a finite optimal detachment rate for anomalous subdiffusive sliding; ordinary diffusion's benefit depends on reattachment rate and DNA length.",
+      "unique_caveat": "The conclusions are theoretical and depend on the specified stochastic search framework; the paper does not report direct measurements of protein motion or target-finding in cells.",
+      "refs": [
+        "https://arxiv.org/abs/2612.03103",
+        "https://doi.org/10.1021/acsomega.6c08864",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.03103"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 1.000, entirely from four cross-lists; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded. The arXiv record lists an ACS Omega 2026 journal reference; the citation total remains a current S2 count, not a window gain."
+    },
+    {
+      "id": "06-pachinko-founder-outcomes",
+      "kind": "paper",
+      "title": "Pachinko: Inferring founder-level outcomes of biological interventions from aggregate counts",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2611.39213",
+      "arxiv_id": "2611.39213",
+      "arxiv_version": "v1",
+      "published": "2026-11-29T01:27:19Z",
+      "updated": "2026-11-29T01:27:19Z",
+      "categories": [
+        "physics.bio-ph",
+        "math.PR",
+        "q-bio.PE",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "authors": [
+        "Shuoshuo Wang"
+      ],
+      "themes": [
+        "Molecular & cell biology",
+        "Quantitative methods"
+      ],
+      "abstract": "The author derives calibrated identities for estimating founder-level intervention outcomes from aggregate counts while allowing dependent outcomes within a lineage.",
+      "claimed_contribution": "The paper evaluates finite-sample behavior in 5,800 synthetic two-arm experiments and states the assumptions needed for recovery, including independence between founders and a shared outcome law across exposure.",
+      "unique_caveat": "The experiments are synthetic and the author explicitly frames the result as a measurement framework, not an empirical biological mechanism; identification depends on calibrated reference channels and assumptions about seeding and exposure.",
+      "refs": [
+        "https://arxiv.org/abs/2611.39213",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.39213"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 1.000, entirely from four cross-lists; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded."
+    },
+    {
+      "id": "07-true-random-numbers-dna-sequencing",
+      "kind": "paper",
+      "title": "True Random Numbers as a Free By-Product of Routine DNA Sequencing",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.06012",
+      "arxiv_id": "2612.06012",
+      "arxiv_version": "v1",
+      "published": "2026-12-03T16:23:09Z",
+      "updated": "2026-12-03T16:23:09Z",
+      "categories": [
+        "cs.IT",
+        "cs.CR",
+        "q-bio.BM",
+        "q-bio.GN"
+      ],
+      "authors": [
+        "Puru Sharma",
+        "Gary Yipeng Goh",
+        "Bin Gao",
+        "Milica Djuric-Jovicic",
+        "Djordje Jevdjic"
+      ],
+      "themes": [
+        "DNA & genomics",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors model the physical observation order of molecules in DNA-sequencing runs as a source of randomness and analyze bias and extractable min-entropy.",
+      "claimed_contribution": "They report generators across sequencing platforms and a pairwise construction yielding about 0.5 bits per read, with a source model and security bound under a stated adversary model.",
+      "unique_caveat": "Passing statistical tests alone cannot establish unpredictability; security depends on the physical-source and adversary assumptions and would need independent operational validation across instruments and preparations.",
+      "refs": [
+        "https://arxiv.org/abs/2612.06012",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.06012"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 0.750, entirely from three cross-lists; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded. The rollup shows one daily-edition appearance (4 Dec, best daily rank 1); that continuity signal did not alter the window score."
+    },
+    {
+      "id": "08-permuted-evolutionary-tuning-protein-language-model",
+      "kind": "paper",
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.04304",
+      "arxiv_id": "2612.04304",
+      "arxiv_version": "v1",
+      "published": "2026-12-02T18:38:22Z",
+      "updated": "2026-12-02T18:38:22Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.BM",
+        "q-bio.PE"
+      ],
+      "authors": [
+        "Saar Shoer",
+        "Etowah Adams",
+        "Robert Steele",
+        "Mohammed AlQuraishi"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "The authors continue-train a protein language model with a permuted homologous sequence denoising objective and evaluate zero-shot variant-effect prediction on ProteinGym.",
+      "claimed_contribution": "They report Spearman correlation rising from 0.397 to 0.432 for substitutions and from 0.215 to 0.491 for insertions/deletions versus ProtT5; the indel score remains below PoET's 0.517 overall.",
+      "unique_caveat": "These are benchmark correlations for computational predictions, not prospective experimental tests of newly designed variants; results depend on ProteinGym task composition and evaluation splits.",
+      "refs": [
+        "https://arxiv.org/abs/2612.04304",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.04304"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 0.750, entirely from three cross-lists; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded. NeurIPS 2026 workshop listing in the arXiv comment is not used as popularity evidence."
+    },
+    {
+      "id": "09-glycogen-glycan-prediction",
+      "kind": "paper",
+      "title": "GlycoGen: Glycan Structure Prediction with Crystallizing Flows",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2611.40991",
+      "arxiv_id": "2611.40991",
+      "arxiv_version": "v1",
+      "published": "2026-11-30T12:02:33Z",
+      "updated": "2026-11-30T12:02:33Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "authors": [
+        "Romain Lacombe"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "The author presents a discrete flow-matching model and deterministic low-step sampler for predicting glycan structures directly from tandem mass spectra.",
+      "claimed_contribution": "On the 76,774-spectrum CandyCrunch v2 benchmark, the abstract reports 92.67% top-1 accuracy in 17 passes and 90.19% in one pass, 11.7 percentage points above GlycoBART with a reported 14–61× speedup.",
+      "unique_caveat": "Evaluation is benchmark-based and depends on the spectrum dataset and annotation/reference structures; the paper does not establish generalization to all glycomes or clinical interpretation. The arXiv comment reports NeurIPS 2026 acceptance, not a validation signal.",
+      "refs": [
+        "https://arxiv.org/abs/2611.40991",
+        "https://github.com/rlacombe/GlycoGen",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.40991"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 0.750, entirely from three cross-lists; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded. The rollup shows one daily-edition appearance (2 Dec, best daily rank 2); continuity did not change the window score."
+    },
+    {
+      "id": "10-hydraflow-5utr-design",
+      "kind": "paper",
+      "title": "HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.03343",
+      "arxiv_id": "2612.03343",
+      "arxiv_version": "v1",
+      "published": "2026-12-02T07:51:21Z",
+      "updated": "2026-12-02T07:51:21Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Jae-Won Lee",
+        "Sang-Heon Lee",
+        "Seungjin Choi",
+        "Hyunjin Shin"
+      ],
+      "themes": [
+        "RNA & transcriptomics",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors compare six guidance strategies for discrete-flow generation of mRNA 5′UTRs, assessing both target-property alignment and distributional similarity.",
+      "claimed_contribution": "On a closed-form synthetic benchmark and an MPRA library, predictor-guided methods report mean normalized Wasserstein-1 distances of 27–30% across mean ribosome load, minimum free energy, and GC content, versus about 43% for classifier-free guidance.",
+      "unique_caveat": "The reported comparison is specific to the models, targets, and assay-derived library; matching the measured property distribution does not itself establish improved protein expression or performance in other cell types.",
+      "refs": [
+        "https://arxiv.org/abs/2612.03343",
+        "https://github.com/mogam-ai/HydraFlow",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.03343"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 0.500, entirely from two cross-lists; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded. The rollup shows one daily-edition appearance (3 Dec, best daily rank 2); continuity did not change the window score."
+    },
+    {
+      "id": "11-pack-partition-function-protein-design",
+      "kind": "paper",
+      "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
+      "rank": 11,
+      "url": "https://arxiv.org/abs/2611.38486",
+      "arxiv_id": "2611.38486",
+      "arxiv_version": "v1",
+      "published": "2026-11-28T03:48:39Z",
+      "updated": "2026-11-28T03:48:39Z",
+      "categories": [
+        "q-bio.BM",
+        "cs.DS",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Liyang Zhu",
+        "Jonathan D. Jou",
+        "Allen C. McBride",
+        "Bruce R. Donald"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors introduce PACK*, a randomized importance-sampling method with finite-sample confidence intervals for partition functions used to score ensemble-based protein designs.",
+      "claimed_contribution": "Across 873 evaluations for 36 protein–ligand complexes, the reported median Spearman correlation with MARK* scores is 0.996; a 136-problem scaling benchmark derived from 38 complexes reports speedups up to three orders of magnitude.",
+      "unique_caveat": "The evidence concerns computed partition functions and binding scores, not experimentally measured binding or successful protein design; comparisons are to the named computational baseline and benchmark sets.",
+      "refs": [
+        "https://arxiv.org/abs/2611.38486",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.38486"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 0.500, entirely from two cross-lists; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded. Daily continuity: two appearances (1 and 2 Dec), each at best daily rank 1; this did not alter the window score."
+    },
+    {
+      "id": "12-mediator-saga-t-cell-states",
+      "kind": "paper",
+      "title": "Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states",
+      "rank": 12,
+      "url": "https://arxiv.org/abs/2612.05256",
+      "arxiv_id": "2612.05256",
+      "arxiv_version": "v1",
+      "published": "2026-12-03T08:42:31Z",
+      "updated": "2026-12-03T08:42:31Z",
+      "categories": [
+        "q-bio.MN",
+        "stat.AP"
+      ],
+      "authors": [
+        "Amir Asiaee"
+      ],
+      "themes": [
+        "Gene regulation & epigenetics",
+        "Molecular & cell biology"
+      ],
+      "abstract": "The author reanalyzes three human CD4+ T-cell perturbation studies and reports that Mediator and SAGA subunit loss can have opposite transcriptional effects in resting and stimulated cells.",
+      "claimed_contribution": "The analysis reports 42 genes with opposite-direction effects, enhancer-remodeling and transcription-factor associations, and differences between MED12 loss and CDK8/19 inhibition.",
+      "unique_caveat": "This is a reanalysis, not a new perturbation experiment; the abstract does not give donor counts, and the reported mechanistic associations do not establish clinical effects or generalize to other cell contexts without replication.",
+      "refs": [
+        "https://arxiv.org/abs/2612.05256",
+        "https://github.com/AsiaeeLab/tcell-context-regulation",
+        "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.05256"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch": "2026-12-04",
+      "evidence_for_ranking": "Signal score 0.250, entirely from one cross-list; Semantic Scholar recheck: 0 total and 0 influential citations. No HF upvotes, HN points/comments, or code-star component was recorded. The rollup shows one daily-edition appearance (4 Dec, best daily rank 3); continuity did not change the window score."
+    },
+    {
+      "id": "80-trending-research-themes",
+      "kind": "themes",
+      "title": "Trending Research Themes",
+      "rank": null,
+      "url": "",
+      "content": "The strongest repeated cluster is computational molecular design: MolGPF and Loom build broader 3D generation/property-optimization systems, while PACK* accelerates ensemble protein-design scoring. These results use computational benchmarks and quantum or energy models; they are not independent experimental demonstrations of biological activity. A second cluster concerns sequence modeling and measurement: the variant-effect model evaluates protein sequence predictions on ProteinGym, HydraFlow compares RNA 5′UTR guidance methods against a synthetic benchmark and MPRA-derived library, and the sequencing-randomness paper treats physical read order as a possible entropy source. DNA target search adds a theoretical account of protein–DNA motion rather than a new assay. Finally, two papers center mechanistic/mathematical interpretation: the mass-action theorem gives a general stochastic-network result, while the T-cell reanalysis emphasizes state-dependent transcriptional effects. These are patterns in this selected corpus, not evidence of a field-wide shift."
+    },
+    {
+      "id": "81-open-problems-and-research-directions",
+      "kind": "opportunities",
+      "title": "Open Problems and Research Directions",
+      "rank": null,
+      "url": "",
+      "content": "MolGPF and Loom both motivate validation beyond computational generation: test generated organometallic and drug-like candidates with independent synthesis, structural characterization, and property assays, while measuring scaffold-disjoint generalization and uncertainty calibration. The MolGPF authors specifically point to hapticity-aware representations, sparse attention for large complexes, and training coverage for currently underrepresented element families.\n\nFor PLM, HydraFlow, and GlycoGen, a useful next step is prospective evaluation on held-out proteins, cell types, glycan classes, and instrument runs, with matched baseline models and experimentally measured outcomes where applicable; for HydraFlow, separate property-target attainment from distributional fidelity and protein-expression measurements. These proposals extend the papers' benchmark boundaries rather than imply that computational gains transfer automatically.\n\nThe sequencing-randomness paper itself notes that statistical tests cannot prove unpredictability. Independent replication across instruments, library-preparation protocols, run sizes, and adversary knowledge, followed by a conservative entropy audit, would test the physical-source assumptions. The mass-action theorem's formal proof and the radiation-model scaling predictions likewise invite, respectively, continued verification of generality and targeted cell experiments across dose rates and cell/genome contexts."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "shifts",
+      "title": "Notable shifts",
+      "rank": null,
+      "url": "",
+      "content": "Daily editions in the supplied rollup (1–4 December; rollup coverage starts 29 November) had already featured several selected entries: PACK* appeared twice (1 and 2 December), each time at best daily rank 1, making it the clearest recurrence; GlycoGen appeared once (2 December, best rank 2); HydraFlow once (3 December, best rank 2); True Random Numbers once (4 December, best rank 1); and the T-cell study once (4 December, best rank 3). Those daily appearances describe continuity only and were not added to the weekly signal scores or ranking."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "rank": null,
+      "url": "",
+      "content": "This window's measurable signal is thin: the selected leaders combine a small number of Semantic Scholar citations with cross-list breadth, while the rest are ordered mainly by cross-listing. The most repeated research direction is computational molecular and sequence design, but most reported gains remain benchmark- or model-based; the T-cell paper is a data reanalysis, and the biochemical network and radiation papers are mathematical/theoretical. Follow-up experimental and independent validation should determine which modeled gains translate to biological systems."
+    }
+  ]
+}

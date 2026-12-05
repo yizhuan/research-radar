@@ -1,0 +1,486 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-05",
+  "title": "GitHub Trending Summary - Daily - 2026-12-05",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-05.md",
+  "entry_count": 10,
+  "entry_noun": "repositories",
+  "ranking_basis": "GitHub Trending daily stars gained, with source rank breaking ties; snapshot deltas where available (none available for this run).",
+  "ranking_explanation": "Ranked by the matching daily Trending view stars_gained, not persistence score; 10 repository entries are shown after excluding one course/list-style curriculum repo. The independently re-fetched daily view matched the signal list and gains.",
+  "global_caveat": "The GitHub REST snapshot job failed for lack of CLI authentication, so delta_1d/delta_7d/delta_30d are unavailable. The matching Trending view was independently re-fetched and matched. TradingAgents total stars differed by one between Trending (125187) and REST metadata (125188); Trending totals are used.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json",
+    "previous_date": "2026-12-04",
+    "previous_generated_at": "2026-12-04T13:25:39Z",
+    "current_generated_at": "2026-12-05T03:19:24Z",
+    "elapsed_days": 1,
+    "repeated_count": 10,
+    "previous_count": 10,
+    "current_count": 11,
+    "entrants": [
+      "BitterSecurity/Decepticon"
+    ],
+    "exits": [],
+    "unchanged_roster_and_ranks": false,
+    "note": "Gain changes are differences between two observations, not independently measured daily growth. Current-source rank shifts: Cursor Plugins, Chrome DevTools MCP, TradingAgents, and Infisical each moved down one; other returning repos kept their ranks."
+  },
+  "themes": [
+    {
+      "id": "agentic-developer-workflows",
+      "title": "Agentic developer workflows and integrations",
+      "summary": "The leading signals cluster around reusable agent skills, a supervised desktop/harness, IDE plugins, and browser debugging: Matt Pocock Skills, OpenWorker, Cursor Plugins, and Chrome DevTools MCP.",
+      "repository_ids": [
+        "mattpocock-skills",
+        "andrewyng-openworker",
+        "cursor-plugins",
+        "chromedevtools-chrome-devtools-mcp"
+      ]
+    },
+    {
+      "id": "generative-ui-and-domain-agents",
+      "title": "Structured generative UI and specialist agents",
+      "summary": "OpenUI treats model output as a streaming UI language; TradingAgents applies multi-agent workflows to financial research.",
+      "repository_ids": [
+        "thesysdev-openui",
+        "tauricresearch-tradingagents"
+      ]
+    },
+    {
+      "id": "security-and-red-team",
+      "title": "Security for agents and offensive testing",
+      "summary": "Infisical extends security infrastructure to AI-agent access, while Decepticon is explicitly a red-team agent.",
+      "repository_ids": [
+        "infisical-infisical",
+        "bittersecurity-decepticon"
+      ]
+    },
+    {
+      "id": "runtime-and-core-infrastructure",
+      "title": "Runtime and core infrastructure counterpoints",
+      "summary": "Droidspaces brings native-kernel Linux containers to Android/Linux; Bitcoin Core remains a mature protocol implementation.",
+      "repository_ids": [
+        "ravindu644-droidspaces-oss",
+        "bitcoin-bitcoin"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Agent-facing developer tools dominate the top of today’s daily Trending list: reusable engineering skills lead at +694, followed by an agentic desktop/harness, IDE plugins, and generative UI. The source roster is largely unchanged from the prior daily observation; the clearest new arrival is an autonomous red-team agent."
+    },
+    {
+      "id": "01-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 1,
+      "trending_source_rank": 1,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_gained": 694,
+      "total_stars": 339633,
+      "default_branch_commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "why_notable": "Still the strongest measured daily signal at +694; its reported window gain eased by 49 from the previous observation while it held source rank #1.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Matt Pocock Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 1,
+        "previous_stars_gained": 743,
+        "rank_change": 0,
+        "stars_gained_change": -49,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/mattpocock/skills",
+        "https://github.com/mattpocock/skills/blob/main/README.md",
+        "https://api.github.com/repos/mattpocock/skills/commits/main"
+      ]
+    },
+    {
+      "id": "02-andrewyng-openworker",
+      "kind": "repo",
+      "title": "andrewyng/openworker",
+      "rank": 2,
+      "trending_source_rank": 4,
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "A desktop app for everyday work and a harness SDK for agentic applications.",
+      "language": "Python",
+      "stars_gained": 297,
+      "total_stars": 20464,
+      "default_branch_commit": "83dc779b6e6f36316b4886a7ba460b687d5ae183",
+      "why_notable": "Second by current daily gain (+297), up 6 versus the previous observation with source rank #4 unchanged; README describes a supervised desktop agent and embeddable harness.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "OpenWorker",
+      "unique_caveat": "README describes the desktop app as open beta.",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 4,
+        "previous_stars_gained": 291,
+        "rank_change": 0,
+        "stars_gained_change": 6,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/andrewyng/openworker",
+        "https://github.com/andrewyng/openworker/blob/main/README.md",
+        "https://api.github.com/repos/andrewyng/openworker/commits/main"
+      ]
+    },
+    {
+      "id": "03-cursor-plugins",
+      "kind": "repo",
+      "title": "cursor/plugins",
+      "rank": 3,
+      "trending_source_rank": 9,
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_gained": 279,
+      "total_stars": 21687,
+      "default_branch_commit": "a0ddd1a6e4d568ff68fd6a7c3612192808f19c8e",
+      "why_notable": "Its +279 window gain was unchanged between observations despite a one-place source-rank slip (#8 to #9); the repository is a broad, official plugin catalog.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Cursor Plugins",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 8,
+        "previous_stars_gained": 279,
+        "rank_change": -1,
+        "stars_gained_change": 0,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/cursor/plugins",
+        "https://github.com/cursor/plugins/blob/main/README.md",
+        "https://api.github.com/repos/cursor/plugins/commits/main"
+      ]
+    },
+    {
+      "id": "04-thesysdev-openui",
+      "kind": "repo",
+      "title": "thesysdev/openui",
+      "rank": 4,
+      "trending_source_rank": 3,
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_gained": 231,
+      "total_stars": 17293,
+      "default_branch_commit": "a659d61b5ce0c1d525113560c5cac6bc7693c29d",
+      "why_notable": "+231 daily stars, 9 above the previous observation at the same source rank (#3); its streaming-first component language makes generative UI a distinct cluster.",
+      "theme_ids": [
+        "generative-ui-and-domain-agents"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "OpenUI",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 3,
+        "previous_stars_gained": 222,
+        "rank_change": 0,
+        "stars_gained_change": 9,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/thesysdev/openui",
+        "https://github.com/thesysdev/openui/blob/main/README.md",
+        "https://api.github.com/repos/thesysdev/openui/commits/main"
+      ]
+    },
+    {
+      "id": "05-tauricresearch-tradingagents",
+      "kind": "repo",
+      "title": "TauricResearch/TradingAgents",
+      "rank": 5,
+      "trending_source_rank": 11,
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars_gained": 215,
+      "total_stars": 125187,
+      "default_branch_commit": "647ae8b7dde9571767a466cae08fe4290ef58f22",
+      "why_notable": "+215, up 3 between observations, while its source rank moved #10 to #11; it is a domain-specific multi-agent finance research project.",
+      "theme_ids": [
+        "generative-ui-and-domain-agents"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 5,
+      "spoken_name": "TradingAgents",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 10,
+        "previous_stars_gained": 212,
+        "rank_change": -1,
+        "stars_gained_change": 3,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/TauricResearch/TradingAgents",
+        "https://github.com/TauricResearch/TradingAgents/blob/main/README.md",
+        "https://api.github.com/repos/TauricResearch/TradingAgents/commits/main"
+      ]
+    },
+    {
+      "id": "06-chromedevtools-chrome-devtools-mcp",
+      "kind": "repo",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "rank": 6,
+      "trending_source_rank": 10,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_gained": 158,
+      "total_stars": 60646,
+      "default_branch_commit": "dff6128a7aca57ad2b8655285adeacd00a1b4d5f",
+      "why_notable": "+158 and +2 versus the previous observation; source rank slipped #9 to #10, but the MCP/CLI bridge to live browser debugging remains a notable developer-agent integration.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 6,
+      "spoken_name": "Chrome DevTools MCP",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 9,
+        "previous_stars_gained": 156,
+        "rank_change": -1,
+        "stars_gained_change": 2,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md",
+        "https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp/commits/main"
+      ]
+    },
+    {
+      "id": "07-ravindu644-droidspaces-oss",
+      "kind": "repo",
+      "title": "ravindu644/Droidspaces-OSS",
+      "rank": 7,
+      "trending_source_rank": 6,
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars_gained": 135,
+      "total_stars": 3115,
+      "default_branch_commit": "624c9c55c59a7187f84ec8bb6d01865d46506024",
+      "why_notable": "+135, up 1 versus the previous observation and holding rank #6; a native-kernel Android/Linux container runtime is a counterpoint to the agent-tooling cluster.",
+      "theme_ids": [
+        "runtime-and-core-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 7,
+      "spoken_name": "Droidspaces",
+      "unique_caveat": "Android use requires a rooted device; README also supports Linux hosts.",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 6,
+        "previous_stars_gained": 134,
+        "rank_change": 0,
+        "stars_gained_change": 1,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/ravindu644/Droidspaces-OSS",
+        "https://github.com/ravindu644/Droidspaces-OSS/blob/main/README.md",
+        "https://api.github.com/repos/ravindu644/Droidspaces-OSS/commits/main"
+      ]
+    },
+    {
+      "id": "08-infisical-infisical",
+      "kind": "repo",
+      "title": "Infisical/infisical",
+      "rank": 8,
+      "trending_source_rank": 8,
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_gained": 66,
+      "total_stars": 31421,
+      "default_branch_commit": "bcaa9eb00f7635c55750b44591fcea2faa40797f",
+      "why_notable": "+66, down 36 versus the previous observation and one source place lower (#7 to #8); its security platform explicitly includes secrets, certificates, privileged access, and AI-agent access.",
+      "theme_ids": [
+        "security-and-red-team"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 8,
+      "spoken_name": "Infisical",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 7,
+        "previous_stars_gained": 102,
+        "rank_change": -1,
+        "stars_gained_change": -36,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/Infisical/infisical",
+        "https://github.com/Infisical/infisical/blob/main/README.md",
+        "https://api.github.com/repos/Infisical/infisical/commits/main"
+      ]
+    },
+    {
+      "id": "09-bitcoin-bitcoin",
+      "kind": "repo",
+      "title": "bitcoin/bitcoin",
+      "rank": 9,
+      "trending_source_rank": 2,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_gained": 49,
+      "total_stars": 91067,
+      "default_branch_commit": "52562c9546dc3196bf2d7dda67fd40723d70bed5",
+      "why_notable": "+49, up 2 versus the previous observation at unchanged source rank #2; it is the established infrastructure outlier in an otherwise developer-tool-heavy list.",
+      "theme_ids": [
+        "runtime-and-core-infrastructure"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 9,
+      "spoken_name": "Bitcoin Core",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "previous_rank": 2,
+        "previous_stars_gained": 47,
+        "rank_change": 0,
+        "stars_gained_change": 2,
+        "elapsed_days": 1
+      },
+      "refs": [
+        "https://github.com/bitcoin/bitcoin",
+        "https://github.com/bitcoin/bitcoin/blob/master/README.md",
+        "https://api.github.com/repos/bitcoin/bitcoin/commits/master"
+      ]
+    },
+    {
+      "id": "10-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 10,
+      "trending_source_rank": 7,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 28,
+      "total_stars": 7238,
+      "default_branch_commit": "6b15092d2e0b41f2ef5af79a16333582cc3fb353",
+      "why_notable": "The sole new repository in the compared source roster, entering at source rank #7 with +28 today; it represents autonomous red-team tooling rather than general coding assistance.",
+      "theme_ids": [
+        "security-and-red-team"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Decepticon",
+      "unique_caveat": "Red-team capabilities should be used only in explicitly authorized environments.",
+      "enrichment": null,
+      "comparison": null,
+      "refs": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/BitterSecurity/Decepticon/blob/main/README.md",
+        "https://api.github.com/repos/BitterSecurity/Decepticon/commits/main"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agentic developer workflows and integrations:** The leading signals cluster around reusable agent skills, a supervised desktop/harness, IDE plugins, and browser debugging: Matt Pocock Skills, OpenWorker, Cursor Plugins, and Chrome DevTools MCP.\n- **Structured generative UI and specialist agents:** OpenUI treats model output as a streaming UI language; TradingAgents applies multi-agent workflows to financial research.\n- **Security for agents and offensive testing:** Infisical extends security infrastructure to AI-agent access, while Decepticon is explicitly a red-team agent.\n- **Runtime and core infrastructure counterpoints:** Droidspaces brings native-kernel Linux containers to Android/Linux; Bitcoin Core remains a mature protocol implementation.",
+      "themes": [
+        {
+          "id": "agentic-developer-workflows",
+          "title": "Agentic developer workflows and integrations",
+          "summary": "The leading signals cluster around reusable agent skills, a supervised desktop/harness, IDE plugins, and browser debugging: Matt Pocock Skills, OpenWorker, Cursor Plugins, and Chrome DevTools MCP.",
+          "repository_ids": [
+            "mattpocock-skills",
+            "andrewyng-openworker",
+            "cursor-plugins",
+            "chromedevtools-chrome-devtools-mcp"
+          ]
+        },
+        {
+          "id": "generative-ui-and-domain-agents",
+          "title": "Structured generative UI and specialist agents",
+          "summary": "OpenUI treats model output as a streaming UI language; TradingAgents applies multi-agent workflows to financial research.",
+          "repository_ids": [
+            "thesysdev-openui",
+            "tauricresearch-tradingagents"
+          ]
+        },
+        {
+          "id": "security-and-red-team",
+          "title": "Security for agents and offensive testing",
+          "summary": "Infisical extends security infrastructure to AI-agent access, while Decepticon is explicitly a red-team agent.",
+          "repository_ids": [
+            "infisical-infisical",
+            "bittersecurity-decepticon"
+          ]
+        },
+        {
+          "id": "runtime-and-core-infrastructure",
+          "title": "Runtime and core infrastructure counterpoints",
+          "summary": "Droidspaces brings native-kernel Linux containers to Android/Linux; Bitcoin Core remains a mature protocol implementation.",
+          "repository_ids": [
+            "ravindu644-droidspaces-oss",
+            "bitcoin-bitcoin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "extra",
+      "title": "Notable Shifts",
+      "content": "Comparison basis: [daily signal dated 2026-12-04](/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json), generated 2026-12-04 13:25 UTC; the current signal was generated 2026-12-05 03:19 UTC (the signal comparison records one elapsed day). Ten of the 11 current source entries repeat from the prior 10, with no exits; BitterSecurity/Decepticon is the sole entrant at source rank #7. The list is therefore largely unchanged. Among listed returners, mattpocock/skills remains #1 although its reported window-gain figure fell by 49 (743 to 694); Infisical fell by 36 (102 to 66); cursor/plugins was unchanged at 279. OpenWorker, OpenUI, TradingAgents, Chrome DevTools MCP, Droidspaces, and Bitcoin changed by +6, +9, +3, +2, +1, and +2 respectively. Cursor Plugins, Chrome DevTools MCP, TradingAgents, and Infisical each moved down one source rank as the new entry joined. These gain-figure differences compare two observations and should not be read as independently measured daily growth. The educational curriculum repository Universidade-Livre/ciencia-da-computacao was left out of the ranked editorial list as course/list-style content."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today’s evidence points less to one breakthrough model than to the growing operational layer around agents: reusable workflows, distribution through IDE plugins, and access to browsers and work tools. Security controls and specialist agent applications are also visible, while the Android container and Bitcoin projects show the daily list remains broader than AI alone."
+    }
+  ],
+  "sources": {
+    "primary": "https://github.com/trending?since=daily",
+    "corroboration": "GitHub REST repository metadata and /commits/{default_branch} endpoints; current README files for project details.",
+    "signal_file": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-05.signals.json",
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json",
+    "snapshot_time_utc": "2026-12-05T03:19:24Z"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "github",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T03:19:24Z",
+  "sources": {
+    "trending_daily": {
+      "status": "ok",
+      "count": 11
+    },
+    "trending_weekly": {
+      "status": "ok",
+      "count": 14
+    },
+    "trending_monthly": {
+      "status": "ok",
+      "count": 18
+    },
+    "star_snapshots": {
+      "status": "error",
+      "error": "RuntimeError: gh api graphql failed: To get started with GitHub CLI, please run:  gh auth login\nAlternatively, populate the GH_TOKEN environment variable with a GitHub API authentication token."
+    }
+  },
+  "weights": {
+    "period_gain": 1.0,
+    "snapshot_gain": 1.0,
+    "days_trending_30d": 0.5
+  },
+  "tracked_repositories": 64,
+  "candidates": [
+    {
+      "repo": "mattpocock/skills",
+      "rank": 1,
+      "stars_gained": 694,
+      "stars_total": 339633,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_now": 339633,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/mattpocock/skills",
+      "score": 7.544,
+      "score_components": {
+        "period_gain": 6.544,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": -49,
+        "stars_total_change": 617
+      }
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "rank": 4,
+      "stars_gained": 297,
+      "stars_total": 20464,
+      "description": "",
+      "language": "Python",
+      "stars_now": 20464,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/andrewyng/openworker",
+      "score": 6.697,
+      "score_components": {
+        "period_gain": 5.697,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": 6,
+        "stars_total_change": 261
+      }
+    },
+    {
+      "repo": "cursor/plugins",
+      "rank": 9,
+      "stars_gained": 279,
+      "stars_total": 21687,
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_now": 21687,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 15,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/cursor/plugins",
+      "score": 13.135,
+      "score_components": {
+        "period_gain": 5.635,
+        "days_trending_30d": 7.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 0,
+        "stars_total_change": 160
+      }
+    },
+    {
+      "repo": "thesysdev/openui",
+      "rank": 3,
+      "stars_gained": 231,
+      "stars_total": 17293,
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_now": 17293,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/thesysdev/openui",
+      "score": 6.447,
+      "score_components": {
+        "period_gain": 5.447,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": 9,
+        "stars_total_change": 515
+      }
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "rank": 11,
+      "stars_gained": 215,
+      "stars_total": 125187,
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars_now": 125187,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "score": 6.375,
+      "score_components": {
+        "period_gain": 5.375,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 3,
+        "stars_total_change": 409
+      }
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "rank": 10,
+      "stars_gained": 158,
+      "stars_total": 60646,
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_now": 60646,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 15,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "score": 12.569,
+      "score_components": {
+        "period_gain": 5.069,
+        "days_trending_30d": 7.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 2,
+        "stars_total_change": 184
+      }
+    },
+    {
+      "repo": "ravindu644/Droidspaces-OSS",
+      "rank": 6,
+      "stars_gained": 135,
+      "stars_total": 3115,
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars_now": 3115,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "score": 5.913,
+      "score_components": {
+        "period_gain": 4.913,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": 1,
+        "stars_total_change": 208
+      }
+    },
+    {
+      "repo": "Infisical/infisical",
+      "rank": 8,
+      "stars_gained": 66,
+      "stars_total": 31421,
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_now": 31421,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/Infisical/infisical",
+      "score": 5.205,
+      "score_components": {
+        "period_gain": 4.205,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": -36,
+        "stars_total_change": 303
+      }
+    },
+    {
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "rank": 5,
+      "stars_gained": 59,
+      "stars_total": 21334,
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "",
+      "stars_now": 21334,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "score": 5.094,
+      "score_components": {
+        "period_gain": 4.094,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": 1,
+        "stars_total_change": 120
+      }
+    },
+    {
+      "repo": "bitcoin/bitcoin",
+      "rank": 2,
+      "stars_gained": 49,
+      "stars_total": 91067,
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_now": 91067,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "score": 4.912,
+      "score_components": {
+        "period_gain": 3.912,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": 2,
+        "stars_total_change": 180
+      }
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "rank": 7,
+      "stars_gained": 28,
+      "stars_total": 7238,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_now": 7238,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-05",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "score": 3.867,
+      "score_components": {
+        "period_gain": 3.367,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    }
+  ],
+  "requested_date": null,
+  "notes": [
+    "stars_gained is GitHub Trending's own figure for the today view.",
+    "Candidates are ordered by window star gains, then source rank. The persistence-aware score is secondary context, not the ranking basis or evidence of fresh momentum.",
+    "delta_Nd values come from this project's daily snapshots and are null until a snapshot from about N days earlier exists."
+  ],
+  "comparison": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json",
+    "previous_date": "2026-12-04",
+    "previous_generated_at": "2026-12-04T13:25:39Z",
+    "elapsed_days": 1,
+    "current_count": 11,
+    "previous_count": 10,
+    "repeated_count": 10,
+    "new_repositories": [
+      "BitterSecurity/Decepticon"
+    ],
+    "dropped_repositories": [],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "unchanged_rank_observations": 1
+  }
+}

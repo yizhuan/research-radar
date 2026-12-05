@@ -7,9 +7,9 @@
   "source_report": "~/.research/github/daily/github-trending-summary-daily-2026-12-05.md",
   "entry_count": 10,
   "entry_noun": "repositories",
-  "ranking_basis": "GitHub Trending daily stars_gained, independently re-fetched and checked against the signal; snapshot deltas unavailable.",
+  "ranking_basis": "GitHub Trending daily stars_gained; independently re-fetched at 2026-12-05T12:35:54Z and matched across all 14 entries; snapshot deltas unavailable.",
   "ranking_explanation": "Top 10 candidates sorted by matching daily Trending stars_gained descending, source rank breaking ties. Persistence-weighted score did not affect selection or order.",
-  "global_caveat": "Daily GitHub Trending gains are a snapshot signal, not proof of sustained adoption. No historical 1/7/30-day star snapshot deltas were available. Current repo metadata/commits corroborate repository identity and state, not Trending rank; rank/gain confirmation came from independently re-fetching https://github.com/trending at 2026-12-05 12:23:27 UTC, which matched all 14 signal entries and gains.",
+  "global_caveat": "Daily Trending gains indicate short-term attention, not durable adoption. All 14 current source ranks and gains matched an independent live fetch. Snapshot delta_1d/delta_7d/delta_30d values are null. Current repository metadata and default-branch commits corroborate identity and state, not trend ranking.",
   "comparison_basis": {
     "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json",
     "previous_date": "2026-12-04",
@@ -84,13 +84,13 @@
       "id": "00-snapshot",
       "kind": "snapshot",
       "title": "Snapshot",
-      "content": "Daily snapshot captured 2026-12-05 12:23 UTC; date range 2026-12-05 through 2026-12-05. Ranked by matching GitHub Trending daily stars gained."
+      "content": "Daily snapshot signal generated 2026-12-05 12:33 UTC for 2026-12-05. Matching daily Trending view independently re-fetched at 2026-12-05T12:35:54Z; ranked by stars gained."
     },
     {
       "id": "00-headline",
       "kind": "headline",
       "title": "Headline",
-      "content": "Today’s strongest signals cluster around AI coding-agent extensions, generative interfaces and local model tooling. Infisical leads the live daily view by gain, while OpenUI and Strata are also among the largest gainers; this is a one-day GitHub Trending snapshot, not evidence of longer-term adoption."
+      "content": "The strongest daily gain signals are mattpocock/skills (+1,117), thesysdev/openui (+969) and Niko1221/Strata (+787), spanning agent workflows, generative UI and local inference. The independently re-fetched Trending page reproduced all 14 repositories, source ranks and window gains; this is a one-day attention snapshot, not evidence of durable adoption."
     },
     {
       "id": "01-mattpocock-skills",
@@ -101,7 +101,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_gained": 1117,
-      "total_stars": 340009,
+      "total_stars": 340014,
       "default_branch_commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
       "why_notable": "Still a major skills-library signal but moved from #1 to #4; its Trending gain figure rose by 374 between the two observations.",
       "theme_ids": [
@@ -116,7 +116,7 @@
       "refs": [
         "mattpocock/skills"
       ],
-      "content": "Skills for Real Engineers. Straight from my .agents directory. Language: Shell; stars gained in daily window: +1117; total stars at independent fetch: 340009. Still a major skills-library signal but moved from #1 to #4; its Trending gain figure rose by 374 between the two observations."
+      "content": "Skills for Real Engineers. Straight from my .agents directory. Language: Shell; stars gained in daily window: +1117; total stars at independent fetch: 340,014. Still a major skills-library signal but moved from #1 to #4; its Trending gain figure rose by 374 between the two observations."
     },
     {
       "id": "02-thesysdev-openui",
@@ -127,7 +127,7 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "stars_gained": 969,
-      "total_stars": 17700,
+      "total_stars": 17705,
       "default_branch_commit": "5135a6907d39b0038aa09d68633d1c098d7614e2",
       "why_notable": "Moved from #3 to #9 while its window-gain figure rose by 747 between observations, the largest increase among returning entries.",
       "theme_ids": [
@@ -142,7 +142,7 @@
       "refs": [
         "thesysdev/openui"
       ],
-      "content": "The Open Standard for Generative UI Language: TypeScript; stars gained in daily window: +969; total stars at independent fetch: 17700. Moved from #3 to #9 while its window-gain figure rose by 747 between observations, the largest increase among returning entries."
+      "content": "The Open Standard for Generative UI Language: TypeScript; stars gained in daily window: +969; total stars at independent fetch: 17,705. Moved from #3 to #9 while its window-gain figure rose by 747 between observations, the largest increase among returning entries."
     },
     {
       "id": "03-niko1221-strata",
@@ -153,7 +153,7 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "stars_gained": 787,
-      "total_stars": 51460,
+      "total_stars": 51469,
       "default_branch_commit": "f60fcb314f0e6e58f0609fbcd1b1e83eb263e800",
       "why_notable": "A new entry, already #3 by today’s star gains, representing the push to run larger models on consumer hardware.",
       "theme_ids": [
@@ -168,7 +168,7 @@
       "refs": [
         "Niko1221/Strata"
       ],
-      "content": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. Language: C++; stars gained in daily window: +787; total stars at independent fetch: 51460. A new entry, already #3 by today’s star gains, representing the push to run larger models on consumer hardware."
+      "content": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. Language: C++; stars gained in daily window: +787; total stars at independent fetch: 51,469. A new entry, already #3 by today’s star gains, representing the push to run larger models on consumer hardware."
     },
     {
       "id": "04-voltagent-awesome-design-md",
@@ -179,7 +179,7 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
       "stars_gained": 687,
-      "total_stars": 134031,
+      "total_stars": 134041,
       "default_branch_commit": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
       "why_notable": "A new entry with 687 stars gained; its ready-to-drop DESIGN.md files translate brand design systems into agent-usable UI guidance.",
       "theme_ids": [
@@ -194,7 +194,7 @@
       "refs": [
         "VoltAgent/awesome-design-md"
       ],
-      "content": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. Language: N/A - not available from GitHub; stars gained in daily window: +687; total stars at independent fetch: 134031. A new entry with 687 stars gained; its ready-to-drop DESIGN.md files translate brand design systems into agent-usable UI guidance."
+      "content": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. Language: N/A - not available from GitHub; stars gained in daily window: +687; total stars at independent fetch: 134,041. A new entry with 687 stars gained; its ready-to-drop DESIGN.md files translate brand design systems into agent-usable UI guidance."
     },
     {
       "id": "05-infisical-infisical",
@@ -205,7 +205,7 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "stars_gained": 513,
-      "total_stars": 31609,
+      "total_stars": 31616,
       "default_branch_commit": "bcaa9eb00f7635c55750b44591fcea2faa40797f",
       "why_notable": "Rose from #7 to #1; the gain figure increased by 411 between observations, putting developer security and agent access at the top of today’s list.",
       "theme_ids": [
@@ -220,7 +220,7 @@
       "refs": [
         "Infisical/infisical"
       ],
-      "content": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. Language: TypeScript; stars gained in daily window: +513; total stars at independent fetch: 31609. Rose from #7 to #1; the gain figure increased by 411 between observations, putting developer security and agent access at the top of today’s list."
+      "content": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. Language: TypeScript; stars gained in daily window: +513; total stars at independent fetch: 31,616. Rose from #7 to #1; the gain figure increased by 411 between observations, putting developer security and agent access at the top of today’s list."
     },
     {
       "id": "06-alishahryar1-free-claude-code",
@@ -231,14 +231,14 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "stars_gained": 388,
-      "total_stars": 76874,
+      "total_stars": 76880,
       "default_branch_commit": "88a00ba0388e7658b4bfe4bb36ac66418dd5ce62",
       "why_notable": "New today with 388 stars gained; it joins multiple coding-agent harnesses to provider/model routing in a single project.",
       "theme_ids": [
         "agent-workflows"
       ],
       "signal_strength": "standard",
-      "evidence_density": "rich",
+      "evidence_density": "moderate",
       "narration_priority": 6,
       "spoken_name": "Free Claude Code",
       "unique_caveat": "Independent project; do not imply official endorsement by the model or harness providers, or guarantee the advertised free quota.",
@@ -246,7 +246,7 @@
       "refs": [
         "Alishahryar1/free-claude-code"
       ],
-      "content": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Language: Python; stars gained in daily window: +388; total stars at independent fetch: 76874. New today with 388 stars gained; it joins multiple coding-agent harnesses to provider/model routing in a single project."
+      "content": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Language: Python; stars gained in daily window: +388; total stars at independent fetch: 76,880. New today with 388 stars gained; it joins multiple coding-agent harnesses to provider/model routing in a single project."
     },
     {
       "id": "07-chromedevtools-chrome-devtools-mcp",
@@ -257,14 +257,14 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "stars_gained": 346,
-      "total_stars": 60783,
+      "total_stars": 60788,
       "default_branch_commit": "dff6128a7aca57ad2b8655285adeacd00a1b4d5f",
       "why_notable": "Remains on the list (15 of the last 30 days tracked); it slipped from #9 to #12 while its gain figure increased by 190.",
       "theme_ids": [
         "agent-workflows"
       ],
       "signal_strength": "standard",
-      "evidence_density": "rich",
+      "evidence_density": "moderate",
       "narration_priority": 7,
       "spoken_name": "Chrome DevTools MCP",
       "unique_caveat": "",
@@ -272,7 +272,7 @@
       "refs": [
         "ChromeDevTools/chrome-devtools-mcp"
       ],
-      "content": "Chrome DevTools for coding agents Language: TypeScript; stars gained in daily window: +346; total stars at independent fetch: 60783. Remains on the list (15 of the last 30 days tracked); it slipped from #9 to #12 while its gain figure increased by 190."
+      "content": "Chrome DevTools for coding agents Language: TypeScript; stars gained in daily window: +346; total stars at independent fetch: 60,788. Remains on the list (15 of the last 30 days tracked); it slipped from #9 to #12 while its gain figure increased by 190."
     },
     {
       "id": "08-bitcoin-bitcoin",
@@ -283,14 +283,14 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "stars_gained": 309,
-      "total_stars": 91171,
+      "total_stars": 91173,
       "default_branch_commit": "69ea67ffe810a848f41e27278ea1f3d8bd32ef04",
       "why_notable": "A non-AI counterpoint: it remains listed but moved from #2 to #5; its window-gain figure increased by 262.",
       "theme_ids": [
         "core-infrastructure"
       ],
       "signal_strength": "standard",
-      "evidence_density": "rich",
+      "evidence_density": "moderate",
       "narration_priority": 8,
       "spoken_name": "Bitcoin Core",
       "unique_caveat": "",
@@ -298,7 +298,7 @@
       "refs": [
         "bitcoin/bitcoin"
       ],
-      "content": "Bitcoin Core integration/staging tree Language: C++; stars gained in daily window: +309; total stars at independent fetch: 91171. A non-AI counterpoint: it remains listed but moved from #2 to #5; its window-gain figure increased by 262."
+      "content": "Bitcoin Core integration/staging tree Language: C++; stars gained in daily window: +309; total stars at independent fetch: 91,173. A non-AI counterpoint: it remains listed but moved from #2 to #5; its window-gain figure increased by 262."
     },
     {
       "id": "09-cursor-plugins",
@@ -309,14 +309,14 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "stars_gained": 276,
-      "total_stars": 21775,
+      "total_stars": 21777,
       "default_branch_commit": "a19705b938adff9da71d626b13e8c7901370f8ef",
       "why_notable": "Held rank #8; its gain figure was nearly flat, down 3 between observations, while continuing a 15-of-30-day tracked presence.",
       "theme_ids": [
         "agent-workflows"
       ],
       "signal_strength": "standard",
-      "evidence_density": "rich",
+      "evidence_density": "moderate",
       "narration_priority": 9,
       "spoken_name": "Cursor Plugins",
       "unique_caveat": "",
@@ -324,7 +324,7 @@
       "refs": [
         "cursor/plugins"
       ],
-      "content": "Cursor plugin specification and official plugins Language: TypeScript; stars gained in daily window: +276; total stars at independent fetch: 21775. Held rank #8; its gain figure was nearly flat, down 3 between observations, while continuing a 15-of-30-day tracked presence."
+      "content": "Cursor plugin specification and official plugins Language: TypeScript; stars gained in daily window: +276; total stars at independent fetch: 21,777. Held rank #8; its gain figure was nearly flat, down 3 between observations, while continuing a 15-of-30-day tracked presence."
     },
     {
       "id": "10-unslothai-unsloth",
@@ -335,14 +335,14 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "stars_gained": 175,
-      "total_stars": 80972,
-      "default_branch_commit": "076c84c8164d5959e607dc76f27dd64220f53b3d",
+      "total_stars": 80975,
+      "default_branch_commit": "cc8627aa613bc96c89e18bbfb867e164058a36e7",
       "why_notable": "New today with 175 stars gained; the repository now foregrounds a desktop app for running and training models.",
       "theme_ids": [
         "local-inference"
       ],
       "signal_strength": "standard",
-      "evidence_density": "rich",
+      "evidence_density": "moderate",
       "narration_priority": 10,
       "spoken_name": "Unsloth",
       "unique_caveat": "",
@@ -350,7 +350,7 @@
       "refs": [
         "unslothai/unsloth"
       ],
-      "content": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. Language: Python; stars gained in daily window: +175; total stars at independent fetch: 80972. New today with 175 stars gained; the repository now foregrounds a desktop app for running and training models."
+      "content": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. Language: Python; stars gained in daily window: +175; total stars at independent fetch: 80,975. New today with 175 stars gained; the repository now foregrounds a desktop app for running and training models."
     },
     {
       "id": "80-trending-technologies-and-themes",
@@ -362,7 +362,7 @@
       "id": "85-notable-shifts",
       "kind": "notable-shifts",
       "title": "Notable Shifts",
-      "content": "Compared with the prior daily signal (/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-03.signals.json, 2026-12-04), 6 of the previous 10 repositories recur in today’s 14-entry list. Eight are new: Niko1221/Strata, VoltAgent/awesome-design-md, Alishahryar1/free-claude-code, unslothai/unsloth, ggml-org/llama.cpp, ArnasDon/wacrm, jundot/omlx, figma/mcp-server-guide; four exited: andrewyng/openworker, TauricResearch/TradingAgents, ravindu644/Droidspaces-OSS, Universidade-Livre/ciencia-da-computacao. Among repeaters, Infisical climbed #7→#1 (+411 in the observed stars_gained figure), mattpocock/skills fell #1→#4 (+374), OpenUI #3→#9 (+747), Chrome DevTools MCP #9→#12 (+190), Bitcoin Core #2→#5 (+262), and cursor/plugins held #8 (-3). These are differences between observations roughly one day apart, not independently measured one-day growth. The roster changed substantially, although six projects carried over."
+      "content": "Compared with the prior daily signal (/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json, 2026-12-04), 6 of the previous 10 repositories recur in today’s 14-entry list. Eight are new: Niko1221/Strata, VoltAgent/awesome-design-md, Alishahryar1/free-claude-code, unslothai/unsloth, ggml-org/llama.cpp, ArnasDon/wacrm, jundot/omlx, figma/mcp-server-guide; four exited: andrewyng/openworker, TauricResearch/TradingAgents, ravindu644/Droidspaces-OSS, Universidade-Livre/ciencia-da-computacao. Among repeaters, Infisical climbed #7→#1 (+411 in the observed stars_gained figure), mattpocock/skills fell #1→#4 (+374), OpenUI #3→#9 (+747), Chrome DevTools MCP #9→#12 (+190), Bitcoin Core #2→#5 (+262), and cursor/plugins held #8 (-3). These are differences between observations roughly one day apart, not independently measured one-day growth. The roster changed substantially, although six projects carried over."
     },
     {
       "id": "90-takeaway",
@@ -374,7 +374,9 @@
       "id": "99-sources-and-method",
       "kind": "sources",
       "title": "Sources and Method",
-      "content": "Primary source: https://github.com/trending, independently fetched 2026-12-05 12:23:27 UTC; all 14 ranks and daily gains matched. GitHub REST repository, README, and current default-branch commit endpoints corroborated the 10 selected repositories. Snapshot deltas were unavailable."
+      "content": "Primary source: https://github.com/trending?since=daily, independently fetched 2026-12-05T12:35:54Z; all 14 ranks and daily gains matched. GitHub REST repository and current default-branch commit endpoints corroborated the 10 selected repositories; current README files were reviewed for five selected repositories. Snapshot deltas were unavailable."
     }
-  ]
+  ],
+  "independent_trending_fetch_at": "2026-12-05T12:35:54Z",
+  "primary_source": "https://github.com/trending?since=daily"
 }

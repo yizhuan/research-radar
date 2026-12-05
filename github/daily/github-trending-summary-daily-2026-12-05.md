@@ -4,75 +4,76 @@
 
 | Field | Value |
 | --- | --- |
-| Snapshot time (UTC) | 2026-12-05 03:19 UTC |
+| Snapshot time (UTC) | 2026-12-05 12:23 UTC |
 | Scope | Daily |
 | Date range | 2026-12-05 through 2026-12-05 |
-| Ranking basis | GitHub Trending daily star gains, corroborated by an independent re-fetch; snapshot deltas unavailable |
+| Ranking basis | GitHub Trending daily stars gained, corroborated by an independent re-fetch of the matching live Trending view; totals from that re-fetch |
 
 ## Headline
 
-Agent-facing developer tools dominate the top of today’s daily Trending list: reusable engineering skills lead at +694, followed by an agentic desktop/harness, IDE plugins, and generative UI. The source roster is largely unchanged from the prior daily observation; the clearest new arrival is an autonomous red-team agent.
+Today’s strongest signals cluster around AI coding-agent extensions, generative interfaces and local model tooling. Infisical leads the live daily view by gain, while OpenUI and Strata are also among the largest gainers; this is a one-day GitHub Trending snapshot, not evidence of longer-term adoption.
 
 ## Top Repositories
 
 1. **[mattpocock/skills](https://github.com/mattpocock/skills) - Skills for Real Engineers. Straight from my .agents directory.**
 
-  **Language:** Shell | **Stars gained in window:** +694 | **Total stars:** 339,633 | **Why notable:** Still the strongest measured daily signal at +694; its reported window gain eased by 49 from the previous observation while it held source rank #1.
+  **Language:** Shell | **Stars gained in window:** +1,117 | **Total stars:** 340,009 | **Why notable:** Still a major skills-library signal but moved from #1 to #4; its Trending gain figure rose by 374 between the two observations.
 
-2. **[andrewyng/openworker](https://github.com/andrewyng/openworker) - A desktop app for everyday work and a harness SDK for agentic applications.**
+2. **[thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI**
 
-  **Language:** Python | **Stars gained in window:** +297 | **Total stars:** 20,464 | **Why notable:** Second by current daily gain (+297), up 6 versus the previous observation with source rank #4 unchanged; README describes a supervised desktop agent and embeddable harness.
+  **Language:** TypeScript | **Stars gained in window:** +969 | **Total stars:** 17,700 | **Why notable:** Moved from #3 to #9 while its window-gain figure rose by 747 between observations, the largest increase among returning entries.
 
-3. **[cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins**
+3. **[Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.**
 
-  **Language:** TypeScript | **Stars gained in window:** +279 | **Total stars:** 21,687 | **Why notable:** Its +279 window gain was unchanged between observations despite a one-place source-rank slip (#8 to #9); the repository is a broad, official plugin catalog.
+  **Language:** C++ | **Stars gained in window:** +787 | **Total stars:** 51,460 | **Why notable:** A new entry, already #3 by today’s star gains, representing the push to run larger models on consumer hardware.
 
-4. **[thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI**
+4. **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.**
 
-  **Language:** TypeScript | **Stars gained in window:** +231 | **Total stars:** 17,293 | **Why notable:** +231 daily stars, 9 above the previous observation at the same source rank (#3); its streaming-first component language makes generative UI a distinct cluster.
+  **Language:** N/A - not available from GitHub | **Stars gained in window:** +687 | **Total stars:** 134,031 | **Why notable:** A new entry with 687 stars gained; its ready-to-drop DESIGN.md files translate brand design systems into agent-usable UI guidance.
 
-5. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) - TradingAgents: Towards Agentic Finance Research**
+5. **[Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.**
 
-  **Language:** TypeScript | **Stars gained in window:** +215 | **Total stars:** 125,187 | **Why notable:** +215, up 3 between observations, while its source rank moved #10 to #11; it is a domain-specific multi-agent finance research project.
+  **Language:** TypeScript | **Stars gained in window:** +513 | **Total stars:** 31,609 | **Why notable:** Rose from #7 to #1; the gain figure increased by 411 between observations, putting developer security and agent access at the top of today’s list.
 
-6. **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools for coding agents**
+6. **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)**
 
-  **Language:** TypeScript | **Stars gained in window:** +158 | **Total stars:** 60,646 | **Why notable:** +158 and +2 versus the previous observation; source rank slipped #9 to #10, but the MCP/CLI bridge to live browser debugging remains a notable developer-agent integration.
+  **Language:** Python | **Stars gained in window:** +388 | **Total stars:** 76,874 | **Why notable:** New today with 388 stars gained; it joins multiple coding-agent harnesses to provider/model routing in a single project.
 
-7. **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) - A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty**
+7. **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools for coding agents**
 
-  **Language:** Kotlin | **Stars gained in window:** +135 | **Total stars:** 3,115 | **Why notable:** +135, up 1 versus the previous observation and holding rank #6; a native-kernel Android/Linux container runtime is a counterpoint to the agent-tooling cluster.
+  **Language:** TypeScript | **Stars gained in window:** +346 | **Total stars:** 60,783 | **Why notable:** Remains on the list (15 of the last 30 days tracked); it slipped from #9 to #12 while its gain figure increased by 190.
 
-8. **[Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.**
+8. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree**
 
-  **Language:** TypeScript | **Stars gained in window:** +66 | **Total stars:** 31,421 | **Why notable:** +66, down 36 versus the previous observation and one source place lower (#7 to #8); its security platform explicitly includes secrets, certificates, privileged access, and AI-agent access.
+  **Language:** C++ | **Stars gained in window:** +309 | **Total stars:** 91,171 | **Why notable:** A non-AI counterpoint: it remains listed but moved from #2 to #5; its window-gain figure increased by 262.
 
-9. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree**
+9. **[cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins**
 
-  **Language:** C++ | **Stars gained in window:** +49 | **Total stars:** 91,067 | **Why notable:** +49, up 2 versus the previous observation at unchanged source rank #2; it is the established infrastructure outlier in an otherwise developer-tool-heavy list.
+  **Language:** TypeScript | **Stars gained in window:** +276 | **Total stars:** 21,775 | **Why notable:** Held rank #8; its gain figure was nearly flat, down 3 between observations, while continuing a 15-of-30-day tracked presence.
 
-10. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team**
+10. **[unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.**
 
-  **Language:** Python | **Stars gained in window:** +28 | **Total stars:** 7,238 | **Why notable:** The sole new repository in the compared source roster, entering at source rank #7 with +28 today; it represents autonomous red-team tooling rather than general coding assistance.
+  **Language:** Python | **Stars gained in window:** +175 | **Total stars:** 80,972 | **Why notable:** New today with 175 stars gained; the repository now foregrounds a desktop app for running and training models.
 
 ## Trending Technologies and Themes
 
-- **Agentic developer workflows:** Agent skills, a controlled desktop/harness, IDE plugin distribution, and browser debugging are represented by mattpocock/skills, andrewyng/openworker, cursor/plugins, and ChromeDevTools/chrome-devtools-mcp.
-- **Generative and specialist agents:** thesysdev/openui focuses on streaming structured UI; TauricResearch/TradingAgents applies agent workflows to finance research.
-- **Security:** Infisical covers secrets and AI-agent access; BitterSecurity/Decepticon is an autonomous red-team project.
-- **Counterpoints:** ravindu644/Droidspaces-OSS targets native-kernel Linux containers on Android/Linux, while bitcoin/bitcoin is established core protocol infrastructure.
-- **Languages:** TypeScript leads (5 of 10 listed repositories); Python appears in 2. Shell, Kotlin, and C++ appear once each.
+- **Coding-agent workflows:** mattpocock/skills and cursor/plugins package reusable agent instructions/plugins, while ChromeDevTools/chrome-devtools-mcp supplies browser inspection and automation; free-claude-code connects several harnesses to model providers.
+- **Generative UI and design:** thesysdev/openui uses a compact, streaming-first language and framework runtimes; VoltAgent/awesome-design-md distributes design-system guidance for agent-generated interfaces.
+- **Local model tooling:** Niko1221/Strata targets desktop inference across consumer hardware; unslothai/unsloth now presents a desktop workflow for running and training models.
+- **Security and core infrastructure:** Infisical combines secrets, certificates, privileged access and AI-agent access; bitcoin/bitcoin is a non-AI infrastructure counterpoint.
+- **Languages (10 listed):** TypeScript 4, Python 3, C++ 2, Shell 1; VoltAgent/awesome-design-md has no primary language reported. These are repository metadata counts, not measures of ecosystem share.
 
 ## Notable Shifts
 
-Comparison basis: [daily signal dated 2026-12-04](/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json), generated 2026-12-04 13:25 UTC; the current signal was generated 2026-12-05 03:19 UTC (the signal comparison records one elapsed day). Ten of the 11 current source entries repeat from the prior 10, with no exits; BitterSecurity/Decepticon is the sole entrant at source rank #7. The list is therefore largely unchanged. Among listed returners, mattpocock/skills remains #1 although its reported window-gain figure fell by 49 (743 to 694); Infisical fell by 36 (102 to 66); cursor/plugins was unchanged at 279. OpenWorker, OpenUI, TradingAgents, Chrome DevTools MCP, Droidspaces, and Bitcoin changed by +6, +9, +3, +2, +1, and +2 respectively. Cursor Plugins, Chrome DevTools MCP, TradingAgents, and Infisical each moved down one source rank as the new entry joined. These gain-figure differences compare two observations and should not be read as independently measured daily growth. The educational curriculum repository Universidade-Livre/ciencia-da-computacao was left out of the ranked editorial list as course/list-style content.
+Compared with the prior daily signal (/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-04.signals.json, 2026-12-04), 6 of the previous 10 repositories recur in today’s 14-entry list. Eight are new: Niko1221/Strata, VoltAgent/awesome-design-md, Alishahryar1/free-claude-code, unslothai/unsloth, ggml-org/llama.cpp, ArnasDon/wacrm, jundot/omlx, figma/mcp-server-guide; four exited: andrewyng/openworker, TauricResearch/TradingAgents, ravindu644/Droidspaces-OSS, Universidade-Livre/ciencia-da-computacao. Among repeaters, Infisical climbed #7→#1 (+411 in the observed stars_gained figure), mattpocock/skills fell #1→#4 (+374), OpenUI #3→#9 (+747), Chrome DevTools MCP #9→#12 (+190), Bitcoin Core #2→#5 (+262), and cursor/plugins held #8 (-3). These are differences between observations roughly one day apart, not independently measured one-day growth. The roster changed substantially, although six projects carried over.
 
 ## Takeaway
 
-Today’s evidence points less to one breakthrough model than to the growing operational layer around agents: reusable workflows, distribution through IDE plugins, and access to browsers and work tools. Security controls and specialist agent applications are also visible, while the Android container and Bitcoin projects show the daily list remains broader than AI alone.
+The snapshot points to developers packaging agent workflows, bringing models onto local hardware, and making interfaces generated by models more controllable. Security for agent access is also visible, led by Infisical. The repeated projects provide continuity, but the eight entrants and four exits mean this is not an unchanged list; the daily gains should not be mistaken for durable adoption.
 
 ## Sources and Method
 
-- **Primary source:** [GitHub Trending - today](https://github.com/trending?since=daily), independently re-fetched; its 11 repository names, ordering, and daily gains matched the 2026-12-05 signal snapshot.
-- **Corroboration:** GitHub REST repository metadata and default-branch commit endpoints for the listed repositories; current README files were consulted for project descriptions and differentiating design details.
-- **Method note:** The ranking uses the matching daily Trending page’s “stars today” values, sorted descending (source rank breaks ties). Snapshot star deltas were unavailable because GitHub CLI authentication failed; no null deltas are treated as zero. The Trending total for TauricResearch/TradingAgents was 125,187 while its REST metadata returned 125,188, so report totals follow the Trending snapshot. One course/list-style repository was excluded from the 10-entry editorial list.
+- **Primary source:** [GitHub Trending - today](https://github.com/trending), independently fetched at 2026-12-05 12:23:27 UTC (HTTP 200). The fetched list contained 14 entries; ranks and stars-today values matched the dated signal for all 14.
+- **Corroboration:** GitHub REST API repository metadata, current README, and default-branch commit endpoints for the 10 reported repositories; current commits are included in the JSON sidecar.
+- **Method note:** Ranked by stars gained in the matching daily Trending view, never by the persistence-weighted score. The independent re-fetch reproduced the list and gains. Six of 14 repositories repeat the prior signal; eight entered and four exited. The prior signal’s snapshot-delta fields are null, so no 1/7/30-day snapshot deltas are available. The `stars_gained_change` values above are differences between observations, not daily growth. No daily-freshness warning was present in the signal, and the independently fetched list agreed.
+- **Freshness caveat:** Repository pages and commit SHAs establish current repository state, not trend ranking; trend corroboration comes from the independent live Trending fetch. GitHub’s live star totals were used (they may differ slightly from the signal totals because counts advanced between captures).

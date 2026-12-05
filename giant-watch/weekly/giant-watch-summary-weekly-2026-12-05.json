@@ -1,0 +1,259 @@
+{
+  "schema": "giant-watch-report/v2",
+  "category": "giant-watch",
+  "window": "weekly",
+  "date": "2026-12-05",
+  "title": "Giant Watch Summary - Weekly - 2026-12-05",
+  "source_report": "/home/yizhuan/.research/giant-watch/weekly/giant-watch-summary-weekly-2026-12-05.md",
+  "entry_count": 10,
+  "entry_noun": "events",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "AWS began running Anthropic's Claude models on-premises in customer data centres via AI Factories, the first time Claude has been offered on site. The week's through-line is vendors pushing frontier capability closer to where data and work already sit — on-premises, in coding tools, and on domestic silicon."
+    },
+    {
+      "id": "01-event",
+      "kind": "event",
+      "rank": 1,
+      "event_id": "anthropic-claude-on-prem-aws-ai-factories",
+      "title": "AWS to run Claude on-premises in customers' data centres via AI Factories",
+      "organizations": [
+        "Anthropic"
+      ],
+      "status": "verified",
+      "content": "At re:Invent in Las Vegas, Amazon said AWS will install and operate dedicated AI infrastructure — Trainium chips and Nvidia GPUs — inside customer data centres to run Claude Opus, Sonnet, Haiku and Fable, reached through the same Amazon Bedrock APIs used in the cloud. The piece calls it the first time Claude has been available on-premises; Akbank, Forlex and Petrobras were named as companies looking at the offering. The same announcement introduced Claude Managed Agents for Amazon Bedrock as a preview/beta, with AWS operating and billing the service.",
+      "significance": "Moves a frontier model inside the customer's security perimeter, addressing data-residency and regulated-industry constraints that cloud-only access could not.",
+      "refs": [
+        "https://thenextweb.com/news/claude-on-premises-aws-ai-factories"
+      ],
+      "related_event_ids": [
+        "deepseek-deepinfer-ascend-open-source",
+        "openai-spacex-grok-build-agreement"
+      ],
+      "transition_hint": "If Anthropic is pushing inference into customers' own buildings, DeepSeek is pushing it onto domestic chips — a different answer to the same sovereignty question."
+    },
+    {
+      "id": "02-event",
+      "kind": "event",
+      "rank": 2,
+      "event_id": "deepseek-deepinfer-ascend-open-source",
+      "title": "DeepSeek open-sources production-grade DeepInfer inference code for Huawei Ascend",
+      "organizations": [
+        "DeepSeek"
+      ],
+      "status": "verified",
+      "content": "DeepSeek released the production inference code for its DeepInfer engine on Huawei's Ascend platform, saying it optimises core operators, communication, memory management, scheduling and the inference pipeline. DeepSeek reported that on Ascend it serves large-scale traffic for DeepSeek V4.1 Flash, with disclosed online figures including a 277 ms median first-token latency at roughly 98K-token average input, about 138 tokens/s single-stream output, and a 97.2% input cache hit rate. A cited expert noted that distributed KV cache, prefill/decode disaggregation and cross-replica load balancing were not all published.",
+      "significance": "A production-validated software stack for domestic accelerators, framed by cited analysts as shifting the benchmark for Chinese chips from offline scores to real token throughput.",
+      "refs": [
+        "https://jnzstatic.cs.com.cn/zzb/htmlInfo/139719.html",
+        "https://www.ncsti.gov.cn/kjdt/kjrd/202612/t20261203_267136.html",
+        "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavunh8977184.shtml",
+        "https://www.163.com/dy/article/LD86R5NA0514CQIE.html"
+      ],
+      "related_event_ids": [
+        "qwen4-35b-a3b-open-weights",
+        "anthropic-claude-on-prem-aws-ai-factories"
+      ],
+      "transition_hint": "DeepSeek's release was about where models run; Alibaba's was about who can run one at all."
+    },
+    {
+      "id": "03-event",
+      "kind": "event",
+      "rank": 3,
+      "event_id": "qwen4-35b-a3b-open-weights",
+      "title": "Alibaba open-sources Qwen4-35B-A3B under Apache 2.0",
+      "organizations": [
+        "Qwen"
+      ],
+      "status": "verified",
+      "content": "Alibaba's Qwen team released Qwen4-35B-A3B, the first open-weight model in the Qwen4 series, with 35B total parameters and about 3B activated per step in a sparse MoE design, native text/image/video input and a context window of roughly one million tokens. Weights went up on ModelScope and Hugging Face under Apache 2.0; the report says mainstream inference frameworks including vLLM, SGLang, llama.cpp, Ollama and MLX adapted on day one, and that a 3-bit quantised version runs in about 18GB of memory. The article also notes the model is served on Qwen's AI platform using T-Head Zhenwu chips, and cautions that benchmark figures were not all disclosed under identical conditions.",
+      "significance": "Puts a million-token, multimodal model into the freely downloadable tier, lowering the deployment floor for small teams and local hardware.",
+      "refs": [
+        "https://www.aitop100.cn/infomation/details/35103.html",
+        "https://www.alibabacloud.com/help/zh/model-studio/qwen4-35b-a3b"
+      ],
+      "related_event_ids": [
+        "deepseek-deepinfer-ascend-open-source",
+        "glm-5-4-loop-transformer-api",
+        "kimi-k3-1-pro-launch"
+      ],
+      "transition_hint": "Qwen's release leaned on architecture efficiency at small activation counts; Z.ai's pitch was the opposite — more reasoning depth without more parameters."
+    },
+    {
+      "id": "04-event",
+      "kind": "event",
+      "rank": 4,
+      "event_id": "glm-5-4-loop-transformer-api",
+      "title": "Z.ai ships GLM-5.4 on a Loop Transformer architecture and opens the API at GLM-5.3 prices",
+      "organizations": [
+        "GLM"
+      ],
+      "status": "verified",
+      "content": "Z.ai introduced GLM-5.4, its first flagship built on a Loop Transformer that reuses 28 layers of the GLM-5 base across two iterations, which the company says reaches intelligence comparable to 2T–3T parameter models while keeping 1M-context deployment costs controlled. The model is available to GLM Coding Plan users with 1.5× the GLM-5.3 quota, and a separate report says API pricing matches GLM-5.3 with no increase. Z.ai also flagged a known limitation: the model can get caught in overly long 'marathon thinking' loops.",
+      "significance": "A parameter-efficient route to deeper reasoning, paired with flat pricing — a direct challenge to the assumption that capability gains must come with cost increases.",
+      "refs": [
+        "https://docs.z.ai/guides/llm/glm-5.4",
+        "https://4sysops.com/archives/z-ai-opens-glm-5-4-api-at-glm-5-3-prices/",
+        "https://docs.z.ai/guides/overview/overview"
+      ],
+      "related_event_ids": [
+        "qwen4-35b-a3b-open-weights",
+        "kimi-k3-1-pro-launch"
+      ],
+      "transition_hint": "Z.ai's efficiency claim was architectural; Kimi's was about post-training compute."
+    },
+    {
+      "id": "05-event",
+      "kind": "event",
+      "rank": 5,
+      "event_id": "kimi-k3-1-pro-launch",
+      "title": "Moonshot releases Kimi K3.1 Pro, a 3T-class open-weight model with 1M context",
+      "organizations": [
+        "Kimi"
+      ],
+      "status": "verified",
+      "content": "Kimi launched K3.1 Pro, described as the first model in its K3.1 series and its most capable 3T-class open-weight model, with a 1M-token context window and a Highspeed variant claimed at 2–3× the speed. It is a post-trained version of Kimi K3 with substantially larger post-training compute; Moonshot reports 65.7% on Terminal-Bench 4.0, ahead of GPT-6 Astra (58.2%) and narrowly behind Claude Opus 5.5 (66.4%), plus 92.7% on BenchCAD with tools. The company also reports its internal hallucination stress-test claim-level rate falling from 23.4% for K3 to 8.3%.",
+      "significance": "An open-weight model claiming parity with the strongest proprietary models on coding-agent benchmarks, with vendor-run numbers that invite independent replication.",
+      "refs": [
+        "https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart",
+        "https://platform.kimi.ai/docs/features"
+      ],
+      "related_event_ids": [
+        "glm-5-4-loop-transformer-api",
+        "qwen4-35b-a3b-open-weights"
+      ],
+      "transition_hint": "Kimi's claims were benchmark-based; Google's release was about latency you can feel in a conversation."
+    },
+    {
+      "id": "06-event",
+      "kind": "event",
+      "rank": 6,
+      "event_id": "google-gemini-4-live-translate",
+      "title": "Google DeepMind releases Gemini 4 Live and Gemini 4 Live Translate",
+      "organizations": [
+        "Google"
+      ],
+      "status": "verified",
+      "content": "Google released two audio models: Gemini 4 Live, which starts speaking in 0.39 seconds versus more than a second for its predecessor, and Gemini 4 Live Translate, which begins translating in under two seconds across more than 70 languages while aiming to preserve the speaker's tone and rhythm. Both roll out in Google AI Studio and the Gemini Live API with over 2,000 preset voices; Live Translate reaches the Google Translate apps on Android and iOS and Google Meet for eligible subscribers, and Google's smart glasses will use both models, launching first in the US and South Korea on December 10.",
+      "significance": "Latency, not benchmark scores, is the product here — real-time speech translation is the kind of capability that changes how a consumer feature feels.",
+      "refs": [
+        "https://qazinform.com/news/google-speeds-up-gemini-voice-and-live-translation-1abca5",
+        "https://gigazine.net/gsc_news/en/20261203-gemini-4-live-translate/",
+        "https://blockchain.news/ainews/google-deepmind-unveils-gemini-4-live-and-live-translate"
+      ],
+      "related_event_ids": [
+        "openai-dots-expanded-access"
+      ],
+      "transition_hint": "Google put agents in your ear; OpenAI put them in your phone's home screen."
+    },
+    {
+      "id": "07-event",
+      "kind": "event",
+      "rank": 7,
+      "event_id": "openai-dots-expanded-access",
+      "title": "OpenAI widens dots agent access to Plus, enterprise and European users, redesigns mobile app",
+      "organizations": [
+        "OpenAI"
+      ],
+      "status": "verified",
+      "content": "OpenAI's dots agents, introduced at September DevDay on GPT-6 Astra, are coming to ChatGPT Plus subscribers, businesses on enterprise plans and users in Europe for the first time, with the iOS and Android apps redesigned around a dedicated dot tab and an activity view. Eligible US Plus and Pro subscribers can approve agent purchases via ChatGPT Wallet. OpenAI said it plans future updates giving dots their own email address and meeting attendance, without a timeline, and did not say when free users get access; the report notes agents consume more tokens and can hit usage limits sooner.",
+      "significance": "Turns the agent from a demo into a paid-tier differentiator, and makes the free/paid gap in ChatGPT a product decision rather than a usage cap.",
+      "refs": [
+        "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/",
+        "https://tech.yahoo.com/ai/chatgpt/articles/openai-giving-more-chatgpt-subscribers-143000501.html"
+      ],
+      "related_event_ids": [
+        "google-gemini-4-live-translate",
+        "openai-spacex-grok-build-agreement"
+      ],
+      "transition_hint": "OpenAI's agents needed distribution; its models needed a route back into a rival's coding tool."
+    },
+    {
+      "id": "08-event",
+      "kind": "event",
+      "rank": 8,
+      "event_id": "openai-spacex-grok-build-agreement",
+      "title": "OpenAI and SpaceX settle standoff, restoring GPT-6 models in Grok Build",
+      "organizations": [
+        "OpenAI",
+        "xAI"
+      ],
+      "status": "verified",
+      "content": "More than three months after OpenAI said it would withdraw direct model access from Cursor following SpaceX's $60 billion acquisition of the coding company, the two reached an agreement to make OpenAI's latest models, including Astra, available through the rebranded Grok Build. Grok Build confirmed support for the entire GPT-6 family and showed GPT-6.2 Sol and Astra in its model picker. Third-party models now require paying standard API rates even on the $200-per-month tier, drawing developer criticism; neither company elaborated on the technical terms, and speculation about a SpaceX compute arrangement was not confirmed.",
+      "significance": "Ends a public rupture between two of the largest AI players and restores model choice in a widely used coding tool, while leaving the commercial terms opaque.",
+      "refs": [
+        "https://thenewstack.io/openai-spacex-grok-build/"
+      ],
+      "related_event_ids": [
+        "openai-dots-expanded-access",
+        "anthropic-claude-on-prem-aws-ai-factories"
+      ],
+      "transition_hint": "The OpenAI–SpaceX rapprochement sat alongside a branding fight that had nothing to do with model quality."
+    },
+    {
+      "id": "09-event",
+      "kind": "event",
+      "rank": 9,
+      "event_id": "cursor-rebrand-grok-build-backlash",
+      "title": "Cursor's rebrand to Grok Build draws developer skepticism",
+      "organizations": [
+        "xAI"
+      ],
+      "status": "verified",
+      "content": "After SpaceX's $60 billion acquisition of Cursor, the coding tool was folded into the Grok Build brand, prompting pushback from developers and at least one xAI alum. Critics argued the Grok name carries a low-guardrails, NSFW reputation unsuited to an enterprise product, and Linear CEO Karri Saarinen said the company should have kept the Cursor name and rebranded the Grok products instead. The article notes Grok Bot has its own advocates and that some called the new name a good move.",
+      "significance": "A brand decision with commercial stakes: the tool's enterprise credibility was built on the Cursor name, and the reaction shows how much of that equity was tied to it.",
+      "refs": [
+        "https://www.businessinsider.com/elon-musk-cursor-rebrand-grok-build-skepticism-2026-12"
+      ],
+      "related_event_ids": [
+        "openai-spacex-grok-build-agreement"
+      ],
+      "transition_hint": "Branding aside, the week's most unusual release came from a research repository rather than a product team."
+    },
+    {
+      "id": "10-event",
+      "kind": "event",
+      "rank": 10,
+      "event_id": "openai-math-exotic-four-spheres",
+      "title": "OpenAI's math repository adds six manuscripts on exotic four-spheres with a Lean formalization target",
+      "organizations": [
+        "OpenAI"
+      ],
+      "status": "verified",
+      "content": "A merged pull request in the openai/math repository added a family of six manuscripts, LaTeX sources and PDFs on exotic four-spheres, including one arguing a disproof of the smooth four-dimensional Poincaré conjecture via Khovanov homology. The PR states a new Comparator target is the negation of the smooth Poincaré conjecture in dimension four, and that the exact Yamabe invariant, infinitude and other manuscript claims fall outside that target. The PR author noted Lean and Comparator were not run as part of preparing the PR.",
+      "significance": "A concrete, checkable artifact — a formalization target with a stated scope — is a more falsifiable claim than a benchmark table, and the scope limits are disclosed alongside it.",
+      "refs": [
+        "https://github.com/openai/math/pull/7",
+        "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SmoothPoincare.json",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/build/X-head.tex"
+      ],
+      "related_event_ids": [],
+      "transition_hint": ""
+    },
+    {
+      "id": "80-cross-org-themes",
+      "kind": "themes",
+      "title": "Cross-Org Themes",
+      "content": [
+        "Efficiency over scale: Qwen's 3B-activated MoE, Z.ai's looped layers and DeepSeek's inference-stack optimisation all sell capability per unit of compute rather than raw parameter counts.",
+        "Deployment location as a product feature: Anthropic on-premises via AWS, DeepSeek on Huawei Ascend, and Qwen on T-Head silicon each answer data-residency or supply-chain concerns with where the model runs.",
+        "Agents move from demo to distribution: OpenAI's dots expansion, Google's proactive camera/screen input for Gemini 4 Live, and the coding-agent framing across the Kimi and GLM releases."
+      ]
+    },
+    {
+      "id": "88-rumors-unverified",
+      "kind": "rumors",
+      "title": "Rumors and Unverified Claims",
+      "content": "Google DeepMind is reportedly suspending suspicious accounts and preparing additional countermeasures after Chinese AI companies allegedly shifted to distilling Gemini 4 Carbon and Neon outputs, per The Information as relayed by a Hong Kong outlet; the companies and account counts were not independently verified, and a cited developer described the gains as limited. Separately, speculation that OpenAI might rent compute from SpaceX as part of the Grok Build agreement was floated by observers but disclosed by neither company."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The competitive axis this week was less about who has the best model than about where a model can legally and economically run — inside a customer's building, on a domestic accelerator, or on a laptop. The next evidence to watch is independent replication: third-party benchmark runs for the Kimi and GLM claims, and whether the Lean formalization target in OpenAI's math repository actually compiles."
+    }
+  ]
+}

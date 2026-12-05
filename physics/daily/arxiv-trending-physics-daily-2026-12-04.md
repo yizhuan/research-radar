@@ -1,120 +1,140 @@
-# arXiv Physics — notable papers in the 2026-12-04 announcement batch
+# arXiv Trending Physics — 2026-12-04 announcement batch
 
-**Headline —** Eight notable recent papers span astrophysical catalogues and constraints, quantum control, plasma turbulence, and field-theory foundations. The clearest recurring scientific pattern is cross-subfield work: quantum driving applied to both confined-spin dynamics and sensing, alongside astrophysical data/modeling that connects observations to physical constraints. Agenda: Gaia’s new parameter catalogue; quantum strings and sensing; then active matter, plasma gradients, and neutrino/black-hole theory. This ordering is inferred, not an official arXiv trending chart. Popularity evidence is limited: the collector found no Hugging Face or Hacker News matches among its candidates, and citation data were unavailable, so recent-paper momentum cannot be measured reliably.
+Headline: Physics group, daily announcement batch 2026-12-04 — 10 notable papers. The clearest pattern is evidence-led astrophysics, from planet-building solids to particle acceleration at Jupiter, alongside computational and theoretical tools. Spoken agenda: what was directly measured, what is extrapolated, and where uncertainties remain. arXiv supplies no official trending chart: this ordering is inferred from collected attention signals, with limited and volatile citation evidence for recent papers.
 
 ## Top papers (ranked)
 
-### 1. [Gaia Data Release 4: The astrophysical parameters](https://arxiv.org/abs/2612.04802)
-- **Abstract:** The authors describe Gaia DR4’s Apsis-derived astrophysical parameter products from 66 months of observations, including classifications, redshifts, stellar properties, and interstellar-medium maps.
-- **Authors:** O. L. Creevey, R. Andrae, N. Baudeau, I. Bellas-Velidis, L. Delchambre, et al.
-- **arXiv:** `2612.04802v1` (published 2026-12-03T01:31:01Z; categories: `astro-ph.GA`, `astro-ph.EP`, `astro-ph.HE`, `astro-ph.IM`, `astro-ph.SR`)
-- **Evidence for ranking:** Signal score 1.00, entirely from four cross-lists; no HF/HN attention record was found. Its broad archive relevance breaks the score tie at the top.
-- **Claimed result:** The paper documents 23 Apsis tables, with up to two billion source classifications and large stellar, extragalactic, and interstellar-medium parameter sets, and demonstrates example scientific uses.
-- **Evidence type:** observational; Gaia processing of 66 months of mission data, with Apsis-derived catalogue products.
-- **Caveat:** The authors list known catalogue issues and caution that low signal-to-noise, crowded regions, variables, binaries, and objects outside model assumptions can yield unreliable parameters; users need to inspect flags and module-specific limitations.
+### 1. [Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite](https://arxiv.org/abs/2612.05652)
+- **Abstract:** The authors report a lead-free perovskite dielectric with about 95% efficiency and 12 J cm⁻³ energy density, linking its performance to multi-polar domain design and atomic/electronic structure measurements.
+- **Authors:** Yongbo Fan, Wanbo Qu, Ke Xu, Xiyang Wang, Jie Dai, et al.
+- **arXiv:** `2612.05652v1` (published 2026-12-03 13:12:40 UTC; categories: `cond-mat.mtrl-sci`, `physics.app-ph`)
+- **Evidence for ranking:** Highest signal score (7.303): Semantic Scholar current citation total 33 (0 influential) plus 1 cross-list; component scores 7.053 and 0.250. These are current totals, not citations gained in this window.
+- **Claimed result:** The authors attribute the reported energy-storage performance to multi-polar order engineering, phase-field-guided domain design, and measured Nb–O electronic/structural changes.
+- **Evidence type:** Experimental and computational; material characterization includes synchrotron X-ray absorption spectroscopy, atomic-resolution electron microscopy, dielectric response, and phase-field simulation.
+- **Caveat:** The abstract reports no uncertainty intervals or cycling-life result, and the record-performance claim is not independently replicated in the sources checked; the arXiv HTML full text was unavailable.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** Astrophysics; Computational & data methods
+- **Themes:** Condensed matter & materials
 
-### 2. [Topological 5d $\mathcal{N}=2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\infty$-n-categories of Knots and Branes](https://arxiv.org/abs/2612.04754)
-- **Abstract:** The authors construct surface operators in twisted five-dimensional gauge theory and use reductions and supersymmetric quantum mechanics to propose Floer-homological constructions and connections among knot/topology invariants.
-- **Authors:** Arif Er, Meng-Chwan Tan
-- **arXiv:** `2612.04754v1` (published 2026-12-03T00:03:19Z; categories: `hep-th`, `math.AG`, `math.DG`, `math.GT`, `math.SG`)
-- **Evidence for ranking:** Signal score 1.00, entirely from four cross-lists; no HF/HN attention record was found. The result spans high-energy theory and several geometry/topology areas.
-- **Claimed result:** The authors define a Haydys–Witten surface-knot Floer homology and describe reductions intended to recover established Floer-homology relations and associated knot/brane structures.
-- **Evidence type:** theoretical; gauge-theory constructions and dimensional reductions, with no experimental dataset.
-- **Caveat:** Several downstream implications are phrased by the authors as results that the construction “would enable”; they are mathematical/theoretical claims, not empirical findings, and require scrutiny of the assumptions and derivations.
+### 2. [Refractory solid condensation detected in an embedded protoplanetary disk](https://arxiv.org/abs/2612.04543)
+- **Abstract:** JWST infrared spectra and ALMA millimeter observations of HOPS-315 reveal warm SiO gas and crystalline silicates within 2.2 au, which the authors interpret as refractory solids re-condensing in a young disk.
+- **Authors:** Melissa K. McClure, Merel van't Hoff, Logan Francis, Edwin Bergin, Will R. M. Rocha, et al.
+- **arXiv:** `2612.04543v1` (published 2026-12-02 19:27:26 UTC; categories: `astro-ph.EP`, `astro-ph.SR`)
+- **Evidence for ranking:** Signal score 5.380: Semantic Scholar current citation total 12 (0 influential) plus 1 cross-list; component scores 5.130 and 0.250. Current citations are not period gains.
+- **Claimed result:** The authors identify a warm inner-disk SiO reservoir and crystalline forsterite/enstatite as evidence consistent with sublimation followed by refractory re-condensation, analogous to early Solar-System solids.
+- **Evidence type:** Observational; JWST/NIRSpec and MIRI spectroscopy plus ALMA observations, interpreted with mineral and disk/condensation models.
+- **Caveat:** The authors note substantial systematic uncertainty in optical-depth spectra from source geometry and temperature gradients; they state that extensive radiative-transfer modeling is needed, and the silica identification is tentative.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** Mathematical physics & topology
+- **Themes:** Astrophysics
 
-### 3. [Frequency-selective spreading and breaking of a confined Ising string](https://arxiv.org/abs/2612.05375)
-- **Abstract:** The authors show in a driven one-dimensional ferromagnetic Ising chain that slow, intermediate, and fast periodic fields produce distinct regimes of bubble nucleation, photon-assisted string breaking or spreading, and high-frequency effective dynamics.
-- **Authors:** Tanoy Kanti Konar, Jakub Zakrzewski
-- **arXiv:** `2612.05375v1` (published 2026-12-03T09:55:49Z; categories: `quant-ph`, `cond-mat.stat-mech`, `cond-mat.str-el`, `hep-lat`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists; no HF/HN attention record was found. It is the clearest cross-listed concrete dynamical result in the next score tier.
-- **Claimed result:** The authors derive photon-assisted resonance conditions for spreading and show that a high-frequency average Hamiltonian renormalizes the transverse field, allowing string breaking to be suppressed by tuning drive parameters.
-- **Evidence type:** computational; driven Ising-chain dynamics, including projection to the two-domain-wall subspace and effective-Hamiltonian analysis.
-- **Caveat:** The analysis assumes weak transverse field and uses finite chains and ideal periodic driving; extension to larger systems and realistic control imperfections remains to be tested.
+### 3. [Relativistic electron acceleration at the bow shock of Jupiter and beyond](https://arxiv.org/abs/2612.04898)
+- **Abstract:** Using Juno observations, the authors report ≥1 MeV electrons accelerated in a foreshock transient upstream of Jupiter's bow shock and propose a size-based scaling for maximum energies at other shocks.
+- **Authors:** Savvas Raptis, Drew L. Turner, Damiano Caprioli, Jamey R. Szalay, George Clark, Colby C. Haggerty
+- **arXiv:** `2612.04898v1` (published 2026-12-03 03:21:01 UTC; categories: `astro-ph.HE`, `physics.plasm-ph`, `physics.space-ph`)
+- **Evidence for ranking:** Signal score 3.719: Semantic Scholar current citation total 4 (0 influential) plus 2 cross-lists; component scores 3.219 and 0.500. Current citations are not period gains.
+- **Claimed result:** The authors associate the Juno-observed MeV electron enhancement with a large foreshock transient and use Solar-System observations to motivate an empirical Hillas-limit scaling.
+- **Evidence type:** Observational with model extrapolation; NASA Juno particle and field measurements, combined with other Solar-System observations and a proposed scaling model.
+- **Caveat:** The authors explicitly describe extension to protostellar jets and supernova remnants as tentative extrapolation beyond direct observational verification; the Juno event is a single transient observation.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** Condensed matter & materials; Quantum information
+- **Themes:** Astrophysics; Plasma & fluid physics
 
-### 4. [Collective motion of active algal rotors yields spin and drift particles](https://arxiv.org/abs/2612.05105)
-- **Abstract:** The authors report that hydrodynamic interactions among spinning *Chlamydomonas reinhardtii* cells produce rotating clusters and long-lived, approximately linear trajectories in dense suspensions.
-- **Authors:** Shefali Srivastava, Snigdha Mohanty, Prince Vibek Baruah, Aparna Baskaran, Shibananda Das, Prerna Sharma
-- **arXiv:** `2612.05105v1` (published 2026-12-03T06:55:24Z; categories: `cond-mat.soft`, `cond-mat.stat-mech`, `physics.bio-ph`, `physics.flu-dyn`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists; no HF/HN attention record was found. It connects soft matter, biological physics, and fluid dynamics.
-- **Claimed result:** The authors observe stable rotating hexagonal clusters in dilute conditions and a maximal occurrence of long-lived linear rotor trajectories at a particular area fraction in dense suspensions.
-- **Evidence type:** experimental; observations of uniflagellate algal-cell suspensions and their collective motion.
-- **Caveat:** The abstract does not report uncertainty estimates or establish how robust the observed structures are across organisms and experimental conditions; the findings should be read as system-specific evidence for an active-matter mechanism.
-- **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** Biophysics & soft matter
-
-### 5. [The distribution of mass-density-gradients in compressible magnetohydrodynamic turbulence: implications for refraction in laboratory and astrophysical plasmas](https://arxiv.org/abs/2612.04732)
-- **Abstract:** The authors build a three-parameter model for density-gradient distributions in isothermal MHD turbulence and calibrate it against 32 simulations spanning sonic and Alfvénic Mach numbers relevant to interstellar plasmas.
-- **Authors:** Daniel Hagyard, James R. Beattie, Stefano Merlini, Vicente Valenzuela-Villaseca, Bart Ripperda
-- **arXiv:** `2612.04732v1` (published 2026-12-02T23:08:55Z; categories: `astro-ph.GA`, `astro-ph.HE`, `physics.flu-dyn`, `physics.plasm-ph`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists; no HF/HN attention record was found. Its stated application links plasma turbulence to astrophysical and laboratory refraction.
-- **Claimed result:** The model reproduces gradient-component PDFs, predicts gradient-magnitude PDFs without a separate fit, and estimates probabilities for large electron-column gradients relevant to extreme scattering events.
-- **Evidence type:** computational; calibration against 32 driven, statistically stationary MHD turbulence simulations.
-- **Caveat:** The authors report that the model overestimates gradient-magnitude variance in strongly supersonic cases by a factor of a few; the inferred extreme-scattering probabilities also rely on simplifying assumptions.
-- **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** Plasma & fluid physics; Astrophysics; Computational & data methods
-
-### 6. [Neutrinoless double beta decay: an Effective Field Theory perspective](https://arxiv.org/abs/2612.04528)
-- **Abstract:** This review chapter explains how a tower of effective field theories connects generic lepton-number-violating sources to hadronic operators and nuclear matrix elements used to interpret neutrinoless double-beta searches.
-- **Authors:** Luigi Coraggio, Jordy de Vries, Heiko Hergert, Emanuele Mereghetti, Saori Pastore
-- **arXiv:** `2612.04528v1` (published 2026-12-02T19:03:53Z; categories: `hep-ph`, `hep-lat`, `nucl-ex`, `nucl-th`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists; no HF/HN attention record was found. The cross-listing spans particle theory, lattice, nuclear theory, and experiment-facing searches.
-- **Claimed result:** The authors organize possible lepton-number violation in the Standard Model EFT, match it to chiral EFT transition operators, and review lattice-QCD and ab initio inputs needed for controlled interpretation.
-- **Evidence type:** review; synthesis of EFT matching, lattice-QCD coupling determinations, nuclear many-body calculations, and experimental sensitivity goals.
-- **Caveat:** This is a review chapter, not a new decay observation or constraint; interpretation still depends on short-distance couplings and nuclear matrix elements whose uncertainties are being quantified.
+### 4. [The Discovery of the Gluon](https://arxiv.org/abs/2612.04547)
+- **Abstract:** John Ellis recounts the PETRA/DESY discovery of the gluon through three-jet events, placing a personal recollection between a review of its context and later developments.
+- **Authors:** John Ellis
+- **arXiv:** `2612.04547v1` (published 2026-12-02 19:31:12 UTC; categories: `hep-ex`, `hep-ph`, `physics.hist-ph`)
+- **Evidence for ranking:** Signal score 3.273: Semantic Scholar current citation total 3 (0 influential) plus 2 cross-lists; component scores 2.773 and 0.500. Current citations are not period gains.
+- **Claimed result:** The paper reviews the historical case that PETRA three-jet measurements established the gluon and summarizes subsequent developments; it does not claim a new measurement.
+- **Evidence type:** Review/historical account; author recollection and review of the experimental context.
+- **Caveat:** This is a retrospective account rather than a new experimental analysis; the abstract does not provide a fresh reanalysis of the PETRA data.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
 - **Themes:** Particle, nuclear & high-energy physics
 
-### 7. [Ultralight Vector Boson Constraints from Supermassive Black Hole Binary OJ 287](https://arxiv.org/abs/2612.04512)
-- **Abstract:** Using OJ 287’s long-monitored orbital decay, the authors calculate how dynamical friction from superradiant ultralight-vector clouds would affect the binary and derive conditional limits on cloud masses and boson masses.
-- **Authors:** Thomas Schwemberger, Volodymyr Takhistov
-- **arXiv:** `2612.04512v1` (published 2026-12-02T19:00:06Z; categories: `hep-ph`, `astro-ph.CO`, `astro-ph.HE`, `gr-qc`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists; no HF/HN attention record was found. Its result couples a long-baseline astrophysical system to particle-physics parameter space.
-- **Claimed result:** For a saturated $|1011\rangle$ cloud, the authors report that OJ 287’s orbital decay excludes vector-boson masses of roughly $(2.3$–$7.2)\times10^{-22}$ eV under their model; another state is constrained only if independently populated.
-- **Evidence type:** observationally anchored theoretical constraint; century-scale OJ 287 orbital monitoring interpreted with superradiance and dynamical-friction calculations.
-- **Caveat:** This is not a detection of a boson cloud; the exclusion depends on the assumed cloud state, saturation/population, and the modeled contribution of dynamical friction to the binary’s orbital decay.
-- **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** Cosmology & gravitation; Astrophysics
-
-### 8. [Quantum metrology with states adaptively driven out of equilibrium](https://arxiv.org/abs/2612.04505)
-- **Abstract:** The authors derive an optimal unitary-control bound for Hamiltonian parameter estimation and propose an adaptive kick-and-quench protocol whose simulations indicate Heisenberg scaling with total driving time.
-- **Authors:** Takanao Ishii, Hari Kumar Yadalam, Mark T. Mitchison, Masahito Ueda, Janet Anders, Jesús Rubio
-- **arXiv:** `2612.04505v1` (published 2026-12-02T19:00:05Z; categories: `quant-ph`, `cond-mat.mes-hall`, `cond-mat.quant-gas`, `physics.data-an`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists; no HF/HN attention record was found. It links quantum sensing to statistical estimation and adaptive control.
-- **Claimed result:** The authors identify an instantaneous kick followed by a quench as an optimal protocol for the stated Fisher-information objective and report numerical Heisenberg scaling for their adaptive Bayesian scheme.
-- **Evidence type:** theoretical and computational; quantum Fisher-information optimization with numerical simulations of the adaptive protocol.
-- **Caveat:** The scaling result is numerical and the idealized instantaneous kick and control assumptions have not been demonstrated experimentally in the abstract’s evidence.
+### 5. [Exploiting system geometry and spatial Markovianity to simulate quantum circuits](https://arxiv.org/abs/2612.06180)
+- **Abstract:** The authors use spatial Markovianity in overlapping-patch simulations to reproduce heavy-hex tilted-Ising experiments at 51 qubits and extend the method to a 74-qubit case, fermionic dynamics, and thermal-state preparation.
+- **Authors:** Manuel S. Rudolph, Zoë Holmes
+- **arXiv:** `2612.06180v1` (published 2026-12-03 18:05:02 UTC; categories: `quant-ph`, `physics.comp-ph`)
+- **Evidence for ranking:** Signal score 2.329: Semantic Scholar current citation total 1 and influential-citation total 1, plus 1 cross-list; component scores 1.386, 0.693, and 0.250. These are current totals, not gains in this window.
+- **Claimed result:** The authors say conditional mutual information between Pauli measurement outcomes bounds approximation error and that their method reproduces the cited 51-qubit results while extending to 74 qubits.
+- **Evidence type:** Computational; Markov-cover simulations benchmarked against heavy-hex tilted-Ising Floquet experiments, with further fermionic and thermal-state applications.
+- **Caveat:** Accuracy depends on spatial Markovianity and local reduced-state approximations; the abstract does not quantify runtime or error across the full range of proposed applications.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
 - **Themes:** Quantum information; Computational & data methods
 
+### 6. [Correlation functions of critical loop models](https://arxiv.org/abs/2612.04696)
+- **Abstract:** This thesis constructs candidate correlation functions for critical loop models using conformal-bootstrap and algebraic methods, with comparisons to numerical transfer-matrix and bootstrap results.
+- **Authors:** Paul Roux
+- **arXiv:** `2612.04696v1` (published 2026-12-02 22:29:08 UTC; categories: `hep-th`, `math-ph`)
+- **Evidence for ranking:** Signal score 2.329: Semantic Scholar current citation total 1 and influential-citation total 1, plus 1 cross-list; component scores 1.386, 0.693, and 0.250. Current totals are not period gains.
+- **Claimed result:** The author conjectures a continuum conformal-block expansion, gives a closed-form expression for three-point structure constants, and evaluates fusion diagrams in selected examples.
+- **Evidence type:** Theoretical, with comparisons against numerical transfer-matrix and numerical-bootstrap calculations.
+- **Caveat:** The continuum expansion is explicitly conjectural, and the abstract describes explicit fusion-diagram evaluations only for a few examples; this is a 124-page Ph.D. thesis.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** Condensed matter & materials; Particle, nuclear & high-energy physics
+
+### 7. [Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests](https://arxiv.org/abs/2612.04947)
+- **Abstract:** This review argues that DESI BAO combined with CMB and supernova data moderately favors evolving dark energy, but that degeneracies and systematics prevent interpreting this as a detection.
+- **Authors:** Xin Zhang
+- **arXiv:** `2612.04947v1` (published 2026-12-03 04:13:22 UTC; categories: `astro-ph.CO`)
+- **Evidence for ranking:** Signal score 2.197 from Semantic Scholar's current citation total of 2 (0 influential); no cross-list contribution is recorded. These citations are totals, not period gains.
+- **Claimed result:** The review frames the post-DESI task as distinguishing dynamical dark energy from interacting dark sectors, modified gravity, calibration choices, neutrino-mass inference, and residual systematics.
+- **Evidence type:** Review; synthesis of DESI BAO, CMB, supernova, and other cosmological-probe evidence.
+- **Caveat:** The paper itself stresses that the evolving-dark-energy preference is moderate and degenerate; it is not a new detection or independent measurement.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** Cosmology & gravitation
+
+### 8. [Tilt Angles of Sunspot Groups in Different Latitude Bands and the Amplitude of the Next Solar Cycle](https://arxiv.org/abs/2612.04882)
+- **Abstract:** An analysis of Kodaikanal sunspot observations finds latitude-dependent correlations between sunspot-group tilt means or scatter and the amplitude of the same or next solar cycle.
+- **Authors:** P. X. Gao
+- **arXiv:** `2612.04882v1` (published 2026-12-03 03:05:18 UTC; categories: `astro-ph.SR`)
+- **Evidence for ranking:** Signal score 2.197 from Semantic Scholar's current citation total of 2 (0 influential); no cross-list contribution is recorded. These citations are totals, not period gains.
+- **Claimed result:** The author reports positive correlation of low-latitude mean tilt with the next cycle's amplitude and opposite-sign or same-cycle correlations for several high-latitude/scatter measures.
+- **Evidence type:** Observational data analysis; historical sunspot-group tilt data from Kodaikanal Observatory.
+- **Caveat:** The abstract reports correlations, not causal evidence, and gives no sample-size or uncertainty details; the associations require confirmation against independent records and cycle forecasts.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** Astrophysics
+
+### 9. [Universal Master Equations for Schwarzschild Perturbations in Higher-Curvature EFTs](https://arxiv.org/abs/2612.05362)
+- **Abstract:** The authors derive first-order effective-field-theory Regge–Wheeler and Zerilli equations for a broad parity-even class of higher-curvature corrections, reducing the potentials to three curvature-response functions.
+- **Authors:** Jun Peng, Xing-Hui Feng
+- **arXiv:** `2612.05362v1` (published 2026-12-03 09:47:45 UTC; categories: `gr-qc`)
+- **Evidence for ranking:** Signal score 2.079: Semantic Scholar current citation total 1 and influential-citation total 1; no cross-list contribution is recorded. Current totals are not period gains.
+- **Claimed result:** The authors provide frequency-independent perturbation potentials and local master-field transformations that preserve ordinary isolated quasinormal-mode boundary conditions, subject to reconstruction conditions.
+- **Evidence type:** Theoretical; analytic perturbation equations in a low-energy EFT treatment, checked by reproducing known cubic/quartic cases and a higher-degree magnetic family.
+- **Caveat:** Results are restricted to the perturbative low-energy branch and depend on the stated reconstruction conditions; no observational test is reported.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** Cosmology & gravitation
+
+### 10. [A magnetic white dwarf merger product orbiting the nearest known black hole](https://arxiv.org/abs/2612.05617)
+- **Abstract:** Combining 26 years of Gaia and ground-based astrometry with a white-dwarf spin-clock signal, the author infers a 16.3-year orbit and an 8.9 ± 0.3 solar-mass black-hole companion at 129 pc.
+- **Authors:** Kareem El-Badry
+- **arXiv:** `2612.05617v1` (published 2026-12-03 12:53:44 UTC; categories: `astro-ph.SR`, `astro-ph.GA`)
+- **Evidence for ranking:** Signal score 1.898: one Hacker News story (2 points, 0 comments) plus 1 cross-list; Semantic Scholar records 0 citations. The story is a modest discussion signal, not evidence of scientific validation.
+- **Claimed result:** The author identifies Gaia BH27 as a nearby white-dwarf–black-hole system and argues that the white dwarf's properties are consistent with a white-dwarf merger origin.
+- **Evidence type:** Observational; Gaia and ground-based astrometry over 26 years, Zwicky Transient Facility photometry, and orbital/light-travel-time modeling.
+- **Caveat:** The merger history is inferred rather than directly observed; the preprint is submitted to OJAp, and the companion's classification relies on the system's dynamical and luminosity constraints.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** Astrophysics
+
 ## Trending Research Themes
 
-- **Quantum control as a common method, not a common result:** the Ising-chain study uses drive frequency to distinguish string spreading from nucleation and breaking, while the metrology paper optimizes out-of-equilibrium control for parameter estimation. The former is a finite-chain dynamics study; the latter is a protocol/theory result with numerical support, not an independent replication.
-- **Astrophysical data and model-mediated constraints:** Gaia DR4’s Apsis catalogue provides broad stellar and extragalactic products, while OJ 287 is used to constrain hypothetical vector-boson clouds through a model of binary orbital decay. These are distinct evidence streams—catalogue characterization versus conditional theory—rather than confirmations of one another.
-- **Effective descriptions across scales:** the MHD paper maps simulation-calibrated density-gradient statistics to plasma refraction, and the neutrinoless-double-beta review maps high-energy lepton-number violation into hadronic and nuclear operators. Both emphasize model inputs and uncertainty control, but address separate physical systems.
-- **Collective behavior in complex media:** the algal-rotor observations show emergent motion from hydrodynamic coupling at the cell scale; the MHD work models turbulent density structures in plasma. This is a cross-domain analogy, not a shared dataset or common mechanism.
+- **Planet formation and stellar environments:** HOPS-315's JWST/ALMA signatures (#2) provide a direct view of a proposed refractory-condensation stage; the Gaia BH27 orbit (#10) and Kodaikanal cycle correlations (#8) are separate stellar-system studies, not independent confirmations of the disk result.
+- **From in-situ plasma physics to cosmic-ray models:** Juno's direct observation of MeV electrons at Jupiter (#3) supplies the empirical anchor for a broader shock-size scaling, while the extrapolation to supernova remnants remains model-dependent.
+- **Inference and simulation across scales:** The Markov-cover method (#5) uses local structure to simulate quantum circuits, while the loop-model thesis (#6) combines continuum theory with numerical transfer-matrix/bootstrap checks. These are distinct methods, not a single shared result.
+- **Cosmology and gravity remain inference-limited:** The DESI-era review (#7) emphasizes multi-probe/model degeneracies; the higher-curvature Schwarzschild equations (#9) are a theoretical tool for perturbations, not an observational constraint on dark energy or black holes.
 
 ## Open Problems and Research Directions
 
-- **Catalogue reliability (author-stated):** Gaia DR4 documents parameter gaps, low-quality/crowded inputs, model mismatch, and specific known issues. **Follow-up (synthesis):** validate affected parameter subsets against independent spectra/catalogues and quantify how quality-flag cuts alter population-level conclusions. [Gaia DR4](https://arxiv.org/abs/2612.04802)
-- **Conditional ultralight-vector limits (author-stated model dependence):** OJ 287’s limits vary with cloud state and whether a state is saturated or populated. **Follow-up (synthesis):** propagate orbital-model uncertainties and compare the binary constraint with independent black-hole-spin limits without treating either as a detection. [OJ 287](https://arxiv.org/abs/2612.04512)
-- **Strongly supersonic gradient statistics (author-stated):** the MHD model overpredicts gradient-magnitude variance by a factor of a few in the strongest-compression regime. **Follow-up (synthesis):** expand the simulation grid and test the predicted electron-column-gradient tails against synthetic and observed scattering statistics. [MHD turbulence](https://arxiv.org/abs/2612.04732)
-- **Realizing ideal quantum protocols (synthesis from the stated methods):** the Ising and metrology results rely on controlled driving, while the sensing scaling is numerical and the Ising analysis assumes weak transverse field and finite chains. **Follow-up:** test resonance signatures and kick–quench sensing with finite-bandwidth controls, then quantify size and noise corrections. [Ising string](https://arxiv.org/abs/2612.05375); [quantum metrology](https://arxiv.org/abs/2612.04505)
-- **Nuclear-theory uncertainty for $0\nu\beta\beta$ (author-stated):** the review identifies short-distance LNV couplings and nuclear matrix elements as inputs requiring lattice-QCD and ab initio progress. **Follow-up (synthesis):** compare isotope and observable combinations while propagating those correlated theory uncertainties. [EFT review](https://arxiv.org/abs/2612.04528)
-- **Mathematical status of the proposed surface-knot constructions (synthesis):** the topological gauge-theory paper frames several consequences as enabled by its constructions. **Follow-up:** independently check the reduction assumptions and test the proposed invariants on benchmark manifolds and knots with known classifications. [Surface-operator gauge theory](https://arxiv.org/abs/2612.04754)
+- **Author-stated — disk radiative-transfer systematics:** HOPS-315's optical-depth inference is sensitive to source geometry and temperature gradients, and the authors call for extensive radiative-transfer modeling (#2). A useful follow-up is to test the mineral and SiO interpretation across alternative disk geometries and temperature-gradient models, and to observe additional embedded disks.
+- **Author-stated — astrophysical shock extrapolation:** The Juno study says its scaling beyond planetary systems cannot yet be directly verified and remains tentative (#3). Future multi-spacecraft sampling of planetary foreshocks and independent constraints on young supernova-remnant/jet shock parameters could test the scaling before treating its high-energy predictions as established.
+- **Author-stated — cosmological degeneracy:** The DESI review identifies degeneracies among dark-energy dynamics, modified gravity, early-Universe calibration, neutrino mass, and systematics (#7). Reproducible joint likelihoods and independent geometry, growth, and absolute-distance measurements are proposed ways to distinguish these explanations.
+- **Synthesis — test the claimed compact-binary history:** Gaia BH27's orbit is independently constrained by astrometry and timing, but its white-dwarf merger origin is inferred (#10). Follow-up spectroscopy and long-baseline astrometry could test the companion properties and formation scenario.
 
 ## Takeaway
 
-This batch is broad rather than dominated by one physics result: quantum control, astrophysical inference, and cross-scale effective modeling recur, while Gaia DR4 is the largest shared data resource represented here. The ordering is an editorial ranking of cross-listed candidates, not measured popularity; external attention and citation evidence were too sparse to support a claim about what physicists read most.
+The strongest scientific through-line is astrophysical inference tied to unusually direct measurements: multiwavelength observations of HOPS-315 and in-situ Juno data anchor claims that range from planet formation to particle acceleration. The signal ordering is only a noisy proxy for attention; most papers are too new for citation counts to establish sustained community interest, and several prominent claims remain model-dependent or preliminary.
 
 ## Method and sources
 
-- **Window:** daily arXiv announcement batch, 2026-12-02 19:00:00 UTC through 2026-12-03 19:00:00 UTC; announced 2026-12-04 at 01:00 UTC. This uses the latest batch, not a prior one. Snapshot: 2026-12-04 03:18:09 UTC.
-- **Archive scope:** collector configured for `physics.*`, `astro-ph.*`, `cond-mat.*`, `gr-qc`, `hep-ex`, `hep-lat`, `hep-ph`, `hep-th`, `nucl-ex`, `nucl-th`, and `quant-ph`. It reports 280 arXiv listing records and 150 retained candidates in the signal file; the collector notes the listing is capped and therefore not exhaustive in very large categories.
-- **Inference:** the collector reports 0 candidates with external attention. All eight selected papers’ scores are solely from cross-listing: the two 1.00 entries have four cross-lists each; the six 0.75 entries have three each. Ties within a score tier are ordered by relevance and specificity of the stated physics contribution, not by popularity. A zero score or absent mention is not evidence of low scientific importance.
-- **Sources:** candidate pool and scores from `arxiv-trending-physics-daily-2026-12-04.signals.json`; primary arXiv abstract pages and HTML full text verified for all eight selected papers (full text inspected for the top three). Hugging Face and Hacker News collectors were available but returned no matching candidate attention records. Semantic Scholar citation data were unavailable (HTTP 429), so no citation totals or momentum are used. The configured `web_extract` backend was search-only; primary pages were checked directly instead.
+- **Window:** 2026-12-02 19:00:00 UTC through 2026-12-03 19:00:00 UTC; arXiv announcement 2026-12-04 01:00 UTC. Snapshot: 2026-12-05 03:15:54 UTC (signal collection time). At snapshot time, the latest batch was the prior announcement batch from 2026-12-04; no 2026-12-05 batch was present in the supplied signals file.
+- **Coverage:** The supplied collector covered `physics.*`, `astro-ph.*`, `cond-mat.*`, `gr-qc`, `hep-ex`, `hep-lat`, `hep-ph`, `hep-th`, `nucl-ex`, `nucl-th`, and `quant-ph`. It reports 501 arXiv candidates in a capped pool; the saved file contains 150 candidates. Therefore this is not exhaustive coverage of the full archives. The per-category recent-page extractor could not run because the configured `web_extract` backend is search-only; all 10 selected arXiv abstract pages were instead checked directly in the browser.
+- **Signals and ranking:** The supplied signals file reports arXiv, Hugging Face, Hacker News, arXiv metadata lookup, and Semantic Scholar sources as available (counts: 501, 230, 25, 249, and 500 respectively). Scores are the collector's log1p-damped weighted sums: HF upvotes 3.0, HN points 1.5, HN comments 1.0, Semantic Scholar citations 2.0, influential citations 1.0, code stars 0.5, and cross-lists 0.25. The score and component values are given per paper. Semantic Scholar counts are current totals, not gains during this daily window; zero/absent attention fields are not proof of low scientific importance.
+- **Sources:** Primary arXiv abstract pages linked above; supplied signal file `/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-04.signals.json`. Full-text HTML was available and inspected for #2 and #3; arXiv HTML conversion was unavailable for #1, so its limitation assessment is restricted to the abstract. The configured `web_extract` backend is search-only. The ranking is inferred: arXiv provides no official trending chart, and recent citation evidence is sparse and volatile.

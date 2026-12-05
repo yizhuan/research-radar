@@ -1,0 +1,491 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "weekly",
+  "date": "2026-12-05",
+  "title": "GitHub Trending Summary - Weekly - 2026-12-05",
+  "source_report": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-05.md",
+  "entry_count": 13,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending weekly stars_gained; source rank breaks ties.",
+  "ranking_explanation": "Repository sections are ordered by weekly-view stars_gained descending. Persistence-weighted score is context only and does not determine rank. Independently re-fetched Trending membership, source ranks, and gains matched the supplied signal.",
+  "global_caveat": "Historical snapshot deltas are unavailable because the collector’s GitHub GraphQL request failed with HTTP 401 (bad credentials); null deltas are not zero. p-e-w/heretic is archived. Live REST star totals can differ by one from contemporaneous Trending totals as counts change.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-11-29.signals.json",
+    "previous_date": "2026-11-29",
+    "elapsed_days": 6,
+    "current_count": 13,
+    "previous_count": 15,
+    "repeated_count": 2,
+    "entrants": 11,
+    "exits": 13,
+    "repeat_repositories": {
+      "mvanhorn/last30days-skill": {
+        "prev_rank": 6,
+        "rank": 4,
+        "rank_change": 2,
+        "prev_gain": 5043,
+        "gain": 4550,
+        "gain_change": -493
+      },
+      "google-labs-code/stitch-skills": {
+        "prev_rank": 2,
+        "rank": 9,
+        "rank_change": -7,
+        "prev_gain": 2587,
+        "gain": 2963,
+        "gain_change": 376
+      }
+    },
+    "daily_rollup": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-05.rollup.json",
+    "daily_rollup_range": "2026-11-29 through 2026-12-05",
+    "daily_covered_current_repositories": 9,
+    "daily_coverage_appearances": {
+      "obra/superpowers": 5,
+      "cathrynlavery/diagram-design": 5,
+      "zhouxiaoka/autoclip": 5,
+      "mvanhorn/last30days-skill": 5,
+      "VoltAgent/awesome-design-md": 1,
+      "mjmirza/app-store-compliance": 4,
+      "google-labs-code/stitch-skills": 2,
+      "cursor/plugins": 2,
+      "thesysdev/openui": 2
+    },
+    "daily_uncovered_current_repositories": [
+      "stablyai/orca",
+      "p-e-w/heretic",
+      "anthropics/formal-math",
+      "yc-software/qm"
+    ],
+    "note": "Weekly-gain changes are differences between two observations six days apart, not independently measured daily growth."
+  },
+  "themes": [
+    {
+      "id": "agent-workflows",
+      "title": "Agent execution, skills, and collaboration",
+      "summary": "Orca’s multi-bot runtime leads the gain table; Superpowers, Stitch Skills, Cursor plugins, and QM reflect interest in reusable skills, plugins, and team-capable agent infrastructure.",
+      "repository_ids": [
+        "01-stablyai-orca",
+        "02-obra-superpowers",
+        "08-google-labs-code-stitch-skills",
+        "10-cursor-plugins",
+        "13-yc-software-qm"
+      ]
+    },
+    {
+      "id": "agent-design-ui",
+      "title": "Agent-readable design and generative interfaces",
+      "summary": "Diagram Design and DESIGN.md turn visual guidance into reusable agent inputs, while OpenUI targets streaming model-generated interfaces.",
+      "repository_ids": [
+        "03-cathrynlavery-diagram-design",
+        "06-voltagent-awesome-design-md",
+        "11-thesysdev-openui",
+        "08-google-labs-code-stitch-skills"
+      ]
+    },
+    {
+      "id": "task-specific-agent-tools",
+      "title": "Agents applied to bounded workflows",
+      "summary": "AutoClip targets long-to-short video production, Last30Days aggregates social/web research, and App Store Compliance turns mobile review rules into a preflight workflow.",
+      "repository_ids": [
+        "04-zhouxiaoka-autoclip",
+        "05-mvanhorn-last30days-skill",
+        "07-mjmirza-app-store-compliance"
+      ]
+    },
+    {
+      "id": "model-steering",
+      "title": "Training-free model behavior steering",
+      "summary": "Heretic is the snapshot’s local model-modification counterpoint; its repository is archived, so the gain is not evidence of ongoing maintenance.",
+      "repository_ids": [
+        "09-p-e-w-heretic"
+      ]
+    },
+    {
+      "id": "formal-verification",
+      "title": "Machine-checked formalization",
+      "summary": "Anthropic’s Lean repository stands apart from agent tooling, publishing several formalized mathematical and theoretical-computer-science results with pinned toolchains.",
+      "repository_ids": [
+        "12-anthropics-formal-math"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time 2026-12-05 13:46 UTC; weekly; date range 2026-11-29 through 2026-12-05; ranked by matching weekly Trending star gains."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "This week’s strongest attention signal is stablyai/orca at 14,211 stars gained, well ahead of the next repository. The list combines agent runtimes and workflow extensions with agent-oriented design tools, task-specific assistants, and technical counterpoints in model steering and Lean formalization."
+    },
+    {
+      "id": "01-stablyai-orca",
+      "repo": "stablyai/orca",
+      "rank": 1,
+      "source_rank": 7,
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars_gained": 14211,
+      "total_stars": 157559,
+      "default_branch_commit": "7ea5734d99fd2a73bcc3a450b8b4c53d3d54249d",
+      "why_notable": "Largest weekly gain in this snapshot (+14,211), substantially ahead of the next entry.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Orca",
+      "enrichment": null,
+      "refs": [
+        "stablyai/orca"
+      ],
+      "kind": "repo",
+      "title": "stablyai/orca"
+    },
+    {
+      "id": "02-obra-superpowers",
+      "repo": "obra/superpowers",
+      "rank": 2,
+      "source_rank": 8,
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_gained": 6175,
+      "total_stars": 333093,
+      "default_branch_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "why_notable": "Second by this week’s gains (+6,175); also appeared in five daily editions from Nov 29 through Dec 3, showing recurring attention across the rollup.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Superpowers",
+      "enrichment": null,
+      "refs": [
+        "obra/superpowers"
+      ],
+      "kind": "repo",
+      "title": "obra/superpowers"
+    },
+    {
+      "id": "03-cathrynlavery-diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "rank": 3,
+      "source_rank": 6,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_gained": 4880,
+      "total_stars": 79407,
+      "default_branch_commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+      "why_notable": "Third by weekly gains (+4,880); five appearances in the daily editions (Nov 29–Dec 3) make it one of the more persistent design-focused signals.",
+      "theme_ids": [
+        "agent-design-ui"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Diagram Design",
+      "enrichment": null,
+      "refs": [
+        "cathrynlavery/diagram-design"
+      ],
+      "kind": "repo",
+      "title": "cathrynlavery/diagram-design"
+    },
+    {
+      "id": "04-zhouxiaoka-autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "rank": 4,
+      "source_rank": 5,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars_gained": 4676,
+      "total_stars": 22263,
+      "default_branch_commit": "ddd9597ab980653a38b0132e372498d82f8a4642",
+      "why_notable": "Fourth by this week’s gains (+4,676); it recurred in all five daily editions from Nov 29–Dec 3, a sustained signal in the rollup.",
+      "theme_ids": [
+        "task-specific-agent-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "AutoClip",
+      "enrichment": null,
+      "refs": [
+        "zhouxiaoka/autoclip"
+      ],
+      "kind": "repo",
+      "title": "zhouxiaoka/autoclip"
+    },
+    {
+      "id": "05-mvanhorn-last30days-skill",
+      "repo": "mvanhorn/last30days-skill",
+      "rank": 5,
+      "source_rank": 4,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars_gained": 4550,
+      "total_stars": 80913,
+      "default_branch_commit": "f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7",
+      "why_notable": "Fifth by current weekly gains; compared with the prior observation its gain figure fell by 493 while its Trending source rank improved two places (6 to 4). It appeared in five daily editions.",
+      "theme_ids": [
+        "task-specific-agent-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Last 30 Days",
+      "enrichment": null,
+      "refs": [
+        "mvanhorn/last30days-skill"
+      ],
+      "kind": "repo",
+      "title": "mvanhorn/last30days-skill"
+    },
+    {
+      "id": "06-voltagent-awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "rank": 6,
+      "source_rank": 3,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars_gained": 3289,
+      "total_stars": 134130,
+      "default_branch_commit": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+      "why_notable": "Sixth by weekly gains (+3,289); the daily rollup also records it once on Dec 5, signaling interest in portable, agent-readable design guidance.",
+      "theme_ids": [
+        "agent-design-ui"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "Awesome DESIGN.md",
+      "enrichment": null,
+      "refs": [
+        "VoltAgent/awesome-design-md"
+      ],
+      "kind": "repo",
+      "title": "VoltAgent/awesome-design-md"
+    },
+    {
+      "id": "07-mjmirza-app-store-compliance",
+      "repo": "mjmirza/app-store-compliance",
+      "rank": 7,
+      "source_rank": 13,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars_gained": 3284,
+      "total_stars": 11176,
+      "default_branch_commit": "ad37ccff08d6aeb3d0eb7eeb8ab4e8145412eade",
+      "why_notable": "Seventh by weekly gains (+3,284), with four daily-edition appearances (Nov 29–Dec 2); its README says scans are risk checks, not an approval guarantee.",
+      "theme_ids": [
+        "task-specific-agent-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "App Store Compliance",
+      "enrichment": null,
+      "refs": [
+        "mjmirza/app-store-compliance"
+      ],
+      "kind": "repo",
+      "title": "mjmirza/app-store-compliance"
+    },
+    {
+      "id": "08-google-labs-code-stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "rank": 8,
+      "source_rank": 9,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_gained": 2963,
+      "total_stars": 16631,
+      "default_branch_commit": "15545974e710467808243266def9f8e6184a3678",
+      "why_notable": "Eighth by current weekly gains (+2,963). Compared with the prior weekly observation, its gain figure rose 376 while source rank fell seven places (2 to 9); it also appeared in two daily editions (Dec 1–2).",
+      "theme_ids": [
+        "agent-workflows",
+        "agent-design-ui"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "Stitch Skills",
+      "enrichment": null,
+      "refs": [
+        "google-labs-code/stitch-skills"
+      ],
+      "kind": "repo",
+      "title": "google-labs-code/stitch-skills"
+    },
+    {
+      "id": "09-p-e-w-heretic",
+      "repo": "p-e-w/heretic",
+      "rank": 9,
+      "source_rank": 2,
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars_gained": 2050,
+      "total_stars": 45612,
+      "default_branch_commit": "cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+      "why_notable": "Ninth by weekly gains (+2,050); its README documents training-free model behavior steering rather than expensive fine-tuning.",
+      "theme_ids": [
+        "model-steering"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "Heretic",
+      "enrichment": null,
+      "refs": [
+        "p-e-w/heretic"
+      ],
+      "unique_caveat": "The current README says the repository is archived; its trending gain is evidence of attention, not ongoing maintenance.",
+      "kind": "repo",
+      "title": "p-e-w/heretic"
+    },
+    {
+      "id": "10-cursor-plugins",
+      "repo": "cursor/plugins",
+      "rank": 10,
+      "source_rank": 11,
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_gained": 1667,
+      "total_stars": 21788,
+      "default_branch_commit": "a19705b938adff9da71d626b13e8c7901370f8ef",
+      "why_notable": "Tenth by weekly gains (+1,667); it appeared in both Dec 4 and Dec 5 daily editions, and its README spans developer workflows, integrations, and productivity.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Cursor Plugins",
+      "enrichment": null,
+      "refs": [
+        "cursor/plugins"
+      ],
+      "kind": "repo",
+      "title": "cursor/plugins"
+    },
+    {
+      "id": "11-thesysdev-openui",
+      "repo": "thesysdev/openui",
+      "rank": 11,
+      "source_rank": 12,
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_gained": 1386,
+      "total_stars": 17768,
+      "default_branch_commit": "5135a6907d39b0038aa09d68633d1c098d7614e2",
+      "why_notable": "Eleventh by weekly gains (+1,386); its README describes progressive rendering of model-generated interfaces, and the daily rollup includes it on Dec 4 and 5.",
+      "theme_ids": [
+        "agent-design-ui"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 11,
+      "spoken_name": "OpenUI",
+      "enrichment": null,
+      "refs": [
+        "thesysdev/openui"
+      ],
+      "kind": "repo",
+      "title": "thesysdev/openui"
+    },
+    {
+      "id": "12-anthropics-formal-math",
+      "repo": "anthropics/formal-math",
+      "rank": 12,
+      "source_rank": 1,
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "Anthropic’s published machine-checked Lean 4 formalizations across several mathematical and theoretical-computer-science projects.",
+      "language": "Lean",
+      "stars_gained": 761,
+      "total_stars": 1980,
+      "default_branch_commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "why_notable": "Twelfth by weekly gains (+761), a useful counterpoint: although source rank was first, gain-based ordering puts it below the higher-volume leaders. Its README documents Lean/Mathlib projects and CI.",
+      "theme_ids": [
+        "formal-verification"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 12,
+      "spoken_name": "Anthropic Formal Math",
+      "enrichment": null,
+      "refs": [
+        "anthropics/formal-math"
+      ],
+      "kind": "repo",
+      "title": "anthropics/formal-math"
+    },
+    {
+      "id": "13-yc-software-qm",
+      "repo": "yc-software/qm",
+      "rank": 13,
+      "source_rank": 10,
+      "url": "https://github.com/yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
+      "language": "TypeScript",
+      "stars_gained": 440,
+      "total_stars": 16327,
+      "default_branch_commit": "bb78521e626fc08a9a765a0dd3c887763dd19979",
+      "why_notable": "Thirteenth by this week’s gains (+440); its README offers a counterpoint to single-user agents with scoped team workspaces, shared channels, and background jobs.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 13,
+      "spoken_name": "QM",
+      "enrichment": null,
+      "refs": [
+        "yc-software/qm"
+      ],
+      "kind": "repo",
+      "title": "yc-software/qm"
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agent execution, skills, and collaboration:** Orca’s multi-bot runtime leads the gain table; Superpowers, Stitch Skills, Cursor plugins, and QM reflect interest in reusable skills, plugins, and team-capable agent infrastructure.\n- **Agent-readable design and generative interfaces:** Diagram Design and DESIGN.md turn visual guidance into reusable agent inputs, while OpenUI targets streaming model-generated interfaces.\n- **Agents applied to bounded workflows:** AutoClip targets long-to-short video production, Last30Days aggregates social/web research, and App Store Compliance turns mobile review rules into a preflight workflow.\n- **Training-free model behavior steering:** Heretic is the snapshot’s local model-modification counterpoint; its repository is archived, so the gain is not evidence of ongoing maintenance.\n- **Machine-checked formalization:** Anthropic’s Lean repository stands apart from agent tooling, publishing several formalized mathematical and theoretical-computer-science results with pinned toolchains.\n- **Languages:** TypeScript leads with 5 of 13 listed repositories; Python has 3, Shell 2, and HTML, Lean, and unavailable language metadata one each."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Against the prior weekly signal dated 2026-11-29 (six days between observations), only 2 of the current 13 entries repeat from its 15: mvanhorn/last30days-skill and google-labs-code/stitch-skills. The roster changed substantially: 11 entrants and 13 exits. Last30Days moved from Trending source rank 6 to 4 (+2 places) while its weekly-gain figure fell by 493 (5,043 to 4,550); Stitch Skills moved from rank 2 to 9 (-7) while its weekly-gain figure rose by 376 (2,587 to 2,963). These are differences between weekly observations, not independently measured daily growth.\n\nDaily-edition continuity (rollup: 2026-11-29 through 2026-12-05): nine current weekly entries appeared in the daily reports. Superpowers, Diagram Design, AutoClip, and Last30Days appeared five times each; App Store Compliance four times; Stitch Skills and OpenUI twice each; Cursor plugins twice; and DESIGN.md once. The four current weekly entries absent from that daily rollup are Orca, Heretic, formal-math, and QM. Daily appearances are continuity evidence, not the basis for this weekly ordering."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Weekly growth is concentrated in tools that make agents more capable and usable: persistent runtimes, reusable skills, content workflows, and machine-readable design/UI. The prior weekly roster mostly turned over, although several current entries had already recurred in daily editions. Treat Heretic’s surge separately from maintenance status, and note that historical snapshot deltas are unavailable in this run."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "- **Primary source:** [GitHub Trending this week](https://github.com/trending?since=weekly), independently re-fetched at snapshot time; its 13 entries, source ranks, and weekly-gain figures matched the supplied signal.\n- **Corroboration:** GitHub REST repository and default-branch endpoints plus each repository README; repository existence, README availability, and current default-branch commit SHAs checked for all 13 entries.\n- **Method note:** Report order is descending by matching weekly Trending `stars_gained`, not persistence score; Trending source rank breaks ties. Snapshot deltas (`delta_1d`, `delta_7d`, `delta_30d`) were unavailable because the collector’s GraphQL star-snapshot request returned HTTP 401 (bad credentials). The live weekly page matched the supplied list. REST star totals for a few repositories differed by one from the Trending-page totals as counts updated, so the report retains the weekly-view totals."
+    }
+  ]
+}

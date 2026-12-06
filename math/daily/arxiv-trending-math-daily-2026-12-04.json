@@ -3,184 +3,410 @@
   "category": "math",
   "window": "daily",
   "date": "2026-12-04",
-  "title": "Mathematics arXiv — inferred trending papers for announcement batch 2026-12-04",
+  "title": "arXiv Trending Mathematics — 2026-12-04 announcement batch",
   "source_report": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-04.md",
-  "entry_count": 5,
+  "entry_count": 11,
   "entry_noun": "papers",
+  "global_caveat": "arXiv publishes no official trending chart; this ordering is inferred, and citation evidence is limited because these papers are very new.",
+  "snapshot_utc": "2026-12-06T03:13:57Z",
   "window_start": "2026-12-02T19:00:00Z",
   "window_end": "2026-12-03T19:00:00Z",
-  "announced": "2026-12-04T01:00:00Z",
-  "snapshot_utc": "2026-12-05T03:14:14Z",
-  "global_caveat": "arXiv has no official trending chart. This inferred ordering rests on sparse citation signals in a capped pool: 5 signal-bearing candidates among 150 candidates, while 372 math submissions fell in the window. It is not a readership ranking and is not exhaustive.",
-  "coverage": {
-    "arxiv_category_query": "math.*",
-    "full_window_result_count": 372,
-    "signal_pool_size": 150,
-    "signal_bearing_candidate_count": 5,
-    "all_signal_bearing_candidates_ranked": true
-  },
-  "sources": {
-    "signal_file": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-04.signals.json",
-    "collector_status": {
-      "arxiv": "ok",
-      "huggingface": "ok",
-      "hacker_news": "ok",
-      "arxiv_lookup": "ok",
-      "semantic_scholar": "ok"
-    },
-    "live_semantic_scholar_recheck": "Unavailable due to request rate limiting; paper ranking uses the supplied collector values.",
-    "proofs_independently_assessed": false
-  },
   "sections": [
     {
-      "id": "paper-1",
+      "id": "2612.04569",
       "kind": "paper",
       "title": "Deconvolution under Monotonicity Assumptions for Dependent Data",
       "rank": 1,
       "url": "https://arxiv.org/abs/2612.04569",
       "arxiv_id": "2612.04569",
-      "arxiv_version": 1,
+      "arxiv_version": "1",
       "published": "2026-12-02T19:49:56Z",
-      "updated": "2026-12-02T19:49:56Z",
-      "categories": ["math.ST"],
-      "authors": ["Dragi Anevski"],
-      "themes": ["Probability & statistics"],
-      "abstract": "Anevski derives limit distributions for an isotonic inverse estimator in deconvolution with decreasing noise density under independent, weakly dependent, and subordinated Gaussian long-range-dependent data.",
-      "claimed_result": "The authors state limit-distribution results for the isotonic inverse estimator across the three dependence regimes; the introduction generalizes the previously studied local smoothness case to a broader local power-shape condition on the latent distribution.",
-      "assumptions_and_setting": "Observations have the form u_i=t_i+s_i, with nonnegative latent and noise variables independent within each pair; the noise has a known decreasing density on R+. The sequence is treated under independent, weakly dependent (including phi-mixing), or subordinated Gaussian long-range-dependent structure, with local regularity conditions on the distribution function.",
-      "unique_caveat": "These are asymptotic results under specified noise and dependence assumptions, not a general theorem for arbitrary dependence or unknown noise density.",
-      "evidence_for_ranking": "Collector score 2.773, entirely citation component; Semantic Scholar recorded 3 current citations, about 1.300 citations/day using age since first submission with a one-day minimum denominator. No HF/HN contribution was recorded.",
-      "score": 2.773,
-      "score_components": {"citations": 2.773},
+      "categories": [
+        "math.ST"
+      ],
+      "authors": [
+        "Dragi Anevski"
+      ],
+      "themes": [
+        "Probability & statistics"
+      ],
+      "abstract": "The paper derives limit distributions for an isotonic inverse estimator in a deconvolution model with decreasing-density additive noise under independent, weakly dependent, and subordinated Gaussian long-range-dependent data.",
+      "claimed_result": "The author states limit-distribution results for the isotonic inverse estimator across those three dependence regimes (arXiv abstract and Section 3).",
+      "assumptions_and_setting": "Nonnegative additive signal and noise, known decreasing noise density, and the paper’s local smoothness and dependence conditions on the signal distribution and observations.",
+      "unique_caveat": "The conclusions are asymptotic limit laws, not finite-sample guarantees; their validity depends on distinct technical conditions for each dependence regime.",
+      "evidence_for_ranking": "Collector score 2.773, entirely from the Semantic Scholar citation component; the record had 3 citations and 0 influential citations, with no cross-list component. This was the highest score among the selected candidates.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-04",
-      "comment": "24 pages",
-      "journal_reference": "Not available from the sources checked",
-      "doi": "Not available from the sources checked",
       "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.04569"},
-        {"label": "arXiv PDF", "url": "https://arxiv.org/pdf/2612.04569"}
+        "https://arxiv.org/abs/2612.04569",
+        "https://arxiv.org/html/2612.04569"
       ]
     },
     {
-      "id": "paper-2",
+      "id": "2612.06061",
       "kind": "paper",
       "title": "An elementary proof of the Garsia--Haiman formula for the $(q,t)$-Catalan polynomial",
       "rank": 2,
       "url": "https://arxiv.org/abs/2612.06061",
       "arxiv_id": "2612.06061",
-      "arxiv_version": 1,
+      "arxiv_version": "1",
       "published": "2026-12-03T16:53:18Z",
-      "updated": "2026-12-03T16:53:18Z",
-      "categories": ["math.CO"],
-      "authors": ["Jineon Baek", "Byung-Hak Hwang", "Joonhyun La", "Hongseok Yang"],
-      "themes": ["Combinatorics & discrete mathematics"],
-      "abstract": "The authors give an auxiliary-variable proof of the Garsia--Haiman formula using partial fractions and symmetrization, yielding the $(q,t)$-Catalan symmetry and a refinement related to marked valleys.",
-      "claimed_result": "The abstract and main theorem give a proof via partial fractions in one auxiliary variable and two symmetrization identities, without Macdonald polynomials or plethystic calculus; the auxiliary variable yields a symmetric refinement, related to a zero-valley Dyck-path formula.",
-      "assumptions_and_setting": "The identities concern Dyck paths of semilength n and the $(q,t)$-Catalan polynomial, for every n>=1, with an auxiliary variable in the refinement.",
-      "unique_caveat": "The main identity is an aggregate formula: its partition-indexed summands are rational functions, and this paper does not itself provide the pathwise bijection developed in its companion paper.",
-      "evidence_for_ranking": "Collector score 2.079, with citation component 1.386 and influential-citation component 0.693; Semantic Scholar recorded 1 current citation and 1 influential citation, each about 0.699/day after one-day-minimum age normalization. No HF/HN contribution was recorded.",
-      "score": 2.079,
-      "score_components": {"citations": 1.386, "influential_citations": 0.693},
+      "categories": [
+        "math.CO"
+      ],
+      "authors": [
+        "Jineon Baek",
+        "Byung-Hak Hwang",
+        "Joonhyun La",
+        "Hongseok Yang"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The authors give a proof of the Garsia--Haiman rational-function formula for the $(q,t)$-Catalan polynomial using partial fractions and two symmetrization identities, then derive a symmetric refinement related to marked-valley Dyck paths.",
+      "claimed_result": "Theorem 1.1 in the paper proves the formula via partial fractions and symmetrization; its corollary recovers $C_n(q,t)=C_n(t,q)$ and the auxiliary-variable refinement.",
+      "assumptions_and_setting": "The setting is Dyck paths of semilength $n$, partitions of $n$, and the associated $(q,t)$-Catalan polynomial and rational-function identity.",
+      "unique_caveat": "This is a new proof and refinement of a specific identity; it does not claim to replace the broader Macdonald-polynomial theory, and the proof has not been independently checked here.",
+      "evidence_for_ranking": "Collector score 2.079: 1 Semantic Scholar citation plus 1 influential citation (current totals); no cross-list component. It is the next-highest score in the pool.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-04",
-      "comment": "24 pages, 2 figures",
-      "journal_reference": "Not available from the sources checked",
-      "doi": "Not available from the sources checked",
       "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.06061"},
-        {"label": "arXiv PDF", "url": "https://arxiv.org/pdf/2612.06061"}
+        "https://arxiv.org/abs/2612.06061",
+        "https://arxiv.org/html/2612.06061"
       ]
     },
     {
-      "id": "paper-3",
+      "id": "2612.04734",
       "kind": "paper",
-      "title": "An area--dinv bijection for the $(q,t)$-Catalan polynomial",
+      "title": "The large sieve with power and polynomial moduli over Fq[t]: Bezout's theorem and ramification",
       "rank": 3,
-      "url": "https://arxiv.org/abs/2612.06069",
-      "arxiv_id": "2612.06069",
-      "arxiv_version": 1,
-      "published": "2026-12-03T16:58:58Z",
-      "updated": "2026-12-03T16:58:58Z",
-      "categories": ["math.CO"],
-      "authors": ["Jineon Baek", "Byung-Hak Hwang", "Joonhyun La", "Hongseok Yang"],
-      "themes": ["Combinatorics & discrete mathematics"],
-      "abstract": "The authors construct an explicit bijection on Dyck paths that exchanges area and dinv, proving the $(q,t)$-Catalan symmetry bijectively and extending the construction to paths with marked zero valleys.",
-      "claimed_result": "The authors' main theorem constructs, for every n>=0, an explicit bijection Omega_n exchanging area and dinv; the paper derives it using the Garsia--Milne involution principle and extends the construction to zero-valley paths.",
-      "assumptions_and_setting": "The map acts on Dyck paths of semilength n with the standard area and dinv statistics; the extension decorates paths with a set of marked zero valleys.",
-      "unique_caveat": "The authors say the recursive walk can be long (their n=5 example takes 1,788 steps), and their introduction cites a very recent full area--dinv involution by Hawkes; this paper's claim is best read as a distinct explicit construction and extension, not the first solution of the bijection problem.",
-      "evidence_for_ranking": "Collector score 1.386 from citations; Semantic Scholar recorded 1 current citation, about 0.701/day after one-day-minimum age normalization. It has the strongest age-normalized citation signal among the one-citation, equal-score candidates below rank 2. No HF/HN contribution was recorded.",
-      "score": 1.386,
-      "score_components": {"citations": 1.386},
+      "url": "https://arxiv.org/abs/2612.04734",
+      "arxiv_id": "2612.04734",
+      "arxiv_version": "1",
+      "published": "2026-12-02T23:09:12Z",
+      "categories": [
+        "math.NT"
+      ],
+      "authors": [
+        "Nilanjan Bag",
+        "Stephan Baier",
+        "Sagnik Chakraborty",
+        "Sean Lynch"
+      ],
+      "themes": [
+        "Algebra & number theory"
+      ],
+      "abstract": "Over $\\mathbb{F}_q[t]$, the authors bound large-sieve constants for polynomial moduli, prove a near-analogue of Zhao’s conjecture for $F=X^k$ when the characteristic does not divide $k$, and show the conjectured bound fails for general moduli.",
+      "claimed_result": "For $F=X^k$ with $p\\nmid k$, they prove a bound with factor $Q^{\\log k/\\log q}$; for general $F$ they give a ramification-based lower bound, and they determine the quadratic-modulus scale up to $Q^\\varepsilon$ in odd characteristic.",
+      "assumptions_and_setting": "Function-field setting over $\\mathbb{F}_q[t]$, polynomial $F$ of degree $k\\ge2$; the power-modulus result assumes $p\\nmid k$, and the quadratic result assumes odd characteristic and nonzero discriminant.",
+      "unique_caveat": "For fixed $q$, the conjectured subpower bound for $F=X^k$ with $p\\nmid k$ remains open; the proved factor is not subpower in $Q$ at fixed $q$.",
+      "evidence_for_ranking": "Collector score 1.386 from 1 Semantic Scholar citation (current total); no cross-list or influential-citation component. Tied on score with two other candidates; placed ahead on the concreteness and scope of its stated bounds.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-04",
-      "comment": "34 pages, 2 figures, 1 table",
-      "journal_reference": "Not available from the sources checked",
-      "doi": "Not available from the sources checked",
       "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.06069"},
-        {"label": "arXiv PDF", "url": "https://arxiv.org/pdf/2612.06069"}
+        "https://arxiv.org/abs/2612.04734",
+        "https://arxiv.org/html/2612.04734"
       ]
     },
     {
-      "id": "paper-4",
+      "id": "2612.04934",
       "kind": "paper",
       "title": "Finite Fourier transform of doubly singular binary quintic forms",
       "rank": 4,
       "url": "https://arxiv.org/abs/2612.04934",
       "arxiv_id": "2612.04934",
-      "arxiv_version": 1,
+      "arxiv_version": "1",
       "published": "2026-12-03T03:59:44Z",
-      "updated": "2026-12-03T03:59:44Z",
-      "categories": ["math.NT"],
-      "authors": ["Mohamed Wafik"],
-      "themes": ["Algebra & number theory"],
-      "abstract": "Wafik computes a finite Fourier transform for binary quintic forms with at most three distinct roots over an algebraic closure of a finite field, reducing the calculation to point counts on associated varieties.",
-      "claimed_result": "The abstract states a closed formula for the Fourier transform in terms of root counts, repeated-root counts, classical invariants, and the Frobenius trace of an associated hyperelliptic curve.",
-      "assumptions_and_setting": "The object is a binary quintic over F_p with at most three distinct roots over the algebraic closure, equivalently with discriminant strongly divisible by p^2; the approach uses Sylvester canonical form and the binary-quintic invariant ring.",
-      "unique_caveat": "The formula involves point counts and a Frobenius trace for an associated hyperelliptic curve; the abstract also notes an independent concurrent treatment of the analogous quintic problem.",
-      "evidence_for_ranking": "Collector score 1.386 from citations; Semantic Scholar recorded 1 current citation, about 0.508/day after one-day-minimum age normalization. It follows the more recent one-citation candidate at rank 3. No HF/HN contribution was recorded.",
-      "score": 1.386,
-      "score_components": {"citations": 1.386},
+      "categories": [
+        "math.NT"
+      ],
+      "authors": [
+        "Mohamed Wafik"
+      ],
+      "themes": [
+        "Algebra & number theory"
+      ],
+      "abstract": "For binary quintic forms over a finite field with at most three distinct roots over the algebraic closure, the author classifies splitting types and derives a closed formula for the Fourier transform of their indicator function.",
+      "claimed_result": "The author’s Theorem 1.1 gives the transform in terms of distinct and repeated-root counts, invariants of the form, and a Frobenius trace on an associated hyperelliptic curve.",
+      "assumptions_and_setting": "Binary quintic forms over $\\mathbb{F}_p$ restricted to at most three distinct roots over $\\overline{\\mathbb{F}}_p$ (equivalently, the stated strong $p^2$ divisibility of the discriminant).",
+      "unique_caveat": "The result is specific to this singular-quintic locus; the abstract notes independent concurrent work on the analogous problem, so priority and exact overlap require comparison.",
+      "evidence_for_ranking": "Collector score 1.386 from 1 Semantic Scholar citation (current total); no cross-list or influential-citation component. Tied on score with two other candidates.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-04",
-      "comment": "Not available from the sources checked",
-      "journal_reference": "Not available from the sources checked",
-      "doi": "Not available from the sources checked",
       "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.04934"},
-        {"label": "arXiv PDF", "url": "https://arxiv.org/pdf/2612.04934"}
+        "https://arxiv.org/abs/2612.04934"
       ]
     },
     {
-      "id": "paper-5",
+      "id": "2612.06069",
       "kind": "paper",
-      "title": "The large sieve with power and polynomial moduli over Fq[t]: Bezout's theorem and ramification",
+      "title": "An area--dinv bijection for the $(q,t)$-Catalan polynomial",
       "rank": 5,
-      "url": "https://arxiv.org/abs/2612.04734",
-      "arxiv_id": "2612.04734",
-      "arxiv_version": 1,
-      "published": "2026-12-02T23:09:12Z",
-      "updated": "2026-12-02T23:09:12Z",
-      "categories": ["math.NT"],
-      "authors": ["Nilanjan Bag", "Stephan Baier", "Sagnik Chakraborty", "Sean Lynch"],
-      "themes": ["Algebra & number theory"],
-      "abstract": "Bag, Baier, Chakraborty, and Lynch study large-sieve constants over F_q[t], proving a near-analogue of Zhao's conjectured bound for power moduli in a characteristic-restricted case and lower bounds for general polynomial moduli.",
-      "claimed_result": "For F=X^k with p not dividing k, the authors prove the function-field analogue of Zhao's bound up to a factor Q^(log k/log q); for general F they define a ramification invariant ell(F) and prove D_F >> Q^(1+k/ell)N^(1-1/ell), while showing the analogous general-polynomial conjecture fails.",
-      "assumptions_and_setting": "The setting is the large sieve over F_q[t] for moduli F(n), with n monic of degree at most Q_0, Q=q^Q_0, and N terms; the stated near-bound for X^k assumes k is prime to the characteristic.",
-      "unique_caveat": "The extra factor in the X^k bound only tends to 1 as q tends to infinity; the integer Zhao conjecture is not settled here, and the authors state that the analogous general-polynomial bound is false.",
-      "evidence_for_ranking": "Collector score 1.386 from citations; Semantic Scholar recorded 1 current citation, about 0.461/day after one-day-minimum age normalization. This is the weakest age-normalized signal among the selected papers. No HF/HN contribution was recorded.",
-      "score": 1.386,
-      "score_components": {"citations": 1.386},
+      "url": "https://arxiv.org/abs/2612.06069",
+      "arxiv_id": "2612.06069",
+      "arxiv_version": "1",
+      "published": "2026-12-03T16:58:58Z",
+      "categories": [
+        "math.CO"
+      ],
+      "authors": [
+        "Jineon Baek",
+        "Byung-Hak Hwang",
+        "Joonhyun La",
+        "Hongseok Yang"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The authors construct a bijection on Dyck paths of semilength $n$ that exchanges area and dinv, proving the symmetry of the $(q,t)$-Catalan polynomial bijectively and extending the construction to marked-valley paths.",
+      "claimed_result": "Theorem 1.1 gives an explicit area–dinv exchanging bijection; the paper obtains it via the Garsia–Milne involution principle and two sign-reversing involutions.",
+      "assumptions_and_setting": "Dyck paths of fixed semilength, with the extension applying to the authors’ marked-valley (zero-valley) path setting.",
+      "unique_caveat": "The construction is described by a walk that can be long: the introduction gives 1,788 steps for one semilength-5 example; no general efficiency bound is stated there.",
+      "evidence_for_ranking": "Collector score 1.386 from 1 Semantic Scholar citation (current total); no cross-list or influential-citation component. Tied on score with two other candidates; its ranking also reflects a concrete explicit bijection.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-04",
-      "comment": "39 pages, 2 figures. Companion paper to arXiv:2611.38704",
-      "journal_reference": "Not available from the sources checked",
-      "doi": "Not available from the sources checked",
       "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.04734"},
-        {"label": "arXiv PDF", "url": "https://arxiv.org/pdf/2612.04734"}
+        "https://arxiv.org/abs/2612.06069",
+        "https://arxiv.org/html/2612.06069"
       ]
+    },
+    {
+      "id": "2612.05310",
+      "kind": "paper",
+      "title": "The Takagi Function and the Maximum Span of Interval Edge-Colorings",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.05310",
+      "arxiv_id": "2612.05310",
+      "arxiv_version": "1",
+      "published": "2026-12-03T09:17:47Z",
+      "categories": [
+        "math.CO",
+        "cs.DM",
+        "cs.DS",
+        "math.CA"
+      ],
+      "authors": [
+        "Yu-Chia Lin"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The author bounds the maximum span of interval edge-colorings using the Takagi function, resolves the complete-graph problem at every even order, and gives a one-unit interval for the maximum at odd orders.",
+      "claimed_result": "For interval-colorable simple graphs on $n$ vertices, $W(G)\\le 2n-2-\\lceil nT(1/n)\\rceil$; equality holds for complete graphs at even orders, with an exact unique-extremizer statement when $n$ is a power of two.",
+      "assumptions_and_setting": "Simple interval-colorable graphs with at least one edge; separate exact statements apply to even complete graphs and the specified odd-order families.",
+      "unique_caveat": "For general odd $n$, the maximum is only pinned between $W^*(n)-1$ and $W^*(n)$; the abstract does not classify which value occurs at every odd order.",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-list categories (no citation component surfaced). The result gives exact extremal cases and a sharpened general bound; zero score components are not evidence of unimportance.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05310"
+      ]
+    },
+    {
+      "id": "2612.05934",
+      "kind": "paper",
+      "title": "An Optimal Algorithm for Computing Minimal Homology Presentation and Resolution in $2$-parameter",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.05934",
+      "arxiv_id": "2612.05934",
+      "arxiv_version": "1",
+      "published": "2026-12-03T15:40:10Z",
+      "categories": [
+        "math.AT",
+        "cs.CG",
+        "cs.DS",
+        "math.RT"
+      ],
+      "authors": [
+        "Tamal K. Dey",
+        "Maksim Lavrenko",
+        "Saayan Mukherjee"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Numerical analysis & computation"
+      ],
+      "abstract": "The authors give an algorithm computing minimal presentations and resolutions for two-parameter homology in matrix-multiplication time, improving on the stated cubic-time methods.",
+      "claimed_result": "They prove an $O(n^\\omega)$ algorithm and a matching reduction from matrix multiplication to presentation computation; benchmarks over $\\mathbb{F}_2$ generally beat one state-of-the-art package in homology degrees 2 and 3, but not degree 1.",
+      "assumptions_and_setting": "Input is a finite chain complex defining two-parameter homology; the complexity comparison assumes $n\\times n$ matrix multiplication takes $\\Theta(n^\\omega)$ for $2<\\omega<2.373$.",
+      "unique_caveat": "The asymptotic bound is conditional on the matrix-multiplication cost model, and empirical performance varies by homology degree and the software baseline.",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-list categories; no citation component surfaced. The claimed complexity improvement and measured software comparisons provide the concrete-result tie-break.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05934"
+      ]
+    },
+    {
+      "id": "2612.05392",
+      "kind": "paper",
+      "title": "Optimal Balanced Separators for Mixed Ball and Sphere Graphs",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.05392",
+      "arxiv_id": "2612.05392",
+      "arxiv_version": "1",
+      "published": "2026-12-03T10:07:12Z",
+      "categories": [
+        "cs.CG",
+        "cs.DM",
+        "cs.DS",
+        "math.CO"
+      ],
+      "authors": [
+        "Jack Spalding-Jamieson",
+        "Frederick Stock"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "For intersection graphs of balls and spheres in $\\mathbb{R}^d$, the authors prove an optimal-order balanced-separator bound and give an expected-linear-time algorithm when geometric representations and adjacency lists are supplied.",
+      "claimed_result": "Every such graph on $n$ vertices admits a $2/3$-balanced vertex separator of size $O(\\sqrt d\\,m^{1/d}n^{1-2/d})$, optimal up to a constant factor, with the stated expected-linear-time construction.",
+      "assumptions_and_setting": "The graph is an intersection graph of a represented set of balls and spheres in dimension $d$; algorithmic time assumes both adjacency lists and the geometric representation are input.",
+      "unique_caveat": "The expected-linear-time guarantee relies on that enriched input representation; the abstract does not claim the same runtime from an abstract graph alone.",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-list categories; no citation component surfaced. The paper claims an asymptotically optimal separator size and an expected-linear-time construction under supplied geometric input.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05392"
+      ]
+    },
+    {
+      "id": "2612.05838",
+      "kind": "paper",
+      "title": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.05838",
+      "arxiv_id": "2612.05838",
+      "arxiv_version": "1",
+      "published": "2026-12-03T14:48:23Z",
+      "categories": [
+        "math.CO",
+        "math.AT",
+        "math.MG"
+      ],
+      "authors": [
+        "Santiago Pineda Montoya",
+        "Edisson Gallego González",
+        "Jaiberth Porras Barrera",
+        "Johan Heriberto Rúa Muñoz"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "For finite merge trees, the authors characterize path distances constrained by a maximum number of leaves and prove sharp capacity bounds for realizing interleaving geodesics.",
+      "claimed_result": "They show that trees with $n$ and $m$ leaves admit an interleaving geodesic through trees with at most $n+m-1$ leaves, that this bound is sharp, and that the constrained distance lies between $d_I$ and $2d_I$ with the factor two attained.",
+      "assumptions_and_setting": "Finite merge trees; the distance $d_k$ restricts paths to trees with at most $k$ leaves. Additional barcode conclusions require the stated canonical-comb or strictly nested barcode hypotheses.",
+      "unique_caveat": "The sharp capacity and factor-two statements concern finite merge trees under this leaf-capacity metric; they do not automatically transfer to other persistence objects or path constraints.",
+      "evidence_for_ranking": "Collector score 0.5 from 2 cross-list categories; no citation component surfaced. The paper supplies sharp capacity bounds and explicitly settles two stated conjectures, although popularity signals are absent from this record.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05838",
+        "https://arxiv.org/html/2612.05838"
+      ]
+    },
+    {
+      "id": "2612.06249",
+      "kind": "paper",
+      "title": "Characterization of timelike curvature bounds via optimal transport",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.06249",
+      "arxiv_id": "2612.06249",
+      "arxiv_version": "1",
+      "published": "2026-12-03T18:42:34Z",
+      "categories": [
+        "math.DG",
+        "math.FA",
+        "math.MG"
+      ],
+      "authors": [
+        "Christian Ketterer",
+        "Alec Metsch",
+        "Argam Ohanyan",
+        "Matteo Zanardini"
+      ],
+      "themes": [
+        "Geometry & topology"
+      ],
+      "abstract": "The authors characterize timelike Ricci curvature bounds in globally hyperbolic spacetimes using displacement convexity of entropy for measures supported on spacelike submanifolds, deriving a spatial Brunn–Minkowski inequality.",
+      "claimed_result": "They obtain optimal-transport characterizations for timelike sectional bounds at $k=1$ and timelike Ricci lower bounds at $k=n-1$, plus a characterization through restspace geometry.",
+      "assumptions_and_setting": "Globally hyperbolic Lorentzian spacetimes and measures concentrated on $k$-dimensional spacelike submanifolds; the endpoint cases use the stated values of $k$.",
+      "unique_caveat": "The characterizations depend on global hyperbolicity and the specified support geometry; they differ from approaches using measures absolutely continuous with respect to top-dimensional Lorentzian volume.",
+      "evidence_for_ranking": "Collector score 0.5 from 2 cross-list categories; no citation component surfaced. Its geometric transport characterization links differential and metric geometry, but the record has no measured attention signal.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.06249"
+      ]
+    },
+    {
+      "id": "2612.05424",
+      "kind": "paper",
+      "title": "CNED sets and Sobolev removability",
+      "rank": 11,
+      "url": "https://arxiv.org/abs/2612.05424",
+      "arxiv_id": "2612.05424",
+      "arxiv_version": "1",
+      "published": "2026-12-03T10:27:21Z",
+      "categories": [
+        "math.CV",
+        "math.CA",
+        "math.FA"
+      ],
+      "authors": [
+        "Dimitrios Ntalampekos"
+      ],
+      "themes": [
+        "Analysis & PDE",
+        "Geometry & topology"
+      ],
+      "abstract": "The author characterizes compact sets removable for continuous $W^{1,n}$ functions by the CNED property and derives equivalences among CNED, conformal removability, and continuous $W^{1,2}$ removability for compact planar sets.",
+      "claimed_result": "The paper proves the stated if-and-only-if characterization in $\\mathbb{R}^n$, plus planar equivalences, hereditary non-removable subsets, closure under unions of two compact conformally removable sets, and locality.",
+      "assumptions_and_setting": "Compact subsets of $\\mathbb{R}^n$ and continuous Sobolev functions at the critical exponent $W^{1,n}$; the conformal-removability equivalence is for compact planar sets.",
+      "unique_caveat": "The theorem is scoped to compact sets and continuous critical-Sobolev functions; the abstract does not extend it to noncompact sets or other Sobolev exponents.",
+      "evidence_for_ranking": "Collector score 0.5 from 2 cross-list categories; no citation component surfaced. The abstract reports a characterization answering a problem posed by the author, but this candidate has no measured popularity signal.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-04",
+      "refs": [
+        "https://arxiv.org/abs/2612.05424"
+      ]
+    },
+    {
+      "id": "themes",
+      "kind": "themes",
+      "title": "Trending Research Themes",
+      "rank": null,
+      "url": "",
+      "text": "See the exact Markdown report section.",
+      "refs": []
+    },
+    {
+      "id": "open-problems",
+      "kind": "open_problems",
+      "title": "Open Problems and Research Directions",
+      "rank": null,
+      "url": "",
+      "text": "See the exact Markdown report section.",
+      "refs": []
+    },
+    {
+      "id": "takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "rank": null,
+      "url": "",
+      "text": "See the exact Markdown report section.",
+      "refs": []
+    },
+    {
+      "id": "method",
+      "kind": "method",
+      "title": "Method and sources",
+      "rank": null,
+      "url": "",
+      "text": "See the exact Markdown report section.",
+      "refs": []
     }
   ]
 }

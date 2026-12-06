@@ -1,92 +1,111 @@
-# arXiv Biology & Biomedicine — 4 December 2026
+# Biology & biomedicine — arXiv announcement batch 2026-12-04
 
 ## Headline
 
-The latest available batch is the 4 December announcement (the supplied snapshot has no 5 December batch); it contains 14 eligible new submissions, of which six are selected here. The dominant pattern is computational sequence and transcriptome analysis, alongside human T-cell regulation and a small-cohort imaging method. Agenda: sequencing-derived randomness, DNA design, pan-cancer interpretation, state-dependent immune regulation, miRNA–protein prediction, and liver elastography. arXiv has no official trending chart; this is a relevance-ranked inference from sparse signals and incomplete biomedical coverage, not a readership ranking.
+Eight notable papers from the 2026-12-04 arXiv batch span T-cell transcription, DNA sequence design, transcriptomic interpretation, spatial omics, and medical imaging. The agenda is to separate computational prediction from experimental evidence and ask where independent validation is still missing. This is a relevance-ranked selection, not a measured popularity chart: arXiv has no official trending chart, the collected pool found no external-attention signals for any of its 14 candidates, and arXiv omits much biomedical research published on bioRxiv, medRxiv, and elsewhere.
 
-## Notable recent papers (ranked by relevance; attention evidence sparse)
+## Notable recent papers
 
-### 1. [True Random Numbers as a Free By-Product of Routine DNA Sequencing](https://arxiv.org/abs/2612.06012)
-- **Abstract:** The authors use the physical observation order of DNA molecules during routine sequencing as a potential source of randomness, and model biases to estimate extractable unpredictability.
-- **Authors:** Puru Sharma, Gary Yipeng Goh, Bin Gao, Milica Djuric-Jovicic, Djordje Jevdjic
-- **arXiv:** `2612.06012v1` (published 2026-12-03T16:23:09Z; categories: `cs.IT`, `cs.CR`, `q-bio.BM`, `q-bio.GN`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists (0.25 each); no HF upvotes, HN points/comments, or code stars were recorded. Semantic Scholar recheck: 0 citations and 0 influential citations (current totals, not period gains).
-- **Claimed contribution:** The authors report generators for several sequencing platforms and a physical model of bias/dependence; a pairwise construction yields about 0.5 bits per read and is analyzed for min-entropy under a stated adversary model.
-- **Caveat:** Passing statistical tests alone does not demonstrate unpredictability. Security bounds depend on the authors’ physical and adversary assumptions and, for the reported bound, on per-run measurement; the paper also flags endpoint and flow-cell security risks.
-- **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** DNA & genomics; Quantitative methods
-
-### 2. [Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles](https://arxiv.org/abs/2612.05830)
-- **Abstract:** The authors test whether gene-attribution explanations of a pan-cancer RNA-seq classifier reflect model-dependent biology, using expression-matched controls, randomised models, enrichment, and feature replacement.
-- **Authors:** Keniel Peart, Joanna Grundy
-- **arXiv:** `2612.05830v1` (published 2026-12-03T14:43:14Z; categories: `cs.LG`, `q-bio.GN`, `q-bio.QM`)
-- **Evidence for ranking:** Signal score 0.50, entirely from two cross-lists (0.25 each); no HF upvotes, HN points/comments, or code stars were recorded. Semantic Scholar recheck: 0 citations and 0 influential citations (current totals, not period gains).
-- **Claimed contribution:** On TCGA profiles spanning 33 tumour types, the authors report 93.1% test accuracy and show that enrichment alone also appears for expression-based and untrained-model controls; feature replacement better separates the trained model’s attributions from those controls.
-- **Caveat:** The authors report limited stability across model configurations and that signatures largely reflect tissue identity rather than malignancy-specific programs. Sample-level splits could place samples from one TCGA participant in different splits, so participant-disjoint and external validation remain important.
-- **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** RNA & transcriptomics; Bioinformatics & sequence analysis
-
-### 3. [Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states](https://arxiv.org/abs/2612.05256)
-- **Abstract:** Reanalysis of public human CD4+ T-cell perturbation datasets reports that loss of Mediator kinase-module or SAGA core subunits can reverse gene-expression effects between resting and stimulated states.
+### 1. [Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states](https://arxiv.org/abs/2612.05256)
+- **Abstract:** Analysis across three human CD4+ T-cell perturbation datasets reports that MED12/CCNC and SAGA-core perturbations can reverse the direction of gene regulation between resting and stimulated states.
 - **Authors:** Amir Asiaee
 - **arXiv:** `2612.05256v1` (published 2026-12-03T08:42:31Z; categories: `q-bio.MN`, `stat.AP`)
-- **Evidence for ranking:** Signal score 0.25, entirely from one cross-list; no HF upvotes, HN points/comments, or code stars were recorded. Semantic Scholar recheck: 0 citations and 0 influential citations (current totals, not period gains).
-- **Claimed contribution:** The author reports state-dependent effects across three public human T-cell perturbation studies, with supporting chromatin, transcription-factor, cytokine, and apoptosis analyses; MED12 loss differed from CDK8/19 inhibition.
-- **Caveat:** This is a reanalysis, not a new perturbation study. Donor counts are modest; activation-adjusted results are descriptive rather than causal mediation, and secretome/apoptosis assays covered MED12 knockout alone.
+- **Evidence for ranking:** Signal score 0.25, entirely from one cross-list (0.25); Semantic Scholar total citations 0 and influential citations 0. Relevance is strong because the study connects transcriptional regulation to human T-cell state.
+- **Claimed contribution:** The preprint reports 72 genes with consistent opposite-direction effects across resting and stimulated states, enhancer-remodeling convergence, and a distinction between MED12 loss and CDK8/19 inhibition; these are analyses of perturbation datasets, not clinical outcomes.
+- **Caveat:** Conclusions depend on the source perturbation studies and activation conditions; the authors emphasize that coactivator loss should not be treated as equivalent to kinase blockade.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
-- **Themes:** Gene regulation & epigenetics; Molecular & cell biology; Omics & single-cell methods
+- **Themes:** Gene regulation & epigenetics; Molecular & cell biology
 
-### 4. [GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models](https://arxiv.org/abs/2612.04555)
-- **Abstract:** GPA uses annealed sequential Monte Carlo to guide frozen DNA generators with a frozen function predictor, evaluating sequence designs for enhancer and promoter benchmarks.
+### 2. [GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models](https://arxiv.org/abs/2612.04555)
+- **Abstract:** GPA uses annealed population sampling around frozen sequence generators and reward models to search for regulatory DNA sequences with different predicted activity–fidelity trade-offs.
 - **Authors:** Anirban Sarkar, Alejandra Duran, Peter K Koo
 - **arXiv:** `2612.04555v1` (published 2026-12-02T19:34:56Z; categories: `q-bio.GN`, `cs.AI`)
-- **Evidence for ranking:** Signal score 0.25, entirely from one cross-list; no HF upvotes, HN points/comments, or code stars were recorded. Semantic Scholar recheck: 0 citations and 0 influential citations (current totals, not period gains). The arXiv comment reports NeurIPS 2026 acceptance; this is status information, not an attention metric.
-- **Claimed contribution:** The authors report computational competitiveness against inference-time, gradient, tree-search, and reward-fine-tuned methods, and characterize activity–fidelity trade-offs across DNA generator types.
-- **Caveat:** All validation is computational. The paper itself notes that specialised baselines retain higher raw activity, accessibility, or diversity at their own operating points; predicted function does not establish biological activity.
+- **Evidence for ranking:** Signal score 0.25, entirely from one cross-list; Semantic Scholar total citations 0 and influential citations 0. The arXiv comment says accepted to NeurIPS 2026 (a venue-status signal, not a readership measure).
+- **Claimed contribution:** On enhancer and promoter benchmarks, the authors report competitive in-silico sequence design using thousands-sequence pools, with predicted activity traded against sequence fidelity and diversity.
+- **Caveat:** All validation is computational. The paper notes that several comparisons use different pretrained generators, and the practical mutation steps are not shown to preserve the theoretical target distribution exactly; no experimental activity is established.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
 - **Themes:** DNA & genomics; Bioinformatics & sequence analysis; Quantitative methods
 
-### 5. [YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction](https://arxiv.org/abs/2612.04736)
-- **Abstract:** YMiRNet combines miRNA sequence, protein evolutionary profiles, and contact maps to score miRNA–protein interaction examples after pretraining on a larger RNA-binding resource.
+### 3. [YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction](https://arxiv.org/abs/2612.04736)
+- **Abstract:** YMiRNet combines miRNA sequence, protein evolutionary profiles, and protein contact maps to score candidate miRNA–protein interactions after pretraining on a larger RNA-binding dataset.
 - **Authors:** Sasan Azizian, Elham Rastegari, Juan Cui
 - **arXiv:** `2612.04736v1` (published 2026-12-02T23:13:47Z; categories: `q-bio.QM`)
-- **Evidence for ranking:** Signal score 0.00; no external attention component was found, which is not evidence of unimportance. Semantic Scholar recheck: 0 citations and 0 influential citations (current totals, not period gains). The arXiv comment reports IEEE BIBM 2026 acceptance, not a popularity signal.
-- **Claimed contribution:** On an inherited held-out-example benchmark, the authors report accuracy 0.862, F1 0.868, and ROC-AUC 0.879, with modest ablation differences for pretraining, multimodal input, and attention fusion.
-- **Caveat:** This evaluates example-level classification, not discovery or experimental confirmation of new interactions. The authors call for entity-disjoint evaluation and identify provenance and uncertainty questions in the underlying resources.
+- **Evidence for ranking:** Signal score 0 (no external attention found), cross-lists 0, Semantic Scholar citations 0 and influential citations 0. The arXiv comment reports acceptance at IEEE BIBM 2026; ranked for direct RNA/protein relevance, not measured popularity.
+- **Claimed contribution:** On the inherited target test set of 3,605 labeled examples, the authors report accuracy 0.862, F1 0.868, and ROC-AUC 0.879; ablations show small point-estimate gains from source pretraining and multimodal features.
+- **Caveat:** This is held-out-example classification, not prospective interaction discovery. The paper notes that cold-protein/cold-miRNA and independent external evaluations are absent; these scores do not establish physical binding.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
 - **Themes:** RNA & transcriptomics; Biochemistry & proteins; Bioinformatics & sequence analysis
 
-### 6. [Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver](https://arxiv.org/abs/2612.05822)
-- **Abstract:** A liver MR elastography study combines a numerical phantom with paired acquisitions in 15 healthy volunteers to assess whether blood-signal suppression reduces vessel-related reconstruction artifacts.
+### 4. [Resolving cell states in spatial transcriptomics with SCATTER](https://arxiv.org/abs/2611.34798)
+- **Abstract:** SCATTER estimates cell-type proportions and cell-type-specific expression profiles at spatial-transcriptomics spots by combining local counts, spatial neighbors, and annotated single-cell reference data.
+- **Authors:** Lei Huang, Yun Gong, Weiqiang Lin, Lindong Jiang, Hui Shen, Chaoyang Zhang, Hong-Wen Deng
+- **arXiv:** `2611.34798v2` (first submitted 2026-11-25T17:50:26Z; revised 2026-12-02T21:29:05Z; categories: `q-bio.QM`)
+- **Evidence for ranking:** This revision was not among the 14 scored signal candidates, so no per-paper score or citation value is available. The v2 timestamp falls inside the window; the paper is included for its direct relevance to spatial transcriptomics and its reported comparisons across six pseudo-spot benchmarks.
+- **Claimed contribution:** The revised preprint reports higher within-cell-type spatial correlations than comparator methods across 79.6–98.9% of eligible paired comparisons, plus analyses of Xenium, MERFISH, Visium, and Visium HD datasets.
+- **Caveat:** Cell-type profiles are model estimates informed by reference data and deconvolution assumptions; benchmark comparisons and exploratory tissue analyses are not equivalent to direct measurement of every inferred cell state.
+- **Announcement type:** revision, 2026-12-04 announcement batch (v2 posted 2026-12-02)
+- **Themes:** Omics & single-cell methods; RNA & transcriptomics; Bioinformatics & sequence analysis
+
+### 5. [Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles](https://arxiv.org/abs/2612.05830)
+- **Abstract:** This framework tests whether gene-level explanations of a pan-cancer RNA-seq classifier reflect model dependence rather than expression abundance alone, using enrichment, matched controls, randomization, and feature perturbation.
+- **Authors:** Keniel Peart, Joanna Grundy
+- **arXiv:** `2612.05830v1` (published 2026-12-03T14:43:14Z; categories: `cs.LG`, `q-bio.GN`, `q-bio.QM`)
+- **Evidence for ranking:** Signal score 0.50, entirely from two cross-lists; Semantic Scholar total citations 0 and influential citations 0. The relevance is supported by direct analysis of TCGA transcriptomic profiles across 33 tumour types.
+- **Claimed contribution:** The authors report 93.1% test accuracy and show that attribution methods differ under expression-matched controls and gene perturbation; their abstract concludes that recovered signatures mainly reflect tissue identity rather than malignancy-specific processes.
+- **Caveat:** High classification accuracy and pathway enrichment do not by themselves validate biological explanations. Marker sets show limited agreement across model configurations and random initializations.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** RNA & transcriptomics; Bioinformatics & sequence analysis; Biomedical & translational medicine
+
+### 6. [True Random Numbers as a Free By-Product of Routine DNA Sequencing](https://arxiv.org/abs/2612.06012)
+- **Abstract:** The authors model sequencing observation order as a source of randomness and propose extraction methods that use read order across sequencing technologies and library types.
+- **Authors:** Puru Sharma, Gary Yipeng Goh, Bin Gao, Milica Djuric-Jovicic, Djordje Jevdjic
+- **arXiv:** `2612.06012v1` (published 2026-12-03T16:23:09Z; categories: `cs.IT`, `cs.CR`, `q-bio.BM`, `q-bio.GN`)
+- **Evidence for ranking:** Signal score 0.75, entirely from three cross-lists (the largest score in the pool); Semantic Scholar total citations 0 and influential citations 0. This score reflects cross-list breadth only, not observed readership.
+- **Claimed contribution:** The preprint reports standard randomness-test results across tested sequencing technologies and a physical-model-based min-entropy bound for a specified threat model; one construction yields about 0.5 bits per read.
+- **Caveat:** Statistical tests alone cannot prove unpredictability. The entropy bound depends on the physical/threat model and the run measured, so the authors say it must be remeasured for other runs.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** DNA & genomics; Bioinformatics & sequence analysis; Quantitative methods
+
+### 7. [A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells](https://arxiv.org/abs/2612.06250)
+- **Abstract:** A conservative numerical scheme models ion concentrations and electrical potentials across cell-membrane interfaces, including persistent permeability changes.
+- **Authors:** Andrey Zakharov
+- **arXiv:** `2612.06250v1` (published 2026-12-03T18:42:49Z; categories: `q-bio.QM`, `physics.bio-ph`)
+- **Evidence for ranking:** Signal score 0.25, entirely from one cross-list; Semantic Scholar total citations 0 and influential citations 0. Included for its explicit membrane-electrodiffusion and excitable-cell focus.
+- **Claimed contribution:** The author reports a mass-conserving coupling scheme for a Nernst–Planck–Poisson model and simulations of four ionic species during short-term permeability changes.
+- **Caveat:** This is a numerical model, not experimental validation of the proposed physiological or pathological dynamics. The arXiv comment notes that the paper is in Russian.
+- **Announcement type:** new submission, 2026-12-04 announcement batch
+- **Themes:** Molecular & cell biology; Quantitative methods
+
+### 8. [Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver](https://arxiv.org/abs/2612.05822)
+- **Abstract:** The study tests whether DANTE blood-signal suppression reduces vessel-related artifacts in multifrequency liver MR elastography using a numerical phantom and healthy volunteers.
 - **Authors:** Yanglei Wu, Hossein S. Aghamiry, Jakob Schattenfroh, Carsten Warmuth, Yikun Wang, Lynn Savic, Rolf Reiter, Jing Guo, Ingolf Sack
 - **arXiv:** `2612.05822v1` (published 2026-12-03T14:39:23Z; categories: `physics.med-ph`)
-- **Evidence for ranking:** Signal score 0.00; no external attention component was found, which is not evidence of unimportance. Semantic Scholar recheck: 0 citations and 0 influential citations (current totals, not period gains).
-- **Claimed contribution:** The authors report that DANTE blood-signal suppression reduced vessel-affected areas by 29.6% at high frequencies and 25.9% at low frequencies in vivo, while low-frequency shear-wave speed and loss angle were about 9% lower with suppression.
-- **Caveat:** The in-vivo sample comprised 15 healthy volunteers; this methods study does not establish diagnostic performance or clinical benefit. Low-frequency differences also indicate that suppression changes measured viscoelastic quantities, not just artifacts.
+- **Evidence for ranking:** Signal score 0, cross-lists 0, Semantic Scholar citations 0 and influential citations 0. Included for direct biomedical imaging relevance; zero score is not evidence of low scientific value.
+- **Claimed contribution:** The authors report fewer vessel-affected image areas in 15 healthy volunteers and reduced simulated reconstruction artifacts; low-frequency stiffness-related measures also changed after suppression.
+- **Caveat:** The in-vivo cohort is small and healthy, and the study does not establish diagnostic performance or clinical benefit in liver disease.
 - **Announcement type:** new submission, 2026-12-04 announcement batch
 - **Themes:** Medical physics & imaging; Biomedical & translational medicine
 
 ## Trending Research Themes
 
-These patterns describe this small selected batch, not a field-wide shift. First, sequence data and pretrained sequence models are used in distinct ways: the sequencing-randomness paper treats observation order as a physical signal, while GPA searches DNA designs under a frozen predictor. Second, the transcriptome papers emphasize context and controls: Prediction-to-Pathway Tracing tests explanation faithfulness against abundance and model controls, while the T-cell analysis reports regulation that changes with activation state. Third, translation spans very different evidence levels: YMiRNet and GPA are computational evaluations, whereas the liver MRE paper includes a numerical phantom and a small paired healthy-volunteer study. These are complementary examples, not independent validation of a shared method.
+- **Context-aware molecular regulation:** The T-cell study reports state-dependent reversals in perturbation effects, while SCATTER estimates cell-specific expression from spatially mixed transcript counts. Both emphasize that biological signals depend on cellular context, but their evidence types differ: perturbation-data analysis versus computational deconvolution.
+- **Sequence and transcriptome models need controls beyond headline metrics:** GPA benchmarks predicted regulatory-DNA design; YMiRNet predicts labeled miRNA–protein pairs; Prediction-to-Pathway Tracing tests attribution against expression-matched and randomized controls. None alone establishes experimental sequence function, direct binding, or causal cancer biology.
+- **Measurement and model assumptions matter in biomedical methods:** The DNA-randomness paper models physical sources of bias, the excitable-cell paper focuses on conservation at membrane interfaces, and the liver-MRE study measures vessel-related imaging artifacts. These are separate problems, not evidence of a single field-wide shift.
 
 ## Open Problems and Research Directions
 
-- **Establish experimental function for generated sequences.** GPA’s benchmarks are computational. Follow-up could synthesize matched designs across reward temperatures and baselines, then compare predicted scores with independent reporter assays across held-out cell types and predictors.
-- **Test whether transcriptomic explanations generalize beyond tissue identity.** The pan-cancer study reports unstable marker sets and sample-level splits. Participant-disjoint splits, external cohorts, and tasks that explicitly control tissue-of-origin signals would help distinguish tumour-specific signal from identity markers.
-- **Replicate state-dependent T-cell effects prospectively.** The T-cell paper reanalyzes public datasets with modest donor counts and no new perturbation specimens. Independent donor-matched perturbations across resting and stimulated states, paired with single-cell RNA/protein or chromatin measurements, could test the reported reversals and distinguish within-state changes from shifts in cell composition.
-- **Evaluate miRNA–protein scoring on unseen entities.** YMiRNet reports held-out examples and identifies entity-disjoint evaluation as a need. Cold-protein and cold-miRNA splits, transparent label provenance, calibrated ranking, and independent binding assays would better assess candidate discovery.
-- **Assess imaging reproducibility and disease relevance.** The liver MRE results come from 15 healthy volunteers. Larger, independent cohorts could test repeatability across scanners and frequencies and determine how blood suppression affects measurements in relevant liver conditions; this would still require separate clinical-utility evaluation.
+- **Move prediction toward independent biological tests.** For GPA, test selected designs with prospective reporter assays across held-out cell types and compare observed activity, specificity, and sequence fidelity with model predictions. For YMiRNet, evaluate entity-disjoint protein/miRNA splits, independent datasets, calibration, and a targeted binding-assay set. The papers' current benchmark results do not supply those validations.
+- **Test context dependence across donors and perturbation protocols.** The T-cell preprint motivates a matched activation time course with independent donors, direct perturbation of the implicated coactivators, and separate CDK8/19 inhibition controls; this would help distinguish state effects from dataset- and protocol-specific effects.
+- **Validate inferred spatial profiles against orthogonal measurements.** SCATTER's estimates could be checked on tissues with matched spatial assays and cell-resolved reference measurements, with evaluation stratified by cell type, platform, and lesion/tumour context.
 
 ## Takeaway
 
-This batch offers several technically relevant methods, but the supplied attention signals did not identify measurable HF/HN engagement, and follow-up Semantic Scholar totals were zero for all six selected papers. The list is therefore relevance-ranked, not a defensible popularity chart. Sequence-model predictions and transcriptomic analyses need independent biological validation; the liver imaging result is an early methods study, not clinical evidence.
+The most biologically grounded signal in this batch is not a popularity spike but a set of methods asking how state, context, and measurement alter interpretation. The supplied attention collection found no external-attention signals, so these papers are notable by relevance rather than demonstrably trending; the computational results and small healthy-volunteer imaging study should not be mistaken for clinical validation.
 
 ## Method and sources
 
-- **Window:** daily arXiv period 2026-12-02T19:00:00Z through 2026-12-03T19:00:00Z; announced 2026-12-04T01:00:00Z. Snapshot: 2026-12-05T03:11:06Z. The current date is 5 December; this report uses the latest batch present in the supplied snapshot, announced the prior day.
-- **Configured categories:** `q-bio.BM`, `q-bio.GN`, `q-bio.MN`, `q-bio.SC`, `q-bio.CB`, `q-bio.TO`, `q-bio.QM`, `cs.BI`, and `physics.med-ph`. A broad arXiv API query sorted by submission date returned 200 records (oldest returned 2026-11-18); all 14 records from the exact announcement window were within that page. The signal file also contains 14 candidates for that window.
-- **Ranking:** Started from `/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-04.signals.json` (generated 2026-12-05T03:08:55Z; 14 candidates; `with_attention: 0`). The signal weights include 0.25 per cross-list; selected scores were 0.75 (three cross-lists), 0.50 (two), 0.25 (one; two papers), and 0.00 (none; two papers). No selected candidate had HF-upvote, HN-point/comment, or code-star components. Since these inputs did not show external engagement, selection and ordering emphasize direct relevance and reported evidence; a zero score is not treated as lack of importance.
-- **Citation corroboration:** The signal collector’s Semantic Scholar source failed with HTTP 429. A later Semantic Scholar Graph API batch query succeeded on 2026-12-05; all six selected papers returned 0 citations and 0 influential citations. These are current totals, not gains in this window. No citation-velocity claim is made.
-- **Verification:** All six linked arXiv abstract pages returned HTTP 200 and were checked against arXiv API metadata. HTML full text was reviewed for the top three ranked papers (2612.06012, 2612.05830, 2612.05256). All six are new submissions in the 4 December batch. This report covers arXiv only; it is not representative of bioRxiv, medRxiv, or biomedical research as a whole.
-- **Primary sources:** [arXiv API category query](https://export.arxiv.org/api/query?search_query=cat:q-bio.BM%20OR%20cat:q-bio.GN%20OR%20cat:q-bio.MN%20OR%20cat:q-bio.SC%20OR%20cat:q-bio.CB%20OR%20cat:q-bio.TO%20OR%20cat:q-bio.QM%20OR%20cat:cs.BI%20OR%20cat:physics.med-ph&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200); [Semantic Scholar Graph API](https://api.semanticscholar.org/graph/v1/paper/batch).
+- **Window:** daily; submissions and qualifying updates from 2026-12-02 19:00:00 UTC through 2026-12-03 19:00:00 UTC. The batch was announced 2026-12-04 01:00:00 UTC. Snapshot: 2026-12-06 03:10:04 UTC. The report uses the prior announcement batch because the current date (2026-12-06) has no daily batch in the supplied signal record.
+- **Candidate categories:** `q-bio.BM OR q-bio.GN OR q-bio.MN OR q-bio.SC OR q-bio.CB OR q-bio.TO OR q-bio.QM OR cs.BI OR physics.med-ph`. The arXiv API query returned the 14 first-submission candidates in the supplied signal file and four older records updated during the window. Three update comments only report an added coauthor; SCATTER v2 was included as the in-window revision in this relevance-ranked selection. Each selected paper's metadata and abstract were checked against its arXiv abstract page.
+- **Ranking:** The supplied signal file is primary: `/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-04.signals.json`. Its candidate pool has `with_attention: 0`; all 14 candidates have zero Semantic Scholar citations and influential citations, and the collected source statuses are `ok` for arXiv (14), Hugging Face (230), Hacker News (32), arXiv lookup (257), and Semantic Scholar (14). The supplied score uses log1p-damped weighted signals (HF upvotes 3.0, HN points 1.5, HN comments 1.0, citations 2.0, influential citations 1.0, code stars 0.5, cross-lists 0.25). For these candidates the reported nonzero scores are solely cross-list breadth, not demonstrated popularity. Zero scores do not imply unimportance. The four revision records were not scored in the supplied pool; this report ranks eight papers by relevance and evidence type rather than popularity.
+- **Primary sources:** [T-cell study](https://arxiv.org/abs/2612.05256); [GPA](https://arxiv.org/abs/2612.04555) and [NeurIPS 2026 listing](https://neurips.cc/virtual/2026/loc/sydney/poster/151988); [YMiRNet](https://arxiv.org/abs/2612.04736); [SCATTER v2](https://arxiv.org/abs/2611.34798v2); [Prediction-to-Pathway Tracing](https://arxiv.org/abs/2612.05830); [DNA sequencing randomness](https://arxiv.org/abs/2612.06012); [Nernst–Planck–Poisson model](https://arxiv.org/abs/2612.06250); [liver MRE](https://arxiv.org/abs/2612.05822).
+- **Coverage caveat:** arXiv biomedical coverage is incomplete and not representative of all clinical or experimental preprints. This is not a systematic review, clinical guideline, or treatment recommendation.

@@ -1,0 +1,323 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "daily",
+  "date": "2026-12-06",
+  "title": "arXiv Giant Watch - Daily - 2026-12-06",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/daily/arxiv-giant-watch-summary-daily-2026-12-06.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "A day of benchmarks and serving-systems work: coding agents are tested on protein folding, decision models on linked clinical encounters, and endoscopy models on evidence-scoped tasks, while Alibaba-affiliated teams push LLM serving, speculative decoding, and FP4 quantization."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "arxiv_id": "2612.05675",
+      "authors": [
+        "Tong Zheng",
+        "Yanshuo Chen",
+        "Xidong Wu",
+        "Zheng Zhang",
+        "Ruoqiao Wei",
+        "Meiqi Guo",
+        "Huiwen Bao",
+        "Rui Liu",
+        "Yisi Liu",
+        "Hance Su",
+        "Kelin Yu",
+        "Mingtian Tan",
+        "Tianxin Wei",
+        "Guannan Qu",
+        "Xinwu Cheng",
+        "Heng Huang"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google DeepMind (United Kingdom)",
+        "Google Deepmind ,"
+      ],
+      "problem": "Whether general-purpose coding agents can reliably predict all-atom protein structures from sequence across standardized targets, without auxiliary neural networks.",
+      "method": "A benchmark over CASP16 targets with fixed time budgets, evaluating 12 frontier coding agents in open-book (database access) and closed-book settings, plus a test of Rosetta/force-field feedback for selecting between two attempts.",
+      "key_result": "The best agent reaches mean GDT_TS 56.9 open-book and 24.1 closed-book; with database access agents approach AlphaFold 3 on template-rich targets but fall below half of AlphaFold 3's mean GDT_TS where no template match is found, and Rosetta feedback barely beats random guessing at attempt selection.",
+      "caveat": "Results are on CASP16 targets only; the abstract reports no independent replication, and the Rosetta-based selection finding is a negative result about that feedback signal rather than a general claim about force fields.",
+      "why_it_matters": "It reframes protein structure prediction as an agentic, tool-use task and quantifies how much of agent performance depends on database access versus genuine structural reasoning.",
+      "refs": [
+        "2612.05675"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "arxiv_id": "2612.05815",
+      "authors": [
+        "Tianyuan Wu",
+        "Wei Gao",
+        "Ruibo Fan",
+        "Chaokun Chang",
+        "Hanfeng Lu",
+        "Yuechen Tao",
+        "Yinghao Yu",
+        "Wei Wang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group • open-agent-infra/RSInfer"
+      ],
+      "problem": "Existing LLM serving engines force 1-15.5 minute restarts when coding agents rewrite scheduler, cache, or kernel code during recursive self-improvement, and in-place patching risks stale graphs, deadlocks, and masked bugs.",
+      "method": "A serving engine that keeps early GPU binding on the data plane while making state ownership, bindings, and identity statically checked control-plane contracts, with a microkernel decoupling resident state from stateless logic, typed GPU bindings under a TLA+-checked epoch-aligned multi-rank transaction, and canonical state identities for reverts and cold-start verification.",
+      "key_result": "Commits 1-GPU code and configuration edits in 1.00-2.22 s (32x-99x faster than warm vLLM/SGLang restarts) and 4-GPU graph reloads in a 5.18 s median; across 4-12 h campaigns on three 27B-1.0T models it blocks 12 silent-corrupting kernels and reaches 19.0%-31.8% higher output throughput on unseen 256K AgentX traces.",
+      "caveat": "Throughput and safety claims come from the authors' own campaigns on 1-4 GPUs and three 27B-1.0T models; no independent reproduction is reported.",
+      "why_it_matters": "It treats self-improving agents as a systems problem, arguing that safe, fast code mutation requires serving-engine contracts rather than restart-and-patch workflows.",
+      "refs": [
+        "2612.05815"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation",
+      "arxiv_id": "2612.05977",
+      "authors": [
+        "Yingnan Guo",
+        "Jintao Kong",
+        "Zedong Chu",
+        "Minghua Luo",
+        "Zhicheng Liu",
+        "Yanfen Shen",
+        "Weihuang Chen",
+        "Yu Zhang",
+        "Xiaolong Wu",
+        "Mu Xu"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group (United States)",
+        "AMAP , Alibaba Group , China"
+      ],
+      "problem": "World action models can generate individually plausible future observations and actions that do not describe the same physical transition, a mismatch the authors call the Visual-Action Consistency Gap.",
+      "method": "NaviX-WAM represents observations and waypoint actions as an interleaved latent sequence in one diffusion backbone, bootstraps from pseudo-trajectories recovered from egocentric video, and adds Transition-Consistent Anchor Conditioning plus Visual-Action Intra-Sample Trajectory Alignment with RL post-training; the same architecture is adapted to ground robots, UAVs, and autonomous vehicles.",
+      "key_result": "Reports leading or competitive results on CityWalker, OpenFly, and nuScenes, including a 9.3 degree scenario-mean MAOE on CityWalker and OpenFly test-unseen success rate improving from 26.2% to 64.3% and SPL from 18.0% to 52.4% over the benchmark baseline.",
+      "caveat": "Gains are measured against benchmark baselines on three named datasets; ablations are the authors' own, and cross-embodiment transfer is shown through separate adaptations rather than a single unified policy.",
+      "why_it_matters": "It names and directly optimizes within-sample visual-action consistency, a gap that joint-generation objectives leave unaddressed, and tests one recipe across three embodiment types.",
+      "refs": [
+        "2612.05977"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine",
+      "arxiv_id": "2612.05872",
+      "authors": [
+        "Yunhao Bai",
+        "Zhongwei Qiu",
+        "Guangyu Guo",
+        "Wenqi Zhong",
+        "Juntao Jiang",
+        "Qinji Yu",
+        "Tony C. W. Mok",
+        "Ling Zhang",
+        "Yan Wang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba DAMO Academy (China)",
+        "Alibaba Group (Cayman Islands)",
+        "Alibaba Group (China)",
+        "DAMO Academy , Alibaba Group"
+      ],
+      "problem": "Existing medical benchmarks evaluate disconnected text or image tasks, leaving unclear whether single-pass decision models sustain calibrated probabilities across linked clinical encounters and how visual evidence propagates to risk estimates.",
+      "method": "A benchmark linking chest radiographs and clinical records within explicit time windows across 7,515 encounters and 14 finding, risk, and visit-attribute tasks, auditing three decision models against six general and medical generative VLMs.",
+      "key_result": "The leading decision model shows about 10x lower direct-query latency and highest AUROC point estimates on 6/8 radiographic findings, but the top generative VLM attains higher risk AUROC and lower Brier error after patient-grouped calibration; downstream model choice dominates probability variance in risk prediction, and blank images or conflicting reports cause large, sometimes inverted, certainty shifts.",
+      "caveat": "Findings are point estimates from a specific audit set of three decision models and six VLMs; calibration conclusions depend on patient-grouped calibration and are reported under a 5% prior-odds sensitivity check.",
+      "why_it_matters": "It shifts medical model evaluation from isolated tasks to linked, time-windowed encounters and shows that calibration and robustness, not raw scale, separate decision models from generative VLMs.",
+      "refs": [
+        "2612.05872"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "CurveK: Throughput-Curve Estimation for Batched Speculative Decoding",
+      "arxiv_id": "2612.05252",
+      "authors": [
+        "Guanghui Wang",
+        "Ting Ma",
+        "Zhiyong Yang",
+        "Zitai Wang",
+        "Meizhen Liu",
+        "Jinfeng Li",
+        "Longtao Huang",
+        "Hui Xue",
+        "Haiwen Hong",
+        "Qianqian Xu",
+        "Qingming Huang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group "
+      ],
+      "problem": "Speculative decoding efficiency depends on the draft length k, but in batched serving diverse requests share one k while exhibiting different acceptance patterns, and existing adaptive signals are coarse.",
+      "method": "Formulates draft-length selection as estimating the batch throughput curve over candidate draft lengths and choosing its peak, using accepted-token depths already returned by the verifier; requires no extra training or changes to verification.",
+      "key_result": "Reports throughput improvements over baselines with 8B and 70B models in vLLM across diverse and mixed workloads, with ablations supporting the curve-estimation design.",
+      "caveat": "The abstract gives no specific throughput numbers or baseline names, so the magnitude of gains cannot be assessed from the supplied metadata.",
+      "why_it_matters": "It offers a lightweight, verifier-signal-only way to tune speculative decoding in batched serving, where per-request tuning is impractical.",
+      "refs": [
+        "2612.05252"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization",
+      "arxiv_id": "2612.04850",
+      "authors": [
+        "Hongyaoxing Gu",
+        "Keke Li",
+        "Zhuoyuan Wu",
+        "Hengrui Ma",
+        "Ruilin Hu",
+        "Jun Zhang",
+        "Xinle Du",
+        "Jie Zhang",
+        "Wei Zhang",
+        "Yue Li",
+        "Mingcheng Wan"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Qwen Business Unit of Alibaba"
+      ],
+      "problem": "MXFP4 and NVFP4 share one low-precision scale per small block, and that scale cannot be optimized continuously then rounded, because new scales move code boundaries and new codes move the best scale.",
+      "method": "Optimizes the deployable configuration (codes, stored scales, global multiplier) under one frozen quadratic objective on layer output, solving the global multiplier in closed form per candidate, scoring candidates with an incremental verifier, and sweeping codes and scales jointly to an epsilon-locally optimal configuration.",
+      "key_result": "Across ten model-format blocks (three Qwen, two Llama-3.1), perplexity stays within 0.09 of the strongest baseline in eight, CHALICE leads the average in four blocks and AIME25 in three by up to 2.6 points on Qwen3.5-9B at NVFP4; an ablation lowers calibration layer loss from 3.82 to 3.13 and WikiText-2 perplexity from 9.28 to 8.81.",
+      "caveat": "The method is epsilon-locally optimal only on a declared neighborhood, and the reported wins are mixed: it trails the strongest baseline on perplexity in two of ten blocks.",
+      "why_it_matters": "It treats hardware-legal FP4 scale selection as a joint discrete optimization rather than a rounding afterthought, which matters for deploying 4-bit LLM weights on real formats.",
+      "refs": [
+        "2612.04850"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "TraceScope: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy",
+      "arxiv_id": "2612.05242",
+      "authors": [
+        "Zhenyu Yi",
+        "Jianwei Xu",
+        "Yue Hu",
+        "Qiang Hu",
+        "Sijing Li",
+        "Juntao Jiang",
+        "Zhongwei Qiu",
+        "Liang Huang",
+        "Jian Wu",
+        "Haochao Ying",
+        "Bin Lv",
+        "Ling Zhang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba DAMO Academy (China)",
+        "Alibaba Group (Cayman Islands)",
+        "Alibaba Group (China)",
+        "DAMO Academy , Alibaba Group"
+      ],
+      "problem": "Upper-GI endoscopy spans local visual assessment, examination-level interpretation, and guideline-guided decisions requiring different evidence scopes, yet benchmarks rarely align task definitions with evidence requirements.",
+      "method": "A report-grounded multimodal benchmark with 9,106 task-specific items from 4,893 examinations and 70,386 item-frame references, organized into six task families by a shared clinical specification, evaluated across 22 multimodal models with within-case analyses of image presentation and guideline-sign polarity.",
+      "key_result": "Finds a stage-selective capability profile where local readout performance does not extend uniformly to clinical composition, that selected multi-image presentation consistently beats equal-count uniformly sampled video, and that making guideline-sign polarity explicit yields the largest positive fleet-level change along the clinical-state cascade.",
+      "caveat": "Results are benchmark-level across 22 models; the abstract reports no per-model breakdown, and the guideline-polarity finding is a fleet-level effect rather than a per-model guarantee.",
+      "why_it_matters": "It makes evidence scope an explicit evaluation axis, enabling failure tracing from visual evidence to clinical decision rather than scoring isolated tasks.",
+      "refs": [
+        "2612.05242"
+      ]
+    },
+    {
+      "id": "08-paper",
+      "kind": "paper",
+      "rank": 8,
+      "title": "A Geometric Analysis of Density and Amplitude Coupling in Classifier-Free Guidance",
+      "arxiv_id": "2612.05170",
+      "authors": [
+        "Nicolas Zilberstetin",
+        "Kuldeep Purohit",
+        "Mojtaba Sahraee-Ardakan",
+        "Yuyang Hu",
+        "Hossein Talebi",
+        "Peyman Milanfar",
+        "Mauricio Delbracio"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google"
+      ],
+      "problem": "At high guidance scales, classifier-free guidance changes sample density (and thus detail) and oversaturates images, and existing corrections fix at most one component even though the two directions are not orthogonal.",
+      "method": "Shows guidance changes density only through its component along the conditional score and oversaturates through its component along the clean-image estimate, then projects the update orthogonally to both at once, yielding Density-Decoupled CFG with a separate quantile parameter for density.",
+      "key_result": "Proves exact decoupling for Gaussian data and verifies it with exact likelihoods in linear diffusion models of ImageNet; at high guidance scales on SDXL and SD3.5 it reduces oversaturation while matching or slightly improving prompt alignment and improving FID at the highest scales, with no additional network evaluations.",
+      "caveat": "On SD3.5 the projection must be paired with a spherical retraction that controls norm growth, and the retraction accounts for most of the improvement while the projection adds a smaller gain.",
+      "why_it_matters": "It gives a geometric account of why CFG couples prompt alignment to density and offers a correction that separates the two controls without extra model evaluations.",
+      "refs": [
+        "2612.05170"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Benchmarks that align task definitions with evidence or resource constraints: Dream-Folding-Bench fixes time budgets and database access, MedDM-Bench links encounters in time windows, and TraceScope ties tasks to evidence scope.",
+        "LLM inference efficiency as a systems and algorithm problem: RSInfer re-architects serving for in-place code reloads, CurveK tunes batched speculative decoding, and CHALICE optimizes hardware-legal FP4 scales.",
+        "Consistency and calibration as first-class evaluation targets: NaviX-WAM targets within-sample visual-action consistency, MedDM-Bench stresses calibrated probabilities, and Dream-Folding-Bench tests whether feedback signals actually select better attempts."
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today's notable work is dominated by evaluation and serving infrastructure rather than single-model capability claims: agentic protein folding, linked clinical decision modeling, and evidence-scoped endoscopy benchmarks each make the evaluation setup the contribution. In parallel, Alibaba-affiliated teams address the cost side of deployment through serving-engine re-architecture, throughput-curve-based speculative decoding, and hardware-legal FP4 quantization. Several results are deliberately mixed or negative, such as Rosetta feedback barely beating random guessing and CHALICE trailing the strongest baseline on two of ten blocks, which makes the caveats as informative as the headline numbers."
+    }
+  ]
+}

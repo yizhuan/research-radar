@@ -1,0 +1,542 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-07",
+  "title": "GitHub Trending Summary - Daily - 2026-12-07",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-07.md",
+  "entry_count": 14,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily view stars_gained, descending; source rank breaks ties. Snapshot deltas corroborate only where available; persistence-weighted score is not a ranking basis.",
+  "ranking_explanation": "The independent daily Trending re-fetch matched all 16 signal entries and their page order/rank and stars-today figures. Two list-only repositories (lukasz-madon/awesome-remote-job and avelino/awesome-go) were filtered as noise; the remaining 14 are ordered by daily stars gained, not their displayed source rank.",
+  "global_caveat": "Daily Trending attention is not product-quality or adoption evidence. The direct re-fetch verified the collected daily list at report time. The matching source reports star gains and snapshot totals as of its capture; later REST API totals can differ slightly. Approximately 1-day local star snapshots are not necessarily aligned to the Trending window; for Decepticon the local delta (+687) sharply differs from the Trending figure (+73), so ranking uses +73. Seven-day and 30-day snapshot deltas are unavailable.",
+  "themes": [
+    {
+      "id": "local-inference",
+      "title": "Local inference across consumer hardware",
+      "content": "Five listed repositories target local model execution or adjacent model workflows: Strata, Magnitude, Unsloth, omlx and Basalt. The clearest split is broad hardware coverage (Strata/Magnitude) versus Apple-Silicon or accelerator-specific paths (omlx/Basalt).",
+      "supporting_repository_ids": [
+        "Niko1221/Strata",
+        "magnitudedev/magnitude",
+        "unslothai/unsloth",
+        "jundot/omlx",
+        "jesdga95/basalt"
+      ]
+    },
+    {
+      "id": "agent-workspaces",
+      "title": "Agent workflows are becoming file- and artifact-oriented",
+      "content": "ICM Architect uses structured folders and Markdown as agent context/state; Archify turns ideas and codebases into diagrams and walkthrough artifacts. Both make the workspace/output itself part of the agent workflow.",
+      "supporting_repository_ids": [
+        "RinDig/icm-architect",
+        "tt-a1i/archify"
+      ]
+    },
+    {
+      "id": "generative-ui",
+      "title": "Generative UI as a typed/streaming interface",
+      "content": "OpenUI stands out with a compact streaming-first language and framework-specific renderers, rather than limiting model output to prose.",
+      "supporting_repository_ids": [
+        "thesysdev/openui"
+      ]
+    },
+    {
+      "id": "security-infrastructure",
+      "title": "Security infrastructure remains a steady, non-hype theme",
+      "content": "Infisical combines secrets, certificates and privileged access with AI-agent access controls, and held source rank 5 for a fourth day of tracked presence.",
+      "supporting_repository_ids": [
+        "Infisical/infisical"
+      ]
+    },
+    {
+      "id": "blockchain-core",
+      "title": "Core infrastructure remains represented",
+      "content": "Bitcoin Core is a sizable non-AI repository in the daily list, an important counterpoint to the heavier AI/local-inference concentration.",
+      "supporting_repository_ids": [
+        "bitcoin/bitcoin"
+      ]
+    },
+    {
+      "id": "agent-tooling",
+      "title": "Agents are reaching into browser and web workflows",
+      "content": "Chrome DevTools MCP exposes browser debugging to coding agents; OpenCLI explores CLI access to logged-in websites.",
+      "supporting_repository_ids": [
+        "ChromeDevTools/chrome-devtools-mcp",
+        "jackwener/OpenCLI"
+      ]
+    },
+    {
+      "id": "native-desktop",
+      "title": "A native desktop counterpoint",
+      "content": "Flectar Mail is a Rust-based native mail client emphasizing startup time and memory use.",
+      "supporting_repository_ids": [
+        "flectar/mail"
+      ]
+    },
+    {
+      "id": "security-agents",
+      "title": "Security agents are visible, but dual-use",
+      "content": "Decepticon is explicitly framed as a red-team agent; its much larger local snapshot delta than Trending gain cautions against mixing measures.",
+      "supporting_repository_ids": [
+        "BitterSecurity/Decepticon"
+      ]
+    }
+  ],
+  "comparison_basis": {
+    "source_path": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-06.signals.json",
+    "previous_date": "2026-12-06",
+    "previous_generated_at": "2026-12-06T11:30:10Z",
+    "current_generated_at": "2026-12-07T11:30:10Z",
+    "elapsed_days": 1,
+    "repeated_count": 8,
+    "previous_count": 11,
+    "current_count": 16,
+    "entrants": [
+      "avelino/awesome-go",
+      "BitterSecurity/Decepticon",
+      "flectar/mail",
+      "jackwener/OpenCLI",
+      "jesdga95/basalt",
+      "lukasz-madon/awesome-remote-job",
+      "magnitudedev/magnitude",
+      "tt-a1i/archify"
+    ],
+    "exits": [
+      "andrewyng/openworker",
+      "ArnasDon/wacrm",
+      "debpalash/VoiceStudio"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_rank_observations": 1,
+    "note": "For returning repositories, rank/gain changes are differences between observations, not independently measured daily growth."
+  },
+  "sources": {
+    "primary_url": "https://github.com/trending?since=daily",
+    "independent_refetch": "Matched all 16 signal entries, order/ranks, and displayed daily gains.",
+    "api_corroboration": "GitHub REST API repo metadata and default-branch commit endpoints for all 14 reported repositories.",
+    "readme_review": [
+      "Niko1221/Strata",
+      "thesysdev/openui",
+      "RinDig/icm-architect",
+      "magnitudedev/magnitude",
+      "Infisical/infisical"
+    ],
+    "snapshot_generated_at": "2026-12-07T11:30:10Z"
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time 2026-12-07 11:30 UTC. Daily Trending “today” view; date range 2026-12-06 through 2026-12-07. Ranking by the matching view’s stars gained."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Local-model execution leads the daily chart: Strata shows +2,847 stars today, followed by OpenUI (+1,306) and ICM Architect (+1,292). The list is mixed rather than wholly new: 8 of yesterday’s 11 repositories returned, while 8 repositories entered today’s 16-repo view."
+    },
+    {
+      "id": "01-niko1221-strata",
+      "kind": "repo",
+      "title": "Niko1221/Strata",
+      "rank": 1,
+      "source_rank": 2,
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_gained": 2847,
+      "total_stars": 55367,
+      "default_branch": "main",
+      "default_branch_commit": "209be8e612f987e3f1ccb76f74e2dd16368106eb",
+      "why_notable": "+2,847 was the largest displayed gain; it retained momentum from yesterday and its gain figure rose by 1,676. README positions it as local desktop chat/coding with model packs across consumer hardware.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Strata",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "Niko1221/Strata"
+      ]
+    },
+    {
+      "id": "02-thesysdev-openui",
+      "kind": "repo",
+      "title": "thesysdev/openui",
+      "rank": 2,
+      "source_rank": 4,
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_gained": 1306,
+      "total_stars": 19975,
+      "default_branch": "main",
+      "default_branch_commit": "41b0cbf6e1f97e733041c43f3720cd1c5692e559",
+      "why_notable": "+1,306 ranked second by today-view gains; it repeated from yesterday, moving from source rank 10 to 4 while the displayed gain rose by 251. The README describes a streaming-first UI language and framework runtimes.",
+      "theme_ids": [
+        "generative-ui"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "OpenUI",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "thesysdev/openui"
+      ]
+    },
+    {
+      "id": "03-rindig-icm-architect",
+      "kind": "repo",
+      "title": "RinDig/icm-architect",
+      "rank": 3,
+      "source_rank": 1,
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars_gained": 1292,
+      "total_stars": 7860,
+      "default_branch": "main",
+      "default_branch_commit": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+      "why_notable": "+1,292 ranked third by gain; it repeated from yesterday and moved source rank 8 to 1 even as the displayed gain figure fell by 1,518. Its README uses folder structure and plain Markdown as agent workspace state.",
+      "theme_ids": [
+        "agent-workspaces"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "ICM Architect",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "RinDig/icm-architect"
+      ]
+    },
+    {
+      "id": "04-magnitudedev-magnitude",
+      "kind": "repo",
+      "title": "magnitudedev/magnitude",
+      "rank": 4,
+      "source_rank": 7,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_gained": 1026,
+      "total_stars": 10962,
+      "default_branch": "main",
+      "default_branch_commit": "05d65669d753d9e2a318a7e57c3b979d307d6f11",
+      "why_notable": "+1,026 made it the strongest newly appearing repository in this snapshot. Its README describes distributing model execution across GPU, RAM and SSD, with a one-click connection to agent tools.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Magnitude",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "magnitudedev/magnitude"
+      ]
+    },
+    {
+      "id": "05-tt-a1i-archify",
+      "kind": "repo",
+      "title": "tt-a1i/archify",
+      "rank": 5,
+      "source_rank": 15,
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars_gained": 713,
+      "total_stars": 104829,
+      "default_branch": "main",
+      "default_branch_commit": "fb0725dfe2e5d9d43155c09e78d1cc6f4ab2ac0f",
+      "why_notable": "+713 is a notable new entry; its pitch combines architecture diagrams, codebase walkthroughs and an agent skill rather than another model runtime.",
+      "theme_ids": [
+        "agent-workspaces"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 5,
+      "spoken_name": "Archify",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "tt-a1i/archify"
+      ]
+    },
+    {
+      "id": "06-infisical-infisical",
+      "kind": "repo",
+      "title": "Infisical/infisical",
+      "rank": 6,
+      "source_rank": 5,
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_gained": 582,
+      "total_stars": 32829,
+      "default_branch": "main",
+      "default_branch_commit": "cf89555a3a2da2df5f1bafe861c67a2a7ed0983a",
+      "why_notable": "+582; it held source rank 5 while its displayed gain figure eased by 120. The current README frames secrets, certificates, privileged access and AI-agent access as a single security platform.",
+      "theme_ids": [
+        "security-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "Infisical",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "Infisical/infisical"
+      ]
+    },
+    {
+      "id": "07-bitcoin-bitcoin",
+      "kind": "repo",
+      "title": "bitcoin/bitcoin",
+      "rank": 7,
+      "source_rank": 3,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_gained": 573,
+      "total_stars": 91958,
+      "default_branch": "master",
+      "default_branch_commit": "149bc6245817ed34586653acd029690c81dc65e6",
+      "why_notable": "+573; its displayed gain rose by 297 and it remained in the same broad repeated cohort, despite slipping one source rank. The project is a non-AI infrastructure counterpoint.",
+      "theme_ids": [
+        "blockchain-core"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 7,
+      "spoken_name": "Bitcoin Core",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "bitcoin/bitcoin"
+      ]
+    },
+    {
+      "id": "08-unslothai-unsloth",
+      "kind": "repo",
+      "title": "unslothai/unsloth",
+      "rank": 8,
+      "source_rank": 8,
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_gained": 483,
+      "total_stars": 81888,
+      "default_branch": "main",
+      "default_branch_commit": "b43e1797950af5cfe49156674e713052d2a54283",
+      "why_notable": "+483, up 7 in the displayed gain figure and one source rank versus yesterday; a sustained local model training/inference project rather than a brand-new entrant.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 8,
+      "spoken_name": "Unsloth",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "unslothai/unsloth"
+      ]
+    },
+    {
+      "id": "09-chromedevtools-chrome-devtools-mcp",
+      "kind": "repo",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "rank": 9,
+      "source_rank": 13,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_gained": 432,
+      "total_stars": 61584,
+      "default_branch": "main",
+      "default_branch_commit": "dff6128a7aca57ad2b8655285adeacd00a1b4d5f",
+      "why_notable": "+432; the gain figure rose by 27 but its source rank dropped from 6 to 13, while it has appeared on 17 of the tracked last-30-day daily lists.",
+      "theme_ids": [
+        "agent-tooling"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 9,
+      "spoken_name": "Chrome DevTools MCP",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "ChromeDevTools/chrome-devtools-mcp"
+      ]
+    },
+    {
+      "id": "10-jundot-omlx",
+      "kind": "repo",
+      "title": "jundot/omlx",
+      "rank": 10,
+      "source_rank": 9,
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars_gained": 305,
+      "total_stars": 24903,
+      "default_branch": "main",
+      "default_branch_commit": "3cd3ec7c1d8fa3ab833a22b1be8cc2b0b028db76",
+      "why_notable": "+305, nearly flat versus yesterday (-2 in the displayed gain figure) and down five source ranks; continued Apple-Silicon inference interest, but momentum is not accelerating on this observation.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 10,
+      "spoken_name": "omlx",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "jundot/omlx"
+      ]
+    },
+    {
+      "id": "11-jesdga95-basalt",
+      "kind": "repo",
+      "title": "jesdga95/basalt",
+      "rank": 11,
+      "source_rank": 6,
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars_gained": 304,
+      "total_stars": 3745,
+      "default_branch": "main",
+      "default_branch_commit": "94498041ef95302b0b8d7b1d2471d87550a7ac2a",
+      "why_notable": "+304 as a new entry; its description targets local inference optimized for NVIDIA Blackwell.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 11,
+      "spoken_name": "Basalt",
+      "unique_caveat": "The stated optimization target is NVIDIA Blackwell; do not generalize this to broad hardware support.",
+      "enrichment": null,
+      "refs": [
+        "jesdga95/basalt"
+      ]
+    },
+    {
+      "id": "12-flectar-mail",
+      "kind": "repo",
+      "title": "flectar/mail",
+      "rank": 12,
+      "source_rank": 11,
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "stars_gained": 268,
+      "total_stars": 2519,
+      "default_branch": "main",
+      "default_branch_commit": "db5dfcdfc03e11a62df465305fdb0d99d4fa7cb9",
+      "why_notable": "+268 as a new entry, adding a native desktop performance project outside the dominant AI/agent clusters.",
+      "theme_ids": [
+        "native-desktop"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 12,
+      "spoken_name": "Flectar Mail",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "flectar/mail"
+      ]
+    },
+    {
+      "id": "13-jackwener-opencli",
+      "kind": "repo",
+      "title": "jackwener/OpenCLI",
+      "rank": 13,
+      "source_rank": 12,
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "language": "JavaScript",
+      "stars_gained": 138,
+      "total_stars": 31947,
+      "default_branch": "main",
+      "default_branch_commit": "98c19c700fcd811027515a0d026f9083f6800322",
+      "why_notable": "+138 as a new entry; the repo proposes turning logged-in websites into CLI operations usable by agents.",
+      "theme_ids": [
+        "agent-tooling"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 13,
+      "spoken_name": "OpenCLI",
+      "unique_caveat": "The description does not establish how broad or reliable site coverage is.",
+      "enrichment": null,
+      "refs": [
+        "jackwener/OpenCLI"
+      ]
+    },
+    {
+      "id": "14-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 14,
+      "source_rank": 16,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 73,
+      "total_stars": 8187,
+      "default_branch": "main",
+      "default_branch_commit": "1c41cdcb11d4f7f3fef42b7b6169586dad8a233a",
+      "why_notable": "+73 in the matching Trending view; its project is positioned as a red-team autonomous hacking agent. The local ~1-day snapshot delta is +687, a large discrepancy that is not interchangeable with the Trending-window figure.",
+      "theme_ids": [
+        "security-agents"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 14,
+      "spoken_name": "Decepticon",
+      "unique_caveat": "Security tooling is dual-use; the Trending gain (+73) is the ranking signal, not the much larger unaligned snapshot delta.",
+      "enrichment": null,
+      "refs": [
+        "BitterSecurity/Decepticon"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "Local inference across consumer hardware: Five listed repositories target local model execution or adjacent model workflows: Strata, Magnitude, Unsloth, omlx and Basalt. The clearest split is broad hardware coverage (Strata/Magnitude) versus Apple-Silicon or accelerator-specific paths (omlx/Basalt). Repositories: Niko1221/Strata, magnitudedev/magnitude, unslothai/unsloth, jundot/omlx, jesdga95/basalt.\nAgent workflows are becoming file- and artifact-oriented: ICM Architect uses structured folders and Markdown as agent context/state; Archify turns ideas and codebases into diagrams and walkthrough artifacts. Both make the workspace/output itself part of the agent workflow. Repositories: RinDig/icm-architect, tt-a1i/archify.\nGenerative UI as a typed/streaming interface: OpenUI stands out with a compact streaming-first language and framework-specific renderers, rather than limiting model output to prose. Repositories: thesysdev/openui.\nSecurity infrastructure remains a steady, non-hype theme: Infisical combines secrets, certificates and privileged access with AI-agent access controls, and held source rank 5 for a fourth day of tracked presence. Repositories: Infisical/infisical.\nCore infrastructure remains represented: Bitcoin Core is a sizable non-AI repository in the daily list, an important counterpoint to the heavier AI/local-inference concentration. Repositories: bitcoin/bitcoin.\nAgents are reaching into browser and web workflows: Chrome DevTools MCP exposes browser debugging to coding agents; OpenCLI explores CLI access to logged-in websites. Repositories: ChromeDevTools/chrome-devtools-mcp, jackwener/OpenCLI.\nA native desktop counterpoint: Flectar Mail is a Rust-based native mail client emphasizing startup time and memory use. Repositories: flectar/mail.\nSecurity agents are visible, but dual-use: Decepticon is explicitly framed as a red-team agent; its much larger local snapshot delta than Trending gain cautions against mixing measures. Repositories: BitterSecurity/Decepticon.\nLanguage counts: C++: 3, JavaScript: 2, Python: 4, Rust: 2, TypeScript: 3."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-06 signal (11:30:10 UTC; one day elapsed), 8 repositories repeat, 8 are new, and 3 exit: andrewyng/openworker, ArnasDon/wacrm and debpalash/VoiceStudio. Among repeaters, Strata’s source rank moved 1→2 while its displayed gain rose 1,171→2,847 (+1,676); OpenUI moved 10→4 and 1,055→1,306 (+251); ICM Architect moved 8→1 while its displayed gain changed 2,810→1,292 (-1,518). Infisical held rank 5 (702→582, -120); Bitcoin Core moved 2→3 (276→573, +297); Unsloth moved 9→8 (476→483, +7); Chrome DevTools MCP moved 6→13 (405→432, +27); and omlx moved 4→9 (307→305, -2). These are differences between two observations of the Trending view, not independently measured daily growth. The roster changed materially, but several leaders and the local-inference/agent-workflow themes persist."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The sharpest signal is sustained demand for local model execution, with a separate pull toward agent-ready interfaces and workspace tooling. The comparison shows real turnover, but not a wholesale theme reset: half of today’s ranked set was already present yesterday, and some returning projects gained rank or displayed momentum. Treat single-day star gains as attention, not evidence of product quality or durable adoption."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary: GitHub Trending daily view, https://github.com/trending?since=daily (independently fetched and matched against all 16 signal entries, including ranks/order and displayed “stars today” values). Corroboration: GitHub REST API repository metadata and default-branch commit endpoints for all 14 reported repositories; current primary README files reviewed for Strata, OpenUI, ICM Architect, Magnitude and Infisical. The direct Trending re-fetch agreed with the collected list; no freshness warning was present. Ranking uses matching-view stars gained, not the persistence-weighted score. The source signal was generated 2026-12-07 11:30:10 UTC. Approximate 1-day star snapshots were available for 8 reported repos; 7-day and 30-day deltas were unavailable for these candidates. Snapshot deltas are corroboration only and may not align with the Trending window (notably Decepticon: +687 local snapshot delta versus +73 Trending). Curated list repositories were omitted as list-only noise. All reported total-star figures are the matching Trending snapshot, not the slightly later API read."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-03T19:00:00Z",
+    "end": "2026-12-04T19:00:00Z",
+    "announced": "2026-12-07T01:00:00Z",
+    "announcement_date": "2026-12-07"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-07T03:08:31Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 4
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 142
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 32
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 170
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 4,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.07070",
+      "version": "1",
+      "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+      "authors": [
+        "Bai Sun",
+        "Jingkun Yu",
+        "Haoyang Li"
+      ],
+      "published": "2026-12-04T08:33:39Z",
+      "updated": "2026-12-04T08:33:39Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.07070",
+      "comment": "",
+      "abstract": "Spatial transcriptomics (ST) provides profound insights into the tissue microenvironment by profiling gene expression with spatial context. Predicting ST from routine H&E-stained images offers a highly scalable and cost-effective alternative. However, current slide-based prediction models face critical bottlenecks: they predominantly rely on homogeneous graphs that capture local physical proximity only, failing to model the multi-faceted interactions within tissue microenvironments (e.g., morphologically similar but spatially distant regions). Furthermore, without explicit regularization to preserve gene co-expression dependencies, their predictions are susceptible to spatial noise, and the lack of predictive uncertainty quantification limits their reliability for clinical use.To address these challenges, we propose HeteroST, a unified heterogeneous graph framework for spatial omics prediction. HeteroST constructs a heterogeneous graph that integrates spatial adjacency with long-range morphological similarity, explicitly modeling structural and functional dependencies across the tissue. We further introduce Masked Gene Modeling (MGM) as a self-supervised regularizer that preserves ",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.06889",
+      "version": "1",
+      "title": "Correcting Split-Sample Skill Scores for a Noisy Baseline",
+      "authors": [
+        "Jinsong Tan"
+      ],
+      "published": "2026-12-04T05:18:08Z",
+      "updated": "2026-12-04T05:18:08Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.06889",
+      "comment": "37 pages, 1 figure; supplementary material (88 pages) as ancillary file",
+      "abstract": "Predictions are often scored by their improvement over a baseline, estimated from two independent halves of the test data. When the baseline is itself an average of noisy training data, its noise is the same in both halves and stays in the score, so shrinkage of the baseline can score above zero without any data from the new context. Correcting the absolute level, R* = 1 - (1 - R)/(1 - q), is classical disattenuation applied to the reference side of a split-sample skill score, with the noise share q estimated from independent splits of the training data. Around it we make three contributions: (i) the covariance of the error of the q estimate, shared by every context scored against the same training data, with a plug-in estimate and a first-order coverage result under Gaussian context effects (that the plug-in is large enough rests on simulation); (ii) a reporting principle: decisions rest on contrasts with pre-specified training-only comparators, whose sign needs no q estimate; (iii) for leave-one-context-out with few contexts, a variance decomposition and a nested interval built from refits that leave out pairs of contexts. In exchangeable-context simulations the nested interval c",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.06605",
+      "version": "1",
+      "title": "CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations",
+      "authors": [
+        "Frederic Saab",
+        "Valentyn Melnychuk",
+        "Jonas Schweisthal",
+        "Stefan Feuerriegel",
+        "Dieter Saur"
+      ],
+      "published": "2026-12-03T22:45:24Z",
+      "updated": "2026-12-03T22:45:24Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.06605",
+      "comment": "",
+      "abstract": "Large-scale single-cell RNA-seq perturbation datasets provide detailed measurements of how interventions alter cellular state. However, existing perturbation models typically focus on either genetic or chemical perturbations, while causal methods for jointly modeling both perturbation types are missing. Here, we introduce CrispyDrug, a novel causal framework for learning joint representations of genetic and chemical perturbations from single-cell transcriptomic data. CrispyDrug treats both perturbation types as interventions on a shared cellular outcome and learns representations through their effects on post-treatment gene expression. Our framework proceeds in two stages. (1) First, it learns perturbation representations by predicting post-treatment expression and, at the same time, balances the representations wrt. to the perturbation type. (2) Second, it trains perturbation-type-specific decoders that map the joint representations back to genetic or chemical perturbations. Across large-scale experiments in the K562 leukemia cell line, we find that CrispyDrug captures heterogeneous transcriptional responses and achieves stronger predictive performance than existing perturbation m",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.07258",
+      "version": "1",
+      "title": "Beam angle optimization for intensity-modulated radiation therapy using iterative quantum annealing with a surrogate model",
+      "authors": [
+        "Xinru Liu",
+        "Manabu Machida"
+      ],
+      "published": "2026-12-04T10:41:49Z",
+      "updated": "2026-12-04T10:41:49Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.07258",
+      "comment": "",
+      "abstract": "(Objective) In intensity-modulated radiation therapy (IMRT), the selection of beam angles strongly affects the dose to organs at risk (OARs), and limiting the number of beams shortens the treatment time. Beam angle optimization (BAO) is, however, a combinatorial problem with many local minima, and evaluating each candidate set of angles requires solving a fluence map optimization problem. In this paper, we propose an iterative scheme that combines a surrogate model with quantum annealing to select a prescribed number of beam angles from a set of candidate angles. (Approach) For each evaluated set of angles, the fluence map optimization is solved exactly as a linear program that minimizes the weighted sum of the mean doses to the OARs while every voxel in the planning target volume receives at least the prescribed dose. A quadratic surrogate model of the optimal value is learned by ridge regression from the evaluated sets, and the resulting quadratic unconstrained binary optimization problem, in which the number of selected angles is imposed by a penalty term, is solved by quantum annealing. (Main results) We prove that the iteration terminates after finitely many steps and that it ",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

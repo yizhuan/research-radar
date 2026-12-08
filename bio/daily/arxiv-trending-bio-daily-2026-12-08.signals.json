@@ -1,0 +1,481 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-04T19:00:00Z",
+    "end": "2026-12-07T19:00:00Z",
+    "announced": "2026-12-08T01:00:00Z",
+    "announcement_date": "2026-12-08"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-08T03:07:39Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 15
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 139
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 34
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 171
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 15,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.08288",
+      "version": "1",
+      "title": "Polymerization kinetics and the shape of sickled red cells",
+      "authors": [
+        "Zhaojie Chai",
+        "Jianlu Zheng",
+        "He Li",
+        "Ming Dao",
+        "George Em Karniadakis"
+      ],
+      "published": "2026-12-04T20:23:08Z",
+      "updated": "2026-12-04T20:23:08Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "cond-mat.soft",
+        "cs.LG",
+        "q-bio.CB",
+        "q-bio.SC"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.08288",
+      "comment": "31 pages, 9 figures. Supplementary Materials (29 pages) and Movies S1 to S3 are ancillary files",
+      "abstract": "Sickled red cells take several shapes, and experiments tie them to how hemoglobin S polymerizes. We connect them with a kinetic model and a cell simulation. The model uses published rate laws and turns the oxygen history into polymer domains, growth speed and side fibers. The simulation grows the fibers inside a deformable red cell, and they push the membrane. With a membrane that relaxes between growth steps and a fixed ratio of side-fiber rate to speed, the growth speed sets only the time. The number of domains, this ratio and the amount of polymer set the shape. One domain with few side fibers gives a long pointed cell, several give three to six points and forty the roundest cell. Cells of a patient's blood in a microfluidic device change either from one place or all over at once, as one domain or many domains do in the simulation. Published nucleation data leave the number open: one typical cell gets one, 5 or 77 domains. In repeated deoxygenation leftover polymer would shorten the delay and change the domain number.",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.08616",
+      "version": "1",
+      "title": "SuspensionNet: Inferring Hidden Concentration and Stress Fields with Physics-Informed Neural Networks",
+      "authors": [
+        "Z. Leonardo Liu",
+        "Michael K. Davis",
+        "Hugo A. Castillo Sánchez",
+        "Xiaopo Cheng",
+        "Like Li",
+        "Rekha R. Rao"
+      ],
+      "published": "2026-12-05T06:26:46Z",
+      "updated": "2026-12-05T06:26:46Z",
+      "primary_category": "physics.flu-dyn",
+      "categories": [
+        "physics.flu-dyn",
+        "math-ph",
+        "physics.comp-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.08616",
+      "comment": "22 pages, 5 figures",
+      "abstract": "SuspensionNet is a physics-informed neural framework for inferring hidden concentration and constitutive stress fields in suspension flows. We adopt a composite architecture with separate velocity and concentration networks jointly constrained by a modified suspension balance model. Concentration-dependent rheology and particle migration link sparse velocity observations to unobserved particle distributions; stresses are evaluated through prescribed constitutive relations. Blood flow provides the application, with hematocrit representing particle volume fraction and closures previously assessed against experimental and direct numerical results. Steady tests across two channel heights and two discharge hematocrits reconstruct concentration with relative errors of 0.30%-5.28% when local concentration is withheld. With both velocity and concentration observed, the wall-lift exponent is recovered with errors of 0.027%-0.524%. A 60-run Gaussian-noise study retains sub-percent exponent errors for noise amplitudes up to 10% of each observed field's signal standard deviation. Transient tests include pressure-ramp startup and pulsatile driving. With initial concentration prescribed, concent",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.09109",
+      "version": "1",
+      "title": "Dynamical Response of the Cell Nucleus to Osmotic Shock",
+      "authors": [
+        "Biplab Mandal",
+        "Dan Deviri",
+        "Samuel Safran"
+      ],
+      "published": "2026-12-05T18:35:08Z",
+      "updated": "2026-12-05T18:35:08Z",
+      "primary_category": "cond-mat.soft",
+      "categories": [
+        "cond-mat.soft",
+        "physics.bio-ph",
+        "q-bio.CB"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09109",
+      "comment": "",
+      "abstract": "We formulate a minimal theoretical model to study the relaxation dynamics of a cell nucleus following osmotic shock. The osmotic shock is envisioned to be generated in experiments by altering the concentration of polyethylene glycol (PEG) molecules in the external buffer surrounding the nucleus. Our model couples water permeation and nuclear active-protein concentration, whose effects on nuclear size are resisted by both persistent and decaying Maxwell stresses. By linearizing the dynamical equations for the nuclear radius, protein concentrations and elastic stresses around their post-shock steady-state values, we analytically quantify the coupled dynamics which capture the time evolution of the system. This allows us to identify the scaling of the relaxation times that govern the dynamics and predict the characteristic scaling of each time on the steady-state nuclear size $R^*$. This dependence can resolve the multiple relaxation times that may be observed in osmotic shock experiments on isolated nuclei.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.09026",
+      "version": "1",
+      "title": "The Mechanical Signature of Energetic Frustration in Proteins",
+      "authors": [
+        "Yuxiang Zheng",
+        "Yang-Yang Zhang",
+        "Haoda Ren",
+        "Jian Wang",
+        "Guannan Wang",
+        "Weitong Ren",
+        "Wenfei Li",
+        "Qian-Yuan Tang"
+      ],
+      "published": "2026-12-05T16:51:50Z",
+      "updated": "2026-12-05T16:51:50Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "physics.bio-ph",
+        "physics.comp-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09026",
+      "comment": "21 pages, 13 figures (4 in the main text and 9 in the supplemental material)",
+      "abstract": "Energetic frustration characterizes locally competing interactions in proteins and is commonly quantified by comparing native contacts with energetic decoys. We show that it leaves a mechanical signature in the native fold, even in a network of identical springs without amino-acid-specific energies. An extended-contact elastic network separates low-frequency motions shared across nearby contact configurations from the internal response, defining an elastic mismatch covariance through a single normal-mode calculation. In modular proteins, the shared modes dominate the covariance and mask this signature. Across more than 1000 protein structures, elastic mismatch tracks atomistic frustration beyond local packing. Protein language and inverse-folding models recover related frustration trends from statistical pseudo-energies, while elastic mismatch retains the strongest packing-adjusted association. These findings connect local energetic competition to the hierarchical mechanics of the native fold and provide an efficient structural route to probing frustration.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.08815",
+      "version": "1",
+      "title": "Calculation of eddy current time constants of a conductive cylindrical shell",
+      "authors": [
+        "Seung-Kyun Lee",
+        "D. A. Seeber"
+      ],
+      "published": "2026-12-05T11:55:03Z",
+      "updated": "2026-12-05T11:55:03Z",
+      "primary_category": "physics.ins-det",
+      "categories": [
+        "physics.ins-det",
+        "cond-mat.mtrl-sci",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.08815",
+      "comment": "",
+      "abstract": "We present analytical calculation of eddy current decay time constants of a conductive cylindrical shell. In the limit of infinite length and small wall thickness, we derive a closed-form equation for the time constant as a function of the cylinder radius, surface conductivity, and the mode index (m, k) of the surface current. The results agree reasonably well with time constants determined experimentally or by numerical simulation in prior publications. Our results can inform engineering design and validate simulation in medical devices research where eddy current affects performance.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.08567",
+      "version": "1",
+      "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
+      "authors": [
+        "Henry Han"
+      ],
+      "published": "2026-12-05T04:43:08Z",
+      "updated": "2026-12-05T04:43:08Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.GN",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.08567",
+      "comment": "28 pages, 16 figures",
+      "abstract": "Single-cell foundation models are pretrained on millions of cells, yet their reproducibility remains largely untested. Here we show that a foundation model for cells need not be trained at scale and should not be judged by accuracy alone. We introduce KQE-FM, a training-free quantum foundation model built from a single exact decomposition of 2,990,000 cells across 13 atlases and paired with an entanglement-free quantum encoding. When run twice on three new atlases, trained models gave inconsistent results: with Universal Cell Embeddings (UCE), 87.5% of brain nuclei lost all 15 of their nearest neighbors. In contrast, KQE-FM produced identical neighbors, clusters and markers, while achieving the highest zero-shot accuracy across all three atlases (adjusted mutual information 0.81 to 0.95). It also outperformed a trained classifier in cell-label transfer, retained its accuracy on a brain atlas using just 5% of sequencing reads, and kept cell types well separated despite outliers.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.09095",
+      "version": "1",
+      "title": "Generative sampling with physics scoring reconstructs non-canonical glue interfaces and predicts degrader resistance",
+      "authors": [
+        "Michele Ronco"
+      ],
+      "published": "2026-12-05T18:18:11Z",
+      "updated": "2026-12-05T18:18:11Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09095",
+      "comment": "5 figures, 2 tables, 2 extended data figures, 5 extended data tables. Previously posted on ChemRxiv. Code, data and a pre-executed reproduction notebook: https://github.com/allkure/glueemu",
+      "abstract": "Molecular glue degraders eliminate disease-driving proteins by inducing E3 ligase-target contacts, increasingly through non-canonical surfaces lacking recognizable degron motifs. Characterizing such interfaces still depends on solving an experimental ternary structure, and all-atom co-folding has proved unreliable on molecular glues. Here we pair restrained surface sampling in a generative conformational emulator with explicit-solvent atomistic physics to reconstruct non-canonical interfaces, and to predict which substitutions break them, from sequence and drug chemistry alone. Across ten recent multi-E3 complexes, co-folding hallucinates canonical interfaces (ipTM > 0.90 even on misposed or alanine-ablated complexes), whereas minimally restrained generative sampling recovers nine of ten and reaches CAPRI Medium accuracy on eight. On the clinical ALK degrader complex 9XZG it rebuilds the ternary interface to DockQ = 0.776 without experimental coordinates, capturing the induced-fit ALK Y1385 flip to within 0.75 Angstrom. Because generative geometry can neither sense cooperativity nor rank candidate surfaces, explicit-solvent free-energy decomposition supplies the physical filter, re",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.09030",
+      "version": "1",
+      "title": "Microwave Bone Imaging: Reconstruction of Anthropomorphic Numerical Calcaneus Phantoms for Bone Diseases Diagnosis",
+      "authors": [
+        "Alessia Cannatà",
+        "Adnan Elahi",
+        "Martin O'Halloran",
+        "Marco Pasian",
+        "Simona Di Meo",
+        "Giulia Matrone",
+        "Bilal Amin"
+      ],
+      "published": "2026-12-05T16:54:20Z",
+      "updated": "2026-12-05T16:54:20Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "eess.IV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09030",
+      "comment": "13 pages. Preprint of the article published in IEEE Access",
+      "abstract": "Microwave Tomography (MWT) is emerging as a potential imaging technique for monitoring bone health due to its ability to determine the dielectric properties of tissues under investigation. Studies have demonstrated a significant dielectric contrast between healthy and diseased human trabecular bones, which suggests that MWT has the potential to detect changes associated with bone disorders. The goal of this study was to assess the numerical reconstruction of an anthropomorphic two-layer (cortical and trabecular bone) calcaneus-shaped phantom, considering both healthy and diseased scenarios. Data were obtained using two different antenna configurations: a 16-antenna circular array and a 24-antenna calcaneus-shaped array. The electromagnetic (EM) inverse problem was solved by employing the Distorted Born Iterative Method (DBIM) in conjunction with the Iterative Method with Adaptive Thresholding for Compressed Sensing (IMATCS). An L2-based regularization method was applied along with the IMATCS. The results demonstrated that accurate reconstruction of various phantom properties at 1 GHz is feasible even under low signal-to-noise ratio (SNR) conditions. The achieved results suggest tha",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.09025",
+      "version": "1",
+      "title": "Advancements in Microwave Bone Imaging: Tomographic Reconstruction of an Anthropomorphic Calcaneus Phantom Using a Specialized Imaging Prototype for Bone Health Applications",
+      "authors": [
+        "Alessia Cannatà",
+        "Adnan Elahi",
+        "Martin O'Halloran",
+        "Marco Pasian",
+        "Simona Di Meo",
+        "Giulia Matrone",
+        "Bilal Amin"
+      ],
+      "published": "2026-12-05T16:50:17Z",
+      "updated": "2026-12-05T16:50:17Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "eess.IV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09025",
+      "comment": "14 pages. Preprint of the article published in IEEE Access",
+      "abstract": "The evaluation and characterization of microwave imaging (MWI) prototype along with the optimization of imaging algorithm is a precursor step before the clinical study to measure in vivo dielectric properties. This study presents the microwave tomographic (MWT) image reconstruction of anthropomorphic calcaneus phantoms by using a specialized microwave bone imaging prototype. To this end, the 2D tomographic images of 3D experimental multi-layered (including skin, fat, cortical and trabecular bone) calcaneus-shaped phantoms were reconstructed. Liquid tissue-mimicking mixtures (TMM) for skin, fat, normal bone, osteoporotic bone, and osteoarthritic bone were prepared. The TMMs were dielectrically characterized over the frequency range of 1 - 4 GHz. The TMMs were poured into a calcaneus-shaped phantom that was placed in the imaging prototype. The imaging prototype was equipped with nine microstrip antennas, connected to a 2-port VNA through a 24-port switching matrix. The tomographic reconstructions were achieved around 3 GHz by using a Distorted Born Iterative Method (DBIM) with an Iterative Method with Adaptive Thresholding for Compressed Sensing (IMATCS). Qualitative and quantitative",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.09021",
+      "version": "1",
+      "title": "NORTH: a training-free Near-identical Object mask Recovery and Tracking Harness improves SAM3 precision on look-alike mice",
+      "authors": [
+        "Sunyul Kim",
+        "Sunwhi Kim"
+      ],
+      "published": "2026-12-05T16:45:09Z",
+      "updated": "2026-12-05T16:45:09Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09021",
+      "comment": "84 pages, 5 figures, 19 supplementary figures; 5 supplementary videos and Supplementary Data 1 as ancillary files. Demo: https://huggingface.co/spaces/bellmake/SAM3-NORTH-video-segmentation-tracking",
+      "abstract": "Segment Anything Model 3 (SAM3) segments and tracks objects from a text prompt, but near-identical mice, occlusion and glass-wall reflections can produce false objects and identity errors. NORTH (Near-identical Object mask Recovery and Tracking Harness) combines frozen SAM3 with a training-free vision harness. Given the number of mice, the harness controls prompts, re-runs SAM3 when needed, filters masks and keeps identity records. It also links outputs across overlapping video chunks. We evaluated eight two-minute windows per view from one side-view recording of three mice and one top-view recording of five mice. Dense ground truth was made from NORTH proposals through AI-assisted editing and nonblinded human review using tail marks. A false object is an output mask with IoU below 0.1 with every ground-truth mouse. In the side view, versus SAM3, false objects fell from 43.3% to 3.8% of output masks, and frames with a false object fell from 91.1% to 10.0%. Detection accuracy increased from 49.1 to 75.1 and identity precision from 40.5% to 75.5%. A frame is fully matched when every mouse is matched one-to-one at IoU >= 0.5 with no extra output (defined post hoc). Fully matched frame",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.08846",
+      "version": "1",
+      "title": "Geometry of the gEUD Curve: A Rigorous Mathematical Framework for Transport, Bending, and Dose Leverage",
+      "authors": [
+        "Yusuke Anetai"
+      ],
+      "published": "2026-12-05T12:41:34Z",
+      "updated": "2026-12-05T12:41:34Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.08846",
+      "comment": "22 pages, 10 figures",
+      "abstract": "Changes in dose distributions during radiotherapy treatment planning optimization can be characterized by the generalized equivalent uniform dose (gEUD) as a state function, whose evolution is represented by the displacement and deformation of a smooth, monotonically increasing gEUD curve. These changes arise from prescribed dose constraints and can be interpreted within a mechanical framework describing the geometric response of the curve. In the original study, curve displacement was modeled through an analogy with geodesic deviation, whereas curve deformation was interpreted in terms of bending moments in structural mechanics. Here, we develop a more rigorous mathematical formulation that integrates these two perspectives. We introduce a curvature operator in which the connection coefficients derived from curve transport explicitly account for geometric contributions to the deformation response. The corresponding formal adjoint operator is then constructed to characterize the mechanical response of the gEUD curve, including its dependence on geometric variations and boundary conditions. The resulting operator equation yields a nonlocal effective geometric moment arm and separate",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.08387",
+      "version": "1",
+      "title": "Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation",
+      "authors": [
+        "Xinyan Zhao",
+        "Getu T. Fellek",
+        "Ashwin Kumar Ramesh",
+        "Zhiqiang An",
+        "Xiaoqian Jiang",
+        "Yejin Kim"
+      ],
+      "published": "2026-12-04T22:46:10Z",
+      "updated": "2026-12-04T22:46:10Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.AI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.08387",
+      "comment": "",
+      "abstract": "Computational antibody affinity maturation requires both variant affinity scoring and efficient sampling of multi-mutation variants. However, learning to score variants does not directly specify which mutations to propose or revise. Here we present an antigen-aware trajectory-balance (TB) framework that uses measured affinities to learn variant scores and mutation policies based on frozen protein language model representations. Two policy-guided sampling algorithms, TB-Greedy and TB-Anneal, use these policies to construct and revise candidates. Across nine held-out antibody variant-antigen binding affinity assays, TB adaptation improved affinity ranking for three of four backbone models, increasing macro-average Spearman correlation from 0.001 to 0.196 for ESM-2. Across three antibody maturation tasks - two single-antigen targets and a five-strain influenza hemagglutinin breadth panel - TB adaptation and policy-guided sampling broadly improved predicted binding while maintaining comparable predicted developability-related properties. In addition, TB-Greedy showed higher sampling efficiency than the existing sampling algorithms evaluated, and scaling TB-Greedy and TB-Anneal for broa",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.09206",
+      "version": "1",
+      "title": "Single-Shot Iterative Recovery of Attenuation and Dark-field using Modulated Phase Grating: a stepping-free approach",
+      "authors": [
+        "Murtuza S. Taqi",
+        "Hunter C. Meyer",
+        "Joyoni Dey"
+      ],
+      "published": "2026-12-05T22:01:03Z",
+      "updated": "2026-12-05T22:01:03Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09206",
+      "comment": "",
+      "abstract": "X-ray interferometry is an emerging diagnostic technology enabling small-angle scatter (dark-field) contrast in addition to x-ray attenuation. Dark-field has demonstrated potential for lung, breast and bone imaging. Conventional phase-stepping (PS) requires multiple exposures with precise grating translation, increasing acquisition time and sensitivity to motion. Single-shot acquisition eliminates stepping, potentially improving dose efficiency and enabling faster computed tomography (CT). We demonstrate single-shot iterative recovery (SS-IR) of attenuation and dark-field signals using an analyzer-less modulated phase grating (MPG) interferometer. As single-shot recovery is ill-posed, attenuation is recovered first using model-based iterative recovery with first-harmonic suppression and spatial regularization. Dark-field is then estimated using regularized coarse-to-fine iterative recovery. SS-IR was compared with single-shot Fourier-transform (SS-FT) recovery and PS for radiography and with PS for CT. SS-IR produced attenuation and dark-field images comparable to PS. In a porous material, the dark-field contrast-to-noise ratio (CNR) was 6.23 for SS-IR with a 15 s exposure versus 4",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.09150",
+      "version": "1",
+      "title": "Estimation of fetal dose during head and neck radiotherapy: Comparing IMRT and VMAT techniques for Clinac iX and Halcyon radiation units",
+      "authors": [
+        "Elena Golaboska",
+        "Lambe Barandovski",
+        "Dushko Lukarski"
+      ],
+      "published": "2026-12-05T20:07:54Z",
+      "updated": "2026-12-05T20:07:54Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.09150",
+      "comment": "17 pages, 7 figures",
+      "abstract": "Purpose: Fetal radiation exposure during radiotherapy presents a critical challenge, particularly in treating pregnant patients with head and neck malignancies. This study aims to contribute to a greater understanding of fetal dose during head and neck radiotherapy by examining how machine type, delivery technique, and fractionation strategy influence fetal exposure. Methods: A custom composite phantom representing a patient at 25 weeks of pregnancy was constructed by integrating the Steev, IMRT Thorax, and RW3 Slab phantoms. A Farmer chamber was positioned at multiple fetal locations to measure radiation doses during head and neck radiotherapy. Treatment plans were developed for two linear accelerators (Varian Clinac iX and Varian Halcyon) using two delivery techniques: static gantry Intensity Modulated Radiotherapy (IMRT) and Volumetric Modulated Arc Therapy (VMAT), and two fractionation schemes: sequential (SEQ) and simultaneous integrated boost (SIB). Results: VMAT significantly reduced fetal dose compared with IMRT on the Clinac iX, achieving dose reductions of 39.4-51.7%. VMAT delivered on the Halcyon further reduced exposure by 20.9-38.1% relative to the iX, despite higher m",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.08990",
+      "version": "1",
+      "title": "NucEngram: Conditional n-gram Memory for DNA Language Models",
+      "authors": [
+        "Ke Ding",
+        "Brian Parker",
+        "Jiayu Wen"
+      ],
+      "published": "2026-12-05T15:50:51Z",
+      "updated": "2026-12-05T15:50:51Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.08990",
+      "comment": "14 pages, 8 figures, 9 tables. Code: https://github.com/FreakingPotato/NucEngram",
+      "abstract": "Genomic language models add capacity by adding dense computation at every nucleotide, yet much of what they must learn, such as transcription-factor motifs, splice signals and CpG-associated patterns, consists of short sequences that recur throughout the genome and can be looked up rather than recomputed. We introduce NucEngram, to our knowledge the first bidirectional DNA encoder with conditional n-gram memory: overlapping n-grams are mapped by frozen hashes to learned lookup tables, and the retrieved rows are gated into shallow layers. We test it systematically against no-memory backbones pretrained on the same corpus, objective and length curriculum at four model sizes. The memory more than doubles the encoder's parameters while adding about 2% to its arithmetic per token. With limited labelled data, fine-tuned on 0.5-10% of the training set on most of the 18 Nucleotide Transformer tasks, NucEngram raises mean MCC by 8-15% over the no-memory backbone, and with half the labels it still exceeds that backbone. Under the published protocols, NucEngram performs competitively with larger models across three benchmark suites, including NT-v2 500M on the Nucleotide Transformer benchmark",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

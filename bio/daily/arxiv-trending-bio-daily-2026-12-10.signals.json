@@ -1,0 +1,342 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-08T19:00:00Z",
+    "end": "2026-12-09T19:00:00Z",
+    "announced": "2026-12-10T01:00:00Z",
+    "announcement_date": "2026-12-10"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-10T03:07:10Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 10
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 140
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 15
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 153
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 10,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.14467",
+      "version": "1",
+      "title": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
+      "authors": [
+        "Yongxian Wu",
+        "Junhao Liu"
+      ],
+      "published": "2026-12-09T07:08:10Z",
+      "updated": "2026-12-09T07:08:10Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.LG",
+        "physics.chem-ph",
+        "physics.comp-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14467",
+      "comment": "20 pages, 5 figures, 1 table",
+      "abstract": "Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations. Learned models predict PB energies of single structures, but dynamics depends on energy differences between conformations and on forces. Agreement on single structures is not enough: models trained on them were not closer to PB than GB in conformational energy differences on any of 14 test peptides and proteins. DynaPB instead anchors a learned correction on GB and trains it on PB solutions for protein structures and GB-sampled conformations. On the same systems, none seen in training, it was closer to PB than each of 11 GB variants in conformational energy differences and forces, conserved energy in short simulations and, on a GPU, was a median of 417 times faster per evaluation than serial PB on one CPU core.",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.14516",
+      "version": "1",
+      "title": "CIDER: Progressive Cell-Conditioning for Drug Synergy Prediction",
+      "authors": [
+        "Jixuan Peng",
+        "Tingfang Wu",
+        "Weiran Cai"
+      ],
+      "published": "2026-12-09T07:53:36Z",
+      "updated": "2026-12-09T07:53:36Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14516",
+      "comment": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027)",
+      "abstract": "Drug synergy prediction aims to determine whether a drug pair produces synergistic effects in a specific cellular context. The task is challenging because the same drug pair may produce markedly different responses across cellular environments. Although recent methods use the target cell to adapt drug representations, drug-cell interactions, or cell-specific biological networks, cellular context is typically applied within a particular representation pathway. Less explored is how the same cellular condition can be preserved when independently encoded molecular features and relational evidence are brought into interaction. We propose CIDER, a framework that treats the target cell explicitly as a persistent conditioning variable across biological views. Intra-view cell conditioning reprograms drug features in each of the microscopic molecular and macroscopic KG-derived relational views. Cross-view cell conditioning then uses a cell-anchored summary from one view to condition the complementary view, enabling cell-mediated evidence exchange. Experiments on DrugCombDB and OncologyScreen show that CIDER consistently outperforms strong baselines in transductive and cold-start settings. Ab",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.14404",
+      "version": "1",
+      "title": "Persistent and Changing Higher-Order Dependence in Dynamic Vine Copulas",
+      "authors": [
+        "Houman Safaai"
+      ],
+      "published": "2026-12-09T06:04:18Z",
+      "updated": "2026-12-09T06:04:18Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14404",
+      "comment": "",
+      "abstract": "A change in association between two signals can reflect a change in their conditional relationship or in the mix of shared states. A dynamic vine copula builds a joint distribution from time-varying pair copulas. Our extension, DVC-modulation, fits separate temporal paths for a pair's baseline association and its modulation by conditioning variables within a switching vine. It compares absent, persistent and changing modulation while the surrounding dependence evolves. In simulations it recovered a conditional reversal that left every pairwise distribution unchanged. For a specified trio with 100 training observations per window, it localized abrupt episodes more accurately than segmented moment regression or a generalized additive pair copula. Among 50 variables, the search identified the participants, detected change and recovered every active and inactive window for 104 of 138 planted third-order episodes. Fourth-order recovery improved in a separate design without a persistent third-order term on the same pair. For binary cell participation in hippocampal ripples, we used a separate conditional-odds analysis with each rest's observed pair margins. In one of two testable first-c",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.14353",
+      "version": "1",
+      "title": "Platform-Independent Virtual Monoenergetic Imaging for Spectral CT and Virtual Imaging Trials",
+      "authors": [
+        "Dale Black",
+        "Surya Naidu",
+        "Sabee Molloi"
+      ],
+      "published": "2026-12-09T05:12:45Z",
+      "updated": "2026-12-09T05:12:45Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14353",
+      "comment": "",
+      "abstract": "Virtual imaging trials (VITs) compare imaging systems on simulated patients. For spectral computed tomography (CT), they need virtual monoenergetic images (VMIs), which manufacturers form with proprietary processing. This work presents an open-source chain that forms the VMIs of any spectral CT platform with the same processing. The proposed chain reduces noise in the counts of each ray, before they are separated into materials, and in the VMIs after reconstruction. Both steps generalize highly constrained backprojection with local reconstruction, and neither combines detector rows or slices. One pair of reconstruction windows per system was chosen so that VMIs approximate the resolution and noise texture of physical scans. VMIs of simulated scans of three clinical systems, with rapid kV switching, dual source, and photon counting, were compared with physical scans of the same phantom on those systems. In simulated as compared with physical scans, resolution (MTF50) and noise texture (NPS centroid) differed by 5% and 3% on average over 40-140 keV, and 70 keV CT numbers differed by 10.0 HU. At 40 keV, the physical scans were noisier, because they retained 4.7 times as much spectral ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.14068",
+      "version": "1",
+      "title": "Separating Signal from Shortcuts: Negative Controls for Learning Dose-Response from Brain MRI After Glioblastoma Radiotherapy",
+      "authors": [
+        "Arnav Shenoy",
+        "Ricky Savjani"
+      ],
+      "published": "2026-12-08T22:51:29Z",
+      "updated": "2026-12-08T22:51:29Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "cs.CV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14068",
+      "comment": "37 pages, 10 figures, 10 tables. Code: https://github.com/shenoy4365/signal-from-shortcuts",
+      "abstract": "Follow-up MRI after brain radiotherapy (RT) is hard to read because treatment itself changes the signal. Voxel-wise models that relate these changes to local dose could serve as a normal-tissue reference, but in glioblastoma dose is highest deep in the brain near the ventricles, so a dose association can come from anatomy rather than radiation. We fitted conventional dose-response models to 144 patients from the open CFB-GBM collection (60 with diffusion imaging) and tested each association with negative controls, including dose maps borrowed from other patients and contralateral mirror-voxel comparisons. Dose associations for FLAIR signal, local volume and the apparent diffusion coefficient (ADC) all survived multiplicity correction. The FLAIR and volume associations, however, were confined to cerebrospinal-fluid boundaries and most likely reflected partial volume and registration. The ADC association passed the borrowed-dose control but was roughly halved by mirror matching. A 3D convolutional network given the dose map learned a dependence on it that added no predictive skill, and a network that never saw dose reproduced the FLAIR dose slope. We then tested the ADC effect under ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.14017",
+      "version": "1",
+      "title": "Conditional Walk-Jump Sampling: Predictor-Free Guidance for Antibody Design",
+      "authors": [
+        "Taylor Joren",
+        "Sarah A. Robinson",
+        "Homa MohammadiPeyhani",
+        "Sai Pooja Mahajan",
+        "Edith Lee",
+        "Stephen Lillington",
+        "Qixin Bei",
+        "Saeed Saremi",
+        "Jae Hyeon Lee",
+        "Richard Bonneau",
+        "Isidro Hötzel",
+        "Vladimir Gligorijević"
+      ],
+      "published": "2026-12-08T21:53:20Z",
+      "updated": "2026-12-08T21:53:20Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14017",
+      "comment": "ICLR 2025 LMRL Workshop (Spotlight); ICLR 2025 GEM Workshop",
+      "abstract": "Controllable generation in discrete sequence spaces remains a significant challenge, particularly when navigating sparse, high-dimensional manifolds without the computational overhead of external classifiers. While continuous diffusion models successfully employ predictor-free guidance to steer generation, adapting this steering mechanism to discrete, non-autoregressive frameworks presents distinct modeling challenges. We introduce Conditional Walk-Jump Sampling (cWJS), a method that adapts predictor-free guidance to the discrete domain by incorporating context into both the Langevin \"walk\" and the denoising \"jump\" of discrete Walk-Jump Sampling. cWJS uses a joint conditional and unconditional score function, allowing it to steer the sampling trajectory toward user-specified contexts -- defined by categorical or numerical properties -- without relying on external predictors. We validate this approach on antibody design, conditioning on V-gene context classes and joint contexts defined by V-gene assignment, J-gene assignment, and CDR3 length. We demonstrate that cWJS can be trained on 86 million sequences and evaluate controllability on selected contexts from repertoires containing ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.13994",
+      "version": "1",
+      "title": "MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT",
+      "authors": [
+        "Haoyue Zhang",
+        "Alesia Vazquez-Quiroga",
+        "Fahmida Haque",
+        "Esther Mena",
+        "Evrim B Turkbey",
+        "Jorge A. Carrasquillo",
+        "M. Liza Lindenberg",
+        "Charalampos S. Floudas",
+        "Rosandra N. Kaplan",
+        "Elizabeth M. Hill",
+        "Karel Pacak",
+        "Svetlana D. Pack"
+      ],
+      "published": "2026-12-08T21:23:22Z",
+      "updated": "2026-12-08T21:23:22Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.13994",
+      "comment": "",
+      "abstract": "Whole-body PET/CT interpretation is laborious because lesions are spatially dispersed and radiotracer biodistribution is heterogeneous, motivating generalizable automated segmentation. We developed MM-PET-AI, a shared model for 18F-fluorodeoxyglucose (FDG), 68Ga-dodecanetetraacetic acid-tyrosine-3-octreotate (DOTATATE), and 18F/68Ga-labeled prostate-specific membrane antigen (PSMA) ligands. The framework combines asymmetric PET and CT transformer encoders, bidirectional context exchange, a PET-local convolutional branch, and a shared decoder. Joint supervision combines structure-aware lesion segmentation, CT-derived organ pseudo-labels, scan-level lesion presence, and radiotracer classification. Training from scratch is followed by small-lesion fine-tuning using component-based patch sampling and an auxiliary PET-local head. We used 2,814 whole-body PET/CT scans from public and institutional cohorts spanning 12 tumor types, with 1,832 training, 450 validation, and 532 test scans, and compared against four convolutional or transformer baselines and nnU-Net. MM-PET-AI achieved a mean Dice similarity coefficient (DSC) of 0.602 and intersection over union of 0.510, versus DSCs of 0.537",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.14447",
+      "version": "1",
+      "title": "CNN-Based Surrogate Prediction of MRI RF Field Maps from RF Coil Configuration Parameters: A Feasibility Study",
+      "authors": [
+        "Yunkun Zhao",
+        "Xiaoliang Zhang"
+      ],
+      "published": "2026-12-09T06:48:47Z",
+      "updated": "2026-12-09T06:48:47Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14447",
+      "comment": "19 pages, 7 figures",
+      "abstract": "Full-wave electromagnetic simulation is central to MRI radiofrequency (RF) coil design, but repeated simulation across coil positions, operating frequencies, and loading conditions can substantially increase the time required for design screening. This study evaluates a convolutional neural network (CNN) surrogate for predicting three-dimensional B1+ and B1- magnitude maps from RF coil configuration parameters and phantom property channels. The dataset was generated in CST Studio Suite using a Hugo human head phantom and a MATLAB/Python field export workflow. The CNN was trained to predict B1+ and B1- distributions normalized by the square root of accepted power, using CST fields as the reference. The final model was a 3D FiLM residual U-Net with scalar conditioning for coil configuration variables and volumetric channels for spatial coordinates and phantom properties. On the validation set, the CNN achieved a full volume RMSE of 0.0975 and a brain ROI RMSE of 0.0281. On the 500-case test set, the mean full volume RMSE and brain ROI RMSE were 0.0955 and 0.0255, respectively. A pointwise multilayer perceptron (MLP) baseline produced higher errors, supporting the benefit of preservin",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.14320",
+      "version": "1",
+      "title": "One-Year Survival After Acute-Care Hospitalization for Uterine, Tubo-Ovarian, and Cervical Malignancies: Cox Regression, Restricted Mean Survival Time, and Hierarchical Bayesian Time-Varying Survival Modeling",
+      "authors": [
+        "Sunday A. Adetunji",
+        "Rhoda Oyewusi"
+      ],
+      "published": "2026-12-09T04:37:57Z",
+      "updated": "2026-12-09T04:37:57Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14320",
+      "comment": "27 pages, 5 figures, 5 tables, 1 supplementary table. Accepted manuscript of the article published in Int J Clin Obstet Gynaecol 2026;10(4):2761-2789",
+      "abstract": "Background: Population-based cancer survival estimates may not reflect prognosis after acute hospitalization, when metastatic disease, comorbidity, and emergency presentation shape short-term outcomes. We compared one-year all-cause survival after hospitalization among women with uterine, tubo-ovarian, and cervical malignancies. Methods: In a retrospective cohort from MIMIC-IV, the outcome was all-cause mortality through 365 days. We estimated Kaplan-Meier survival, 365-day restricted mean survival time (RMST), multivariable Cox models with robust covariance, model-standardized survival, and a hierarchical Bayesian piecewise-exponential model, with multiple imputation in sensitivity analyses. Findings: Among 1,590 women (768 uterine, 646 tubo-ovarian, 176 cervical), 309 died within 365 days. One-year mortality was 18.4% (95% CI 15.8-21.3), 21.4% (18.4-24.7), and 17.0% (12.2-23.5), respectively; RMSTs were 320.5, 312.2, and 327.6 days. In the case-mix Cox model, tubo-ovarian malignancy had higher mortality than uterine malignancy (HR 1.30, 95% CI 1.02-1.66). After adjustment for metastatic solid tumor, non-cancer comorbidity, and emergency/urgent presentation, the estimate shifted b",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.14062",
+      "version": "1",
+      "title": "Inverse modeling of thermal expansion coefficients in heterogeneous biological tissue, with application to porcine liver",
+      "authors": [
+        "Prakarsh Pandey",
+        "Alexander McGhee",
+        "Audrey Evans",
+        "Susan Hagness",
+        "Chu Ma",
+        "Christian Franck",
+        "Shiva Rudraraju"
+      ],
+      "published": "2026-12-08T22:45:58Z",
+      "updated": "2026-12-08T22:45:58Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.14062",
+      "comment": "",
+      "abstract": "The thermal expansion of biological tissues is very relevant to energy-based therapeutic interventions, yet the coefficient of thermal expansion (CTE) remains insufficiently characterized, particularly its spatial variation and directional dependence. In this work, we develop an inverse modeling framework based on linear thermoelasticity and the finite element method to estimate CTE tensor fields from experimentally measured strain fields. For prescribed elastic properties and temperature changes, the formulation incorporates mechanical equilibrium and boundary conditions and estimates CTE coefficients by minimizing a discrete equilibrium residual. We evaluate the framework using one- and two-dimensional numerical examples with uniform and spatially varying CTE, including isotropic and orthotropic cases. The verification studies show close agreement for uniform CTE distributions and recover the spatial patterns of heterogeneous distributions. We then apply the framework to experimental measurements of a porcine liver specimen, where full-field strain data are obtained using digital image correlation (DIC) over temperature intervals spanning approximately $35^\\circ C$ to $50^\\circ C",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

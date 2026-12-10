@@ -1,0 +1,480 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-10",
+  "title": "GitHub Trending Summary - Daily - 2026-12-10",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-10.md",
+  "entry_count": 10,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily view stars_gained, descending; snapshot deltas are corroboration where available, not a replacement for the window signal.",
+  "ranking_explanation": "The live daily Trending page was independently re-fetched and matched the collected 12-entry signal, including each source rank, daily gain, and displayed total. The content-first XiaomingX/ai-money-maker-handbook was filtered; the next eligible repo, World Monitor, is included. The persistence-weighted score did not affect ranking.",
+  "global_caveat": "Daily attention signals do not establish adoption or durable momentum. Prior-signal gain changes are differences between observations about one day apart, not independent daily-growth measurements. Seven-day and 30-day snapshot deltas were unavailable.",
+  "themes": [
+    {
+      "id": "local-ai-inference",
+      "title": "Local inference and desktop AI",
+      "content": "Magnitude (#1 by daily-view gain) spreads inference across GPU, RAM, and SSD; Locally Uncensored packages local chat, image/video generation, and coding-agent workflows in a desktop app. The shared thread is running more AI on user hardware, but the projects take different product approaches.",
+      "repository_ids": [
+        "magnitudedev/magnitude",
+        "PurpleDoubleD/locally-uncensored"
+      ]
+    },
+    {
+      "id": "agent-memory",
+      "title": "Persistent memory and agent systems",
+      "content": "Hindsight and Hermes Agent represent memory/learning capabilities, while LangBot extends agents into messaging workflows. These are concrete implementations rather than evidence of a single standard emerging.",
+      "repository_ids": [
+        "hindsightai/hindsight",
+        "NousResearch/hermes-agent",
+        "langbot-app/LangBot"
+      ]
+    },
+    {
+      "id": "coding-agent-harnesses",
+      "title": "Coding-agent tooling and runtime surfaces",
+      "content": "MiniMax Code supplies a broad harness/runtime; Context Mode targets context-window pressure by keeping tool output searchable locally. Their shared focus is the surrounding execution system, not just model choice.",
+      "repository_ids": [
+        "MiniMax-AI/minimax-code",
+        "mksglu/context-mode"
+      ]
+    },
+    {
+      "id": "rust-ui-frameworks",
+      "title": "GPU-native application UI in Rust",
+      "content": "GPUI’s 918-star daily-view gain makes it a visible non-agent counterpoint. Its first-party README highlights native graphics backends and cross-platform support, but also marks the project pre-1.0.",
+      "repository_ids": [
+        "zed-industries/gpui"
+      ]
+    },
+    {
+      "id": "search-and-data-infrastructure",
+      "title": "Search infrastructure remains present",
+      "content": "Elasticsearch is the mature infrastructure counterpoint, with vector search and generative-AI use cases documented alongside established search and analytics workloads.",
+      "repository_ids": [
+        "elastic/elasticsearch"
+      ]
+    },
+    {
+      "id": "real-time-intelligence-apps",
+      "title": "Applied intelligence dashboards",
+      "content": "World Monitor combines news aggregation, geopolitical monitoring, and infrastructure tracking in a real-time dashboard/API/MCP package; it is a newly listed but lower-gain signal.",
+      "repository_ids": [
+        "koala73/worldmonitor"
+      ]
+    }
+  ],
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-09.signals.json",
+    "previous_date": "2026-12-09",
+    "elapsed_days": 1,
+    "repeated_count": 7,
+    "current_count": 12,
+    "previous_count": 13,
+    "entrants": [
+      "forcedotcom/sf-skills",
+      "koala73/worldmonitor",
+      "MiniMax-AI/minimax-code",
+      "NousResearch/hermes-agent",
+      "zed-industries/gpui"
+    ],
+    "exits": [
+      "BitterSecurity/Decepticon",
+      "ChromeDevTools/chrome-devtools-mcp",
+      "ethanplusai/sellbird",
+      "rancher/rancher",
+      "ruvnet/ruflo",
+      "unslothai/unsloth"
+    ],
+    "rank_and_gain_observations": {
+      "magnitudedev/magnitude": {
+        "rank_change": 0,
+        "stars_gained_change": 13
+      },
+      "hindsightai/hindsight": {
+        "rank_change": -1,
+        "stars_gained_change": 10
+      },
+      "PurpleDoubleD/locally-uncensored": {
+        "rank_change": -4,
+        "stars_gained_change": 41
+      },
+      "langbot-app/LangBot": {
+        "rank_change": 8,
+        "stars_gained_change": -17
+      },
+      "elastic/elasticsearch": {
+        "rank_change": 2,
+        "stars_gained_change": 6
+      },
+      "mksglu/context-mode": {
+        "rank_change": 4,
+        "stars_gained_change": -3
+      },
+      "XiaomingX/ai-money-maker-handbook": {
+        "rank_change": 5,
+        "stars_gained_change": 15
+      }
+    },
+    "interpretation": "7 of 12 current entries repeat; roster changed substantially."
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time: 2026-12-10 11:30 UTC. Scope: daily. Date range: 2026-12-10 through 2026-12-10 (UTC). Ranking basis: matching daily Trending view star gains; snapshot deltas where available."
+    },
+    {
+      "id": "01-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Local inference is the strongest signal: Magnitude and Hindsight each cleared 1,500 stars on the daily Trending view, with GPUI a distant third at 918. Agent memory and coding-agent infrastructure recur across the list, while desktop AI and a GPU-native Rust UI framework add distinct alternatives."
+    },
+    {
+      "id": "01-magnitudedev-magnitude",
+      "kind": "repo",
+      "title": "magnitudedev/magnitude",
+      "rank": 1,
+      "trending_rank": 2,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open-source inference engine that spreads models across GPU, RAM, and SSD to run models on everyday Macs and PCs.",
+      "language": "Rust",
+      "stars_gained": 1598,
+      "total_stars": 15676,
+      "default_branch": "main",
+      "default_branch_commit": "e2a4a733af01471968ec2025f85c08dc0bac65b0",
+      "why_notable": "It held Trending position #2 across the two daily observations while its reported daily-view gain rose by 13; the hardware-spanning local inference approach also leads today’s board by a narrow 25-star margin over Hindsight.",
+      "theme_ids": [
+        "local-ai-inference",
+        "agent-infrastructure"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Magnitude",
+      "enrichment": null,
+      "refs": [
+        "magnitudedev/magnitude"
+      ]
+    },
+    {
+      "id": "02-hindsightai-hindsight",
+      "kind": "repo",
+      "title": "hindsightai/hindsight",
+      "rank": 2,
+      "trending_rank": 6,
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "An agent-memory system designed to help agents learn over time, rather than only retrieve conversation history.",
+      "language": "Python",
+      "stars_gained": 1573,
+      "total_stars": 69003,
+      "default_branch": "main",
+      "default_branch_commit": "d567b4207859e12b6c9a91cb9c10eadab35af2e5",
+      "why_notable": "It remains a near-top daily-gain leader, with its observed Trending position moving down one place and the window-gain figure up 10 versus the prior signal.",
+      "theme_ids": [
+        "agent-memory",
+        "agent-infrastructure"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Hindsight",
+      "enrichment": null,
+      "refs": [
+        "hindsightai/hindsight"
+      ]
+    },
+    {
+      "id": "03-zed-industries-gpui",
+      "kind": "repo",
+      "title": "zed-industries/gpui",
+      "rank": 3,
+      "trending_rank": 8,
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated Rust UI framework combining immediate and retained modes.",
+      "language": "Rust",
+      "stars_gained": 918,
+      "total_stars": 3977,
+      "default_branch": "main",
+      "default_branch_commit": "a55e0b3cd20187632ed5da6f0bcc558eb2245e45",
+      "why_notable": "A new entry on today’s board, it posts the third-largest daily-view gain. Its README describes a cross-platform framework powering Zed, but flags the API as pre-1.0 and subject to breaking changes.",
+      "theme_ids": [
+        "rust-ui-frameworks"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "GPUI",
+      "enrichment": null,
+      "refs": [
+        "zed-industries/gpui"
+      ],
+      "unique_caveat": "Pre-1.0; its README warns of active evolution and possible breaking API changes."
+    },
+    {
+      "id": "04-purpledoubled-locally-uncensored",
+      "kind": "repo",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "rank": 4,
+      "trending_rank": 12,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "A desktop AI studio combining chat, image and video generation, and a coding agent, with local operation as its central workflow.",
+      "language": "TypeScript",
+      "stars_gained": 504,
+      "total_stars": 6808,
+      "default_branch": "master",
+      "default_branch_commit": "c19919e6aff43abfdb7b02a802f04aeef1a64cc4",
+      "why_notable": "It repeats from yesterday, though its observed source position fell four places to #12; its reported daily-view gain nevertheless increased by 41.",
+      "theme_ids": [
+        "local-ai-inference",
+        "desktop-ai-studio"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Locally Uncensored",
+      "enrichment": null,
+      "refs": [
+        "PurpleDoubleD/locally-uncensored"
+      ]
+    },
+    {
+      "id": "05-nousresearch-hermes-agent",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent",
+      "rank": 5,
+      "trending_rank": 5,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "An open-source self-improving agent with persistent memory, skill creation, tool use, and multi-platform access.",
+      "language": "Python",
+      "stars_gained": 376,
+      "total_stars": 269849,
+      "default_branch": "main",
+      "default_branch_commit": "770108ef16638b5bbedc279ec6aa7e65e4c881f6",
+      "why_notable": "A first-time appearance in this daily signal with 376 stars gained; the first-party README differentiates it with a learning loop that creates and improves skills from use.",
+      "theme_ids": [
+        "agent-infrastructure",
+        "agent-memory"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Hermes Agent",
+      "enrichment": null,
+      "refs": [
+        "NousResearch/hermes-agent"
+      ]
+    },
+    {
+      "id": "06-langbot-app-langbot",
+      "kind": "repo",
+      "title": "langbot-app/LangBot",
+      "rank": 6,
+      "trending_rank": 1,
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "A production-oriented platform for building AI-powered bots across instant-messaging services, with workflows, agents, and plugins.",
+      "language": "Python",
+      "stars_gained": 265,
+      "total_stars": 21089,
+      "default_branch": "master",
+      "default_branch_commit": "26ac1c5cce495734573be6b88d1917906875eb57",
+      "why_notable": "A repeat entrant that climbed eight source positions to #1; its reported daily-view gain eased by 17, so the rank jump is not the same thing as acceleration in the gain figure.",
+      "theme_ids": [
+        "agentic-messaging",
+        "agent-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "LangBot",
+      "enrichment": null,
+      "refs": [
+        "langbot-app/LangBot"
+      ]
+    },
+    {
+      "id": "07-elastic-elasticsearch",
+      "kind": "repo",
+      "title": "elastic/elasticsearch",
+      "rank": 7,
+      "trending_rank": 11,
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "A distributed search and analytics engine and scalable data store, with vector search and generative-AI use cases.",
+      "language": "Java",
+      "stars_gained": 202,
+      "total_stars": 79332,
+      "default_branch": "main",
+      "default_branch_commit": "b7d426276713b3fa2401eea601c178b129d5eea0",
+      "why_notable": "The established infrastructure counterpoint moved up two source positions, and its reported daily-view gain rose by six versus the prior observation.",
+      "theme_ids": [
+        "search-and-data-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 9,
+      "spoken_name": "Elasticsearch",
+      "enrichment": null,
+      "refs": [
+        "elastic/elasticsearch"
+      ]
+    },
+    {
+      "id": "08-minimax-ai-minimax-code",
+      "kind": "repo",
+      "title": "MiniMax-AI/minimax-code",
+      "rank": 8,
+      "trending_rank": 10,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "An open-source coding-agent harness and local runtime spanning a terminal UI, headless CLI, SDKs, ACP server, and a multi-workline coordinator.",
+      "language": "TypeScript",
+      "stars_gained": 200,
+      "total_stars": 2785,
+      "default_branch": "main",
+      "default_branch_commit": "eccd4e06eef3dac11878fecdc33c034ef215b9f3",
+      "why_notable": "A new daily-list entry, it adds a second coding-agent harness signal; the README emphasizes multiple execution surfaces and context/attention efficiency.",
+      "theme_ids": [
+        "coding-agent-harnesses"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "MiniMax Code",
+      "enrichment": null,
+      "refs": [
+        "MiniMax-AI/minimax-code"
+      ]
+    },
+    {
+      "id": "09-mksglu-context-mode",
+      "kind": "repo",
+      "title": "mksglu/context-mode",
+      "rank": 9,
+      "trending_rank": 3,
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "A local plugin that keeps tool output out of coding agents’ context windows, using sandboxed work and SQLite FTS5 search.",
+      "language": "JavaScript",
+      "stars_gained": 114,
+      "total_stars": 35636,
+      "default_branch": "main",
+      "default_branch_commit": "5c27a9d733b99c6bf13b3ecb467cd19214166d0b",
+      "why_notable": "It rose four source positions to #3 while its reported daily-view gain slipped by three; its repeated presence supports context management as a distinct coding-agent tooling niche.",
+      "theme_ids": [
+        "coding-agent-harnesses",
+        "agent-context-management"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "Context Mode",
+      "enrichment": null,
+      "refs": [
+        "mksglu/context-mode"
+      ]
+    },
+    {
+      "id": "10-koala73-worldmonitor",
+      "kind": "repo",
+      "title": "koala73/worldmonitor",
+      "rank": 10,
+      "trending_rank": 9,
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "An open-source real-time global intelligence dashboard with news aggregation, geopolitical monitoring, infrastructure tracking, an API, and MCP server.",
+      "language": "TypeScript",
+      "stars_gained": 104,
+      "total_stars": 91963,
+      "default_branch": "main",
+      "default_branch_commit": "4247cd4ba24672572cd96752060c8f4b71cae331",
+      "why_notable": "A new entry with a smaller 104-star daily-view gain; it broadens today’s list beyond coding agents into an AI-assisted intelligence application.",
+      "theme_ids": [
+        "real-time-intelligence-apps"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "moderate",
+      "narration_priority": 10,
+      "spoken_name": "World Monitor",
+      "enrichment": null,
+      "refs": [
+        "koala73/worldmonitor"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Local inference and desktop AI:** Magnitude (#1 by daily-view gain) spreads inference across GPU, RAM, and SSD; Locally Uncensored packages local chat, image/video generation, and coding-agent workflows in a desktop app. The shared thread is running more AI on user hardware, but the projects take different product approaches.\n- **Persistent memory and agent systems:** Hindsight and Hermes Agent represent memory/learning capabilities, while LangBot extends agents into messaging workflows. These are concrete implementations rather than evidence of a single standard emerging.\n- **Coding-agent tooling and runtime surfaces:** MiniMax Code supplies a broad harness/runtime; Context Mode targets context-window pressure by keeping tool output searchable locally. Their shared focus is the surrounding execution system, not just model choice.\n- **GPU-native application UI in Rust:** GPUI’s 918-star daily-view gain makes it a visible non-agent counterpoint. Its first-party README highlights native graphics backends and cross-platform support, but also marks the project pre-1.0.\n- **Search infrastructure remains present:** Elasticsearch is the mature infrastructure counterpoint, with vector search and generative-AI use cases documented alongside established search and analytics workloads.\n- **Applied intelligence dashboards:** World Monitor combines news aggregation, geopolitical monitoring, and infrastructure tracking in a real-time dashboard/API/MCP package; it is a newly listed but lower-gain signal.\n- **Languages:** Python (3), TypeScript (3), Rust (2), Java (1), and JavaScript (1).",
+      "themes": [
+        {
+          "id": "local-ai-inference",
+          "title": "Local inference and desktop AI",
+          "content": "Magnitude (#1 by daily-view gain) spreads inference across GPU, RAM, and SSD; Locally Uncensored packages local chat, image/video generation, and coding-agent workflows in a desktop app. The shared thread is running more AI on user hardware, but the projects take different product approaches.",
+          "repository_ids": [
+            "magnitudedev/magnitude",
+            "PurpleDoubleD/locally-uncensored"
+          ]
+        },
+        {
+          "id": "agent-memory",
+          "title": "Persistent memory and agent systems",
+          "content": "Hindsight and Hermes Agent represent memory/learning capabilities, while LangBot extends agents into messaging workflows. These are concrete implementations rather than evidence of a single standard emerging.",
+          "repository_ids": [
+            "hindsightai/hindsight",
+            "NousResearch/hermes-agent",
+            "langbot-app/LangBot"
+          ]
+        },
+        {
+          "id": "coding-agent-harnesses",
+          "title": "Coding-agent tooling and runtime surfaces",
+          "content": "MiniMax Code supplies a broad harness/runtime; Context Mode targets context-window pressure by keeping tool output searchable locally. Their shared focus is the surrounding execution system, not just model choice.",
+          "repository_ids": [
+            "MiniMax-AI/minimax-code",
+            "mksglu/context-mode"
+          ]
+        },
+        {
+          "id": "rust-ui-frameworks",
+          "title": "GPU-native application UI in Rust",
+          "content": "GPUI’s 918-star daily-view gain makes it a visible non-agent counterpoint. Its first-party README highlights native graphics backends and cross-platform support, but also marks the project pre-1.0.",
+          "repository_ids": [
+            "zed-industries/gpui"
+          ]
+        },
+        {
+          "id": "search-and-data-infrastructure",
+          "title": "Search infrastructure remains present",
+          "content": "Elasticsearch is the mature infrastructure counterpoint, with vector search and generative-AI use cases documented alongside established search and analytics workloads.",
+          "repository_ids": [
+            "elastic/elasticsearch"
+          ]
+        },
+        {
+          "id": "real-time-intelligence-apps",
+          "title": "Applied intelligence dashboards",
+          "content": "World Monitor combines news aggregation, geopolitical monitoring, and infrastructure tracking in a real-time dashboard/API/MCP package; it is a newly listed but lower-gain signal.",
+          "repository_ids": [
+            "koala73/worldmonitor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-09 signal at /home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-09.signals.json (one day elapsed), 7 of today’s 12 entries repeat; 5 entered (sf-skills, World Monitor, MiniMax Code, Hermes Agent, GPUI) and 6 exited (Decepticon, chrome-devtools-mcp, sellbird, Rancher, Ruflo, Unsloth). This is a meaningful roster reshuffle, not a largely unchanged list. Among the seven repeats, Magnitude stayed at source rank #2 (+13 in observed daily-view gain); Hindsight moved down one (+10); Locally Uncensored fell four (+41); LangBot rose eight to #1 (-17); Elasticsearch rose two (+6); Context Mode rose four (-3); and the AI money-maker handbook rose five (+15). These gain differences compare two observations about a day apart; they are not separate measurements of daily growth. The handbook is omitted from the ranked report as content-first rather than a software project."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The strongest momentum is concentrated in local inference and agent memory, while the broader list shows agents becoming packaged into runtimes, messaging platforms, and context-management tools. The unusually strong GPUI showing and continued Elasticsearch presence are counterpoints to an all-agents reading. These are one-day attention signals, not evidence by themselves of product adoption or long-run staying power."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary source: https://github.com/trending?since=daily, independently re-fetched at the snapshot time; the live page matched the signal’s 12 repositories, source order, daily-view gains, and displayed totals. Corroboration: GitHub REST repository and commit endpoints confirmed each selected repository’s existence, default branch, and current branch commit; those API checks corroborate repository freshness, not Trending rank or gains. First-party README content was read for Magnitude, Hindsight, GPUI, LangBot, MiniMax Code, Context Mode, Hermes Agent, Locally Uncensored, World Monitor, and Elasticsearch. The signal’s observed 1-day and 30-day deltas were null for all entries except some 1-day snapshots; no 7-day or 30-day comparison delta was available, so those are not reported as zero. Ranking follows stars gained on the matching daily Trending page, not the persistence-weighted score. The content-first AI money-maker handbook was excluded from the software-project list; report includes the next eligible entry. Source freshness was independently established by the direct page re-fetch."
+    }
+  ]
+}

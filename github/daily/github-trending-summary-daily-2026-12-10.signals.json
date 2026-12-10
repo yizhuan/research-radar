@@ -1,0 +1,386 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "github",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:30:11Z",
+  "sources": {
+    "trending_daily": {
+      "status": "ok",
+      "count": 12
+    },
+    "trending_weekly": {
+      "status": "ok",
+      "count": 19
+    },
+    "trending_monthly": {
+      "status": "ok",
+      "count": 16
+    },
+    "star_snapshots": {
+      "status": "ok",
+      "count": 110
+    }
+  },
+  "weights": {
+    "period_gain": 1.0,
+    "snapshot_gain": 1.0,
+    "days_trending_30d": 0.5
+  },
+  "tracked_repositories": 110,
+  "candidates": [
+    {
+      "repo": "magnitudedev/magnitude",
+      "rank": 2,
+      "stars_gained": 1598,
+      "stars_total": 15676,
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_now": 15676,
+      "delta_1d": 1725,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "first_seen_trending": "2026-12-07",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "score": 16.831,
+      "score_components": {
+        "period_gain": 7.377,
+        "snapshot_gain": 7.454,
+        "days_trending_30d": 2.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": 13,
+        "stars_total_change": 1725
+      }
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "rank": 6,
+      "stars_gained": 1573,
+      "stars_total": 69003,
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars_now": 69003,
+      "delta_1d": 2074,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-09",
+      "url": "https://github.com/hindsightai/hindsight",
+      "score": 15.999,
+      "score_components": {
+        "period_gain": 7.361,
+        "snapshot_gain": 7.638,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 10,
+        "stars_total_change": 2074
+      }
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "rank": 8,
+      "stars_gained": 918,
+      "stars_total": 3977,
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars_now": 3977,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-10",
+      "url": "https://github.com/zed-industries/gpui",
+      "score": 7.323,
+      "score_components": {
+        "period_gain": 6.823,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "rank": 12,
+      "stars_gained": 504,
+      "stars_total": 6807,
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars_now": 6808,
+      "delta_1d": 1085,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-09",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "score": 14.215,
+      "score_components": {
+        "period_gain": 6.225,
+        "snapshot_gain": 6.99,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -4,
+        "stars_gained_change": 41,
+        "stars_total_change": 1084
+      }
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "rank": 5,
+      "stars_gained": 376,
+      "stars_total": 269849,
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_now": 269849,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 6.432,
+      "score_components": {
+        "period_gain": 5.932,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "rank": 1,
+      "stars_gained": 265,
+      "stars_total": 21089,
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars_now": 21089,
+      "delta_1d": 831,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-09",
+      "url": "https://github.com/langbot-app/LangBot",
+      "score": 13.307,
+      "score_components": {
+        "period_gain": 5.583,
+        "snapshot_gain": 6.724,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 8,
+        "stars_gained_change": -17,
+        "stars_total_change": 832
+      }
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "rank": 7,
+      "stars_gained": 232,
+      "stars_total": 10470,
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars_now": 10471,
+      "delta_1d": 1177,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-09",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "score": 13.523,
+      "score_components": {
+        "period_gain": 5.451,
+        "snapshot_gain": 7.072,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 5,
+        "stars_gained_change": 15,
+        "stars_total_change": 1176
+      }
+    },
+    {
+      "repo": "elastic/elasticsearch",
+      "rank": 11,
+      "stars_gained": 202,
+      "stars_total": 79332,
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars_now": 79332,
+      "delta_1d": 137,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "first_seen_trending": "2026-12-08",
+      "url": "https://github.com/elastic/elasticsearch",
+      "score": 11.74,
+      "score_components": {
+        "period_gain": 5.313,
+        "snapshot_gain": 4.927,
+        "days_trending_30d": 1.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 2,
+        "stars_gained_change": 6,
+        "stars_total_change": 137
+      }
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "rank": 10,
+      "stars_gained": 200,
+      "stars_total": 2785,
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars_now": 2785,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-10",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "score": 5.803,
+      "score_components": {
+        "period_gain": 5.303,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "rank": 3,
+      "stars_gained": 114,
+      "stars_total": 35635,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_now": 35636,
+      "delta_1d": 428,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-09",
+      "url": "https://github.com/mksglu/context-mode",
+      "score": 11.806,
+      "score_components": {
+        "period_gain": 4.745,
+        "snapshot_gain": 6.061,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 4,
+        "stars_gained_change": -3,
+        "stars_total_change": 427
+      }
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "rank": 9,
+      "stars_gained": 104,
+      "stars_total": 91963,
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars_now": 91963,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-10",
+      "url": "https://github.com/koala73/worldmonitor",
+      "score": 5.154,
+      "score_components": {
+        "period_gain": 4.654,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "rank": 4,
+      "stars_gained": 4,
+      "stars_total": 1229,
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars_now": 1229,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-10",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "score": 2.109,
+      "score_components": {
+        "period_gain": 1.609,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    }
+  ],
+  "requested_date": null,
+  "notes": [
+    "stars_gained is GitHub Trending's own figure for the today view.",
+    "Candidates are ordered by window star gains, then source rank. The persistence-aware score is secondary context, not the ranking basis or evidence of fresh momentum.",
+    "delta_Nd values come from this project's daily snapshots and are null until a snapshot from about N days earlier exists."
+  ],
+  "comparison": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-09.signals.json",
+    "previous_date": "2026-12-09",
+    "previous_generated_at": "2026-12-09T11:30:10Z",
+    "elapsed_days": 1,
+    "current_count": 12,
+    "previous_count": 13,
+    "repeated_count": 7,
+    "new_repositories": [
+      "forcedotcom/sf-skills",
+      "koala73/worldmonitor",
+      "MiniMax-AI/minimax-code",
+      "NousResearch/hermes-agent",
+      "zed-industries/gpui"
+    ],
+    "dropped_repositories": [
+      "BitterSecurity/Decepticon",
+      "ChromeDevTools/chrome-devtools-mcp",
+      "ethanplusai/sellbird",
+      "rancher/rancher",
+      "ruvnet/ruflo",
+      "unslothai/unsloth"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "unchanged_rank_observations": 1
+  }
+}

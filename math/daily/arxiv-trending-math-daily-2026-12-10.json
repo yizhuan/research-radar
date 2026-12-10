@@ -1,0 +1,511 @@
+{
+  "schema": "arxiv-trending-math/v1",
+  "category": "math",
+  "window": {
+    "kind": "daily",
+    "start": "2026-12-08T19:00:00Z",
+    "end": "2026-12-09T19:00:00Z",
+    "announced": "2026-12-10T01:00:00Z"
+  },
+  "date": "2026-12-10",
+  "title": "arXiv Trending Math — 2026-12-10 announcement batch",
+  "source_report": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.md",
+  "entry_count": 10,
+  "entry_noun": "papers",
+  "global_caveat": "This is an inferred ordering, not an official arXiv trending chart. The newest papers have limited citation evidence; no Hugging Face or Hacker News attention signals were present in the supplied pool, and Semantic Scholar citation data was unavailable. A zero signal score is not evidence of low importance.",
+  "sections": [
+    {
+      "id": "2612.14024",
+      "kind": "paper",
+      "title": "The Hitchin fibration for twisted Higgs bundles over the projective line",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.14024",
+      "arxiv_id": "2612.14024",
+      "arxiv_version": "1",
+      "published": "2026-12-08T21:58:12Z",
+      "categories": [
+        "math.AG",
+        "hep-th",
+        "math.DG",
+        "math.RT",
+        "math.SG"
+      ],
+      "authors": [
+        "Steven Rayan"
+      ],
+      "themes": [
+        "Algebra & number theory",
+        "Geometry & topology"
+      ],
+      "abstract": "For O(t)-twisted Higgs bundles on the complex projective line, the paper describes the Hitchin fibration across ranks and degrees and analyzes its fibres, nilpotent-cone components, and related geometry.",
+      "claimed_result": "The author proves that for positive twist and coprime degree the nilpotent-cone components are closures of repelling strata of stable line-bundle chains; the paper also gives a rank-two odd-degree Hilbert-scheme/blow-up description and a birational Grassmannian model in coprime degrees (arXiv abstract and §1.1).",
+      "assumptions_and_setting": "Moduli of semistable O(t)-twisted Higgs pairs on P¹; several principal results assume t>0 and gcd(rank, degree)=1. The paper's moduli problem has no parabolic structure or determinant trivialization.",
+      "unique_caveat": "The explicit blow-up theorem is rank two and odd degree; the author notes excess components can occur in higher-rank incidence schemes.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Highest supplied score, 1.00, entirely from four cross-lists (0.25 each); this is category breadth, not measured readership.",
+      "ranking_signal": {
+        "score": 1.0,
+        "score_components": {
+          "cross_lists": 1.0
+        },
+        "signals": {
+          "cross_lists": 4
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14024"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        },
+        {
+          "type": "arxiv_full_text_html",
+          "url": "https://arxiv.org/html/2612.14024"
+        }
+      ]
+    },
+    {
+      "id": "2612.13882",
+      "kind": "paper",
+      "title": "Real step maps: a Terras theorem and a map whose orbits almost all diverge",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.13882",
+      "arxiv_id": "2612.13882",
+      "arxiv_version": "1",
+      "published": "2026-12-08T19:13:46Z",
+      "categories": [
+        "math.DS",
+        "cs.DM",
+        "math.NT",
+        "math.PR"
+      ],
+      "authors": [
+        "Oleg Vasilyev"
+      ],
+      "themes": [
+        "Probability & statistics",
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "For maps multiplying positive reals by 3/2 on a periodic up-set and by 1/2 otherwise, the author derives an exact finite-window law and uses phase-process frequencies to prove long-term orbit results.",
+      "claimed_result": "The author proves an exact Terras-type theorem for every finite-union shape; for a centered up-set of width 2/3, almost every orbit diverges, although an invariant interval contains bounded orbits (abstract and §1).",
+      "assumptions_and_setting": "Positive-real step maps with fixed period P and finite-union up-set A; the general divergence theorem requires up-frequency above log₃2 with exponential large deviations.",
+      "unique_caveat": "For general shapes the global conclusion is conditional on that large-deviation hypothesis; even in the centered 2/3 case, exceptional non-divergent starting points are not ruled out, only shown to have density zero.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.75, entirely from three cross-lists (0.25 each), among the strongest supplied cross-list signals; no external-attention component contributed.",
+      "ranking_signal": {
+        "score": 0.75,
+        "score_components": {
+          "cross_lists": 0.75
+        },
+        "signals": {
+          "cross_lists": 3
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.13882"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        },
+        {
+          "type": "arxiv_full_text_html",
+          "url": "https://arxiv.org/html/2612.13882"
+        }
+      ]
+    },
+    {
+      "id": "2612.14802",
+      "kind": "paper",
+      "title": "Three-dimensional self-avoiding walks, restriction and conformal field theory",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.14802",
+      "arxiv_id": "2612.14802",
+      "arxiv_version": "1",
+      "published": "2026-12-09T11:21:46Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "hep-th",
+        "math-ph",
+        "math.PR"
+      ],
+      "authors": [
+        "Denis Bernard"
+      ],
+      "themes": [
+        "Mathematical physics",
+        "Probability & statistics"
+      ],
+      "abstract": "The author translates the restriction property of self-avoiding walks into field-theoretic constraints and conjectures a conformal form for a 3D boundary-to-bulk visiting probability, supported by cubic-lattice simulations.",
+      "claimed_result": "The author derives boundary OPE constraints from restriction and conjectures a |sin(θ/2)|³ angular dependence in three dimensions; simulations estimate exponent 3.00±0.01 and support the predicted dependence (abstract and §1).",
+      "assumptions_and_setting": "Chordal SAW in the unit ball with endpoints on the boundary and a small ball near the centre; numerical evidence comes from cubic-lattice Monte Carlo, while conformal invariance is conjectural.",
+      "unique_caveat": "The central 3D angular law is a conjecture, not a proved scaling-limit theorem; the author explicitly identifies explaining why restriction yields this simple form as an open question.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.75, entirely from three cross-lists (0.25 each), tying the second entry on supplied cross-list breadth; its 3D probability/CFT bridge informed the tie-break.",
+      "ranking_signal": {
+        "score": 0.75,
+        "score_components": {
+          "cross_lists": 0.75
+        },
+        "signals": {
+          "cross_lists": 3
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14802"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        },
+        {
+          "type": "arxiv_full_text_html",
+          "url": "https://arxiv.org/html/2612.14802"
+        }
+      ]
+    },
+    {
+      "id": "2612.14207",
+      "kind": "paper",
+      "title": "Chebotarev links are stably Chebotarev",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.14207",
+      "arxiv_id": "2612.14207",
+      "arxiv_version": "1",
+      "published": "2026-12-09T02:40:23Z",
+      "categories": [
+        "math.GT",
+        "math.DS",
+        "math.NT"
+      ],
+      "authors": [
+        "Nadav Gropper",
+        "Jun Ueki",
+        "Yi Wang"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Algebra & number theory"
+      ],
+      "abstract": "The authors prove that a link sequence satisfying a Chebotarev law retains that law after preimage under finite covers branched along a finite sublink, with components ordered by norm.",
+      "claimed_result": "The authors prove stability of the Chebotarev law under every finite cover branched along a finite sublink, and state analogous results for compact Lie groups and suitable length-function orderings (arXiv abstract).",
+      "assumptions_and_setting": "Chebotarev link sequences in the sense of Mazur–McMullen; preimages are ordered by norm, and the cover is finite and branched along a finite sublink.",
+      "unique_caveat": "The abstract requires suitable length functions and notes a necessary growth condition for degree-two covers; it does not claim invariance for arbitrary orderings.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.50 from two cross-lists (0.25 each); the geometric-topology, dynamics, and number-theory connection was the tie-break among same-score papers.",
+      "ranking_signal": {
+        "score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "signals": {
+          "cross_lists": 2
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14207"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        }
+      ]
+    },
+    {
+      "id": "2612.13935",
+      "kind": "paper",
+      "title": "Faster Symmetric Rendezvous II: Asymptotics",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.13935",
+      "arxiv_id": "2612.13935",
+      "arxiv_version": "1",
+      "published": "2026-12-08T20:12:39Z",
+      "categories": [
+        "math.OC",
+        "cs.GT",
+        "math.PR"
+      ],
+      "authors": [
+        "Javier Cembrano",
+        "Felix Fischer",
+        "Max Klimm"
+      ],
+      "themes": [
+        "Optimization & control",
+        "Probability & statistics"
+      ],
+      "abstract": "In the symmetric rendezvous problem on n discrete locations, the authors disprove Anderson and Weber's conjecture that their canonical randomized strategy is asymptotically optimal.",
+      "claimed_result": "The authors show that a strategy with expected meeting time c n + o(n), c≈0.8289, is not best possible among all strategies, disproving the Anderson–Weber conjecture (arXiv abstract).",
+      "assumptions_and_setting": "Two players use the same randomized strategy to visit n discrete locations each time step and seek a meeting; the cited benchmark is the optimized Anderson–Weber round strategy.",
+      "unique_caveat": "The abstract establishes non-optimality but does not state the improved constant or the optimal asymptotic value.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.50 from two cross-lists (0.25 each); the explicit disproof of a named asymptotic conjecture breaks the tie with other same-score entries.",
+      "ranking_signal": {
+        "score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "signals": {
+          "cross_lists": 2
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.13935"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        }
+      ]
+    },
+    {
+      "id": "2612.14027",
+      "kind": "paper",
+      "title": "Asymptotic Enumeration of Morse Functions on the 2-Sphere",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.14027",
+      "arxiv_id": "2612.14027",
+      "arxiv_version": "1",
+      "published": "2026-12-08T22:04:36Z",
+      "categories": [
+        "math.CO",
+        "math.CV",
+        "math.GT"
+      ],
+      "authors": [
+        "Bishal Dhakal",
+        "Michael Epstein",
+        "Erik Lundberg",
+        "J. D. Mireles-James"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics",
+        "Geometry & topology",
+        "Numerical analysis & computation"
+      ],
+      "abstract": "The authors derive precise asymptotics for geometric-equivalence classes of Morse functions on S² using complex analysis, saddle-point methods, and validated interval arithmetic.",
+      "claimed_result": "The authors say their asymptotics answer questions of Arnold and Nicolaescu; they apply Lagrange inversion, Cauchy's coefficient formula, and saddle-point analysis to Nicolaescu's generating function, certifying estimates with interval arithmetic (arXiv abstract).",
+      "assumptions_and_setting": "Geometric equivalence classes of Morse functions on the 2-sphere, counted through the cited generating function.",
+      "unique_caveat": "The stated enumeration concerns S²; the abstract does not claim analogous formulas for other surfaces or equivalence relations.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.50 from two cross-lists (0.25 each); the combination of topology, complex analysis, and certified asymptotics distinguished it among same-score candidates.",
+      "ranking_signal": {
+        "score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "signals": {
+          "cross_lists": 2
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14027"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        }
+      ]
+    },
+    {
+      "id": "2612.14363",
+      "kind": "paper",
+      "title": "Finite Rank Toeplitz Products on Analytic Bergman Space",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.14363",
+      "arxiv_id": "2612.14363",
+      "arxiv_version": "1",
+      "published": "2026-12-09T05:25:21Z",
+      "categories": [
+        "math.FA",
+        "math.CV",
+        "math.OA"
+      ],
+      "authors": [
+        "Jie Qin",
+        "Youqi Liu",
+        "Sui Huang"
+      ],
+      "themes": [
+        "Analysis & PDE"
+      ],
+      "abstract": "For bounded symbols on the n-analytic Bergman space of the disk, the authors characterize finite-rank Toeplitz products when one symbol has finite angular Fourier expansion.",
+      "claimed_result": "The authors prove that T_fT_g has finite rank if and only if f or g vanishes almost everywhere, provided one bounded symbol has a finite angular Fourier expansion (arXiv abstract).",
+      "assumptions_and_setting": "Toeplitz operators with bounded symbols on the n-analytic Bergman space of the unit disk; the finite-angular-expansion condition includes radial and quasihomogeneous symbols.",
+      "unique_caveat": "The criterion is not asserted when both symbols have infinitely many angular frequencies.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.50 from two cross-lists (0.25 each); the abstract also identifies the radial case as resolving earlier questions, a tie-break in its score band.",
+      "ranking_signal": {
+        "score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "signals": {
+          "cross_lists": 2
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14363"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        }
+      ]
+    },
+    {
+      "id": "2612.14138",
+      "kind": "paper",
+      "title": "Slicing the hypercube requires $n^{8/9}$ hyperplanes",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.14138",
+      "arxiv_id": "2612.14138",
+      "arxiv_version": "1",
+      "published": "2026-12-09T01:08:24Z",
+      "categories": [
+        "math.CO",
+        "cs.CC",
+        "math.PR"
+      ],
+      "authors": [
+        "Xinyuan Xie"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The author proves that any collection of hyperplanes slicing every edge of the n-dimensional hypercube must have size at least Ω(n⁸⁄⁹/(log n)^C) for an absolute C>0.",
+      "claimed_result": "The author proves the lower bound by constructing a point on a cube face and rounding it to a vertex at which all incident face-edges remain unsliced (arXiv abstract).",
+      "assumptions_and_setting": "A collection of hyperplanes must slice all edges of the n-dimensional hypercube; the bound is asymptotic with an absolute logarithmic-loss exponent C.",
+      "unique_caveat": "This is a lower bound with a logarithmic loss; the abstract does not claim a matching upper bound or an exact minimum.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.50 from two cross-lists (0.25 each); the stated polynomial lower bound and a constructive rounding argument were the tie-break.",
+      "ranking_signal": {
+        "score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "signals": {
+          "cross_lists": 2
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14138"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        }
+      ]
+    },
+    {
+      "id": "2612.14512",
+      "kind": "paper",
+      "title": "Flow Poincaré inequalities for non-reversible Markov chains and application to persistent Metropolis chains",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.14512",
+      "arxiv_id": "2612.14512",
+      "arxiv_version": "1",
+      "published": "2026-12-09T07:50:53Z",
+      "categories": [
+        "math.PR",
+        "math.ST",
+        "stat.CO"
+      ],
+      "authors": [
+        "Bastien Dubail"
+      ],
+      "themes": [
+        "Probability & statistics",
+        "Optimization & control"
+      ],
+      "abstract": "The author develops flow Poincaré inequalities for discrete-time non-reversible chains and applies them to obtain convergence bounds and proposal-scale acceleration for selected persistent Metropolis chains.",
+      "claimed_result": "The author proves an explicit flow inequality for lifts of reversible chains with deterministic transport and partial refreshment; for the analyzed Metropolis settings, it yields quadratic proposal-scale improvement, though only constant-order acceleration under standard optimal scaling (arXiv abstract).",
+      "assumptions_and_setting": "Discrete-time chains that are lifts of reversible chains; applications cover bounded Lipschitz potentials on a torus and strongly convex smooth potentials on Rᵈ, with specified proposal and refreshment conditions.",
+      "unique_caveat": "Under standard optimal scaling the bound gives only constant-order acceleration, and its constants retain dimension/potential or condition-number dependence in the stated settings.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.50 from two cross-lists (0.25 each); the bound's explicit connection of transport, refreshment, and sampling convergence was the tie-break.",
+      "ranking_signal": {
+        "score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "signals": {
+          "cross_lists": 2
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14512"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        }
+      ]
+    },
+    {
+      "id": "2612.14642",
+      "kind": "paper",
+      "title": "The Tensor Rank of the n × n Determinant over F₂ is 2ⁿ − n",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.14642",
+      "arxiv_id": "2612.14642",
+      "arxiv_version": "1",
+      "published": "2026-12-09T09:31:49Z",
+      "categories": [
+        "math.CO",
+        "math.RA"
+      ],
+      "authors": [
+        "Iaroslav Ragel"
+      ],
+      "themes": [
+        "Algebra & number theory",
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The author determines the exact tensor rank of determinant and permanent tensors over F₂ as 2ⁿ−n for every n≥1, proving the matching lower bound without exhaustive search.",
+      "claimed_result": "The author proves Trank_F₂(det_n)=Trank_F₂(per_n)=2ⁿ−n for all n≥1, using support-size bounds for rank-one tensors and an exact additive-character-sum evaluation on GL_n(F₂) (arXiv abstract).",
+      "assumptions_and_setting": "Determinant and permanent tensors of every positive size over the two-element field F₂.",
+      "unique_caveat": "The exact formula is established over F₂; the abstract does not extend it to other fields.",
+      "announcement_type": "new submission, 2026-12-10 announcement batch",
+      "ranking_evidence": "Score 0.25 from one cross-list (0.25); the exact resolution of the general-n gap and a non-exhaustive lower-bound method justify including this lower-score candidate, but not treating it as an attention ranking.",
+      "ranking_signal": {
+        "score": 0.25,
+        "score_components": {
+          "cross_lists": 0.25
+        },
+        "signals": {
+          "cross_lists": 1
+        }
+      },
+      "refs": [
+        {
+          "type": "arxiv_abstract",
+          "url": "https://arxiv.org/abs/2612.14642"
+        },
+        {
+          "type": "signals_record",
+          "path": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-10.signals.json"
+        }
+      ]
+    }
+  ]
+}

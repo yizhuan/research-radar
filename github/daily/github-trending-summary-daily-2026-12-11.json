@@ -1,0 +1,599 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-11",
+  "title": "GitHub Trending Summary - Daily - 2026-12-11",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-11.md",
+  "entry_count": 12,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily-view stars-today figures, descending; source rank breaks ties. A guide/content-only repository was excluded from this software-focused selection.",
+  "ranking_explanation": "The raw candidates are sorted by stars_gained, not total stars or persistence score. The guide-style ai-money-maker-handbook recorded +1,312 today but is omitted as content-oriented rather than software/tooling. The remaining 12 listed repositories preserve descending daily gains.",
+  "global_caveat": "The daily Trending view is a snapshot, not an endorsement. Total-star counts can change between signal collection and direct re-fetch. The guide/content-oriented ai-money-maker-handbook was excluded despite its high daily gain. No DeepWiki enrichment was used; current primary README content was available for the five narration-priority repositories.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-10.signals.json",
+    "previous_date": "2026-12-10",
+    "elapsed_days": 1,
+    "current_count": 15,
+    "previous_count": 12,
+    "repeated_count": 8,
+    "new_repositories": [
+      "cloudflare/security-audit-skill",
+      "DietrichGebert/ponytail",
+      "KKKKhazix/khazix-skills",
+      "MervinPraison/PraisonAI",
+      "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "weave-os/router",
+      "xtool-org/xtool"
+    ],
+    "dropped_repositories": [
+      "elastic/elasticsearch",
+      "magnitudedev/magnitude",
+      "NousResearch/hermes-agent",
+      "PurpleDoubleD/locally-uncensored"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "unchanged_rank_observations": 1
+  },
+  "themes": [
+    {
+      "id": "agent-workflows",
+      "title": "Agent workflows and integrations",
+      "summary": "Chat-platform agents, coding agents, and reusable capabilities for agent-powered work.",
+      "supporting_repository_ids": [
+        "01-langbot-app-langbot",
+        "09-minimax-ai-minimax-code",
+        "10-forcedotcom-sf-skills",
+        "11-kkkkhazix-khazix-skills"
+      ]
+    },
+    {
+      "id": "agent-memory-context",
+      "title": "Agent memory and context management",
+      "summary": "Persistent learning and local retrieval/sandbox patterns for keeping useful information available without flooding model context.",
+      "supporting_repository_ids": [
+        "02-hindsightai-hindsight",
+        "07-mksglu-context-mode"
+      ]
+    },
+    {
+      "id": "agent-security",
+      "title": "Agent security",
+      "summary": "Structured security-audit workflows and machine-readable findings for coding agents.",
+      "supporting_repository_ids": [
+        "08-cloudflare-security-audit-skill"
+      ]
+    },
+    {
+      "id": "intelligence-dashboard",
+      "title": "Real-time intelligence products",
+      "summary": "News, geopolitical, and infrastructure monitoring surfaced through a dashboard and API/MCP interfaces.",
+      "supporting_repository_ids": [
+        "04-koala73-worldmonitor"
+      ]
+    },
+    {
+      "id": "native-developer-tooling",
+      "title": "Native UI and platform tooling",
+      "summary": "A Rust UI framework and a cross-platform Swift/iOS build workflow broaden the snapshot beyond agent applications.",
+      "supporting_repository_ids": [
+        "03-zed-industries-gpui",
+        "06-xtool-org-xtool"
+      ]
+    },
+    {
+      "id": "coding-agent-automation",
+      "title": "Coding-agent automation",
+      "summary": "A project aimed at making coding agents more economical in how they modify code.",
+      "supporting_repository_ids": [
+        "05-dietrichgebert-ponytail"
+      ]
+    },
+    {
+      "id": "model-routing",
+      "title": "Model routing infrastructure",
+      "summary": "Prompt-level model selection for agentic systems.",
+      "supporting_repository_ids": [
+        "12-weave-os-router"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time 2026-12-11 11:30 UTC; daily window 2026-12-11 through 2026-12-11. The direct GitHub Trending page was re-fetched and matched the collected 15-item membership, source ranks, and stars-today values."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "AI-agent tooling dominates the leading software projects, with LangBot (+1,555 stars today) and Hindsight (+1,288) at the head of the gain-sorted set; GPUI and World Monitor provide strong non-agent counterpoints. The live daily Trending page was independently re-fetched and matched the collected membership, ranks, and window-gain figures."
+    },
+    {
+      "id": "01-langbot-app-langbot",
+      "kind": "repo",
+      "title": "langbot-app/LangBot",
+      "rank": 1,
+      "source_rank": 3,
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Open-source AI assistants and workflow automation across chat platforms including Discord, Slack, Telegram, and WeChat.",
+      "language": "Python",
+      "stars_gained": 1555,
+      "total_stars": 22590,
+      "default_branch": "master",
+      "default_branch_commit": "ac9c57c807ca6cee7bcc67be9e2fd5c775d2cd54",
+      "snapshot_deltas": {
+        "delta_1d": 1501,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 3,
+      "change": {
+        "seen_in_previous": true,
+        "previous_source_rank": 1,
+        "source_rank_change": -2,
+        "previous_stars_gained": 265,
+        "stars_gained_change": 1290,
+        "stars_total_change": 1500
+      },
+      "why_notable": "It leads the gain-sorted software set; its window gain rose by 1,290 versus the prior observation while its Trending source position moved from #1 to #3.",
+      "theme_ids": ["agent-workflows"],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "LangBot",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/langbot-app/LangBot",
+        "https://github.com/langbot-app/LangBot/blob/master/README.md"
+      ]
+    },
+    {
+      "id": "02-hindsightai-hindsight",
+      "kind": "repo",
+      "title": "hindsightai/hindsight",
+      "rank": 2,
+      "source_rank": 6,
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "An agent-memory system designed to help agents learn from accumulated experience, with retain, recall, and reflect operations.",
+      "language": "Python",
+      "stars_gained": 1288,
+      "total_stars": 70196,
+      "default_branch": "main",
+      "default_branch_commit": "33f51b28e4a25d9ea31441e1427c55b41e080852",
+      "snapshot_deltas": {
+        "delta_1d": 1192,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 3,
+      "change": {
+        "seen_in_previous": true,
+        "previous_source_rank": 6,
+        "source_rank_change": 0,
+        "previous_stars_gained": 1573,
+        "stars_gained_change": -285,
+        "stars_total_change": 1192
+      },
+      "why_notable": "It remains at source rank #6 and posts the second-largest gain among the selected software repos, although its window-gain figure fell by 285 from yesterday's observation.",
+      "theme_ids": ["agent-memory-context"],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Hindsight",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/hindsightai/hindsight",
+        "https://github.com/hindsightai/hindsight/blob/main/README.md"
+      ]
+    },
+    {
+      "id": "03-zed-industries-gpui",
+      "kind": "repo",
+      "title": "zed-industries/gpui",
+      "rank": 3,
+      "source_rank": 14,
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated Rust UI framework used by the Zed team, with native and WebAssembly targets.",
+      "language": "Rust",
+      "stars_gained": 1078,
+      "total_stars": 5038,
+      "default_branch": "main",
+      "default_branch_commit": "5ad386a4ed462adff25bc0d13e29dc85c42337b5",
+      "snapshot_deltas": {
+        "delta_1d": 1061,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "previous_source_rank": 8,
+        "source_rank_change": -6,
+        "previous_stars_gained": 918,
+        "stars_gained_change": 160,
+        "stars_total_change": 1061
+      },
+      "why_notable": "Its window gain increased by 160, but source rank slipped from #8 to #14—a useful example of stronger absolute gain alongside weaker relative position. The project describes itself as pre-1.0, so APIs may break.",
+      "theme_ids": ["native-developer-tooling"],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "GPUI",
+      "unique_caveat": "The README describes the project as pre-1.0 and warns that releases can include breaking API changes.",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/zed-industries/gpui",
+        "https://github.com/zed-industries/gpui/blob/main/README.md"
+      ]
+    },
+    {
+      "id": "04-koala73-worldmonitor",
+      "kind": "repo",
+      "title": "koala73/worldmonitor",
+      "rank": 4,
+      "source_rank": 4,
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "A real-time global-intelligence dashboard with news aggregation, geopolitical monitoring, infrastructure tracking, an API, and MCP support.",
+      "language": "TypeScript",
+      "stars_gained": 673,
+      "total_stars": 92615,
+      "default_branch": "main",
+      "default_branch_commit": "dfeb9a5e892b182dfe2a2c0a1e66fefe9857e6d6",
+      "snapshot_deltas": {
+        "delta_1d": 651,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "previous_source_rank": 9,
+        "source_rank_change": 5,
+        "previous_stars_gained": 104,
+        "stars_gained_change": 569,
+        "stars_total_change": 651
+      },
+      "why_notable": "It climbed from source rank #9 to #4, and its window-gain figure rose by 569 versus the prior observation.",
+      "theme_ids": ["intelligence-dashboard"],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "World Monitor",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/koala73/worldmonitor",
+        "https://github.com/koala73/worldmonitor/blob/main/README.md"
+      ]
+    },
+    {
+      "id": "05-dietrichgebert-ponytail",
+      "kind": "repo",
+      "title": "DietrichGebert/ponytail",
+      "rank": 5,
+      "source_rank": 10,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "A JavaScript project focused on helping coding agents avoid unnecessary code changes.",
+      "language": "JavaScript",
+      "stars_gained": 645,
+      "total_stars": 208813,
+      "default_branch": "main",
+      "default_branch_commit": "14f133a35df6c6e629faaec19135c0aa79d05665",
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "previous_source_rank": null,
+        "source_rank_change": null,
+        "previous_stars_gained": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "why_notable": "A new entry in today's view, it already ranks #10 by GitHub's source ordering and draws a large gain despite its established star base.",
+      "theme_ids": ["coding-agent-automation"],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 6,
+      "spoken_name": "Ponytail",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": ["https://github.com/DietrichGebert/ponytail"]
+    },
+    {
+      "id": "06-xtool-org-xtool",
+      "kind": "repo",
+      "title": "xtool-org/xtool",
+      "rank": 6,
+      "source_rank": 15,
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "A cross-platform Xcode alternative for building and deploying iOS apps with Swift Package Manager.",
+      "language": "Swift",
+      "stars_gained": 531,
+      "total_stars": 17179,
+      "default_branch": "main",
+      "default_branch_commit": "27c3022a2c029a18c3ce25915b4233caf823d6a0",
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "previous_source_rank": null,
+        "source_rank_change": null,
+        "previous_stars_gained": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "why_notable": "This is a new daily-view entrant at source rank #15; its Linux and Windows build/deploy angle stands apart from the agent-heavy cluster.",
+      "theme_ids": ["native-developer-tooling"],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 7,
+      "spoken_name": "xtool",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": ["https://github.com/xtool-org/xtool"]
+    },
+    {
+      "id": "07-mksglu-context-mode",
+      "kind": "repo",
+      "title": "mksglu/context-mode",
+      "rank": 7,
+      "source_rank": 1,
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "A local coding-agent plugin that sandboxes tool work and retrieves relevant output from a local SQLite index.",
+      "language": "JavaScript",
+      "stars_gained": 469,
+      "total_stars": 36113,
+      "default_branch": "main",
+      "default_branch_commit": "46924fac6703d6169e9268184703e59f4b52550b",
+      "snapshot_deltas": {
+        "delta_1d": 477,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 3,
+      "change": {
+        "seen_in_previous": true,
+        "previous_source_rank": 3,
+        "source_rank_change": 2,
+        "previous_stars_gained": 114,
+        "stars_gained_change": 355,
+        "stars_total_change": 476
+      },
+      "why_notable": "It moved from source rank #3 to #1, while its window-gain figure increased by 355; local context control is a clear developer-tooling signal.",
+      "theme_ids": ["agent-memory-context"],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Context Mode",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/mksglu/context-mode",
+        "https://github.com/mksglu/context-mode/blob/main/README.md"
+      ]
+    },
+    {
+      "id": "08-cloudflare-security-audit-skill",
+      "kind": "repo",
+      "title": "cloudflare/security-audit-skill",
+      "rank": 8,
+      "source_rank": 2,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits and machine-readable findings.",
+      "language": "JavaScript",
+      "stars_gained": 453,
+      "total_stars": 84407,
+      "default_branch": "main",
+      "default_branch_commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "snapshot_deltas": {
+        "delta_1d": 473,
+        "delta_7d": 1970,
+        "delta_30d": null
+      },
+      "days_trending_30d": 15,
+      "change": {
+        "seen_in_previous": false,
+        "previous_source_rank": null,
+        "source_rank_change": null,
+        "previous_stars_gained": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "why_notable": "It is a new entry in this comparison and has appeared in the tracked Trending snapshots on 15 of the past 30 days; the available seven-day snapshot delta is +1,970.",
+      "theme_ids": ["agent-security"],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 8,
+      "spoken_name": "Cloudflare Security Audit Skill",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": ["https://github.com/cloudflare/security-audit-skill"]
+    },
+    {
+      "id": "09-minimax-ai-minimax-code",
+      "kind": "repo",
+      "title": "MiniMax-AI/minimax-code",
+      "rank": 9,
+      "source_rank": 8,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax's coding-agent project, framed around delivering intelligence under cost and attention constraints.",
+      "language": "TypeScript",
+      "stars_gained": 413,
+      "total_stars": 3191,
+      "default_branch": "main",
+      "default_branch_commit": "eccd4e06eef3dac11878fecdc33c034ef215b9f3",
+      "snapshot_deltas": {
+        "delta_1d": 406,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "previous_source_rank": 10,
+        "source_rank_change": 2,
+        "previous_stars_gained": 200,
+        "stars_gained_change": 213,
+        "stars_total_change": 406
+      },
+      "why_notable": "It advanced from source rank #10 to #8 and its window-gain figure rose by 213.",
+      "theme_ids": ["agent-workflows"],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 9,
+      "spoken_name": "MiniMax Code",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": ["https://github.com/MiniMax-AI/minimax-code"]
+    },
+    {
+      "id": "10-forcedotcom-sf-skills",
+      "kind": "repo",
+      "title": "forcedotcom/sf-skills",
+      "rank": 10,
+      "source_rank": 7,
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated agent skills for application development.",
+      "language": "Python",
+      "stars_gained": 213,
+      "total_stars": 1439,
+      "default_branch": "main",
+      "default_branch_commit": "b7627a930f339a4f613449a5239548538b401e6d",
+      "snapshot_deltas": {
+        "delta_1d": 210,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "previous_source_rank": 4,
+        "source_rank_change": -3,
+        "previous_stars_gained": 4,
+        "stars_gained_change": 209,
+        "stars_total_change": 210
+      },
+      "why_notable": "It remains in the daily list, though its source position eased from #4 to #7; the gain figure is 209 higher than in the prior observation.",
+      "theme_ids": ["agent-workflows"],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 10,
+      "spoken_name": "Salesforce Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": ["https://github.com/forcedotcom/sf-skills"]
+    },
+    {
+      "id": "11-kkkkhazix-khazix-skills",
+      "kind": "repo",
+      "title": "KKKKhazix/khazix-skills",
+      "rank": 11,
+      "source_rank": 5,
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "A collection of reusable AI-agent skills, including multi-model collaboration and writing tools.",
+      "language": "Python",
+      "stars_gained": 175,
+      "total_stars": 23309,
+      "default_branch": "main",
+      "default_branch_commit": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "previous_source_rank": null,
+        "source_rank_change": null,
+        "previous_stars_gained": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "why_notable": "A new entry at source rank #5, it adds a broad, cross-agent skill bundle to the agent tooling cluster.",
+      "theme_ids": ["agent-workflows"],
+      "signal_strength": "brief",
+      "evidence_density": "moderate",
+      "narration_priority": 11,
+      "spoken_name": "Khazix Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": ["https://github.com/KKKKhazix/khazix-skills"]
+    },
+    {
+      "id": "12-weave-os-router",
+      "kind": "repo",
+      "title": "weave-os/router",
+      "rank": 12,
+      "source_rank": 11,
+      "url": "https://github.com/weave-os/router",
+      "description": "A model router for agentic systems that aims to select models based on each prompt.",
+      "language": "Go",
+      "stars_gained": 65,
+      "total_stars": 5845,
+      "default_branch": "main",
+      "default_branch_commit": "f3f3d78ad1fd6152273956ab861b9907ff509c79",
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "previous_source_rank": null,
+        "source_rank_change": null,
+        "previous_stars_gained": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "why_notable": "A new entry at source rank #11; it represents model-selection and cost-routing infrastructure rather than an end-user agent.",
+      "theme_ids": ["model-routing"],
+      "signal_strength": "brief",
+      "evidence_density": "moderate",
+      "narration_priority": 12,
+      "spoken_name": "Weave Router",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": ["https://github.com/weave-os/router"]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "The visible themes are agent workflows/integrations; persistent agent memory and local context control; agent-oriented security checks; real-time intelligence products; and native developer tooling. Language count across the 12 listed projects: Python 4, JavaScript 3, TypeScript 2, Rust 1, Swift 1, Go 1."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-10 signal, 8 of the previous 12 repositories repeat in today's 15-item set: most of yesterday's roster carries over, but the new view has 7 entrants and 4 exits. Among repeats, LangBot moved source rank #1 to #3 (+1,290 in the window-gain figure); Hindsight held #6 (-285); GPUI fell #8 to #14 (+160); World Monitor rose #9 to #4 (+569); Context Mode rose #3 to #1 (+355); MiniMax Code rose #10 to #8 (+213); and sf-skills fell #4 to #7 (+209). ai-money-maker-handbook is the eighth repeat, but is excluded from the software-focused ranking as a guide/content project; its gain figure changed by +1,080. Window-gain differences compare observations one day apart and are not independently measured daily net gains. Entrants: cloudflare/security-audit-skill, DietrichGebert/ponytail, KKKKhazix/khazix-skills, MervinPraison/PraisonAI, PathOfBuildingCommunity/PathOfBuilding-PoE2, weave-os/router, xtool-org/xtool. Exits: elastic/elasticsearch, magnitudedev/magnitude, NousResearch/hermes-agent, PurpleDoubleD/locally-uncensored."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today's attention still clusters around practical agent infrastructure—chat integrations, memory, context efficiency, and security—rather than a single model release. The biggest movement is mixed: LangBot's gain surged, World Monitor and Context Mode improved their relative ranks, while GPUI's gain rose even as its rank fell. The new cross-platform xtool entry and GPUI's strong showing keep native developer tooling in view beyond the agent wave."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "method",
+      "title": "Sources and Method",
+      "content": "Primary source: https://github.com/trending?since=daily, independently re-fetched in the browser on 2026-12-11; its 15-item membership, source ranks, and stars-today figures matched the collected daily signal. Corroboration: GitHub REST API repository and default-branch commit endpoints checked for all 12 listed repositories; these establish identity/current commit, not Trending rank or gains. Current primary README content was read for LangBot, Hindsight, GPUI, World Monitor, and Context Mode. Ranking uses the matching daily Trending view's stars-today figures, not total stars or the persistence-weighted score. Snapshot deltas were available for eight of the twelve selected entries at 1 day; a 7-day delta was available for Cloudflare security-audit-skill. Longer-window deltas were otherwise unavailable. The raw +1,312-gain ai-money-maker-handbook guide was excluded from the software-focused ranking; totals are live Trending-page totals at re-fetch time."
+    }
+  ]
+}

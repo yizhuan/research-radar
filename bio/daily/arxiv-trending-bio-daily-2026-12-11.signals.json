@@ -1,0 +1,331 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-09T19:00:00Z",
+    "end": "2026-12-10T19:00:00Z",
+    "announced": "2026-12-11T01:00:00Z",
+    "announcement_date": "2026-12-11"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-11T03:08:03Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 10
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 130
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 10
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 139
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 10,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.16337",
+      "version": "1",
+      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
+      "authors": [
+        "Junsu Lim",
+        "Kyeonghun Kim",
+        "Jieun Lee",
+        "Sewon Park",
+        "Youngung Han",
+        "Eunseob Choi",
+        "Ken Ying-Kai Liao",
+        "Hyuk-Jae Lee",
+        "Nam-Joon Kim"
+      ],
+      "published": "2026-12-10T08:27:26Z",
+      "updated": "2026-12-10T08:27:26Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.16337",
+      "comment": "6 pages, 4 figures, 6 tables, accepted to IEEE ICCE 2027",
+      "abstract": "Screening unseen treatments by cell morphology requires deciding not only which response group a sample belongs to, but also whether the prediction can be trusted and how many images are worth acquiring. We treat this as a policy that accepts a prediction, averages more replicate wells, or defers the sample for re-measurement, and we evaluate it on 37 immune and vascular stimuli from the public RxRx2 HUVEC Cell Painting data with entire treatments held out. A 6 KB Logistic model on the released embeddings reaches a balanced accuracy (BA) of 0.442, although chemokine and angiogenic responses are nearly indistinguishable. Under treatment shift, averaging six replicate wells raises BA by 0.049 (paired 95% CI 0.005-0.096), and nested confidence-based deferral raises the BA of accepted predictions by 0.100 (0.048-0.120) at 53% coverage. Averaging three wells and deferring the least confident quarter of conditions reaches, on the accepted conditions, accuracy comparable to six wells with half the imaging; stopping early well by well performs worse. Under experiment shift, where a model trained on one HUVEC experiment is tested on the other, both controls lose most of their benefit. Cente",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.16195",
+      "version": "1",
+      "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "published": "2026-12-10T06:15:48Z",
+      "updated": "2026-12-10T06:15:48Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "physics.soc-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.16195",
+      "comment": "",
+      "abstract": "Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially observed, neural ODEs and state-space models can reproduce trajectories without explicitly recovering the timing laws governing transitions. Here we show that even exact predictive compression at a fixed parameter setting can destroy parameter sensitivities, revealing a fundamental sensitivity-compression gap: latent dynamics invisible to prediction can remain indispensable for learning. To bridge this gap, we introduce differentiable renewal networks (DRNs), a continuous-time neural framework that learns waiting-time laws and their nonlinear dependence on context through flexible probabilistic clocks. Exact compilation and sensitivity-aware reduction enable scalable inference while preserving probabilistic structure. From population snapshots, DRNs recover hidden timing laws and contextual interactions, generalize to withheld contexts and support conditioning, model-based interventions and information-guided experimental design. Across diverse systems, we distinguish forms of temporal memory and validate inferred ",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.16246",
+      "version": "1",
+      "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
+      "authors": [
+        "Sidi Mohamed Sid'El Moctar",
+        "Hélène Bouvrais"
+      ],
+      "published": "2026-12-10T07:07:37Z",
+      "updated": "2026-12-10T07:07:37Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.16246",
+      "comment": "",
+      "abstract": "Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated by image noise and the limited availability of annotated data. Recent convolutional, Transformer-based, diffusion, and foundation-model approaches have improved segmentation performance, but often rely on larger models or computationally demanding inference procedures. Besides, most models are specialized for specific structures (e.g., blood vessels) limiting their generalization. We present DGCA-UNet, a lightweight encoder-decoder generalist network for 2D curvilinear structure segmentation. The model combines compact residual blocks with a decoder-guided coupled attention (DGCA) module on the skip connections. DGCA leverages decoder information to estimate spatial saliency, reuses this saliency to compute channel statistics, and employs an identity-preserving gate that leaves the skip pathway unchanged at initialization. This architecture preserves multi-scale spatial information and filters relevant information, while introducing only a small parameter overhead. W",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.16113",
+      "version": "1",
+      "title": "Generalized Mass-Action Rescue of Infinitesimal Homeostasis",
+      "authors": [
+        "Deepraj Choudhary",
+        "Abhishek Deshpande",
+        "Jiaxin Jin"
+      ],
+      "published": "2026-12-10T04:47:09Z",
+      "updated": "2026-12-10T04:47:09Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN",
+        "math.DS"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.16113",
+      "comment": "21 pages",
+      "abstract": "We study whether generalized mass-action kinetics can produce infinitesimal homeostasis in reaction networks that fail under classical mass-action kinetics. We focus on two-species binary reaction networks that are weakly reversible and deficiency zero, with a distinguished inflow rate constant serving as the input parameter. Among the 88 networks in this class, 63 cannot exhibit infinitesimal homeostasis under classical mass-action kinetics. We show that all 63 failures admit generalized mass-action system (GMAS) rescue with kinetic deficiency zero. Moreover, we obtain graphical characterizations of GMAS rescue: for three-complex networks, the reactions entering the output complex determine whether perfect or nontrivial infinitesimal homeostasis can occur, whereas for four-complex networks, homeostasis occurs precisely when a kinetic reaction vector is parallel to the output axis and is necessarily perfect.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.16014",
+      "version": "1",
+      "title": "Multi-step activation in network-level signalling models:node reduction, orientability and travelling fronts",
+      "authors": [
+        "Chathranee Jayathilaka",
+        "Mark B. Flegg"
+      ],
+      "published": "2026-12-10T02:42:40Z",
+      "updated": "2026-12-10T02:42:40Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN",
+        "math.DS"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.16014",
+      "comment": "",
+      "abstract": "Network-level models of signalling pathways represent each protein by one activity variable and each interaction by an activating or inhibiting edge. Results at this level, such as when a pathway can be rewritten in an all-activation (oriented) form and when it carries travelling fronts, assume that every node has one inactive and one active form. Many signalling proteins, including the ERK kinases, are instead activated in two sequential phosphorylation steps through an intermediate form. We ask when such a node can be replaced by a two-form node with effective parameters, and what is lost when it cannot. We build a three-form node whose steps obey the Michaelis-Menten edge law of the network-level model, with catalytic or relaxation deactivation, and reduce it to a two-form node by a quasi-steady-state closure. Resting states do not depend on the step timescales. In the mass-action limit the reduction is exact, but only with an input-dependent effective bias below the nominal bias. Because only the intermediate form can be activated, a two-form node with copied parameters always over-activates; a fitted node needs a lower bias and saturation and a slightly slower timescale, and a",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.15808",
+      "version": "1",
+      "title": "CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis",
+      "authors": [
+        "Jingfeng Pan",
+        "Manuel Schürch",
+        "Guoye Guan"
+      ],
+      "published": "2026-12-09T21:28:54Z",
+      "updated": "2026-12-09T21:28:54Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.15808",
+      "comment": "28 pages, 5 figures, 2 supplementary tables. Code: https://github.com/JingfengPan/CellDev-LLM",
+      "abstract": "Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenesis. Our framework, CellDev-LLM, serializes a short window of a cell's history (cell size, age and reporter-based gene expression assigned by cell identity) as text, optionally adds an image of the cell, extracts frozen embeddings from Gemma 3 4B and trains lightweight predictors on them. Using cell-resolved time-lapse data from one wild-type embryo and five cell-level train-test splits, we evaluated prediction of terminal fate, time to division and future measurements. Given the same measurements, CellDev-LLM performed comparably to the best conventional baselines: averaged over the five splits, its seven-class fate accuracy was 73.9% (baseline, 73.0%) and its mean absolute error for time to division was 5.50 time points (baseline, 5.55). Adding a segmented image raised fate accuracy to 79.3%. For both tasks, adding cell size and age to gene expression and lengthening the input window improved performance. Together, these tasks and matched baselines provide a benchmark for cell-level developmental prediction with",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.16089",
+      "version": "1",
+      "title": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+      "authors": [
+        "Krish Gopalan",
+        "Sanjay Balaji"
+      ],
+      "published": "2026-12-10T04:22:27Z",
+      "updated": "2026-12-10T04:22:27Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.16089",
+      "comment": "8 pages, 7 figures, 2 tables. Accepted at IEEE MedAI 2026 (Zhengzhou, China, Nov 20-22, 2026)",
+      "abstract": "Protein Language Models (pLMs) such as Evolutionary Scale Modeling-2 (ESM-2) have become widely used tools to predict how mutations affect protein stability ($ΔΔG$). They are assumed to be uniformly accurate for all mutation types. This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. While stratifying prediction error, the structural and chemical framework reveals that charge-changing mutations cause significantly higher amounts of error compared to other mutations ($t = 32.3$, $p \\approx 5.4 \\times 10^{-222}$). Using probes or classification devices on ESM-2 yields 85-95% of large-error mutations (mutations in the top 20% of residual) utilization failures, meaning that the structural information is present in the model's embeddings but not reflected in its final output score. With this information, we trained a lightweight correction model that uses a combination of ESM-2's raw score along with five structural features, closing 43.5%, 65.3%, and 96.5% of the Spearman, Pearson, and MAE gap, respectively, between the raw ESM-2 and a fully structure-aware model. On an independent gene set of 598 Clini",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.15732",
+      "version": "1",
+      "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
+      "authors": [
+        "Nirjhor Datta",
+        "Adnan Arefeen",
+        "Swakkhar Shatabda",
+        "M Sohel Rahman"
+      ],
+      "published": "2026-12-09T19:49:23Z",
+      "updated": "2026-12-09T19:49:23Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.15732",
+      "comment": "",
+      "abstract": "Task adaptation often improves genomic language models (gLMs), but aggregate benchmark gains do not reveal which biological predictive capabilities improve. We evaluate DNABERT-2 and NT-100M through a progressively stricter hierarchy: sequence classification, quantitative enhancer activity, experimentally measured sequence perturbations, and regulatory effects shared across cellular contexts versus those that differ between them. We compare adaptation with sequence-only models and strong frozen controls incorporating reverse-complement averaging, multilayer representations, nonlinear readouts, and explicit $k$-mer features. Under a matched DeepSTARR protocol, full adaptation improves Pearson correlation from $.542$ to $.677$ for developmental enhancers and from $.609$ to $.773$ for housekeeping enhancers relative to the strongest frozen hybrid. Adaptation also improves prediction of measured Drosophila and human mutation effects, including effects centered within the same parent enhancer, although gains vary across backbones and targets. Most notably, across all six backbone seed combinations, adaptation provides a larger gain for mutation effects shared between HepG2 and K562 than",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.15706",
+      "version": "1",
+      "title": "Information Matching For Optimal Experiment Design of Pre-Therapeutic Scans",
+      "authors": [
+        "Jackson Pond",
+        "Christian N. K. Anderson",
+        "Tahir Yusufaly",
+        "Mark K. Transtrum"
+      ],
+      "published": "2026-12-09T19:21:04Z",
+      "updated": "2026-12-09T19:21:04Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.15706",
+      "comment": "23 pages, 2 figures, 4 tables (main text); 79 pages total including references and supplementary material (33 figures, 14 tables)",
+      "abstract": "Patient-specific dosimetry for radiopharmaceutical therapy fits a model to burdensome pre-therapeutic scans and serum draws, but whether those data constrain the predicted doses is rarely checked. Standard optimal experiment design minimizes parameter uncertainty, yet in sloppy biological models most parameter directions barely affect clinical predictions. Information matching instead selects measurements, and their required precisions, whose Fisher information just meets what a target prediction precision demands. Using a re-implementation of Kletting et al.'s 111In/90Y-DOTATATE model and eleven published datasets from eight patients, we design for a nominal 10% uncertainty in kidney, red marrow, and tumor time-integrated activities. Even with every measurement at its best realistic precision, the published clinical protocol cannot reach this target, although it fits every patient's data well; information matching traces the gap to tumor perfusion and, with metastases, to metastatic volume. Near-continuous sampling closes the gap for patients without metastases, but no schedule we tested constrains dose to unimaged metastases. Budget-matched A- and E-optimal designs, by contrast, ",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.15695",
+      "version": "1",
+      "title": "Automated Static Angle Modulated Port Configuration for RapidArc Dynamic Planning in Lung Radiotherapy",
+      "authors": [
+        "Dongrong Yang",
+        "Weikang Ai",
+        "Yibo Xie",
+        "Trey Mullikin",
+        "Taoran Li",
+        "Qiuwen Wu",
+        "Q. Jackie Wu",
+        "Yang Sheng"
+      ],
+      "published": "2026-12-09T19:14:13Z",
+      "updated": "2026-12-09T19:14:13Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.15695",
+      "comment": "18 pages, 4 figures, 1 table",
+      "abstract": "Objective: RapidArc Dynamic (RAD) combines rotational delivery with static angle-modulated ports (STAMPs). A major challenge in clinical implementation is determining the optimal configuration of STAMPs. This study aims to develop an automated framework for optimal STAMP selection for lung radiation therapy. Approach: A STAMP dose factor (SDF) was defined for each candidate port direction. The SDF was computed by integrating dose contributions to the target volume, organs at risk (OARs), and surrounding normal tissues along the beam path. For each multi-STAMP configuration, the multi-port loss (MPL) was the sum of the SDF and a repulsive angular regularization term that quantified STAMP angular dispersion. A greedy algorithm was used to minimize the MPL and select the optimal STAMP angle set. Twenty-one lung cancer patients treated with volumetric modulated arc therapy (VMAT, 15-case) or intensity modulated radiation therapy (IMRT, 6-case) were included under IRB approval. RAD plans were generated using a single full arc integrated with seven STAMPs corresponding to the optimized configurations for 2Gy/30Fx, together with equal spaced STAMP and manually selected STAMP plans as comp",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

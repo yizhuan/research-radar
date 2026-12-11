@@ -1,0 +1,312 @@
+{
+  "schema": "arxiv-trending-ai/v1",
+  "category": "ai",
+  "window": "daily",
+  "date": "2026-12-11",
+  "title": "arXiv Trending AI — 2026-12-11 announcement batch",
+  "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-11.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart; ordering is inferred from supplied attention and cross-list signals. Very recent papers have limited citation evidence.",
+  "sections": [
+    {
+      "id": "2612.16310",
+      "kind": "paper",
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.16310",
+      "arxiv_id": "2612.16310",
+      "arxiv_version": "1",
+      "published": "2026-12-10T08:07:35Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Xinyang Zhou",
+        "Zigeng Chen",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "themes": [
+        "Training & adaptation",
+        "Efficient inference & systems"
+      ],
+      "abstract": "SC-dLLM converts pretrained autoregressive language models to blockwise semi-continuous diffusion generation and reports improvements over its initializers and comparison systems on seven benchmarks.",
+      "claimed_contribution": "The authors introduce low-data conversion to semi-continuous blockwise generation, reporting a 7B conversion using about 1.1B additional tokens and benchmark gains; source: arXiv abstract.",
+      "unique_caveat": "The abstract reports results for 1.5B and 7B models on seven benchmarks; it does not establish performance across other model families, sizes, or tasks.",
+      "refs": [
+        "https://arxiv.org/abs/2612.16310",
+        "https://huggingface.co/papers/2612.16310"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 3.296, entirely from its Hugging Face upvote component; the Hugging Face Papers page recorded 2 upvotes and 1 comment on 2026-12-11. This is the strongest attention signal in this pool."
+    },
+    {
+      "id": "2612.15875",
+      "kind": "paper",
+      "title": "Asymptotically optimal regret in stochastic bandits via log-optimal asymptotic e-values",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.15875",
+      "arxiv_id": "2612.15875",
+      "arxiv_version": "1",
+      "published": "2026-12-09T22:45:09Z",
+      "categories": [
+        "stat.ML",
+        "cs.GT",
+        "cs.IT",
+        "cs.LG",
+        "eess.SP",
+        "math.ST"
+      ],
+      "authors": [
+        "Aaditya Ramdas"
+      ],
+      "themes": [
+        "Statistical decision theory"
+      ],
+      "abstract": "The paper characterizes when an anytime stochastic-bandit policy can attain the Burnetas–Katehakis asymptotic regret lower bound through the existence and growth rates of asymptotic e-processes.",
+      "claimed_contribution": "The author proves an if-and-only-if connection between optimal anytime bandit regret and a two-arm asymptotic e-process, and characterizes attainable growth rates for known and unknown alternatives; source: arXiv abstract.",
+      "unique_caveat": "The result concerns stochastic bandits under the stated consistency and nonzero-information assumptions; the abstract notes that a supremal asymptotic growth rate need not be attainable.",
+      "refs": [
+        "https://arxiv.org/abs/2612.15875"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 1.0, entirely from 5 cross-list categories at 0.25 each; no Hugging Face or Hacker News engagement was recorded for this candidate. Placement reflects breadth across the configured ML corpus, not observed popularity."
+    },
+    {
+      "id": "2612.16505",
+      "kind": "paper",
+      "title": "Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.16505",
+      "arxiv_id": "2612.16505",
+      "arxiv_version": "1",
+      "published": "2026-12-10T10:30:48Z",
+      "categories": [
+        "physics.comp-ph",
+        "cs.LG",
+        "physics.flu-dyn",
+        "physics.geo-ph",
+        "stat.ML"
+      ],
+      "authors": [
+        "Leonard Lupin-Jimenez",
+        "Tao Sato-Perry",
+        "Anish Sambamurthy",
+        "Ashesh Chattopadhyay"
+      ],
+      "themes": [
+        "Training & adaptation"
+      ],
+      "abstract": "For 2-D Navier–Stokes turbulence, the authors derive a wavenumber- and time-dependent signal-to-noise crossover that predicts the order in which diffusion models reconstruct spectral bands, and test it across 28 DDPMs.",
+      "claimed_contribution": "The authors define a crossover wavenumber from the noised spectrum and show that its trajectory predicts spectral reconstruction order, while proposing a scheduler construction to match per-band budgets; source: arXiv abstract.",
+      "unique_caveat": "The study is specific to 2-D turbulence and the abstract cautions that spectral accuracy need not extend to fourth-order statistics; within-schedule error dependence on step count is also described as weak.",
+      "refs": [
+        "https://arxiv.org/abs/2612.16505"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 1.0 from 4 cross-list categories at 0.25 each; no external HF/HN engagement was recorded for this candidate. It ranks on cross-category relevance and a reported 28-model test, not citation momentum."
+    },
+    {
+      "id": "2612.16076",
+      "kind": "paper",
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.16076",
+      "arxiv_id": "2612.16076",
+      "arxiv_version": "1",
+      "published": "2026-12-10T04:03:17Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yeyao Tao",
+        "Liaoyaqi Wang",
+        "Elias Stengel-Eskin",
+        "Hong Xu"
+      ],
+      "themes": [
+        "Evaluation & benchmarks",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "Video-CER trains video question-answering policies to cite supporting temporal segments using sufficiency and necessity counterfactual rewards, without temporal annotations, and reports gains on grounded VideoQA benchmarks.",
+      "claimed_contribution": "The authors apply GRPO with a frozen evidence scorer and report grounded-answer accuracy gains of 7.6 points on NExT-GQA and 7.2 points on ReXTime over the base model; source: arXiv abstract.",
+      "unique_caveat": "The reward depends on a frozen evidence scorer, and the reported gains are benchmark results; the abstract does not establish robustness beyond those evaluation settings.",
+      "refs": [
+        "https://arxiv.org/abs/2612.16076"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded for this candidate. The ranking signal is cross-field relevance rather than attention evidence."
+    },
+    {
+      "id": "2612.16579",
+      "kind": "paper",
+      "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.16579",
+      "arxiv_id": "2612.16579",
+      "arxiv_version": "1",
+      "published": "2026-12-10T11:38:35Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Wolin Liang",
+        "Yirui Yuan",
+        "Chenxu Zhang",
+        "Zhoutou Liu",
+        "Yang Gao",
+        "Zhanpeng Jin"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "REUSE combines vision-language grasp-affordance judgments, reinforcement-learning teachers, and a distilled VLA policy to decide whether and how to regrasp a tool for its instructed use, evaluated in simulation on three tools.",
+      "claimed_contribution": "The authors report that judging before regrasping improves simulated hammer and pencil use success to 99.7% and 89.7%, respectively, while the learned VLA step succeeds at 97.0% and 75.9%; source: arXiv abstract.",
+      "unique_caveat": "The benchmark covers three simulated tools; pencil performance is sensitive to the wrist view, and self-executed VLA results are below the planner-assisted figures.",
+      "refs": [
+        "https://arxiv.org/abs/2612.16579"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Ranking reflects overlap across robotics, vision, and ML and an evaluated task-conditioned manipulation setup."
+    },
+    {
+      "id": "2612.16334",
+      "kind": "paper",
+      "title": "STARFlow Policy: Learning Robot Actions with Normalizing Flows",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.16334",
+      "arxiv_id": "2612.16334",
+      "arxiv_version": "1",
+      "published": "2026-12-10T08:23:51Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Ruichen Deng",
+        "Mutian Tong",
+        "Qinyu Zhao",
+        "Wanxi Dong",
+        "Yong-Hyun Park",
+        "Liang Zheng",
+        "Lingjie Liu",
+        "Jiatao Gu"
+      ],
+      "themes": [
+        "Robotics & control",
+        "Training & adaptation"
+      ],
+      "abstract": "STARFlow Policy uses autoregressive normalizing flows to model chunks of continuous robot actions, combining exact chunk likelihoods with language-conditioned subtasks and a joint policy ratio for reinforcement learning.",
+      "claimed_contribution": "The authors report reward fine-tuning gains on bimanual block handover and demonstrations on a physical arm and simulated humanoid; source: arXiv abstract.",
+      "unique_caveat": "The abstract names a small set of task demonstrations and does not establish generalization across robot platforms or manipulation settings.",
+      "refs": [
+        "https://arxiv.org/abs/2612.16334"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Placement reflects robotics/AI/vision/ML breadth and evaluation on handover, drawer manipulation, and humanoid control."
+    },
+    {
+      "id": "2612.15683",
+      "kind": "paper",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.15683",
+      "arxiv_id": "2612.15683",
+      "arxiv_version": "1",
+      "published": "2026-12-09T19:01:28Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "authors": [
+        "Daniel Zou",
+        "Shalin Jain",
+        "Xianghui Xie",
+        "Ziqiang Huang",
+        "Hang Qiu",
+        "Umar Iqbal",
+        "Jiefeng Li",
+        "Jingrui Yu",
+        "Aleksandr Efitorov",
+        "Xinghao Zhu",
+        "Huihua Zhao",
+        "Jan Kautz",
+        "Yan Chang",
+        "Soha Pouya",
+        "Stan Birchfield",
+        "Hesam Rabeti",
+        "Bowen Wen"
+      ],
+      "themes": [
+        "Data & synthetic data",
+        "Robotics & control",
+        "Multimodal & vision-language"
+      ],
+      "abstract": "FORM-HOI contributes 43.6 hours of markerless multiview recordings of 50 people using 96 objects, an automated 4D annotation pipeline, and evaluations for reconstruction, forecasting, and simulated humanoid policy learning.",
+      "claimed_contribution": "The authors report centimeter-level agreement with marker-based motion capture and improvements to cross-domain reconstruction/forecasting and simulated humanoid policy learning; source: arXiv abstract.",
+      "unique_caveat": "The described robot policies are learned and evaluated in physics simulation; real-world robot validation is not reported in the abstract.",
+      "refs": [
+        "https://arxiv.org/abs/2612.15683",
+        "https://huggingface.co/papers/2612.15683"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each. Its HF Papers listing was featured on 2026-12-11 with 0 upvotes and 1 comment; zero votes are not evidence of low research value. The ranking is also supported by broad AI/vision/robotics coverage."
+    },
+    {
+      "id": "2612.16323",
+      "kind": "paper",
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.16323",
+      "arxiv_id": "2612.16323",
+      "arxiv_version": "1",
+      "published": "2026-12-10T08:17:32Z",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG",
+        "cs.MM"
+      ],
+      "authors": [
+        "Chia-Ming Lee",
+        "Ming-Ching Chang",
+        "Xin Li",
+        "Yu-Lun Liu",
+        "Chih-Chung Hsu"
+      ],
+      "themes": [
+        "Multimodal & vision-language",
+        "Efficient inference & systems",
+        "Training & adaptation"
+      ],
+      "abstract": "ForceEdit combines a debiased self-forcing update with constant-memory progressive anchor blending to reduce drift in multi-turn rectified-flow image editing, reporting tests across 11 open-weight editors and extension to video editing.",
+      "claimed_contribution": "The authors report stable preserve-heavy and consecutive active editing up to 1,000 turns, with zero-shot transfer to 3D video editing up to 100 active turns; source: arXiv abstract.",
+      "unique_caveat": "The 1,000-turn claim concerns image editing; the abstract reports video transfer for 100 active turns, not 1,000, and evaluation is on 11 open-weight editors.",
+      "refs": [
+        "https://arxiv.org/abs/2612.16323"
+      ],
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Placement is based on the multi-category signal and the scale of its reported 11-editor evaluation, not demonstrated popularity."
+    }
+  ]
+}

@@ -20,27 +20,27 @@
     "cs.BI",
     "physics.med-ph"
   ],
-  "generated_at": "2026-12-11T03:08:03Z",
+  "generated_at": "2026-12-12T03:08:05Z",
   "sources": {
     "arxiv": {
       "status": "ok",
-      "count": 10
+      "count": 14
     },
     "huggingface": {
       "status": "ok",
-      "count": 130
+      "count": 174
     },
     "hacker_news": {
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     "arxiv_lookup": {
       "status": "ok",
-      "count": 139
+      "count": 193
     },
     "semantic_scholar": {
       "status": "error",
-      "error": "HTTPError: HTTP Error 400: Bad Request"
+      "error": "HTTPError: HTTP Error 429: "
     }
   },
   "weights": {
@@ -52,9 +52,79 @@
     "code_stars": 0.5,
     "cross_lists": 0.25
   },
-  "pool_size": 10,
+  "pool_size": 14,
   "with_attention": 0,
   "candidates": [
+    {
+      "arxiv_id": "2612.17340",
+      "version": "1",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "authors": [
+        "Alejandro J. Garza",
+        "Duccio Malinverni",
+        "Nidhin Thomas",
+        "Franco Pellegrini",
+        "Debojyoti Das",
+        "Ishan Nadkarni",
+        "Mario Geiger",
+        "Mohammad Ghazi-Vakili",
+        "Roman Zubatyuk",
+        "Darcie Miller",
+        "M. Madan Babu",
+        "Emine Kucukbenli"
+      ],
+      "published": "2026-12-10T18:59:51Z",
+      "updated": "2026-12-10T18:59:51Z",
+      "primary_category": "physics.chem-ph",
+      "categories": [
+        "physics.chem-ph",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17340",
+      "comment": "54 pages, 22 figures. Includes Extended Data and Supplementary Information",
+      "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials. RhoVER also reproduces the noncovalent interaction",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.17267",
+      "version": "1",
+      "title": "Massively Parallel Simulation of Peptide Interactions",
+      "authors": [
+        "Charlie B. Tan",
+        "Sebastian Pujalte Ojeda",
+        "Alex Abrudan",
+        "Saifuddin Syed",
+        "Michele Vendruscolo",
+        "Tuomas P. J. Knowles",
+        "Michael M. Bronstein",
+        "Alexander Tong"
+      ],
+      "published": "2026-12-10T18:38:44Z",
+      "updated": "2026-12-10T18:38:44Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "physics.bio-ph",
+        "physics.chem-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17267",
+      "comment": "",
+      "abstract": "Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited existing all-atom peptide datasets to short, isolated chains. Here we introduce Replix, an implementation of replica exchange molecular dynamics that enables concurrent simulation of many distinct molecular systems on graphics processing units. Using Replix, we generate ReplixDB, a dataset of 277,886 all-atom implicit-solvent simulations of 233,179 systems, including 127,340 dimers, at an estimated 93% lower cost than equivalent simulations with OpenMM / OpenMMTools. Chains range from 1 to 20 residues in length, with dimers covering all length pairings. The dataset spans naturally occurring sequences and sparsely populated regions of sequence space, and includes 28,344 point mutants. To probe sensitivity to the choice of force field, we simulate 19% of the systems with two force fields, finding substantial differences in predicted chain compaction and intermolecular association. Replix and ReplixDB are openly available and provide a basis for developing physics-based and machine-learning methods to predict pepti",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
     {
       "arxiv_id": "2612.16337",
       "version": "1",
@@ -113,6 +183,38 @@
       "score": 0.5,
       "score_components": {
         "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.17275",
+      "version": "1",
+      "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
+      "authors": [
+        "Susanne Weber",
+        "Clemens Schächter",
+        "Sibylle Frase",
+        "Emiel van den Hoven",
+        "Martin Wolkewitz",
+        "Dieter A. Häring",
+        "Harald Binder",
+        "Heinz Wiendl"
+      ],
+      "published": "2026-12-10T18:42:50Z",
+      "updated": "2026-12-10T18:42:50Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17275",
+      "comment": "",
+      "abstract": "Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases. State models formalise such descriptions but cannot show which states the data support and which partition a continuum. To locate discrete structure in disease trajectories, we introduce Discreteness Profiling by Guided Perturbation (dPRO). dPRO refits a state model to random subsets and guided subsets enriched for state-like trajectories. Discrete states should recur in both, while states cut from a continuum should be easier to recover in the guided ones. Model certainty or a large language model guides selection, and recovery is calibrated against simulated discrete and continuous courses. In 2,310 patients with MS, the relapse phase, a positive control derived from a binary indicator, behaved most like a discrete state. Other phases lay between the benchmarks, consistent with simulated relapse episodes interrupting continuous progression or with patient heterogeneity. Thus, dPRO shows where, rather than whether, disease courses support discrete representations.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
       }
     },
     {
@@ -220,6 +322,31 @@
       "score_components": {
         "cross_lists": 0.25
       }
+    },
+    {
+      "arxiv_id": "2612.16790",
+      "version": "1",
+      "title": "Interfraction Error Identification In Transit Portal Dosimetry Time Series Using Spatio-Temporal Deep Learning",
+      "authors": [
+        "Tim H A Stassen",
+        "Viacheslav Iarkin",
+        "Frank Verhaegen",
+        "Cecile J A Wolfs"
+      ],
+      "published": "2026-12-10T13:54:31Z",
+      "updated": "2026-12-10T13:54:31Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.16790",
+      "comment": "",
+      "abstract": "Objective: Major innovations in radiotherapy (RT) increase dose delivery complexity, making delivered dose verification more important. The electronic portal imaging device (EPID) can measure exit radiation during treatment, producing 2D portal dose images (PDIs). Anatomical or positional patient changes may cause spatial dose delivery errors. Deep learning (DL) models have shown potential in identifying such errors from PDI-based dose difference images. However, these errors can recur systematically or randomly over subsequent fractions, and this temporal nature should be included in clinical decision-making to maintain acceptable dose levels. This study aims to develop an AI model that simultaneously classifies spatial and temporal errors in dose difference image time series (ITS). Approach: Realistic anatomical and positioning errors were simulated in the planning CT images of 43 lung cancer patients over 10 fractions. Simulated 2D PDIs containing these errors were compared with the original PDIs using gamma analysis and relative dose difference, generating a dataset of dose difference ITS. DL architectures for spatiotemporal data were developed and trained to identify the spati",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
     },
     {
       "arxiv_id": "2612.16089",

@@ -1,0 +1,298 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "weekly",
+  "date": "2026-12-12",
+  "title": "arXiv Giant Watch - Weekly - 2026-12-12",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/weekly/arxiv-giant-watch-summary-weekly-2026-12-12.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "This week's notable work pairs large-scale evaluation with deployment evidence: benchmarks probe multimodal video retrieval, physical consequence prediction, and abstention, while systems papers report production-scale LLM scheduling and database governance."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
+      "arxiv_id": "2612.14428",
+      "authors": [
+        "Jiahao Wang",
+        "Kaixi Zhang",
+        "Shitong Chen",
+        "Xingda Wei",
+        "Sijie Shen",
+        "Jinyu Gu",
+        "Chenguang Fang",
+        "Wenyuan Yu",
+        "Rong Chen"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group"
+      ],
+      "problem": "Per-cluster LLM request scheduling policies must be customized and validated continuously at production scale, but manual development is slow and small testbeds do not reproduce online performance.",
+      "method": "ShadowSched autotunes per-cluster policies on full-scale CPU-based simulated clusters, searching offline on recorded traces and validating top-K candidates via in-production shadow simulation that replicates gateway requests.",
+      "key_result": "Reported deployed for one month across multiple thousand-GPU clusters serving models up to 2.4T parameters; shadow simulation matched online mean latency within 8%, and policies showed 13% and 27% lower mean and P90 latency than human-tuned ones.",
+      "caveat": "Results are from the authors' own deployment at Alibaba Bailian; no independent replication is reported in the supplied metadata.",
+      "why_it_matters": "It offers a concrete pattern for closing the loop between offline policy search and live serving, where simulation fidelity is checked against production traffic.",
+      "refs": [
+        "2612.14428"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "On the science of autonomous research and discovery I",
+      "arxiv_id": "2612.15488",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida",
+        "Sanae Lotfi",
+        "Andrey Gromov"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "Multiagent autonomous research systems (MARS) lack a framework that decomposes performance into measurable quantities such as continual learning, idea diversity, and multiagent speedup.",
+      "method": "The authors build a framework spanning synthetic physics-style theoretical models and realistic frontier-LLM hill-climbing of code optimization tasks, with diversity metrics and scaling analysis of agent count.",
+      "key_result": "Continual learning rises then saturates and switches to extremal-value behavior driven by novel ideas; compute efficiency and acceleration scale as power laws with agent count, and in the synthetic model a tuned single agent is almost always more compute efficient than a multiagent team.",
+      "caveat": "This is the first installment of a series; the single-agent efficiency finding is stated for the synthetic model, and the abstract does not quantify realistic-task gains.",
+      "why_it_matters": "It reframes agentic research evaluation around measurable components rather than headline task success, and cautions that more agents are not automatically more efficient.",
+      "refs": [
+        "2612.15488"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "EpisodicBench: Do Multimodal Embedding Models Really Understand Videos?",
+      "arxiv_id": "2612.14662",
+      "authors": [
+        "Yu Huang",
+        "Yibo Yan",
+        "Jiejian Zhang",
+        "Jiahao Huo",
+        "Yi Cao",
+        "Mingdong Ou",
+        "Jungang Li",
+        "Hanqian Li",
+        "Yonghua Hei",
+        "Haowen Xiang",
+        "Xuming Hu"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Cloud Computing"
+      ],
+      "problem": "Video retrieval benchmarks test literal description matching, but people retrieve videos from abstractive episodic memories, raising whether multimodal embedding models truly understand video semantics.",
+      "method": "EpisodicBench evaluates MLLM-based embedding models under partially relevant video retrieval, pairing untrimmed multi-domain videos with episodic queries derived from temporally grounded dense captions.",
+      "key_result": "None of the evaluated state-of-the-art multimodal embedding models achieves R@1 above 50% on episodic queries; analyses examine audio modality and query/video properties.",
+      "caveat": "The abstract reports only the R@1 ceiling and qualitative analyses; per-model numbers and benchmark size are not given in the supplied metadata.",
+      "why_it_matters": "It identifies a gap between description matching and human-like episodic retrieval, and supplies a benchmark aimed at the latter.",
+      "refs": [
+        "2612.14662"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions",
+      "arxiv_id": "2612.10187",
+      "authors": [
+        "Eunice Yiu",
+        "Shiry Ginosar",
+        "Alison Gopnik",
+        "Kevin Murphy",
+        "Kelsey Allen"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google DeepMind (United Kingdom)",
+        "Google DeepMind"
+      ],
+      "problem": "Evaluations of large multimodal models conflate behavioral task success with physical understanding, and planning, prediction, and transfer are typically tested in isolation.",
+      "method": "A joint evaluation protocol uses virtual physics-based puzzles where models place a tool to alter scene dynamics and iteratively revise placements from visual feedback, testing the same models on planning, prediction, and transfer.",
+      "key_result": "Models can sometimes solve physical goals interactively, but their successful actions are often accompanied by inaccurate predictions of consequences, and predictive transfer to new actions is partial and inconsistent compared with humans.",
+      "caveat": "The abstract reports qualitative patterns rather than numeric scores, and the correspondence between acting and knowing is described as uneven and model-dependent.",
+      "why_it_matters": "It argues benchmarks should jointly measure planning, prediction, and transfer rather than task success alone.",
+      "refs": [
+        "2612.10187"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos",
+      "arxiv_id": "2612.11598",
+      "authors": [
+        "Davide Berasi",
+        "Luca Zanella",
+        "Yongqin Xian",
+        "Alessio Tonioni",
+        "Elisa Ricci",
+        "Massimiliano Mancini"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google"
+      ],
+      "problem": "Egocentric video question answering often involves naturally unanswerable questions, yet existing benchmarks construct unanswerability synthetically and overestimate abstention ability.",
+      "method": "EgoIDK uses #unsure tags from Ego4D narrators to build 490 videos with human-verified questions balanced between answerable and unanswerable cases, annotated with reasons for unanswerability, and evaluates 18 multimodal models.",
+      "key_result": "The best open model abstains on fewer than half of unanswerable questions, and even the strongest proprietary model answers nearly one in four; models easily reject false premises, and neither scale, reasoning, nor larger input budget closes the gap.",
+      "caveat": "The benchmark is built from Ego4D narrator tags, so coverage is tied to that source; the abstract gives no per-model table.",
+      "why_it_matters": "It surfaces a safety-relevant failure mode—guessing instead of abstaining—that false-premise benchmarks miss.",
+      "refs": [
+        "2612.11598"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "arxiv_id": "2612.14168",
+      "authors": [
+        "Tianle Liu",
+        "Zeyu Wang",
+        "Sihan Liu",
+        "Yiheng Duan",
+        "Chuan He",
+        "Liang Liu"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Equal contributions , 1 Google , Mountain View , CA , USA"
+      ],
+      "problem": "Custom TPU Pallas kernels are widely deployed but vulnerable to subtle defects in block tiling, output-block revisits, asynchronous DMA synchronization, and divergence from JAX references.",
+      "method": "LePallas is a Lean 4 framework that parses Mosaic MLIR into an AST and proves execution safety against a TPU execution model, and proves functional/numerical equivalence to JAX references via two independent translators.",
+      "key_result": "For execution safety across 202 supported kernels, 138 are certified and 26 of the 64 uncertified are confirmed violations; for JAX equivalence across 240 kernels, 155 are certified and 39 of the 85 uncertified are confirmed violations.",
+      "caveat": "Counts are for open-source kernels supported by the framework; the abstract does not state coverage of proprietary kernels or false-positive rates.",
+      "why_it_matters": "It brings formal verification to performance-critical accelerator kernels, where subtle bugs can silently corrupt large-scale ML workloads.",
+      "refs": [
+        "2612.14168"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "arxiv_id": "2612.13587",
+      "authors": [
+        "Ziru Chen",
+        "Ramya Sree Boppana",
+        "Linfeng Song",
+        "Mehran Khodabandeh",
+        "Nanyun Peng",
+        "Huan Sun",
+        "Florian Luisier",
+        "Honglong Cai"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google DeepMind (United Kingdom)",
+        "Google Cloud AI Research",
+        "Google DeepMind"
+      ],
+      "problem": "Skill-based agent self-evolution relies on external verifiers to label successful and failed trajectories, an assumption that breaks for professional tasks where success is qualitative and implicit.",
+      "method": "SkillOpt-GDP is a fully reference-free pipeline using LLMs to critique trajectories, generate skills, and validate proposed updates without ground-truth verifiers or rubrics; GDPJudgeBench diagnoses critique and validation quality.",
+      "key_result": "On GDPval, weighted rubric scores improve by up to 5.0 absolute points, with learned skills transferring to unseen JobBench tasks for gains up to 4.3 points; analysis identifies LLM self-verification as the key bottleneck.",
+      "caveat": "Gains are reported on GDPval and JobBench only; the abstract does not report variance across seeds or independent human evaluation.",
+      "why_it_matters": "It tests whether agents can improve without verifiers, and locates self-verification quality as the limiting factor for scalable self-evolution.",
+      "refs": [
+        "2612.13587"
+      ]
+    },
+    {
+      "id": "08-paper",
+      "kind": "paper",
+      "rank": 8,
+      "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+      "arxiv_id": "2612.10717",
+      "authors": [
+        "Jiajun Zhu",
+        "Tianzhen Wang",
+        "Bin Wu",
+        "Yin Li",
+        "Yanbei Pang",
+        "Yuling Cai",
+        "Xueqiang Wu",
+        "Longjiu Chen",
+        "Fangyuan Zhou",
+        "Wenchao Zhou",
+        "Xinjun Yang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Cloud Computing The Hong Kong University of Science and Technology"
+      ],
+      "problem": "AI agents querying and modifying enterprise databases need governance across context retrieval, SQL verification, and execution, but existing tools rarely guide the agent's next step or recheck policies after approval.",
+      "method": "An extension to Alibaba Cloud DMS governs four stages—agent authentication, safe generation, SQL verification cycle, and safe execution—returning Allow/Ask/Approve/Deny actions with structured Governance Signals and rechecking after confirmation.",
+      "key_result": "Governs more than 12,000 registered agents within Alibaba Group; across 3,000 production records and 3,000 controlled test statements it classifies immediate execution eligibility with 99.62% accuracy versus 95.28% for ProxySQL, and read-only throughput reaches 92.87% of direct MySQL at 128 threads.",
+      "caveat": "Results come from Alibaba's own production and controlled test sets; the comparison baseline is ProxySQL only.",
+      "why_it_matters": "It treats agent database access as a governance problem with structured feedback, a pattern likely to recur as agents gain write access to enterprise systems.",
+      "refs": [
+        "2612.10717"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Benchmarks exposing gaps between task success and genuine understanding, including episodic video retrieval, physical consequence prediction, and abstention under missing evidence",
+        "Agent self-improvement and skill evolution, with attention to verification quality and regression control",
+        "Production-scale systems for governing and scheduling LLM workloads, from request scheduling to database access"
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The strongest entries this week combine rigorous evaluation with deployment evidence: benchmarks show multimodal models still fail at episodic retrieval, consequence prediction, and abstention, while systems papers report live results for scheduling and database governance. Attribution is verified via OpenAlex affiliation matches for all selected papers, but several results are self-reported by the deploying organizations and lack independent replication."
+    }
+  ]
+}

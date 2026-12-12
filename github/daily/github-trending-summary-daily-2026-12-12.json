@@ -1,0 +1,643 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-12",
+  "title": "GitHub Trending Summary - Daily - 2026-12-12",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-12.md",
+  "entry_count": 12,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-12T11:30:00Z",
+  "ranking_basis": "Matching GitHub Trending daily-view stars_gained, descending; source rank breaks ties.",
+  "ranking_explanation": "The current Trending view was independently re-fetched and matched the supplied 12-candidate signal on membership, source ranks, daily gains and totals. Persistence-weighted score was not used for ranking.",
+  "global_caveat": "Trending freshness was verified by an independent fetch of https://github.com/trending?since=daily at 2026-12-12 11:30 UTC. GitHub REST metadata and current README pages verify repository identity/details and default-branch commits, not ranking or gains. Daily snapshot delta_1d is available for 10/12 candidates; delta_7d and delta_30d are unavailable. README performance claims are project-reported, not independently tested.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-11.signals.json",
+    "previous_date": "2026-12-11",
+    "elapsed_days": 1,
+    "previous_count": 15,
+    "current_count": 12,
+    "repeated_count": 8,
+    "new_repositories": [
+      "BaaRai/ARTEX",
+      "CopilotKit/OpenBot",
+      "NousResearch/hermes-agent",
+      "twobirdsfly/Hentai-Park"
+    ],
+    "dropped_repositories": [
+      "forcedotcom/sf-skills",
+      "hindsightai/hindsight",
+      "KKKKhazix/khazix-skills",
+      "MervinPraison/PraisonAI",
+      "MiniMax-AI/minimax-code",
+      "XiaomingX/ai-money-maker-handbook",
+      "xtool-org/xtool"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "source_rank_and_gain_changes": {
+      "cloudflare/security-audit-skill": {
+        "prior_rank": 2,
+        "current_rank": 6,
+        "rank_change": -4,
+        "prior_stars_gained": 453,
+        "current_stars_gained": 1418,
+        "stars_gained_change": 965,
+        "prior_total_stars": 84407,
+        "current_total_stars": 85800,
+        "total_stars_change": 1393
+      },
+      "mksglu/context-mode": {
+        "prior_rank": 1,
+        "current_rank": 1,
+        "rank_change": 0,
+        "prior_stars_gained": 469,
+        "current_stars_gained": 1273,
+        "stars_gained_change": 804,
+        "prior_total_stars": 36111,
+        "current_total_stars": 37346,
+        "total_stars_change": 1235
+      },
+      "DietrichGebert/ponytail": {
+        "prior_rank": 10,
+        "current_rank": 10,
+        "rank_change": 0,
+        "prior_stars_gained": 645,
+        "current_stars_gained": 1110,
+        "stars_gained_change": 465,
+        "prior_total_stars": 208813,
+        "current_total_stars": 209902,
+        "total_stars_change": 1089
+      },
+      "langbot-app/LangBot": {
+        "prior_rank": 3,
+        "current_rank": 3,
+        "rank_change": 0,
+        "prior_stars_gained": 1555,
+        "current_stars_gained": 926,
+        "stars_gained_change": -629,
+        "prior_total_stars": 22589,
+        "current_total_stars": 23491,
+        "total_stars_change": 902
+      },
+      "zed-industries/gpui": {
+        "prior_rank": 14,
+        "current_rank": 2,
+        "rank_change": 12,
+        "prior_stars_gained": 1078,
+        "current_stars_gained": 648,
+        "stars_gained_change": -430,
+        "prior_total_stars": 5038,
+        "current_total_stars": 5673,
+        "total_stars_change": 635
+      },
+      "koala73/worldmonitor": {
+        "prior_rank": 4,
+        "current_rank": 7,
+        "rank_change": -3,
+        "prior_stars_gained": 673,
+        "current_stars_gained": 608,
+        "stars_gained_change": -65,
+        "prior_total_stars": 92614,
+        "current_total_stars": 93194,
+        "total_stars_change": 580
+      },
+      "weave-os/router": {
+        "prior_rank": 11,
+        "current_rank": 11,
+        "rank_change": 0,
+        "prior_stars_gained": 65,
+        "current_stars_gained": 293,
+        "stars_gained_change": 228,
+        "prior_total_stars": 5845,
+        "current_total_stars": 6129,
+        "total_stars_change": 284
+      },
+      "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+        "prior_rank": 12,
+        "current_rank": 5,
+        "rank_change": 7,
+        "prior_stars_gained": 12,
+        "current_stars_gained": 108,
+        "stars_gained_change": 96,
+        "prior_total_stars": 2030,
+        "current_total_stars": 2135,
+        "total_stars_change": 105
+      }
+    }
+  },
+  "themes": [
+    {
+      "id": "coding-agent-workflows",
+      "title": "Coding-agent context and workflow controls",
+      "supporting_repository_ids": [
+        "cloudflare-security-audit-skill",
+        "mksglu-context-mode",
+        "DietrichGebert-ponytail"
+      ],
+      "content": "Context-mode limits tool-output context locally; Ponytail promotes minimal but tested code and agent review; Cloudflare’s skill provides multi-phase audits and independent checks."
+    },
+    {
+      "id": "agentic-security",
+      "title": "Agentic security automation",
+      "supporting_repository_ids": [
+        "BaaRai-ARTEX",
+        "cloudflare-security-audit-skill"
+      ],
+      "content": "ARTEX uses planner/worker testing with findings bound to observed traffic, while Cloudflare’s skill provides repository audit and change-review workflows."
+    },
+    {
+      "id": "chat-based-agent-platforms",
+      "title": "Agents delivered through chat and team workspaces",
+      "supporting_repository_ids": [
+        "langbot-app-LangBot",
+        "NousResearch-hermes-agent",
+        "CopilotKit-OpenBot"
+      ],
+      "content": "LangBot routes assistants and workflows into chat platforms; Hermes combines messaging with memory and automation; OpenBot presents a self-hosted workspace for agents and teams."
+    },
+    {
+      "id": "agent-runtime-infrastructure",
+      "title": "Agent/model runtime infrastructure",
+      "supporting_repository_ids": [
+        "NousResearch-hermes-agent",
+        "weave-os-router",
+        "CopilotKit-OpenBot"
+      ],
+      "content": "Hermes offers multiple execution backends, Weave Router selects models behind compatible endpoints, and OpenBot separates the workspace from underlying agent stacks."
+    },
+    {
+      "id": "live-information-products",
+      "title": "Live information products",
+      "supporting_repository_ids": [
+        "koala73-worldmonitor"
+      ],
+      "content": "World Monitor combines real-time news, maps, markets, geopolitics and risk across web, desktop, terminal, API and MCP surfaces."
+    },
+    {
+      "id": "native-ui-infrastructure",
+      "title": "Native UI infrastructure",
+      "supporting_repository_ids": [
+        "zed-industries-gpui"
+      ],
+      "content": "GPUI is a Rust GPU-accelerated UI framework with declarative views and native graphics backends; the project labels itself pre-1.0."
+    },
+    {
+      "id": "cross-platform-consumer-client",
+      "title": "Cross-platform consumer client",
+      "supporting_repository_ids": [
+        "twobirdsfly-hentai-park"
+      ],
+      "content": "Hentai-Park consolidates third-party adult-content search and media management; its README says Android phone is the only platform recommended for routine use."
+    },
+    {
+      "id": "game-development-tools",
+      "title": "Game build-planning tooling",
+      "supporting_repository_ids": [
+        "PathOfBuildingCommunity-PathOfBuilding-PoE2"
+      ],
+      "content": "Path of Building 2 models character builds and calculates offense/defense for Path of Exile 2."
+    }
+  ],
+  "sources": [
+    {
+      "type": "github-trending",
+      "url": "https://github.com/trending?since=daily",
+      "retrieved_at": "2026-12-12T11:30:00Z",
+      "verified": "Membership, source rank, daily gain and total stars matched supplied signal."
+    },
+    {
+      "type": "github-rest-api",
+      "url_template": "https://api.github.com/repos/{owner}/{repo} and /commits/{default_branch}",
+      "retrieved_at": "2026-12-12T11:30:00Z"
+    },
+    {
+      "type": "github-repository-pages",
+      "retrieved_at": "2026-12-12T11:30:00Z",
+      "verified": "Current README/product details reviewed for every ranked repository."
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Today’s independently re-fetched GitHub Trending page is led by agent-development tools and security automation: Hentai-Park (+1,638), ARTEX (+1,501), Cloudflare’s security-audit-skill (+1,418) and context-mode (+1,273) by stars gained. Eight of today’s 12 entries also appeared yesterday; context-mode and Cloudflare’s skill have the clearest increases in their listed daily-gain figures."
+    },
+    {
+      "id": "01-twobirdsfly-hentai-park",
+      "kind": "repo",
+      "title": "twobirdsfly/Hentai-Park",
+      "rank": 1,
+      "source_rank": 12,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "Cross-platform adult-content client for images, video, audio, novels and games, with cross-site search and media management.",
+      "language": "TypeScript",
+      "stars_gained": 1638,
+      "total_stars": 8948,
+      "default_branch_commit": "ab93b9a97d119dcd7f364f68d684182aeb7aa47d",
+      "why_notable": "New today at source rank #12 but #1 by daily gain (+1,638); README says Android phone is the only platform recommended for everyday use.",
+      "theme_ids": [
+        "cross-platform-consumer-client"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "HentaiPark",
+      "unique_caveat": "Adult-content client (18+ per README); Android phone is the only platform recommended for everyday use.",
+      "enrichment": null,
+      "change_from_prior": null,
+      "refs": [
+        "twobirdsfly/Hentai-Park"
+      ],
+      "content": "New today at source rank #12 but #1 by daily gain (+1,638); README says Android phone is the only platform recommended for everyday use."
+    },
+    {
+      "id": "02-baarai-artex",
+      "kind": "repo",
+      "title": "BaaRai/ARTEX",
+      "rank": 2,
+      "source_rank": 4,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "Self-hosted, model-agnostic autonomous penetration-testing system with evidence-backed findings.",
+      "language": "Go",
+      "stars_gained": 1501,
+      "total_stars": 38497,
+      "default_branch_commit": "d3456d2d795efb6aa55df8d701e67c6434143fd4",
+      "why_notable": "New #4 entry with the second-highest daily gain (+1,501); README describes planner/worker testing, linked asset and exploration graphs, and findings tied to captured traffic.",
+      "theme_ids": [
+        "agentic-security"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "ARTEX",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": null,
+      "refs": [
+        "BaaRai/ARTEX"
+      ],
+      "content": "New #4 entry with the second-highest daily gain (+1,501); README describes planner/worker testing, linked asset and exploration graphs, and findings tied to captured traffic."
+    },
+    {
+      "id": "03-cloudflare-security-audit-skill",
+      "kind": "repo",
+      "title": "cloudflare/security-audit-skill",
+      "rank": 3,
+      "source_rank": 6,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "Coding-agent skill for multi-phase security audits and independently verified, machine-readable findings.",
+      "language": "JavaScript",
+      "stars_gained": 1418,
+      "total_stars": 85800,
+      "default_branch_commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "why_notable": "Retains a top-six position as its daily gain figure rose 965 versus yesterday (+453 to +1,418); README describes full audits, CI diff reviews and sandboxed verification.",
+      "theme_ids": [
+        "agentic-security",
+        "coding-agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Cloudflare Security Audit Skill",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 2,
+        "rank_change": -4,
+        "prior_stars_gained": 453,
+        "stars_gained_change": 965,
+        "prior_total_stars": 84407,
+        "total_stars_change": 1393
+      },
+      "refs": [
+        "cloudflare/security-audit-skill"
+      ],
+      "content": "Retains a top-six position as its daily gain figure rose 965 versus yesterday (+453 to +1,418); README describes full audits, CI diff reviews and sandboxed verification."
+    },
+    {
+      "id": "04-mksglu-context-mode",
+      "kind": "repo",
+      "title": "mksglu/context-mode",
+      "rank": 4,
+      "source_rank": 1,
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Local coding-agent plugin that keeps tool output out of context using a sandbox and SQLite FTS5 search.",
+      "language": "JavaScript",
+      "stars_gained": 1273,
+      "total_stars": 37346,
+      "default_branch_commit": "714a05e5e48a8fc6c13c787ecfe908f9f4a0bbd8",
+      "why_notable": "Holds source rank #1 and gains +1,273; its daily gain figure rose 804 from yesterday (+469 to +1,273). README details local sandboxing and per-project SQLite indexing/search.",
+      "theme_ids": [
+        "coding-agent-workflows",
+        "agent-context-efficiency"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Context Mode",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 1,
+        "rank_change": 0,
+        "prior_stars_gained": 469,
+        "stars_gained_change": 804,
+        "prior_total_stars": 36111,
+        "total_stars_change": 1235
+      },
+      "refs": [
+        "mksglu/context-mode"
+      ],
+      "content": "Holds source rank #1 and gains +1,273; its daily gain figure rose 804 from yesterday (+469 to +1,273). README details local sandboxing and per-project SQLite indexing/search."
+    },
+    {
+      "id": "05-dietrichgebert-ponytail",
+      "kind": "repo",
+      "title": "DietrichGebert/ponytail",
+      "rank": 5,
+      "source_rank": 10,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Coding-agent skill focused on minimal, tested implementations plus code review and audit workflows.",
+      "language": "JavaScript",
+      "stars_gained": 1110,
+      "total_stars": 209902,
+      "default_branch_commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+      "why_notable": "Remains #10 while the daily gain figure climbed 465 (+645 to +1,110); README emphasizes reusing code while retaining validation, security and tests.",
+      "theme_ids": [
+        "coding-agent-workflows",
+        "agent-context-efficiency"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Ponytail",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 10,
+        "rank_change": 0,
+        "prior_stars_gained": 645,
+        "stars_gained_change": 465,
+        "prior_total_stars": 208813,
+        "total_stars_change": 1089
+      },
+      "refs": [
+        "DietrichGebert/ponytail"
+      ],
+      "content": "Remains #10 while the daily gain figure climbed 465 (+645 to +1,110); README emphasizes reusing code while retaining validation, security and tests."
+    },
+    {
+      "id": "06-langbot-app-langbot",
+      "kind": "repo",
+      "title": "langbot-app/LangBot",
+      "rank": 6,
+      "source_rank": 3,
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Open-source AI agents and workflow automation for chat platforms including Discord, Telegram, Slack and WeChat.",
+      "language": "Python",
+      "stars_gained": 926,
+      "total_stars": 23491,
+      "default_branch_commit": "7fb7441ef0d55478fcd5939e77a0b3779ae5d6e5",
+      "why_notable": "Keeps #3, but its daily gain figure fell 629 versus yesterday (+1,555 to +926); README documents chat adapters, providers, knowledge bases, workflows and MCP/CLI.",
+      "theme_ids": [
+        "chat-based-agent-platforms"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "LangBot",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 3,
+        "rank_change": 0,
+        "prior_stars_gained": 1555,
+        "stars_gained_change": -629,
+        "prior_total_stars": 22589,
+        "total_stars_change": 902
+      },
+      "refs": [
+        "langbot-app/LangBot"
+      ],
+      "content": "Keeps #3, but its daily gain figure fell 629 versus yesterday (+1,555 to +926); README documents chat adapters, providers, knowledge bases, workflows and MCP/CLI."
+    },
+    {
+      "id": "07-zed-industries-gpui",
+      "kind": "repo",
+      "title": "zed-industries/gpui",
+      "rank": 7,
+      "source_rank": 2,
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "GPU-accelerated open-source Rust UI framework combining immediate and retained modes.",
+      "language": "Rust",
+      "stars_gained": 648,
+      "total_stars": 5673,
+      "default_branch_commit": "3a00d84d8610baea20d147f630b5fafbbf6ccc72",
+      "why_notable": "Moves from #14 to #2 while the gain figure eased 430 (+1,078 to +648); README describes native graphics backends and declarative views, and labels it pre-1.0.",
+      "theme_ids": [
+        "native-ui-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "GPUI",
+      "unique_caveat": "Pre-1.0; README warns APIs may change.",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 14,
+        "rank_change": 12,
+        "prior_stars_gained": 1078,
+        "stars_gained_change": -430,
+        "prior_total_stars": 5038,
+        "total_stars_change": 635
+      },
+      "refs": [
+        "zed-industries/gpui"
+      ],
+      "content": "Moves from #14 to #2 while the gain figure eased 430 (+1,078 to +648); README describes native graphics backends and declarative views, and labels it pre-1.0."
+    },
+    {
+      "id": "08-koala73-worldmonitor",
+      "kind": "repo",
+      "title": "koala73/worldmonitor",
+      "rank": 8,
+      "source_rank": 7,
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Real-time global intelligence dashboard, REST API and MCP server for geopolitics, conflicts, shipping, markets and risk.",
+      "language": "TypeScript",
+      "stars_gained": 608,
+      "total_stars": 93194,
+      "default_branch_commit": "f6e3f35caf03472769fa6d0d9e913a11c7a914fd",
+      "why_notable": "Still trending but falls #4 to #7; gain figure is down 65 (+673 to +608). README shows web, desktop, terminal, CLI, SDK and MCP surfaces.",
+      "theme_ids": [
+        "live-information-products"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "World Monitor",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 4,
+        "rank_change": -3,
+        "prior_stars_gained": 673,
+        "stars_gained_change": -65,
+        "prior_total_stars": 92614,
+        "total_stars_change": 580
+      },
+      "refs": [
+        "koala73/worldmonitor"
+      ],
+      "content": "Still trending but falls #4 to #7; gain figure is down 65 (+673 to +608). README shows web, desktop, terminal, CLI, SDK and MCP surfaces."
+    },
+    {
+      "id": "09-nousresearch-hermes-agent",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent",
+      "rank": 9,
+      "source_rank": 9,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "Self-improving agent with persistent memory/skills, messaging interfaces, scheduled automation and multiple execution backends.",
+      "language": "Python",
+      "stars_gained": 336,
+      "total_stars": 270823,
+      "default_branch_commit": "f5a3c5c53d68a47c18f2a9339fc7104d17992949",
+      "why_notable": "New today at #9 with +336; README differentiates it with an integrated learning loop plus messaging, cron, subagents and varied execution backends.",
+      "theme_ids": [
+        "chat-based-agent-platforms",
+        "agent-runtime-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "Hermes Agent",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": null,
+      "refs": [
+        "NousResearch/hermes-agent"
+      ],
+      "content": "New today at #9 with +336; README differentiates it with an integrated learning loop plus messaging, cron, subagents and varied execution backends."
+    },
+    {
+      "id": "10-weave-os-router",
+      "kind": "repo",
+      "title": "weave-os/router",
+      "rank": 10,
+      "source_rank": 11,
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems; proxy selects models for Anthropic, OpenAI and Gemini API requests.",
+      "language": "Go",
+      "stars_gained": 293,
+      "total_stars": 6129,
+      "default_branch_commit": "50cb0e5224fc2a26b92a5966eff21cb243c3fcf5",
+      "why_notable": "Holds #11 as the gain figure rises 228 (+65 to +293); README identifies an HMM classifier and support for streaming, tool calls and vision.",
+      "theme_ids": [
+        "agent-runtime-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Weave Router",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 11,
+        "rank_change": 0,
+        "prior_stars_gained": 65,
+        "stars_gained_change": 228,
+        "prior_total_stars": 5845,
+        "total_stars_change": 284
+      },
+      "refs": [
+        "weave-os/router"
+      ],
+      "content": "Holds #11 as the gain figure rises 228 (+65 to +293); README identifies an HMM classifier and support for streaming, tool calls and vision."
+    },
+    {
+      "id": "11-copilotkit-openbot",
+      "kind": "repo",
+      "title": "CopilotKit/OpenBot",
+      "rank": 11,
+      "source_rank": 8,
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "Self-hostable workspace for AI coworkers, connecting agents, models, tools and team controls.",
+      "language": "TypeScript",
+      "stars_gained": 223,
+      "total_stars": 15311,
+      "default_branch_commit": "ed7cac6d50484a137a3a5ddc8f7a9d1f34ed77b3",
+      "why_notable": "New #8 entry with +223; README positions it as a workspace across agent frameworks/execution platforms, with team permissions and approvals.",
+      "theme_ids": [
+        "chat-based-agent-platforms",
+        "agent-runtime-infrastructure"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 11,
+      "spoken_name": "OpenBot",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": null,
+      "refs": [
+        "CopilotKit/OpenBot"
+      ],
+      "content": "New #8 entry with +223; README positions it as a workspace across agent frameworks/execution platforms, with team permissions and approvals."
+    },
+    {
+      "id": "12-pathofbuildingcommunity-pathofbuilding-poe2",
+      "kind": "repo",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "rank": 12,
+      "source_rank": 5,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "Offline Path of Exile 2 build planner with offense/defense calculations, skill and passive-tree planning, and item modelling.",
+      "language": "Lua",
+      "stars_gained": 108,
+      "total_stars": 2135,
+      "default_branch_commit": "76a451c47424c483ed5efb1e90d8ce1db524119a",
+      "why_notable": "Moves from #12 to #5, with gain figure up 96 (+12 to +108); README describes build calculations, passive trees, skills and items.",
+      "theme_ids": [
+        "game-development-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 12,
+      "spoken_name": "Path of Building 2",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_prior": {
+        "prior_rank": 12,
+        "rank_change": 7,
+        "prior_stars_gained": 12,
+        "stars_gained_change": 96,
+        "prior_total_stars": 2030,
+        "total_stars_change": 105
+      },
+      "refs": [
+        "PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      ],
+      "content": "Moves from #12 to #5, with gain figure up 96 (+12 to +108); README describes build calculations, passive trees, skills and items."
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Coding-agent context and workflow controls:** Context-mode limits tool-output context locally; Ponytail promotes minimal but tested code and agent review; Cloudflare’s skill provides multi-phase audits and independent checks.\n- **Agentic security automation:** ARTEX uses planner/worker testing with findings bound to observed traffic, while Cloudflare’s skill provides repository audit and change-review workflows.\n- **Agents delivered through chat and team workspaces:** LangBot routes assistants and workflows into chat platforms; Hermes combines messaging with memory and automation; OpenBot presents a self-hosted workspace for agents and teams.\n- **Agent/model runtime infrastructure:** Hermes offers multiple execution backends, Weave Router selects models behind compatible endpoints, and OpenBot separates the workspace from underlying agent stacks.\n- **Live information products:** World Monitor combines real-time news, maps, markets, geopolitics and risk across web, desktop, terminal, API and MCP surfaces.\n- **Native UI infrastructure:** GPUI is a Rust GPU-accelerated UI framework with declarative views and native graphics backends; the project labels itself pre-1.0.\n- **Cross-platform consumer client:** Hentai-Park consolidates third-party adult-content search and media management; its README says Android phone is the only platform recommended for routine use.\n- **Game build-planning tooling:** Path of Building 2 models character builds and calculates offense/defense for Path of Exile 2.\n- **Languages:** JavaScript 3, TypeScript 3, Go 2, Python 2, Rust 1, Lua 1 among these 12 repositories."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-11 daily signal (15 repositories; one day elapsed), 8 repositories repeat, 4 enter (BaaRai/ARTEX, CopilotKit/OpenBot, NousResearch/hermes-agent, twobirdsfly/Hentai-Park), and 7 leave (forcedotcom/sf-skills, hindsightai/hindsight, KKKKhazix/khazix-skills, MervinPraison/PraisonAI, MiniMax-AI/minimax-code, XiaomingX/ai-money-maker-handbook, xtool-org/xtool). The roster changed, though two-thirds of today’s entries are repeats. Among repeat repositories, GPUI rises 12 source positions (14→2) while its gain figure falls 430 (+1,078→+648); Path of Building rises 7 (12→5) as its figure increases 96 (+12→+108). Cloudflare’s skill drops 4 (2→6) despite a 965 increase in its gain figure (+453→+1,418). Context-mode stays #1 as its figure rises 804 (+469→+1,273); LangBot stays #3 but falls 629 (+1,555→+926). Ponytail remains #10 (+465); World Monitor moves 4→7 (-65); Weave Router remains #11 (+228). These are differences between daily-view observations one day apart, not additional stars gained."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The snapshot points to demand for practical agent infrastructure: context management, security auditing, chat/workspace integration and model routing. It is not a single-theme surge, with GPUI and Path of Building as non-agent counterpoints; one-day rank and gain movements are short-window signals, not evidence of durable adoption."
+    }
+  ]
+}

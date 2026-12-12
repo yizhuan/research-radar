@@ -3,155 +3,626 @@
   "category": "physics",
   "window": "daily",
   "date": "2026-12-11",
-  "title": "arXiv Physics daily — 11 December 2026",
+  "title": "arXiv trending physics — 11 December 2026 batch",
   "source_report": "/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-11.md",
-  "entry_count": 8,
+  "entry_count": 10,
   "entry_noun": "papers",
-  "global_caveat": "Inferred ranking, not an official arXiv trending chart. Signals were sparse: no selected candidate had recorded Hugging Face or Hacker News attention, and Semantic Scholar citation data was unavailable. Cross-list breadth is only a weak proxy for attention; no score of zero implies unimportance.",
+  "global_caveat": "arXiv supplies no official trending chart; the ordering is inferred from sparse, short-window attention signals. Recent papers have only 1–2 Semantic Scholar citations in this snapshot, so citation counts provide limited evidence of momentum and are not reads, downloads, or importance measures.",
+  "snapshot_utc": "2026-12-12T03:14:07Z",
+  "window_start": "2026-12-09T19:00:00Z",
+  "window_end": "2026-12-10T19:00:00Z",
+  "announcement_utc": "2026-12-11T01:00:00Z",
+  "signal_source": "/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-11.signals.json",
   "sections": [
-    {
-      "id": "2612.16505",
-      "kind": "paper",
-      "title": "Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction",
-      "rank": 1,
-      "url": "https://arxiv.org/abs/2612.16505",
-      "arxiv_id": "2612.16505",
-      "arxiv_version": "1",
-      "published": "2026-12-10T10:30:48Z",
-      "categories": ["physics.comp-ph", "cs.LG", "physics.flu-dyn", "physics.geo-ph", "stat.ML"],
-      "authors": ["Leonard Lupin-Jimenez", "Tao Sato-Perry", "Anish Sambamurthy", "Ashesh Chattopadhyay"],
-      "themes": ["Computational & data methods", "Plasma & fluid physics"],
-      "abstract": "The authors explain diffusion-model spectral bias in 2-D Navier–Stokes turbulence through a time- and wavenumber-resolved signal-to-noise crossover, testing predictions across 28 DDPMs and proposing a scheduler construction.",
-      "claimed_result": "The authors report that the crossover wavenumber tracks their analytical prediction within a few modes across 28 DDPMs, and that reverse diffusion recovers spectral bands in the predicted order.",
-      "evidence_type": "Theoretical and computational; 2-D Navier–Stokes setup tested with 28 DDPMs across seven forcings and four power-law scheduler exponents.",
-      "unique_caveat": "Spectral accuracy does not guarantee accurate fourth-order statistics; within a single schedule reconstruction error depends only weakly on step count.",
-      "refs": ["https://arxiv.org/abs/2612.16505", "https://arxiv.org/pdf/2612.16505v1"]
-    },
-    {
-      "id": "2612.16447",
-      "kind": "paper",
-      "title": "When quasiparticles are not enough: Emergent integrability and exact entanglement dynamics in noisy fermions",
-      "rank": 2,
-      "url": "https://arxiv.org/abs/2612.16447",
-      "arxiv_id": "2612.16447",
-      "arxiv_version": "1",
-      "published": "2026-12-10T09:44:17Z",
-      "categories": ["cond-mat.stat-mech", "cond-mat.quant-gas", "cond-mat.str-el", "hep-th", "quant-ph"],
-      "authors": ["Vincenzo Alba"],
-      "themes": ["Condensed matter & materials", "Quantum information", "Computational & data methods"],
-      "abstract": "The paper derives exact entanglement dynamics for periodically modulated noisy free fermions, relating diffusive-limit dynamics to Gaudin models and checking the entropy expansion against numerical simulations.",
-      "claimed_result": "The author derives a large-time entropy expansion from correlator clusters and identifies an integrable rational spin-1 Gaudin description for period 2; for general ν the corresponding rational su(ν) description is conjectured and checked for ν=3,4.",
-      "evidence_type": "Theoretical and computational; exact analysis of the ν-QSSEP model, with numerical checks.",
-      "unique_caveat": "The general-ν Gaudin correspondence is conjectural beyond the explicitly checked ν=3,4 cases, and the result concerns a specified noisy free-fermion model.",
-      "refs": ["https://arxiv.org/abs/2612.16447", "https://arxiv.org/pdf/2612.16447v1"]
-    },
-    {
-      "id": "2612.16341",
-      "kind": "paper",
-      "title": "Structure theorem and angle bound for transversal gates of quantum codes",
-      "rank": 3,
-      "url": "https://arxiv.org/abs/2612.16341",
-      "arxiv_id": "2612.16341",
-      "arxiv_version": "1",
-      "published": "2026-12-10T08:32:40Z",
-      "categories": ["quant-ph", "cond-mat.str-el", "hep-lat", "hep-th", "math-ph"],
-      "authors": ["Koki Ehara", "Junichi Haruna"],
-      "themes": ["Quantum information"],
-      "abstract": "For finite-dimensional quantum codes, the authors characterize logical actions of transversal diagonal gates through integer lattices, strengthen an Eastin–Knill condition, and prove a tight rotation-angle lower bound.",
-      "claimed_result": "The authors prove that logical actions of transversal diagonal gates form the Pontryagin dual of a code-projector-defined lattice quotient, and give a tight lower bound on total rotation angle in terms of logical phase difference and diagonal distance.",
-      "evidence_type": "Theoretical; mathematical results for arbitrary finite-dimensional quantum codes.",
-      "unique_caveat": "The result is a structural theorem and bound; the abstract does not report implementation benchmarks or performance on a particular code family.",
-      "refs": ["https://arxiv.org/abs/2612.16341", "https://arxiv.org/pdf/2612.16341v1"]
-    },
     {
       "id": "2612.15663",
       "kind": "paper",
       "title": "The MOND research program: A white paper on status and prospects",
-      "rank": 4,
+      "rank": 1,
       "url": "https://arxiv.org/abs/2612.15663",
       "arxiv_id": "2612.15663",
       "arxiv_version": "1",
       "published": "2026-12-09T19:00:05Z",
-      "categories": ["astro-ph.IM", "astro-ph.CO", "astro-ph.GA", "gr-qc", "hep-ph", "hep-th"],
-      "authors": ["Federico Lelli", "Luc Blanchet", "Françoise Combes", "W. J. G. de Blok", "Harry Desmond", "et al."],
-      "themes": ["Astrophysics", "Cosmology & gravitation"],
-      "abstract": "This white paper reviews empirical tests, theoretical models, simulations, successes, challenges, and prospects of MOND across scales from the Solar System to cosmology.",
-      "claimed_result": "The authors synthesize the MOND research program, including its low-acceleration scale and reported galaxy-scale regularities, and review the status of relativistic theories and numerical simulations; this is a review, not a new measurement.",
-      "evidence_type": "Review/white paper; synthesis of observational, theoretical, and simulation literature.",
-      "unique_caveat": "Conclusions depend on the models and evidence reviewed; the paper's breadth does not by itself resolve competing explanations of mass discrepancies.",
-      "refs": ["https://arxiv.org/abs/2612.15663", "https://arxiv.org/pdf/2612.15663v1"]
+      "updated": "2026-12-09T19:00:05Z",
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "gr-qc",
+        "hep-ph",
+        "hep-th"
+      ],
+      "authors": [
+        "Federico Lelli",
+        "Luc Blanchet",
+        "Françoise Combes",
+        "W. J. G. de Blok",
+        "Harry Desmond",
+        "Antonaldo Diaferio",
+        "Benoit Famaey",
+        "Jonathan Freundlich",
+        "Stacy McGaugh",
+        "Mordehai Milgrom",
+        "Tobias Mistele",
+        "Marcel S. Pawlowski",
+        "Elena Asencio",
+        "Will Barker",
+        "Michal Bílek",
+        "Anthony G. A. Brown",
+        "Graeme Candlish",
+        "Kyu-Hyun Chae",
+        "Øyvind Christiansen",
+        "Pierfrancesco Di Cintio",
+        "Francis Duey",
+        "Amel Durakovic",
+        "Stephan W. H. Eijt",
+        "Stefano Ettori",
+        "Eanna Flanagan",
+        "Hosein Haghi",
+        "Christopher Harvey-Hawes",
+        "Akram Hasani Zoonozi",
+        "Konstantin Haubner",
+        "Aurelien Hees",
+        "Xavier Hernandez",
+        "Michael Hilker",
+        "Zichen Hua",
+        "Mark Huisjes",
+        "Mariana P. Júlio",
+        "Jamie Kanehisa",
+        "Tahere Kashfi",
+        "Anastasiia Lazutkina",
+        "Steffen Mieske",
+        "Cezary Migaszewski",
+        "Giacomo Monari",
+        "Oliver Müller",
+        "Srikanth Nagesh",
+        "Roman Nagy",
+        "Luisa Ostorero",
+        "Jan Pflamm-Altenburg",
+        "Tom Richtler",
+        "Nikolaos Samaras",
+        "Emeric Seraille",
+        "Sofia L. Splawska",
+        "Will Sutherland",
+        "Yong Tian",
+        "Andreea Varasteanu",
+        "Paul M. Visser",
+        "David M. J. Vokrouhlický",
+        "Richard Woodard",
+        "Magda Arnaboldi",
+        "Indranil Banik",
+        "Giacomo Beccari",
+        "David Benisty",
+        "Olivier Bienaymé",
+        "Celine Boehm",
+        "Katherine Brown",
+        "Jean-Philippe Bruneton",
+        "Dmitry Budker",
+        "Martin Bureau",
+        "Mariano Cadoni",
+        "Marco Castellano",
+        "Laurent Chemin",
+        "Lodovico Coccato",
+        "Edvige Corbelli",
+        "Cédric Deffayet",
+        "Nathan Deg",
+        "Shantanu Desai",
+        "Francesco D'Eugenio",
+        "Robin Eappen",
+        "Riano Giribaldi",
+        "Andrea Giusti",
+        "Anaelle Halle",
+        "Lavinia Heisenberg",
+        "Rodrigo Ibata",
+        "Lorenzo Iorio",
+        "Gyulia I. G. Józsa",
+        "Justin Khoury",
+        "Marie Korsaga",
+        "Pavel Kroupa",
+        "Pengfei Li",
+        "Martín López Corredoira",
+        "Mario Mateo",
+        "Harsh Mathur",
+        "Emiliano Merlin",
+        "J. Christopher Mihos",
+        "David Nesvorny",
+        "Carlo Nipoti",
+        "Tom Oosterloo",
+        "Padelis Papadopoulos",
+        "Charalambos Pittordis",
+        "Lorenzo Pizzuti",
+        "Anastasia Ponomareva",
+        "Marina Rejkuba",
+        "Annie C. Robin",
+        "Mahmood Roshan",
+        "Ippocratis Saltas",
+        "Srdjan Samurović",
+        "Subir Sarkar",
+        "Riccardo Scarpa",
+        "James Schombert",
+        "Paolo Serra",
+        "Francesco Shankar",
+        "Gauri Sharma",
+        "Paul Shepherd",
+        "Constantinos Skordis",
+        "Amidou Sorgho",
+        "Kristine Spekkens",
+        "Nathaniel Starkman",
+        "Salvatore Taibi",
+        "Guillaume Thomas",
+        "Paolo Tozzi",
+        "Thijs van der Hulst",
+        "Erik Verlinde",
+        "Jenny Wagner",
+        "Arne Wickenbrock",
+        "Xufen Wu",
+        "Hongsheng Zhao",
+        "Tom Zlosnik"
+      ],
+      "themes": [
+        "Astrophysics",
+        "Cosmology & gravitation"
+      ],
+      "abstract": "This white paper reviews MOND’s low-acceleration explanation of galactic mass discrepancies, its empirical tests from Solar-System to cosmological scales, relativistic extensions, and simulation prospects.",
+      "claimed_result": "The authors synthesize evidence and theory across scales, emphasizing MOND’s successful galaxy-scale relations while identifying major tests for relativistic models and cosmological simulations.",
+      "evidence_type": "review; synthesis of observational tests, relativistic theories, and N-body/hydrodynamical simulations",
+      "unique_caveat": "This is a white-paper synthesis rather than a new measurement; the authors identify galaxy clusters and cosmology as unresolved tests, and describe the paradigm as under construction.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 3.197 (components: citations 2.197, cross_lists 1.000); Semantic Scholar current total 2 citations, 0 influential citations; 5 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 3.197,
+      "score_components": {
+        "citations": 2.197,
+        "cross_lists": 1.0
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 2,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 5,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.15663"
+      ],
+      "arxiv_comment": "346 pages, 58 figures, 10 tables"
     },
     {
-      "id": "2612.16542",
+      "id": "2612.16036",
       "kind": "paper",
-      "title": "What can a reservoir compute? Revealing computational structure from quantum dynamics",
+      "title": "Strings in AdS$_3$ beyond the tensionless point",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.16036",
+      "arxiv_id": "2612.16036",
+      "arxiv_version": "1",
+      "published": "2026-12-10T03:19:59Z",
+      "updated": "2026-12-10T03:19:59Z",
+      "categories": [
+        "hep-th"
+      ],
+      "authors": [
+        "Sergio Iguri",
+        "Nicolas Kovensky",
+        "Julian H. Toro"
+      ],
+      "themes": [
+        "Particle, nuclear & high-energy physics"
+      ],
+      "abstract": "The authors derive genus-zero correlators for spectrally flowed operators in the SL(2,R) WZW model by mapping their Ward identities and Knizhnik–Zamolodchikov equations to unflowed correlators.",
+      "claimed_result": "They claim an all-insertion, all-spectral-flow solution for bosonic strings in AdS3 with pure NS–NS flux, including a proof of a previously conjectured four-point formula.",
+      "evidence_type": "theoretical; analytic solution of local Ward identities and Knizhnik–Zamolodchikov equations in the SL(2,R) WZW worldsheet theory",
+      "unique_caveat": "The result is a genus-zero worldsheet calculation in the pure NS–NS AdS3 setting, not an observational test; the reduction is to unflowed correlators and has specific regularity conditions.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 2.079 (components: citations 1.386, influential_citations 0.693); Semantic Scholar current total 1 citation, 1 influential citation; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 2.079,
+      "score_components": {
+        "citations": 1.386,
+        "influential_citations": 0.693
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 1,
+        "cross_lists": 0,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.16036"
+      ],
+      "arxiv_comment": "98 pages, 4 figures. Companion paper to [2611.15070]"
+    },
+    {
+      "id": "2612.17294",
+      "kind": "paper",
+      "title": "Provably stable quantum thermal phases of matter",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.17294",
+      "arxiv_id": "2612.17294",
+      "arxiv_version": "1",
+      "published": "2026-12-10T18:50:59Z",
+      "updated": "2026-12-10T18:50:59Z",
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech",
+        "math-ph"
+      ],
+      "authors": [
+        "Chao Yin",
+        "Yaodong Li",
+        "Vedika Khemani",
+        "Tibor Rakovszky"
+      ],
+      "themes": [
+        "Quantum information",
+        "Condensed matter & materials"
+      ],
+      "abstract": "The authors prove low-temperature stability for a class of quantum stabilizer Hamiltonians under weak local perturbations, establishing free-energy analyticity, robust memory bottlenecks, and local-circuit equivalence of thermal states.",
+      "claimed_result": "A spacetime path-integral cluster expansion gives sufficient conditions for stability, covering the four-dimensional toric code and certain quantum LDPC codes.",
+      "evidence_type": "theoretical; rigorous cluster-expansion proof using a spacetime path-integral representation of the quantum partition function",
+      "unique_caveat": "The theorem applies only when the stated stabilizer/code conditions hold; the authors say it does not directly cover the 3D toric code, gapless phases, or several other memory models.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.886 (components: citations 1.386, cross_lists 0.500); Semantic Scholar current total 1 citation, 0 influential citations; 2 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.886,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.5
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 2,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.17294"
+      ],
+      "arxiv_comment": "75 pages, 12 figures"
+    },
+    {
+      "id": "2612.16762",
+      "kind": "paper",
+      "title": "A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.16762",
+      "arxiv_id": "2612.16762",
+      "arxiv_version": "1",
+      "published": "2026-12-10T13:39:15Z",
+      "updated": "2026-12-10T13:39:15Z",
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE",
+        "hep-th"
+      ],
+      "authors": [
+        "Jahed Abedi"
+      ],
+      "themes": [
+        "Cosmology & gravitation",
+        "Astrophysics"
+      ],
+      "abstract": "The author derives a non-Hawking exponential scale for high-frequency gravitational-wave energy reflected by a rotating Kerr black hole and tests the predicted mode amplitudes.",
+      "claimed_result": "For the dominant mode, the analysis predicts a finite reflection decay scale as Hawking temperature tends to zero; a fit at spin j=0.998 gives 7.87 times the Hawking temperature.",
+      "evidence_type": "theoretical; analytic high-frequency Kerr greybody/reflection calculation, with fitted decay scale and mode-amplitude ratios through (5,5); code and data are linked in the arXiv comment",
+      "unique_caveat": "The result concerns a fixed-spin, high-frequency calculation and a fit at j=0.998; it is not a gravitational-wave detection or a measurement of reflection from an astrophysical black hole.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.886 (components: citations 1.386, cross_lists 0.500); Semantic Scholar current total 1 citation, 0 influential citations; 2 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.886,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.5
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 2,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.16762"
+      ],
+      "arxiv_comment": "7 pages, 3 figures; Supplemental Material (8 pages) as ancillary file; code and data at https://github.com/jahedabedi/kerr-greybody-reflection"
+    },
+    {
+      "id": "2612.17150",
+      "kind": "paper",
+      "title": "Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds",
       "rank": 5,
-      "url": "https://arxiv.org/abs/2612.16542",
-      "arxiv_id": "2612.16542",
+      "url": "https://arxiv.org/abs/2612.17150",
+      "arxiv_id": "2612.17150",
       "arxiv_version": "1",
-      "published": "2026-12-10T11:05:36Z",
-      "categories": ["quant-ph", "cond-mat.dis-nn", "cs.ET", "cs.LG"],
-      "authors": ["Maxime Jeanfavre", "Danijela Marković", "Géraldine Haack"],
-      "themes": ["Quantum information", "Computational & data methods"],
-      "abstract": "The authors present an exact framework for graded information-processing capacities of state-affine reservoirs, deriving them from Lyapunov equations rather than long sampled trajectories and applying it to dissipative quantum reservoirs.",
-      "claimed_result": "The authors show that capacities and graded profiles for state-affine systems with independent inputs can be obtained at all input orders and delays from covariance matrices satisfying Lyapunov equations, then use the framework to expose regimes and limits in dissipative quantum reservoirs.",
-      "evidence_type": "Theoretical and computational; exact covariance/Lyapunov framework applied to dissipative quantum reservoirs.",
-      "unique_caveat": "The exact result is scoped to state-affine systems driven by independent inputs; the abstract does not establish equivalent closed-form capacity evaluation for arbitrary physical reservoirs.",
-      "refs": ["https://arxiv.org/abs/2612.16542", "https://arxiv.org/pdf/2612.16542v1"]
+      "published": "2026-12-10T17:26:36Z",
+      "updated": "2026-12-10T17:26:36Z",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "authors": [
+        "Allison M. McCarthy",
+        "Mary Anne Limbach",
+        "Andrew Vanderburg",
+        "Johanna M. Vos",
+        "Merle A. Schrader",
+        "Daniella Bardalez Gagliuffi",
+        "Matthew De Furio",
+        "Evert Nasedkin",
+        "Reza Ashtari",
+        "Kaylee Barrera",
+        "Kyle Franson",
+        "Matson Garza",
+        "Maggie Ju",
+        "Brooke Kotten",
+        "Melinda Soares-Furtado"
+      ],
+      "themes": [
+        "Astrophysics"
+      ],
+      "abstract": "Using JWST near-infrared time series for young Orion substellar objects, the authors find variability in 29 of 36 dual-band targets and possible rotational periods for 14.",
+      "claimed_result": "The authors report variability down to estimated 2.9-Jupiter-mass objects and tentative evidence for a positive mass–period relation in this roughly 1-Myr population.",
+      "evidence_type": "observational; JWST GO 8155 monitoring at 1.6 and 2.5 μm, focusing on 36 dual-band sources and 15 additional single-band targets",
+      "unique_caveat": "Variability may be rotational, magnetic/accretion-driven, or caused by circum-substellar material; the mass–period relation is tentative and the authors call for longer continuous monitoring.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.636 (components: citations 1.386, cross_lists 0.250); Semantic Scholar current total 1 citation, 0 influential citations; 1 cross-list. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.636,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.25
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 1,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.17150"
+      ],
+      "arxiv_comment": "This paper is part of the ApJ Letters Focus Issue \"The First JWST Time Domain Monitoring of the Orion Nebula Cluster.\" 32 pages, 17 figures. Submitted to ApJL"
     },
     {
-      "id": "2612.16183",
+      "id": "2612.17148",
       "kind": "paper",
-      "title": "Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum",
+      "title": "Asymptotic structure of Galilean AdS$_3$ gravity",
       "rank": 6,
-      "url": "https://arxiv.org/abs/2612.16183",
-      "arxiv_id": "2612.16183",
+      "url": "https://arxiv.org/abs/2612.17148",
+      "arxiv_id": "2612.17148",
       "arxiv_version": "1",
-      "published": "2026-12-10T06:06:34Z",
-      "categories": ["astro-ph.CO", "astro-ph.GA", "gr-qc", "hep-ph"],
-      "authors": ["Jianhao Wu", "Tsang Keung Chan", "Samuel Lange", "Haina Huang"],
-      "themes": ["Cosmology & gravitation", "Astrophysics"],
-      "abstract": "Using blue-tilted simulations and existing bounds, the authors argue that a small-scale-enhanced primordial spectrum can reproduce the high inferred concentrations of perturbers in two strong-lensing systems and restrict a parameter band.",
-      "claimed_result": "The authors report that their blue-tilted primordial-power-spectrum simulations reproduce the concentrations inferred for J0946+1006 and B1938+666 within 1σ, and combine lensing lower bounds with Milky Way dwarf and Lyman-α upper limits to delimit a parameter band.",
-      "evidence_type": "Theoretical and computational; semi-analytic concentration–mass modeling, simulations, and constraints from two strong lenses plus dwarf-galaxy and Lyman-α limits.",
-      "unique_caveat": "The fit is model-dependent and based on two lens systems; the abstract does not establish the proposed spectrum as a unique explanation.",
-      "refs": ["https://arxiv.org/abs/2612.16183", "https://arxiv.org/pdf/2612.16183v1"]
+      "published": "2026-12-10T17:23:43Z",
+      "updated": "2026-12-10T17:23:43Z",
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "authors": [
+        "Luis Avilés",
+        "Oscar Fuentealba",
+        "Diego Hidalgo",
+        "Pablo Rodríguez"
+      ],
+      "themes": [
+        "Cosmology & gravitation"
+      ],
+      "abstract": "The authors construct the asymptotic symmetry algebra and conserved charges for non-relativistic three-dimensional AdS gravity formulated with a doubly extended Newton–Hooke algebra.",
+      "claimed_result": "They find an infinite-dimensional Maxwell-algebra extension, a flat-limit extended Bargmann algebra, and a Cardy-like entropy formula for G-thermal states under a specified ground-state assumption.",
+      "evidence_type": "theoretical; Chern–Simons formulation, canonical asymptotic-symmetry analysis, and holographic state counting",
+      "unique_caveat": "The entropy recovery depends on treating the thermal Newton–Cartan geometry as the ground state of the sector; the work is a formal result within the proposed asymptotic setup.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.636 (components: citations 1.386, cross_lists 0.250); Semantic Scholar current total 1 citation, 0 influential citations; 1 cross-list. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.636,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.25
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 1,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.17148"
+      ],
+      "arxiv_comment": "37 pages, no figures"
     },
     {
-      "id": "2612.16108",
+      "id": "2612.16534",
       "kind": "paper",
-      "title": "Localized states in degenerate single- and many-body subspaces via constrained $\\ell_1$ minimization",
+      "title": "The Tasaki-Crooks fluctuation theorem for the heavy Fermi polaron",
       "rank": 7,
-      "url": "https://arxiv.org/abs/2612.16108",
-      "arxiv_id": "2612.16108",
+      "url": "https://arxiv.org/abs/2612.16534",
+      "arxiv_id": "2612.16534",
       "arxiv_version": "1",
-      "published": "2026-12-10T04:43:03Z",
-      "categories": ["cond-mat.str-el", "cond-mat.mes-hall", "cond-mat.quant-gas", "physics.comp-ph"],
-      "authors": ["Matheus de Sousa", "Wei Ku"],
-      "themes": ["Condensed matter & materials", "Computational & data methods"],
-      "abstract": "The authors formulate localized-state discovery in degenerate subspaces as constrained $\\ell_1$ minimization and demonstrate it for flat bands, an interacting Bose–Hubbard model, and a fractional quantum Hall-like manifold.",
-      "claimed_result": "The authors show that iteratively reweighted least squares recovers compact localized states and many-body configuration classes in the tested models, and returns Gaussian coherent states where compact states do not exist.",
-      "evidence_type": "Computational; IRLS, with exact diagonalization for the interacting sawtooth Bose–Hubbard example.",
-      "unique_caveat": "Demonstrations cover selected model systems; the abstract does not establish scaling or robustness for large generic interacting systems.",
-      "refs": ["https://arxiv.org/abs/2612.16108", "https://arxiv.org/pdf/2612.16108v1"]
+      "published": "2026-12-10T10:59:43Z",
+      "updated": "2026-12-10T10:59:43Z",
+      "categories": [
+        "cond-mat.quant-gas",
+        "cond-mat.stat-mech"
+      ],
+      "authors": [
+        "Tobias Krom",
+        "Michael Rautenberg",
+        "Olivier Bleu",
+        "Eugen Dizer",
+        "Eleonora Lippi",
+        "Tilman Enss",
+        "Richard Schmidt",
+        "Manfred Salmhofer",
+        "Lauriane Chomaz",
+        "Matthias Weidemüller"
+      ],
+      "themes": [
+        "Condensed matter & materials"
+      ],
+      "abstract": "In a cesium-impurity/lithium-Fermi-gas experiment, the authors identify injection and ejection spectroscopy as forward and reverse processes and test the Tasaki–Crooks work-distribution relation.",
+      "claimed_result": "Measured work distributions satisfy the fluctuation theorem across a broad interaction range, allowing extraction of the polaron free energy consistent with static-impurity theory.",
+      "evidence_type": "experimental; injection/ejection spectroscopy of cesium impurities in a degenerate lithium Fermi gas",
+      "unique_caveat": "The demonstration is in a specific impurity-mixture platform; the abstract gives no uncertainty budget, so quantitative precision and transfer to other many-body systems cannot be assessed from the abstract alone.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.636 (components: citations 1.386, cross_lists 0.250); Semantic Scholar current total 1 citation, 0 influential citations; 1 cross-list. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.636,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.25
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 1,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.16534"
+      ]
     },
     {
-      "id": "2612.16078",
+      "id": "2612.17309",
       "kind": "paper",
-      "title": "QCD on Rotating Lattice with Wilson-Dirac Fermions",
+      "title": "Coherent-core simulation for quantum dynamics",
       "rank": 8,
-      "url": "https://arxiv.org/abs/2612.16078",
-      "arxiv_id": "2612.16078",
+      "url": "https://arxiv.org/abs/2612.17309",
+      "arxiv_id": "2612.17309",
       "arxiv_version": "1",
-      "published": "2026-12-10T04:08:54Z",
-      "categories": ["hep-lat", "hep-ph", "hep-th", "nucl-th"],
-      "authors": ["Ji-Chong Yang", "Xu-Guang Huang"],
-      "themes": ["Particle, nuclear & high-energy physics", "Computational & data methods"],
-      "abstract": "Lattice simulations with two dynamical Wilson–Dirac flavors and imaginary angular velocity examine rotation-dependent QCD phase behavior, condensates, and angular-momentum observables.",
-      "claimed_result": "The authors report that inferred real rotation strengthens confinement and chiral symmetry breaking, with condensate and Polyakov-loop changes tracking local linear velocity, and map phase boundaries using the simulated imaginary angular velocity.",
-      "evidence_type": "Computational; lattice QCD with $N_f=2$ dynamical Wilson–Dirac fermions, Dirichlet boundary conditions, and imaginary angular velocity.",
-      "unique_caveat": "The study uses imaginary angular velocity to infer real-rotation behavior, and its results are tied to the stated lattice action and boundary condition.",
-      "refs": ["https://arxiv.org/abs/2612.16078", "https://arxiv.org/pdf/2612.16078v1"]
+      "published": "2026-12-10T18:55:26Z",
+      "updated": "2026-12-10T18:55:26Z",
+      "categories": [
+        "quant-ph"
+      ],
+      "authors": [
+        "Pablo Bermejo",
+        "M. Cerezo"
+      ],
+      "themes": [
+        "Quantum information",
+        "Computational & data methods"
+      ],
+      "abstract": "The authors introduce coherent-core simulation, which preserves full quantum dynamics in a quantity-relevant subsystem while modeling the rest of a system at lower computational cost.",
+      "claimed_result": "They propose combining effective fields, stochastic trajectories, compressed quantum states, and simulations of multiple coherent subsystems to tailor dynamical calculations to observables.",
+      "evidence_type": "computational; a proposed quantum-dynamics simulation framework and its component approximation strategies",
+      "unique_caveat": "The abstract introduces a general framework but does not give quantitative accuracy or scaling benchmarks; performance depends on selecting a coherent core relevant to the target observable.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.386 (components: citations 1.386); Semantic Scholar current total 1 citation, 0 influential citations; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.386,
+      "score_components": {
+        "citations": 1.386
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 0,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.17309"
+      ],
+      "arxiv_comment": "7+6 pages, 2 figures, 1+1 tables"
+    },
+    {
+      "id": "2612.17283",
+      "kind": "paper",
+      "title": "Coherent-core simulation of out-of-time-order correlators",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.17283",
+      "arxiv_id": "2612.17283",
+      "arxiv_version": "1",
+      "published": "2026-12-10T18:46:24Z",
+      "updated": "2026-12-10T18:46:24Z",
+      "categories": [
+        "quant-ph"
+      ],
+      "authors": [
+        "Pablo Bermejo",
+        "M. Cerezo"
+      ],
+      "themes": [
+        "Quantum information",
+        "Computational & data methods"
+      ],
+      "abstract": "The authors apply coherent-core simulation to first- and second-order out-of-time-order correlators for circuits run on Google’s Willow processor, reporting improved signal-to-noise and lower classical runtime than cited baselines.",
+      "claimed_result": "They report SNR 13.93 for 40-qubit first-order OTOCs and reproduce 65-qubit second-order fluctuations against experimental data, challenging prior estimates of simulation cost and quantum advantage.",
+      "evidence_type": "computational; coherent-core classical simulations benchmarked against reported Willow measurements and prior classical simulations",
+      "unique_caveat": "The comparison depends on the selected OTOCs and benchmark protocol; the authors specifically note finite Pauli averages in the original benchmark and argue that quantum-advantage claims need reassessment.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.386 (components: citations 1.386); Semantic Scholar current total 1 citation, 0 influential citations; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.386,
+      "score_components": {
+        "citations": 1.386
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 0,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.17283"
+      ],
+      "arxiv_comment": "13+9 pages, 8+8 figures, 1+6 tables"
+    },
+    {
+      "id": "2612.17063",
+      "kind": "paper",
+      "title": "Null octagon as hole gas",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.17063",
+      "arxiv_id": "2612.17063",
+      "arxiv_version": "1",
+      "published": "2026-12-10T16:39:10Z",
+      "updated": "2026-12-10T16:39:10Z",
+      "categories": [
+        "hep-th"
+      ],
+      "authors": [
+        "A. V. Belitsky"
+      ],
+      "themes": [
+        "Particle, nuclear & high-energy physics"
+      ],
+      "abstract": "The author models the null octagon correlator in planar N=4 super-Yang–Mills as coupled flux tubes whose GKP-hole excitations form an exactly solvable Gaussian ensemble.",
+      "claimed_result": "The framework yields exact energy-mode variances and the double logarithm at arbitrary coupling, and reduces single logarithms to a non-perturbative crossing-bootstrap gauge-fixing principle with four-loop predictions for other heavy correlators.",
+      "evidence_type": "theoretical; integrability/flux-tube dynamics, crossing relations, and an exactly solvable Gaussian ensemble",
+      "unique_caveat": "The claims are analytic predictions in planar N=4 super-Yang–Mills and rely on the proposed flux-tube/crossing-bootstrap framework; the four-loop statements are predictions, not measurements.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_evidence": "Collector score 1.386 (components: citations 1.386); Semantic Scholar current total 1 citation, 0 influential citations; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.",
+      "score": 1.386,
+      "score_components": {
+        "citations": 1.386
+      },
+      "signal_values": {
+        "semantic_scholar_citations": 1,
+        "semantic_scholar_influential_citations": 0,
+        "cross_lists": 0,
+        "hugging_face_upvotes": null,
+        "hacker_news_points": null,
+        "hacker_news_comments": null
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.17063"
+      ],
+      "arxiv_comment": "70 pages, 2 figures"
     }
   ]
 }

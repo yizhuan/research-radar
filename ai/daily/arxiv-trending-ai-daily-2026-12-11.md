@@ -1,113 +1,134 @@
 # arXiv Trending AI — 2026-12-11 announcement batch
 
-Eight notable papers from the configured AI corpus, led by efficient diffusion-language conversion and a second cluster on grounded multimodal and embodied systems. The agenda moves from generative modeling and bandit theory to video evidence, robot manipulation, and long-horizon editing. This is an inferred ranking: arXiv has no official trending chart, and very recent papers have limited citation evidence.
+Ten papers from the configured AI corpus, led by strong Hugging Face attention for a latent-knowledge review and a programming-based image-diffusion method; robotics and coding-agent evaluation also stand out. Spoken agenda: knowledge access, controllable generation, embodied learning, and what today’s benchmarks still fail to settle. This ordering is inferred—arXiv has no official trending chart—and citation evidence is limited for papers this recent; zero citations do not imply low importance.
 
 ## Top papers (ranked)
 
-### 1. [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310)
-- **Abstract:** SC-dLLM converts pretrained autoregressive language models to blockwise semi-continuous diffusion generation and reports improvements over its initializers and comparison systems on seven benchmarks.
-- **Authors:** Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang
-- **arXiv:** `2612.16310v1` (published 2026-12-10T08:07:35Z; categories: `cs.CL`)
-- **Evidence for ranking:** Collector score 3.296, entirely from its Hugging Face upvote component; the Hugging Face Papers page recorded 2 upvotes and 1 comment on 2026-12-11. This is the strongest attention signal in this pool.
-- **Claimed contribution:** The authors introduce low-data conversion to semi-continuous blockwise generation, reporting a 7B conversion using about 1.1B additional tokens and benchmark gains; source: arXiv abstract.
-- **Caveat:** The abstract reports results for 1.5B and 7B models on seven benchmarks; it does not establish performance across other model families, sizes, or tasks.
+### 1. [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246)
+- **Abstract:** The paper defines latent knowledge as learned information that may not be reliably expressed or used, reviews how to identify, elicit, transfer, and evaluate it, and outlines unresolved questions for models and agents.
+- **Authors:** Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui, Yixin Xiang, et al.
+- **arXiv:** `2612.17246v1` (published 2026-12-10T18:25:25Z; categories: `cs.CV`)
+- **Evidence for ranking:** Supplied collector score 14.838 (components: HF upvotes 13.292; code stars 1.546); Hugging Face Papers showed 83 upvotes and the linked repository had 21 stars. Cross-lists: 0; Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors propose an access-condition framing for latent knowledge and synthesize behavioral, probing, causal-intervention, transfer, and evaluation evidence; source: arXiv abstract and full-text sections 1–7.
+- **Caveat:** The review emphasizes that answer changes alone cannot establish knowledge access: prompts, learned readouts, and donor-model clues can confound attribution; validating perceptual and action knowledge is also unresolved.
 - **Announcement type:** new submission, 2026-12-11 announcement batch
-- **Themes:** Training & adaptation, Efficient inference & systems
+- **Themes:** Interpretability, Retrieval & knowledge, Agents & reasoning
 
-### 2. [Asymptotically optimal regret in stochastic bandits via log-optimal asymptotic e-values](https://arxiv.org/abs/2612.15875)
-- **Abstract:** The paper characterizes when an anytime stochastic-bandit policy can attain the Burnetas–Katehakis asymptotic regret lower bound through the existence and growth rates of asymptotic e-processes.
-- **Authors:** Aaditya Ramdas
-- **arXiv:** `2612.15875v1` (published 2026-12-09T22:45:09Z; categories: `stat.ML`, `cs.GT`, `cs.IT`, `cs.LG`, `eess.SP`, `math.ST`)
-- **Evidence for ranking:** Collector score 1.0, entirely from 5 cross-list categories at 0.25 each; no Hugging Face or Hacker News engagement was recorded for this candidate. Placement reflects breadth across the configured ML corpus, not observed popularity.
-- **Claimed contribution:** The author proves an if-and-only-if connection between optimal anytime bandit regret and a two-arm asymptotic e-process, and characterizes attainable growth rates for known and unknown alternatives; source: arXiv abstract.
-- **Caveat:** The result concerns stochastic bandits under the stated consistency and nonzero-information assumptions; the abstract notes that a supremal asymptotic growth rate need not be attainable.
+### 2. [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346)
+- **Abstract:** Code as Pixels uses a coding agent to edit decoded intermediate pixels and denoises only changed regions, aiming to make frozen image-diffusion models more controllable for text, layout, and iterative edits.
+- **Authors:** Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, et al.
+- **arXiv:** `2612.17346v1` (published 2026-12-10T18:59:58Z; categories: `cs.CV`)
+- **Evidence for ranking:** Supplied collector score 13.061 (HF upvotes 10.397; code stars 2.664); Hugging Face Papers showed 31 upvotes and the linked repository had 205 stars. Cross-lists: 0; Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report open-source state-of-the-art results on six of seven text-to-image benchmarks and multi-turn editing with frozen models; their paper evaluates four generator backbones across 1,414 benchmarks.
+- **Caveat:** The authors state that multi-round calls to an external vision-language agent add latency, edit quality depends on its visual grounding, and the current pipeline handles static 2D images rather than video or 3D scenes.
 - **Announcement type:** new submission, 2026-12-11 announcement batch
-- **Themes:** Statistical decision theory
+- **Themes:** Multimodal & vision-language, Agents & reasoning
 
-### 3. [Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction](https://arxiv.org/abs/2612.16505)
-- **Abstract:** For 2-D Navier–Stokes turbulence, the authors derive a wavenumber- and time-dependent signal-to-noise crossover that predicts the order in which diffusion models reconstruct spectral bands, and test it across 28 DDPMs.
-- **Authors:** Leonard Lupin-Jimenez, Tao Sato-Perry, Anish Sambamurthy, Ashesh Chattopadhyay
-- **arXiv:** `2612.16505v1` (published 2026-12-10T10:30:48Z; categories: `physics.comp-ph`, `cs.LG`, `physics.flu-dyn`, `physics.geo-ph`, `stat.ML`)
-- **Evidence for ranking:** Collector score 1.0 from 4 cross-list categories at 0.25 each; no external HF/HN engagement was recorded for this candidate. It ranks on cross-category relevance and a reported 28-model test, not citation momentum.
-- **Claimed contribution:** The authors define a crossover wavenumber from the noised spectrum and show that its trajectory predicts spectral reconstruction order, while proposing a scheduler construction to match per-band budgets; source: arXiv abstract.
-- **Caveat:** The study is specific to 2-D turbulence and the abstract cautions that spectral accuracy need not extend to fourth-order statistics; within-schedule error dependence on step count is also described as weak.
-- **Announcement type:** new submission, 2026-12-11 announcement batch
-- **Themes:** Training & adaptation
-
-### 4. [Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards](https://arxiv.org/abs/2612.16076)
-- **Abstract:** Video-CER trains video question-answering policies to cite supporting temporal segments using sufficiency and necessity counterfactual rewards, without temporal annotations, and reports gains on grounded VideoQA benchmarks.
-- **Authors:** Yeyao Tao, Liaoyaqi Wang, Elias Stengel-Eskin, Hong Xu
-- **arXiv:** `2612.16076v1` (published 2026-12-10T04:03:17Z; categories: `cs.CV`, `cs.AI`, `cs.CL`, `cs.LG`)
-- **Evidence for ranking:** Collector score 0.75, entirely from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded for this candidate. The ranking signal is cross-field relevance rather than attention evidence.
-- **Claimed contribution:** The authors apply GRPO with a frozen evidence scorer and report grounded-answer accuracy gains of 7.6 points on NExT-GQA and 7.2 points on ReXTime over the base model; source: arXiv abstract.
-- **Caveat:** The reward depends on a frozen evidence scorer, and the reported gains are benchmark results; the abstract does not establish robustness beyond those evaluation settings.
-- **Announcement type:** new submission, 2026-12-11 announcement batch
-- **Themes:** Evaluation & benchmarks, Multimodal & vision-language
-
-### 5. [REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation](https://arxiv.org/abs/2612.16579)
-- **Abstract:** REUSE combines vision-language grasp-affordance judgments, reinforcement-learning teachers, and a distilled VLA policy to decide whether and how to regrasp a tool for its instructed use, evaluated in simulation on three tools.
-- **Authors:** Wolin Liang, Yirui Yuan, Chenxu Zhang, Zhoutou Liu, Yang Gao
-- **arXiv:** `2612.16579v1` (published 2026-12-10T11:38:35Z; categories: `cs.RO`, `cs.AI`, `cs.CV`, `cs.LG`)
-- **Evidence for ranking:** Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Ranking reflects overlap across robotics, vision, and ML and an evaluated task-conditioned manipulation setup.
-- **Claimed contribution:** The authors report that judging before regrasping improves simulated hammer and pencil use success to 99.7% and 89.7%, respectively, while the learned VLA step succeeds at 97.0% and 75.9%; source: arXiv abstract.
-- **Caveat:** The benchmark covers three simulated tools; pencil performance is sensitive to the wrist view, and self-executed VLA results are below the planner-assisted figures.
-- **Announcement type:** new submission, 2026-12-11 announcement batch
-- **Themes:** Robotics & control, Multimodal & vision-language
-
-### 6. [STARFlow Policy: Learning Robot Actions with Normalizing Flows](https://arxiv.org/abs/2612.16334)
-- **Abstract:** STARFlow Policy uses autoregressive normalizing flows to model chunks of continuous robot actions, combining exact chunk likelihoods with language-conditioned subtasks and a joint policy ratio for reinforcement learning.
-- **Authors:** Ruichen Deng, Mutian Tong, Qinyu Zhao, Wanxi Dong, Yong-Hyun Park, et al.
-- **arXiv:** `2612.16334v1` (published 2026-12-10T08:23:51Z; categories: `cs.RO`, `cs.AI`, `cs.CV`, `cs.LG`)
-- **Evidence for ranking:** Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Placement reflects robotics/AI/vision/ML breadth and evaluation on handover, drawer manipulation, and humanoid control.
-- **Claimed contribution:** The authors report reward fine-tuning gains on bimanual block handover and demonstrations on a physical arm and simulated humanoid; source: arXiv abstract.
-- **Caveat:** The abstract names a small set of task demonstrations and does not establish generalization across robot platforms or manipulation settings.
+### 3. [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918)
+- **Abstract:** MiDiVLA learns multi-scale latent actions from unlabeled internet video and uses them as pseudo-labels for vision-language-action pretraining, reporting gains in simulation and on four real-world Franka manipulation tasks.
+- **Authors:** Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang, et al.
+- **arXiv:** `2612.16918v1` (published 2026-12-10T15:22:19Z; categories: `cs.CV`, `cs.RO`)
+- **Evidence for ranking:** Supplied collector score 12.630 (HF upvotes 10.751; code stars 1.629; cross-list component 0.250); Hugging Face Papers showed 35 upvotes, the linked repository had 25 stars, and the paper is cross-listed in `cs.RO`. Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report that their coarsest-scale degeneration constraint and temporal-composition branch improve downstream manipulation; with EgoDex pretraining, average success rises from 52.1% to 64.6% in SimplerEnv and from 38.7% to 61.7% on the evaluated Franka tasks.
+- **Caveat:** The authors bound the evidence to a fixed quantized hierarchy and a finite set of embodiments and tasks; their conclusion calls for broader video distributions and robot platforms.
 - **Announcement type:** new submission, 2026-12-11 announcement batch
 - **Themes:** Robotics & control, Training & adaptation
 
-### 7. [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683)
-- **Abstract:** FORM-HOI contributes 43.6 hours of markerless multiview recordings of 50 people using 96 objects, an automated 4D annotation pipeline, and evaluations for reconstruction, forecasting, and simulated humanoid policy learning.
-- **Authors:** Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, et al.
-- **arXiv:** `2612.15683v1` (published 2026-12-09T19:01:28Z; categories: `cs.CV`, `cs.AI`, `cs.GR`, `cs.RO`)
-- **Evidence for ranking:** Collector score 0.75 from 3 cross-list categories at 0.25 each. Its HF Papers listing was featured on 2026-12-11 with 0 upvotes and 1 comment; zero votes are not evidence of low research value. The ranking is also supported by broad AI/vision/robotics coverage.
-- **Claimed contribution:** The authors report centimeter-level agreement with marker-based motion capture and improvements to cross-domain reconstruction/forecasting and simulated humanoid policy learning; source: arXiv abstract.
-- **Caveat:** The described robot policies are learned and evaluated in physics simulation; real-world robot validation is not reported in the abstract.
+### 4. [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984)
+- **Abstract:** Search-Engine Bench tests coding agents on 47 realistic search-stack tasks with private held-out queries, and finds persistent difficulty adapting to task requirements, balancing quality and cost, using feedback, and generalizing.
+- **Authors:** Jianlyu Chen, Bingyu Yan, Haoran Jin, Niklas Muennighoff, Jianjin Zhang, et al.
+- **arXiv:** `2612.16984v1` (published 2026-12-10T15:59:56Z; categories: `cs.IR`, `cs.AI`, `cs.CL`)
+- **Evidence for ranking:** Supplied collector score 12.467 (HF upvotes 10.204; code stars 1.763; cross-list component 0.500); Hugging Face Papers showed 29 upvotes, the linked repository had 33 stars, and the paper is cross-listed in two configured AI categories. Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors introduce a 47-task benchmark spanning search pipelines, backbone training, and retrieval-augmented generation, with public validation and isolated private-query evaluation; source: arXiv abstract.
+- **Caveat:** The reported evidence is benchmark-based and does not establish coding-agent reliability across all production search stacks or operating constraints.
 - **Announcement type:** new submission, 2026-12-11 announcement batch
-- **Themes:** Data & synthetic data, Robotics & control, Multimodal & vision-language
+- **Themes:** Agents & reasoning, Evaluation & benchmarks, Retrieval & knowledge
 
-### 8. [ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns](https://arxiv.org/abs/2612.16323)
-- **Abstract:** ForceEdit combines a debiased self-forcing update with constant-memory progressive anchor blending to reduce drift in multi-turn rectified-flow image editing, reporting tests across 11 open-weight editors and extension to video editing.
-- **Authors:** Chia-Ming Lee, Ming-Ching Chang, Xin Li, Yu-Lun Liu, Chih-Chung Hsu
-- **arXiv:** `2612.16323v1` (published 2026-12-10T08:17:32Z; categories: `cs.CV`, `cs.GR`, `cs.LG`, `cs.MM`)
-- **Evidence for ranking:** Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Placement is based on the multi-category signal and the scale of its reported 11-editor evaluation, not demonstrated popularity.
-- **Claimed contribution:** The authors report stable preserve-heavy and consecutive active editing up to 1,000 turns, with zero-shot transfer to 3D video editing up to 100 active turns; source: arXiv abstract.
-- **Caveat:** The 1,000-turn claim concerns image editing; the abstract reports video transfer for 100 active turns, not 1,000, and evaluation is on 11 open-weight editors.
+### 5. [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)
+- **Abstract:** PyRUA-Coder represents robot actions as executable code with residual contextual annotations, and the authors report lower token use and real-time performance across simulation benchmarks plus zero-shot transfer to a physical dual-arm robot.
+- **Authors:** Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, et al.
+- **arXiv:** `2612.17172v1` (published 2026-12-10T17:37:58Z; categories: `cs.RO`)
+- **Evidence for ranking:** Supplied collector score 11.736, entirely from the HF-upvote component; Hugging Face Papers showed 49 upvotes. Code stars: 0; cross-lists: 0; Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report 18–45× lower token consumption than an equally sized reasoning agent across five simulation benchmarks and 57.1% success on RoboTwin 2.0, then describe zero-shot real-time operation on an unseen physical dual-arm robot; source: arXiv abstract.
+- **Caveat:** Training is exclusively in simulation; physical transfer is demonstrated on one robot, so broader real-world generalization remains unestablished.
 - **Announcement type:** new submission, 2026-12-11 announcement batch
-- **Themes:** Multimodal & vision-language, Efficient inference & systems, Training & adaptation
+- **Themes:** Robotics & control, Agents & reasoning, Efficient inference & systems
+
+### 6. [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335)
+- **Abstract:** ReMemSplat retrieves prior Gaussian and token memories while processing image chunks, aiming to reduce redundant 3D reconstruction and prevent new observations from degrading previously reconstructed regions.
+- **Authors:** Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung, et al.
+- **arXiv:** `2612.17335v1` (published 2026-12-10T18:59:32Z; categories: `cs.CV`)
+- **Evidence for ranking:** Supplied collector score 11.442 (HF upvotes 9.997; code stars 1.445); Hugging Face Papers showed 27 upvotes and the linked repository had 17 stars. Cross-lists: 0; Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report that the two-memory retrieval and streaming token refinement outperform offline and streaming baselines across five datasets, scale to sequences that exhaust offline methods’ memory, and support continual scene updates; source: arXiv abstract.
+- **Caveat:** The reported evaluation covers five datasets and the paper’s streaming reconstruction settings; broader scene and sensor conditions are not established by the abstract.
+- **Announcement type:** new submission, 2026-12-11 announcement batch
+- **Themes:** Efficient inference & systems, Multimodal & vision-language
+
+### 7. [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336)
+- **Abstract:** A coding agent converts a text-requested event change into target point tracks, a track-conditioned video model renders the edit, and a fresh agent session reviews the result while preserving unchanged tracks.
+- **Authors:** Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, et al.
+- **arXiv:** `2612.17336v1` (published 2026-12-10T18:59:33Z; categories: `cs.CV`, `cs.AI`)
+- **Evidence for ranking:** Supplied collector score 11.413 (HF upvotes 9.534; code stars 1.629; cross-list component 0.250); Hugging Face Papers showed 23 upvotes, the linked repository had 25 stars, and the paper is cross-listed in `cs.AI`. Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report improved edit accuracy and preservation over open and commercial video editors on edits to actions, interactions, and physical events; source: arXiv abstract.
+- **Caveat:** The paper’s evidence is limited to the reported event-edit experiments; the workflow also relies on track measurement and a user-approved revision loop rather than establishing autonomous general-purpose video editing.
+- **Announcement type:** new submission, 2026-12-11 announcement batch
+- **Themes:** Multimodal & vision-language, Agents & reasoning
+
+### 8. [StruC: Structured SVG Generation via Contour Latent Flow](https://arxiv.org/abs/2612.15910)
+- **Abstract:** StruC represents vector graphics with ordered contour occupancy and local geometry/appearance fragments, then generates editable SVGs using structured latent flow.
+- **Authors:** Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang
+- **arXiv:** `2612.15910v1` (published 2026-12-09T23:44:46Z; categories: `cs.CV`, `cs.GR`)
+- **Evidence for ranking:** Supplied collector score 11.001 (HF upvotes 10.751; cross-list component 0.250); Hugging Face Papers showed 35 upvotes and the paper is cross-listed in `cs.GR`. Code stars: 0; Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report better structural recovery and editability than evaluated baselines on SVG-Stack while maintaining raster fidelity and efficient inference; source: arXiv abstract.
+- **Caveat:** The abstract reports evaluation on SVG-Stack; performance across other vector-graphics datasets and authoring conventions remains unestablished.
+- **Announcement type:** new submission, 2026-12-11 announcement batch
+- **Themes:** Multimodal & vision-language, Training & adaptation
+
+### 9. [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)
+- **Abstract:** WM4VLA forecasts the visual observation expected when a robot finishes executing its current action chunk, then plans the next chunk from that forecast to reduce stale-observation errors.
+- **Authors:** Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, et al.
+- **arXiv:** `2612.17132v1` (published 2026-12-10T17:13:33Z; categories: `cs.RO`, `cs.AI`, `cs.CV`)
+- **Evidence for ranking:** Supplied collector score 10.932 (HF upvotes 8.987; code stars 1.445; cross-list component 0.500); Hugging Face Papers showed 19 upvotes, the linked repository had 17 stars, and the paper is cross-listed in two configured AI categories. Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report reducing world-model latency from 4.18 seconds to 31.3 milliseconds on an RTX 4090 and outperforming asynchronous VLA baselines in simulation and a real conveyor-picking task; source: arXiv abstract.
+- **Caveat:** Real-world evaluation is described for one dynamic conveyor-picking task; results do not yet establish generalization across robot platforms and operating environments.
+- **Announcement type:** new submission, 2026-12-11 announcement batch
+- **Themes:** Robotics & control, Efficient inference & systems
+
+### 10. [JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models](https://arxiv.org/abs/2612.16321)
+- **Abstract:** JoyAI-Retail-VL is a family of retail-focused multimodal models in 4B, 27B, and 35B-A3B configurations, trained with domain data and deployment-oriented methods for capability, latency, and cost trade-offs.
+- **Authors:** Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang, Yong Liu, et al.
+- **arXiv:** `2612.16321v1` (published 2026-12-10T08:14:58Z; categories: `cs.CV`)
+- **Evidence for ranking:** Supplied collector score 10.397, entirely from the HF-upvote component; Hugging Face Papers showed 31 upvotes. Code stars: 0; cross-lists: 0; Semantic Scholar citations: 0 at the signal snapshot.
+- **Claimed contribution:** The authors report that the 27B model ranks first on their 11-category, 59-test-set, 13,109-question in-house benchmark and that all three sizes outperform size-matched open-weight baselines on general and retail tasks; source: arXiv abstract.
+- **Caveat:** The headline benchmark is developed in-house and the paper reports deployment within the authors’ organization; independent evaluation is not provided in the abstract.
+- **Announcement type:** new submission, 2026-12-11 announcement batch
+- **Themes:** Multimodal & vision-language, Training & adaptation, Efficient inference & systems
 
 ## Trending Research Themes
 
-- **Diffusion as a controllable generator, not just a scale-up path.** SC-dLLM explores semi-continuous token refinement; the turbulence paper relates scheduler trajectories to spectral reconstruction; ForceEdit targets stability across repeated image edits. These are different problem settings, so the shared pattern is control over iterative generation rather than one unified method.
-- **Grounding and embodied action are strongly represented.** Video-CER trains temporal evidence selection; REUSE decides when an in-hand grasp supports an instructed use; STARFlow couples language plans with continuous action chunks; FORM-HOI adds human-object interaction data and simulated robot learning.
-- **Category concentration in this selected slice:** 6 of 8 entries carry `cs.LG`, 5 carry `cs.CV`, 4 carry `cs.AI`, and 3 carry `cs.RO` (overlapping tags, not exclusive bins). Cross-list breadth is a ranking signal, not evidence of readership.
-- **Methodological shift vs recurring topic:** counterfactual evidence rewards (Video-CER) and semi-continuous conversion (SC-dLLM) are specific methods. They signal experimentation with supervision and generation mechanics, but this single batch is not evidence of field-wide breakthroughs.
+- **Agents are shifting from free-form instructions toward structured interfaces.** Code as Pixels edits explicit pixel regions, PyRUA-Coder uses executable action programs, and Agentic Video Motion Editing manipulates point tracks. These papers share a representational strategy, but do not establish a single general agent method.
+- **Grounding and state alignment are recurring robotics problems.** MiDiVLA extracts action-relevant transitions from internet video; WM4VLA forecasts observations at execution time; PyRUA-Coder represents control and task context in code. Each addresses a different failure point between perception, representation, and action.
+- **Memory and localized updates recur across visual generation and reconstruction.** Code as Pixels denoises only modified image regions, while ReMemSplat retrieves prior scene content and refines affected tokens. This is a concrete computational pattern in this batch, not evidence of a field-wide breakthrough.
+- **Computer vision dominates this selected slice:** 7 of 10 papers have primary category `cs.CV`; the other three are two `cs.RO` and one `cs.IR` cross-listed into `cs.AI` and `cs.CL`. The broader candidate pool spans all eight configured categories, so this concentration reflects this attention-ranked sample, not the full arXiv AI corpus.
+- **Methodological shift vs recurring topic:** papers use code/track structures and world-model forecasts to add explicit control or temporal alignment. Image generation, visual memory, and robot manipulation are recurring topics; their appearance together does not demonstrate a shared breakthrough.
 
 ## Open Problems and Research Directions
 
-- **Open problem (reported):** The turbulence study finds that spectral accuracy need not imply accurate fourth-order statistics, and describes only weak within-schedule dependence on step count. **Research direction (proposed):** test the crossover/scheduler account against higher-order statistics, additional flow regimes, and 3-D settings. [Spectral Bias in Diffusion Models](https://arxiv.org/abs/2612.16505)
-- **Open problem (reported):** The bandit paper notes that the supremal asymptotic e-process growth rate may be unattainable. **Research direction (proposed):** identify distribution classes where the optimum is attained and quantify finite-horizon regret for implementable near-optimal processes. [Asymptotically optimal regret in stochastic bandits](https://arxiv.org/abs/2612.15875)
-- **Open problem (methodological boundary):** Video-CER relies on a frozen evidence scorer. **Research direction (proposed):** audit scorer disagreement and reward hacking against human-labeled temporal evidence, especially under distribution shift. [Video-CER](https://arxiv.org/abs/2612.16076)
-- **Open problem (reported evaluation boundary):** REUSE tests three tools in simulation, while FORM-HOI reports simulated humanoid policies. **Research direction (proposed):** evaluate task-conditioned regrasping and dataset-trained policies on real robots, varying viewpoint, tool geometry, and contact uncertainty. [REUSE](https://arxiv.org/abs/2612.16579); [FORM-HOI](https://arxiv.org/abs/2612.15683)
-- **Open problem (evaluation boundary):** SC-dLLM reports seven benchmarks for 1.5B/7B conversions. **Research direction (proposed):** compare conversion cost, inference throughput, and quality across base-model families, longer contexts, and task distributions beyond those benchmarks. [Into the Continuum](https://arxiv.org/abs/2612.16310)
+- **Open problem (authors’ stated):** Latent-knowledge tests can confuse retrieval of prior information with effects from prompts, readouts, or donor models, and perceptual/action knowledge is hard to validate. **Research direction (synthesis):** design tests with matched evidence access, novel inputs, independent outcome checks, and explicit accounting for what information each intervention introduces. [Understanding and Harnessing Latent Knowledge](https://arxiv.org/abs/2612.17246)
+- **Open problem (authors’ stated):** Search-engine coding agents still struggle with task adaptation, quality–latency–resource trade-offs, feedback use, and unseen-query generalization. **Research direction (synthesis):** evaluate agents on changing indexes and query distributions under fixed compute/latency budgets, separating public feedback use from private-query generalization. [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984)
+- **Open problem (authors’ stated):** MiDiVLA’s evidence is limited to a fixed quantized hierarchy and finite tasks/embodiments; WM4VLA’s real-world test is a conveyor-picking task. **Research direction (synthesis):** test both methods across new robot morphologies, cameras, object distributions, and contact-rich tasks, reporting transfer and failure recovery. [MiDiVLA](https://arxiv.org/abs/2612.16918); [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)
+- **Open problem (authors’ stated):** Code as Pixels adds external-agent latency and depends on visual grounding, while its current pipeline is limited to static 2D images. **Research direction (synthesis):** measure end-to-end latency and grounding failures under clutter, then test whether region-level edits extend to temporally consistent video or 3D scenes. [Code as Pixels](https://arxiv.org/abs/2612.17346)
 
 ## Takeaway
 
-The clearest observable momentum is modest but concrete: one diffusion-LLM paper has the batch’s only notable HF upvote signal, while several other candidates rank through cross-list breadth rather than direct engagement. The research mix emphasizes controllable generative processes, grounded evidence, and embodied action; whether these methods generalize beyond their reported benchmarks remains open.
+The strongest visible attention clusters around controllable visual generation and embodied-agent systems, with explicit representations—pixels, code, tracks, latent actions, and predicted observations—doing much of the work. The results are promising but remain preprints with benchmark- or task-bounded evidence; broader independent replication and transfer tests are still needed.
 
 ## Method and sources
 
-- **Window:** 2026-12-09 19:00:00 UTC through 2026-12-10 19:00:00 UTC. Latest announcement batch was posted 2026-12-11 01:00:00 UTC; this is not a prior-batch fallback. Snapshot: 2026-12-11 03:05:21 UTC.
-- **Corpus:** `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, `cs.MA`; candidate pool contains 337 papers. Selection begins from the supplied deterministic signals file. Collector sources: arXiv (337), Hugging Face (130), Hacker News (10), arXiv lookup (137); these source counts are collector coverage, not paper counts.
-- **Inference:** the collector score weights HF upvotes (3.0), HN points (1.5), HN comments (1.0), citations (2.0), influential citations (1.0), code stars (0.5), and cross-lists (0.25). The top entry scores 3.296 from HF upvotes (2 votes, 1 comment); the next two score 1.0 from 5 and 4 cross-lists; the remaining selected entries score 0.75 from 3 cross-lists. Ties are ordered by AI-corpus relevance and reported evaluation scope, not a finer popularity estimate. A zero or absent engagement value is not treated as evidence of low importance.
-- **Source availability:** Semantic Scholar was unavailable in the supplied signals run (HTTP 400), so citation and influential-citation evidence could not be used; no citation totals are inferred. Individual HN attention was not present for the selected entries. A full-PDF text extraction attempt was not practical in this environment; caveats are bounded to abstract-level statements and evaluation scope.
-- **Primary-page verification:** each selected arXiv abstract page was checked: [2612.16310](https://arxiv.org/abs/2612.16310), [2612.15875](https://arxiv.org/abs/2612.15875), [2612.16505](https://arxiv.org/abs/2612.16505), [2612.16076](https://arxiv.org/abs/2612.16076), [2612.16579](https://arxiv.org/abs/2612.16579), [2612.16334](https://arxiv.org/abs/2612.16334), [2612.15683](https://arxiv.org/abs/2612.15683), [2612.16323](https://arxiv.org/abs/2612.16323). HF corroboration: [2612.16310](https://huggingface.co/papers/2612.16310), [2612.15683](https://huggingface.co/papers/2612.15683).
+- **Window:** 2026-12-09 19:00:00 UTC through 2026-12-10 19:00:00 UTC. Announcement batch: 2026-12-11 01:00:00 UTC, dated 2026-12-11; this is the latest batch, not a prior-batch fallback. Snapshot time: 2026-12-12 03:05:33 UTC.
+- **Corpus:** core categories `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, and `cs.MA`. The supplied candidate pool contains 622 papers; 35 had nonzero external attention in the collector. The top ten supplied scores were selected, with cross-listed AI papers retained when they meet the configured core-corpus rule.
+- **Ranking inference:** arXiv publishes no official trending chart. The supplied collector score and its reported components are the primary ranking evidence; configured weights are HF upvotes 3.0, HN points 1.5, HN comments 1.0, Semantic Scholar citations 2.0, influential citations 1.0, code stars 0.5, and cross-lists 0.25. The per-paper evidence above gives the reported score and observed signal values. All ten papers had zero Semantic Scholar citations in the supplied snapshot; that is not treated as proof of unimportance. Recency is a tie-breaker, not a popularity measure.
+- **Collector source status:** arXiv (622), Hugging Face (174), Hacker News (20), arXiv lookup (165), and Semantic Scholar (621) were marked `ok` in the supplied signals file. The selected ten all had HF upvote observations; no top-ten candidate had an HN signal.
+- **Primary-page verification:** all ten arXiv abstract pages were fetched and checked directly. Full arXiv HTML text was also checked for the top three papers to support contributions and limitations. The configured `web_extract` backend was unavailable in this environment, so direct page retrieval was used instead; this retrieval issue does not alter the supplied ranking evidence.
 - **Signal file:** `/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-11.signals.json`.
+- **Corroborating attention pages:** [2612.17246](https://huggingface.co/papers/2612.17246), [2612.17346](https://huggingface.co/papers/2612.17346), [2612.16918](https://huggingface.co/papers/2612.16918), [2612.16984](https://huggingface.co/papers/2612.16984), [2612.17172](https://huggingface.co/papers/2612.17172), [2612.17335](https://huggingface.co/papers/2612.17335), [2612.17336](https://huggingface.co/papers/2612.17336), [2612.15910](https://huggingface.co/papers/2612.15910), [2612.17132](https://huggingface.co/papers/2612.17132), [2612.16321](https://huggingface.co/papers/2612.16321).

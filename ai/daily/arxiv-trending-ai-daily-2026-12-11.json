@@ -5,308 +5,235 @@
   "date": "2026-12-11",
   "title": "arXiv Trending AI — 2026-12-11 announcement batch",
   "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-11.md",
-  "entry_count": 8,
+  "entry_count": 10,
   "entry_noun": "papers",
-  "global_caveat": "arXiv has no official trending chart; ordering is inferred from supplied attention and cross-list signals. Very recent papers have limited citation evidence.",
+  "global_caveat": "arXiv has no official trending chart; ordering is inferred from the supplied attention and cross-list signals. Citation evidence is limited for these very recent submissions, and zero citations do not imply low importance.",
+  "snapshot_utc": "2026-12-12T03:05:33Z",
+  "announcement_window": {
+    "start": "2026-12-09T19:00:00Z",
+    "end": "2026-12-10T19:00:00Z",
+    "announced": "2026-12-11T01:00:00Z"
+  },
   "sections": [
     {
-      "id": "2612.16310",
+      "id": "2612.17246",
       "kind": "paper",
-      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
       "rank": 1,
-      "url": "https://arxiv.org/abs/2612.16310",
-      "arxiv_id": "2612.16310",
+      "url": "https://arxiv.org/abs/2612.17246",
+      "arxiv_id": "2612.17246",
       "arxiv_version": "1",
-      "published": "2026-12-10T08:07:35Z",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Xinyang Zhou",
-        "Zigeng Chen",
-        "Qi Li",
-        "Xinchao Wang"
-      ],
-      "themes": [
-        "Training & adaptation",
-        "Efficient inference & systems"
-      ],
-      "abstract": "SC-dLLM converts pretrained autoregressive language models to blockwise semi-continuous diffusion generation and reports improvements over its initializers and comparison systems on seven benchmarks.",
-      "claimed_contribution": "The authors introduce low-data conversion to semi-continuous blockwise generation, reporting a 7B conversion using about 1.1B additional tokens and benchmark gains; source: arXiv abstract.",
-      "unique_caveat": "The abstract reports results for 1.5B and 7B models on seven benchmarks; it does not establish performance across other model families, sizes, or tasks.",
-      "refs": [
-        "https://arxiv.org/abs/2612.16310",
-        "https://huggingface.co/papers/2612.16310"
-      ],
+      "published": "2026-12-10T18:25:25Z",
+      "categories": ["cs.CV"],
+      "authors": ["Fei Shen", "Linrui Xu", "Chuancheng Shi", "Chenhang Cui", "Yixin Xiang", "Yue Feng", "Shuyi Miao", "Jian Yu", "Xiaohao Liu", "Jinhe Bi", "Pengyang Shao", "Yanpeng Sun", "Xiaobo Xia", "Tat-Seng Chua"],
+      "themes": ["Interpretability", "Retrieval & knowledge", "Agents & reasoning"],
+      "abstract": "The paper defines latent knowledge as learned information that may not be reliably expressed or used, reviews how to identify, elicit, transfer, and evaluate it, and outlines unresolved questions for models and agents.",
+      "claimed_contribution": "The authors propose an access-condition framing for latent knowledge and synthesize behavioral, probing, causal-intervention, transfer, and evaluation evidence; source: arXiv abstract and full-text sections 1–7.",
+      "unique_caveat": "The review emphasizes that answer changes alone cannot establish knowledge access: prompts, learned readouts, and donor-model clues can confound attribution; validating perceptual and action knowledge is also unresolved.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 3.296, entirely from its Hugging Face upvote component; the Hugging Face Papers page recorded 2 upvotes and 1 comment on 2026-12-11. This is the strongest attention signal in this pool."
+      "ranking_score": 14.838,
+      "signals": {"hf_upvotes": 83, "code_stars": 21, "cross_lists": 0, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 14.838 (HF upvotes 13.292; code stars 1.546); Hugging Face Papers showed 83 upvotes and the linked repository had 21 stars. Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.17246", "https://huggingface.co/papers/2612.17246"]
     },
     {
-      "id": "2612.15875",
+      "id": "2612.17346",
       "kind": "paper",
-      "title": "Asymptotically optimal regret in stochastic bandits via log-optimal asymptotic e-values",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
       "rank": 2,
-      "url": "https://arxiv.org/abs/2612.15875",
-      "arxiv_id": "2612.15875",
+      "url": "https://arxiv.org/abs/2612.17346",
+      "arxiv_id": "2612.17346",
       "arxiv_version": "1",
-      "published": "2026-12-09T22:45:09Z",
-      "categories": [
-        "stat.ML",
-        "cs.GT",
-        "cs.IT",
-        "cs.LG",
-        "eess.SP",
-        "math.ST"
-      ],
-      "authors": [
-        "Aaditya Ramdas"
-      ],
-      "themes": [
-        "Statistical decision theory"
-      ],
-      "abstract": "The paper characterizes when an anytime stochastic-bandit policy can attain the Burnetas–Katehakis asymptotic regret lower bound through the existence and growth rates of asymptotic e-processes.",
-      "claimed_contribution": "The author proves an if-and-only-if connection between optimal anytime bandit regret and a two-arm asymptotic e-process, and characterizes attainable growth rates for known and unknown alternatives; source: arXiv abstract.",
-      "unique_caveat": "The result concerns stochastic bandits under the stated consistency and nonzero-information assumptions; the abstract notes that a supremal asymptotic growth rate need not be attainable.",
-      "refs": [
-        "https://arxiv.org/abs/2612.15875"
-      ],
+      "published": "2026-12-10T18:59:58Z",
+      "categories": ["cs.CV"],
+      "authors": ["Hongyang Du", "Yunfei Xie", "Cheng Wan", "Xiaoyan Cong", "Shihang Gui", "Shitian Zhao", "Vitor Guizilini", "Chen Wei", "Junjie Ye", "Yue Wang"],
+      "themes": ["Multimodal & vision-language", "Agents & reasoning"],
+      "abstract": "Code as Pixels uses a coding agent to edit decoded intermediate pixels and denoises only changed regions, aiming to make frozen image-diffusion models more controllable for text, layout, and iterative edits.",
+      "claimed_contribution": "The authors report open-source state-of-the-art results on six of seven text-to-image benchmarks and multi-turn editing with frozen models; their paper evaluates four generator backbones across 1,414 benchmarks.",
+      "unique_caveat": "The authors state that multi-round calls to an external vision-language agent add latency, edit quality depends on its visual grounding, and the current pipeline handles static 2D images rather than video or 3D scenes.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 1.0, entirely from 5 cross-list categories at 0.25 each; no Hugging Face or Hacker News engagement was recorded for this candidate. Placement reflects breadth across the configured ML corpus, not observed popularity."
+      "ranking_score": 13.061,
+      "signals": {"hf_upvotes": 31, "code_stars": 205, "cross_lists": 0, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 13.061 (HF upvotes 10.397; code stars 2.664); Hugging Face Papers showed 31 upvotes and the linked repository had 205 stars. Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.17346", "https://huggingface.co/papers/2612.17346"]
     },
     {
-      "id": "2612.16505",
+      "id": "2612.16918",
       "kind": "paper",
-      "title": "Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
       "rank": 3,
-      "url": "https://arxiv.org/abs/2612.16505",
-      "arxiv_id": "2612.16505",
+      "url": "https://arxiv.org/abs/2612.16918",
+      "arxiv_id": "2612.16918",
       "arxiv_version": "1",
-      "published": "2026-12-10T10:30:48Z",
-      "categories": [
-        "physics.comp-ph",
-        "cs.LG",
-        "physics.flu-dyn",
-        "physics.geo-ph",
-        "stat.ML"
-      ],
-      "authors": [
-        "Leonard Lupin-Jimenez",
-        "Tao Sato-Perry",
-        "Anish Sambamurthy",
-        "Ashesh Chattopadhyay"
-      ],
-      "themes": [
-        "Training & adaptation"
-      ],
-      "abstract": "For 2-D Navier–Stokes turbulence, the authors derive a wavenumber- and time-dependent signal-to-noise crossover that predicts the order in which diffusion models reconstruct spectral bands, and test it across 28 DDPMs.",
-      "claimed_contribution": "The authors define a crossover wavenumber from the noised spectrum and show that its trajectory predicts spectral reconstruction order, while proposing a scheduler construction to match per-band budgets; source: arXiv abstract.",
-      "unique_caveat": "The study is specific to 2-D turbulence and the abstract cautions that spectral accuracy need not extend to fourth-order statistics; within-schedule error dependence on step count is also described as weak.",
-      "refs": [
-        "https://arxiv.org/abs/2612.16505"
-      ],
+      "published": "2026-12-10T15:22:19Z",
+      "categories": ["cs.CV", "cs.RO"],
+      "authors": ["Weiyu Zhao", "Haozhe Xie", "Shuo Yang", "Sizhe Zhao", "Huan Wang", "Shuigen Wang", "Qinglin Liu", "Chenyang Wang", "Shengping Zhang", "Xiangyang Ji"],
+      "themes": ["Robotics & control", "Training & adaptation"],
+      "abstract": "MiDiVLA learns multi-scale latent actions from unlabeled internet video and uses them as pseudo-labels for vision-language-action pretraining, reporting gains in simulation and on four real-world Franka manipulation tasks.",
+      "claimed_contribution": "The authors report that their coarsest-scale degeneration constraint and temporal-composition branch improve downstream manipulation; with EgoDex pretraining, average success rises from 52.1% to 64.6% in SimplerEnv and from 38.7% to 61.7% on the evaluated Franka tasks.",
+      "unique_caveat": "The authors bound the evidence to a fixed quantized hierarchy and a finite set of embodiments and tasks; their conclusion calls for broader video distributions and robot platforms.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 1.0 from 4 cross-list categories at 0.25 each; no external HF/HN engagement was recorded for this candidate. It ranks on cross-category relevance and a reported 28-model test, not citation momentum."
+      "ranking_score": 12.63,
+      "signals": {"hf_upvotes": 35, "code_stars": 25, "cross_lists": 1, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 12.630 (HF upvotes 10.751; code stars 1.629; cross-list component 0.250); Hugging Face Papers showed 35 upvotes, the linked repository had 25 stars, and the paper is cross-listed in cs.RO. Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.16918", "https://huggingface.co/papers/2612.16918"]
     },
     {
-      "id": "2612.16076",
+      "id": "2612.16984",
       "kind": "paper",
-      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "title": "Can Coding Agents Build Search Engines?",
       "rank": 4,
-      "url": "https://arxiv.org/abs/2612.16076",
-      "arxiv_id": "2612.16076",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "arxiv_id": "2612.16984",
       "arxiv_version": "1",
-      "published": "2026-12-10T04:03:17Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "authors": [
-        "Yeyao Tao",
-        "Liaoyaqi Wang",
-        "Elias Stengel-Eskin",
-        "Hong Xu"
-      ],
-      "themes": [
-        "Evaluation & benchmarks",
-        "Multimodal & vision-language"
-      ],
-      "abstract": "Video-CER trains video question-answering policies to cite supporting temporal segments using sufficiency and necessity counterfactual rewards, without temporal annotations, and reports gains on grounded VideoQA benchmarks.",
-      "claimed_contribution": "The authors apply GRPO with a frozen evidence scorer and report grounded-answer accuracy gains of 7.6 points on NExT-GQA and 7.2 points on ReXTime over the base model; source: arXiv abstract.",
-      "unique_caveat": "The reward depends on a frozen evidence scorer, and the reported gains are benchmark results; the abstract does not establish robustness beyond those evaluation settings.",
-      "refs": [
-        "https://arxiv.org/abs/2612.16076"
-      ],
+      "published": "2026-12-10T15:59:56Z",
+      "categories": ["cs.IR", "cs.AI", "cs.CL"],
+      "authors": ["Jianlyu Chen", "Bingyu Yan", "Haoran Jin", "Niklas Muennighoff", "Jianjin Zhang", "Nan Wang", "Jiahao Wang", "Lei Xiong", "Siqi Bao", "Chaozhuo Li", "Qiwei Ye", "Defu Lian", "Zheng Liu"],
+      "themes": ["Agents & reasoning", "Evaluation & benchmarks", "Retrieval & knowledge"],
+      "abstract": "Search-Engine Bench tests coding agents on 47 realistic search-stack tasks with private held-out queries, and finds persistent difficulty adapting to task requirements, balancing quality and cost, using feedback, and generalizing.",
+      "claimed_contribution": "The authors introduce a 47-task benchmark spanning search pipelines, backbone training, and retrieval-augmented generation, with public validation and isolated private-query evaluation; source: arXiv abstract.",
+      "unique_caveat": "The reported evidence is benchmark-based and does not establish coding-agent reliability across all production search stacks or operating constraints.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 0.75, entirely from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded for this candidate. The ranking signal is cross-field relevance rather than attention evidence."
+      "ranking_score": 12.467,
+      "signals": {"hf_upvotes": 29, "code_stars": 33, "cross_lists": 2, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 12.467 (HF upvotes 10.204; code stars 1.763; cross-list component 0.500); Hugging Face Papers showed 29 upvotes, the linked repository had 33 stars, and the paper is cross-listed in cs.AI and cs.CL. Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.16984", "https://huggingface.co/papers/2612.16984"]
     },
     {
-      "id": "2612.16579",
+      "id": "2612.17172",
       "kind": "paper",
-      "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "rank": 5,
-      "url": "https://arxiv.org/abs/2612.16579",
-      "arxiv_id": "2612.16579",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "arxiv_id": "2612.17172",
       "arxiv_version": "1",
-      "published": "2026-12-10T11:38:35Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "authors": [
-        "Wolin Liang",
-        "Yirui Yuan",
-        "Chenxu Zhang",
-        "Zhoutou Liu",
-        "Yang Gao",
-        "Zhanpeng Jin"
-      ],
-      "themes": [
-        "Robotics & control",
-        "Multimodal & vision-language"
-      ],
-      "abstract": "REUSE combines vision-language grasp-affordance judgments, reinforcement-learning teachers, and a distilled VLA policy to decide whether and how to regrasp a tool for its instructed use, evaluated in simulation on three tools.",
-      "claimed_contribution": "The authors report that judging before regrasping improves simulated hammer and pencil use success to 99.7% and 89.7%, respectively, while the learned VLA step succeeds at 97.0% and 75.9%; source: arXiv abstract.",
-      "unique_caveat": "The benchmark covers three simulated tools; pencil performance is sensitive to the wrist view, and self-executed VLA results are below the planner-assisted figures.",
-      "refs": [
-        "https://arxiv.org/abs/2612.16579"
-      ],
+      "published": "2026-12-10T17:37:58Z",
+      "categories": ["cs.RO"],
+      "authors": ["Ruiyang Si", "Guodong Lv", "Jiayu Huang", "Haoqing Wang", "Xiaoyi Zhang", "Kewei Zhang", "Feixiang Ruan", "Yintianrun Zhang", "Yufan Deng", "Yichen Liu", "Xu Huang", "Ye Huang", "Yihao Zhang", "Hao Chen", "Shukai Gong", "Duomin Wang", "Haiwen Feng", "Xiuyu Li", "Zhen Dong", "Daquan Zhou"],
+      "themes": ["Robotics & control", "Agents & reasoning", "Efficient inference & systems"],
+      "abstract": "PyRUA-Coder represents robot actions as executable code with residual contextual annotations, and the authors report lower token use and real-time performance across simulation benchmarks plus zero-shot transfer to a physical dual-arm robot.",
+      "claimed_contribution": "The authors report 18–45× lower token consumption than an equally sized reasoning agent across five simulation benchmarks and 57.1% success on RoboTwin 2.0, then describe zero-shot real-time operation on an unseen physical dual-arm robot; source: arXiv abstract.",
+      "unique_caveat": "Training is exclusively in simulation; physical transfer is demonstrated on one robot, so broader real-world generalization remains unestablished.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Ranking reflects overlap across robotics, vision, and ML and an evaluated task-conditioned manipulation setup."
+      "ranking_score": 11.736,
+      "signals": {"hf_upvotes": 49, "code_stars": 0, "cross_lists": 0, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 11.736, entirely from the HF-upvote component; Hugging Face Papers showed 49 upvotes. Code stars: 0; cross-lists: 0; Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.17172", "https://huggingface.co/papers/2612.17172"]
     },
     {
-      "id": "2612.16334",
+      "id": "2612.17335",
       "kind": "paper",
-      "title": "STARFlow Policy: Learning Robot Actions with Normalizing Flows",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
       "rank": 6,
-      "url": "https://arxiv.org/abs/2612.16334",
-      "arxiv_id": "2612.16334",
+      "url": "https://arxiv.org/abs/2612.17335",
+      "arxiv_id": "2612.17335",
       "arxiv_version": "1",
-      "published": "2026-12-10T08:23:51Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "authors": [
-        "Ruichen Deng",
-        "Mutian Tong",
-        "Qinyu Zhao",
-        "Wanxi Dong",
-        "Yong-Hyun Park",
-        "Liang Zheng",
-        "Lingjie Liu",
-        "Jiatao Gu"
-      ],
-      "themes": [
-        "Robotics & control",
-        "Training & adaptation"
-      ],
-      "abstract": "STARFlow Policy uses autoregressive normalizing flows to model chunks of continuous robot actions, combining exact chunk likelihoods with language-conditioned subtasks and a joint policy ratio for reinforcement learning.",
-      "claimed_contribution": "The authors report reward fine-tuning gains on bimanual block handover and demonstrations on a physical arm and simulated humanoid; source: arXiv abstract.",
-      "unique_caveat": "The abstract names a small set of task demonstrations and does not establish generalization across robot platforms or manipulation settings.",
-      "refs": [
-        "https://arxiv.org/abs/2612.16334"
-      ],
+      "published": "2026-12-10T18:59:32Z",
+      "categories": ["cs.CV"],
+      "authors": ["Honggyu An", "Mungyeom Kim", "Minkyeong Jeon", "Jisang Han", "Jaewoo Jung", "Sunghwan Hong", "Takuya Narihira", "Kazumi Fukuda", "Donghwan Shin", "Yuki Mitsufuji", "Seungryong Kim"],
+      "themes": ["Efficient inference & systems", "Multimodal & vision-language"],
+      "abstract": "ReMemSplat retrieves prior Gaussian and token memories while processing image chunks, aiming to reduce redundant 3D reconstruction and prevent new observations from degrading previously reconstructed regions.",
+      "claimed_contribution": "The authors report that the two-memory retrieval and streaming token refinement outperform offline and streaming baselines across five datasets, scale to sequences that exhaust offline methods’ memory, and support continual scene updates; source: arXiv abstract.",
+      "unique_caveat": "The reported evaluation covers five datasets and the paper’s streaming reconstruction settings; broader scene and sensor conditions are not established by the abstract.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Placement reflects robotics/AI/vision/ML breadth and evaluation on handover, drawer manipulation, and humanoid control."
+      "ranking_score": 11.442,
+      "signals": {"hf_upvotes": 27, "code_stars": 17, "cross_lists": 0, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 11.442 (HF upvotes 9.997; code stars 1.445); Hugging Face Papers showed 27 upvotes and the linked repository had 17 stars. Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.17335", "https://huggingface.co/papers/2612.17335"]
     },
     {
-      "id": "2612.15683",
+      "id": "2612.17336",
       "kind": "paper",
-      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "title": "Agentic Video Motion Editing with Point Tracks",
       "rank": 7,
-      "url": "https://arxiv.org/abs/2612.15683",
-      "arxiv_id": "2612.15683",
+      "url": "https://arxiv.org/abs/2612.17336",
+      "arxiv_id": "2612.17336",
       "arxiv_version": "1",
-      "published": "2026-12-09T19:01:28Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.GR",
-        "cs.RO"
-      ],
-      "authors": [
-        "Daniel Zou",
-        "Shalin Jain",
-        "Xianghui Xie",
-        "Ziqiang Huang",
-        "Hang Qiu",
-        "Umar Iqbal",
-        "Jiefeng Li",
-        "Jingrui Yu",
-        "Aleksandr Efitorov",
-        "Xinghao Zhu",
-        "Huihua Zhao",
-        "Jan Kautz",
-        "Yan Chang",
-        "Soha Pouya",
-        "Stan Birchfield",
-        "Hesam Rabeti",
-        "Bowen Wen"
-      ],
-      "themes": [
-        "Data & synthetic data",
-        "Robotics & control",
-        "Multimodal & vision-language"
-      ],
-      "abstract": "FORM-HOI contributes 43.6 hours of markerless multiview recordings of 50 people using 96 objects, an automated 4D annotation pipeline, and evaluations for reconstruction, forecasting, and simulated humanoid policy learning.",
-      "claimed_contribution": "The authors report centimeter-level agreement with marker-based motion capture and improvements to cross-domain reconstruction/forecasting and simulated humanoid policy learning; source: arXiv abstract.",
-      "unique_caveat": "The described robot policies are learned and evaluated in physics simulation; real-world robot validation is not reported in the abstract.",
-      "refs": [
-        "https://arxiv.org/abs/2612.15683",
-        "https://huggingface.co/papers/2612.15683"
-      ],
+      "published": "2026-12-10T18:59:33Z",
+      "categories": ["cs.CV", "cs.AI"],
+      "authors": ["Cheng-De Fan", "Mian-Heng Shan", "Ming-Lun Lee", "Kun-Ru Wu", "Yu-Chee Tseng", "Yao-Chih Lee", "Jia-Bin Huang", "Yu-Lun Liu"],
+      "themes": ["Multimodal & vision-language", "Agents & reasoning"],
+      "abstract": "A coding agent converts a text-requested event change into target point tracks, a track-conditioned video model renders the edit, and a fresh agent session reviews the result while preserving unchanged tracks.",
+      "claimed_contribution": "The authors report improved edit accuracy and preservation over open and commercial video editors on edits to actions, interactions, and physical events; source: arXiv abstract.",
+      "unique_caveat": "The paper’s evidence is limited to the reported event-edit experiments; the workflow also relies on track measurement and a user-approved revision loop rather than establishing autonomous general-purpose video editing.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each. Its HF Papers listing was featured on 2026-12-11 with 0 upvotes and 1 comment; zero votes are not evidence of low research value. The ranking is also supported by broad AI/vision/robotics coverage."
+      "ranking_score": 11.413,
+      "signals": {"hf_upvotes": 23, "code_stars": 25, "cross_lists": 1, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 11.413 (HF upvotes 9.534; code stars 1.629; cross-list component 0.250); Hugging Face Papers showed 23 upvotes, the linked repository had 25 stars, and the paper is cross-listed in cs.AI. Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.17336", "https://huggingface.co/papers/2612.17336"]
     },
     {
-      "id": "2612.16323",
+      "id": "2612.15910",
       "kind": "paper",
-      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
       "rank": 8,
-      "url": "https://arxiv.org/abs/2612.16323",
-      "arxiv_id": "2612.16323",
+      "url": "https://arxiv.org/abs/2612.15910",
+      "arxiv_id": "2612.15910",
       "arxiv_version": "1",
-      "published": "2026-12-10T08:17:32Z",
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.LG",
-        "cs.MM"
-      ],
-      "authors": [
-        "Chia-Ming Lee",
-        "Ming-Ching Chang",
-        "Xin Li",
-        "Yu-Lun Liu",
-        "Chih-Chung Hsu"
-      ],
-      "themes": [
-        "Multimodal & vision-language",
-        "Efficient inference & systems",
-        "Training & adaptation"
-      ],
-      "abstract": "ForceEdit combines a debiased self-forcing update with constant-memory progressive anchor blending to reduce drift in multi-turn rectified-flow image editing, reporting tests across 11 open-weight editors and extension to video editing.",
-      "claimed_contribution": "The authors report stable preserve-heavy and consecutive active editing up to 1,000 turns, with zero-shot transfer to 3D video editing up to 100 active turns; source: arXiv abstract.",
-      "unique_caveat": "The 1,000-turn claim concerns image editing; the abstract reports video transfer for 100 active turns, not 1,000, and evaluation is on 11 open-weight editors.",
-      "refs": [
-        "https://arxiv.org/abs/2612.16323"
-      ],
+      "published": "2026-12-09T23:44:46Z",
+      "categories": ["cs.CV", "cs.GR"],
+      "authors": ["Mingrui Zhao", "Pengkai Zhu", "Sunil Hadap", "Seungbae Bang"],
+      "themes": ["Multimodal & vision-language", "Training & adaptation"],
+      "abstract": "StruC represents vector graphics with ordered contour occupancy and local geometry/appearance fragments, then generates editable SVGs using structured latent flow.",
+      "claimed_contribution": "The authors report better structural recovery and editability than evaluated baselines on SVG-Stack while maintaining raster fidelity and efficient inference; source: arXiv abstract.",
+      "unique_caveat": "The abstract reports evaluation on SVG-Stack; performance across other vector-graphics datasets and authoring conventions remains unestablished.",
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-11",
-      "evidence_for_ranking": "Collector score 0.75 from 3 cross-list categories at 0.25 each; no HF/HN engagement was recorded. Placement is based on the multi-category signal and the scale of its reported 11-editor evaluation, not demonstrated popularity."
+      "ranking_score": 11.001,
+      "signals": {"hf_upvotes": 35, "code_stars": 0, "cross_lists": 1, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 11.001 (HF upvotes 10.751; cross-list component 0.250); Hugging Face Papers showed 35 upvotes and the paper is cross-listed in cs.GR. Code stars: 0; Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.15910", "https://huggingface.co/papers/2612.15910"]
+    },
+    {
+      "id": "2612.17132",
+      "kind": "paper",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.17132",
+      "arxiv_id": "2612.17132",
+      "arxiv_version": "1",
+      "published": "2026-12-10T17:13:33Z",
+      "categories": ["cs.RO", "cs.AI", "cs.CV"],
+      "authors": ["Kangye Ji", "Lei Bai", "Huanan Liu", "Ye Li", "Hanyun Cui", "Liuyang Song", "Chenglei Wu", "Hongbo Zhang", "Yuan Meng", "Zhi Wang"],
+      "themes": ["Robotics & control", "Efficient inference & systems"],
+      "abstract": "WM4VLA forecasts the visual observation expected when a robot finishes executing its current action chunk, then plans the next chunk from that forecast to reduce stale-observation errors.",
+      "claimed_contribution": "The authors report reducing world-model latency from 4.18 seconds to 31.3 milliseconds on an RTX 4090 and outperforming asynchronous VLA baselines in simulation and a real conveyor-picking task; source: arXiv abstract.",
+      "unique_caveat": "Real-world evaluation is described for one dynamic conveyor-picking task; results do not yet establish generalization across robot platforms and operating environments.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_score": 10.932,
+      "signals": {"hf_upvotes": 19, "code_stars": 17, "cross_lists": 2, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 10.932 (HF upvotes 8.987; code stars 1.445; cross-list component 0.500); Hugging Face Papers showed 19 upvotes, the linked repository had 17 stars, and the paper is cross-listed in cs.AI and cs.CV. Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.17132", "https://huggingface.co/papers/2612.17132"]
+    },
+    {
+      "id": "2612.16321",
+      "kind": "paper",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.16321",
+      "arxiv_id": "2612.16321",
+      "arxiv_version": "1",
+      "published": "2026-12-10T08:14:58Z",
+      "categories": ["cs.CV"],
+      "authors": ["Sule Bai", "Ximan Liu", "Shi-Yu Tian", "Guoqing Yang", "Yong Liu", "Tianrui Zhu", "Yeda Wang", "Chengzhi Gao", "Weishan Bi", "Yipeng Sun", "Simiu Gu", "Zheng Li", "Zhida Jiang", "Junhua Shu", "Yang Pei", "Chengzhi Huang", "Xiyu Liu", "Liangxu Zhang", "Long Zhang", "Xuhui Xia", "Zhaolong Xing", "Zhen Chen", "Jinbao Xue", "Ke Zhang"],
+      "themes": ["Multimodal & vision-language", "Training & adaptation", "Efficient inference & systems"],
+      "abstract": "JoyAI-Retail-VL is a family of retail-focused multimodal models in 4B, 27B, and 35B-A3B configurations, trained with domain data and deployment-oriented methods for capability, latency, and cost trade-offs.",
+      "claimed_contribution": "The authors report that the 27B model ranks first on their 11-category, 59-test-set, 13,109-question in-house benchmark and that all three sizes outperform size-matched open-weight baselines on general and retail tasks; source: arXiv abstract.",
+      "unique_caveat": "The headline benchmark is developed in-house and the paper reports deployment within the authors’ organization; independent evaluation is not provided in the abstract.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-11",
+      "ranking_score": 10.397,
+      "signals": {"hf_upvotes": 31, "code_stars": 0, "cross_lists": 0, "semantic_scholar_citations": 0},
+      "evidence_for_ranking": "Supplied collector score 10.397, entirely from the HF-upvote component; Hugging Face Papers showed 31 upvotes. Code stars: 0; cross-lists: 0; Semantic Scholar citations: 0 at the signal snapshot.",
+      "refs": ["https://arxiv.org/abs/2612.16321", "https://huggingface.co/papers/2612.16321"]
     }
   ]
 }

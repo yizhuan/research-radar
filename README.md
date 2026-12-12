@@ -1,6 +1,6 @@
 # What's trending in Github, AI, math, and physics - Daily updates
 
-Generated: 2026-12-12 03:18
+Generated: 2026-12-12 03:20
 Source: `/home/yizhuan/.research`
 
 ## Ai
@@ -23,7 +23,7 @@ Source: `/home/yizhuan/.research`
 
 ## Giant Watch
 
-- **Daily**: [giant-watch-summary-daily-2026-12-11](giant-watch/daily/giant-watch-summary-daily-2026-12-11.md) — 2026-12-11
+- **Daily**: [giant-watch-summary-daily-2026-12-12](giant-watch/daily/giant-watch-summary-daily-2026-12-12.md) — 2026-12-12
 - **Monthly**: [giant-watch-summary-monthly-2026-11-30](giant-watch/monthly/giant-watch-summary-monthly-2026-11-30.md) — 2026-11-30
 - **Weekly**: [giant-watch-summary-weekly-2026-12-12](giant-watch/weekly/giant-watch-summary-weekly-2026-12-12.md) — 2026-12-12
 

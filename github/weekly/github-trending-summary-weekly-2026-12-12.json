@@ -1,0 +1,463 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "weekly",
+  "date": "2026-12-12",
+  "title": "GitHub Trending Summary - Weekly - 2026-12-12",
+  "source_report": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-12.md",
+  "entry_count": 10,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-12T02:25:29Z",
+  "date_range": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "ranking_basis": "Matching GitHub Trending weekly-view stars_gained, descending",
+  "ranking_explanation": "Ranked by matching-window Trending gains, independently re-fetched and matched. Persistence-weighted score did not affect ranking. delta_7d unavailable and delta_30d null in the signal.",
+  "global_caveat": "Independent Trending fetch matched membership and gains. Current REST API commits and README content checked for selected repositories. Collection-time total stars are reported; awesome-design-md and Unsloth each had one additional star at the later page check.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-05.signals.json",
+    "previous_date": "2026-12-05",
+    "elapsed_days": 7,
+    "current_count": 18,
+    "previous_count": 13,
+    "repeated_count": 3,
+    "new_repositories": [
+      "andrewyng/openworker",
+      "ArnasDon/wacrm",
+      "bitcoin/bitcoin",
+      "BitterSecurity/Decepticon",
+      "dmtrKovalenko/fframes",
+      "ethanplusai/sellbird",
+      "figma/mcp-server-guide",
+      "Infisical/infisical",
+      "jackwener/OpenCLI",
+      "jesdga95/basalt",
+      "jundot/omlx",
+      "langbot-app/LangBot",
+      "magnitudedev/magnitude",
+      "Niko1221/Strata",
+      "unslothai/unsloth"
+    ],
+    "dropped_repositories": [
+      "anthropics/formal-math",
+      "cathrynlavery/diagram-design",
+      "cursor/plugins",
+      "mjmirza/app-store-compliance",
+      "mvanhorn/last30days-skill",
+      "obra/superpowers",
+      "p-e-w/heretic",
+      "yc-software/qm",
+      "zhouxiaoka/autoclip",
+      "google-labs-code/stitch-skills"
+    ],
+    "repeated_changes": {
+      "stablyai/orca": {
+        "rank_change": -5,
+        "stars_gained_change": 5367
+      },
+      "VoltAgent/awesome-design-md": {
+        "rank_change": -3,
+        "stars_gained_change": 3396
+      },
+      "thesysdev/openui": {
+        "rank_change": 9,
+        "stars_gained_change": 4542
+      }
+    }
+  },
+  "daily_continuity": {
+    "rollup": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-12.rollup.json",
+    "window": "2026-12-06 through 2026-12-12",
+    "selected_entries_covered": 8,
+    "appearances": {
+      "magnitudedev/magnitude": 4,
+      "thesysdev/openui": 3,
+      "BitterSecurity/Decepticon": 3,
+      "langbot-app/LangBot": 3,
+      "Niko1221/Strata": 2,
+      "jesdga95/basalt": 2,
+      "andrewyng/openworker": 2,
+      "Infisical/infisical": 2
+    },
+    "not_in_rollup": [
+      "stablyai/orca",
+      "VoltAgent/awesome-design-md"
+    ]
+  },
+  "themes": [
+    {
+      "id": "local-inference",
+      "title": "Local inference across hardware",
+      "supporting_repository_ids": [
+        "02-niko1221-strata",
+        "03-magnitudedev-magnitude",
+        "08-jesdga95-basalt"
+      ]
+    },
+    {
+      "id": "agent-workflows",
+      "title": "Agents as operational software",
+      "supporting_repository_ids": [
+        "01-stablyai-orca",
+        "07-langbot-app-langbot",
+        "09-andrewyng-openworker"
+      ]
+    },
+    {
+      "id": "agent-design",
+      "title": "UI and design systems for agents",
+      "supporting_repository_ids": [
+        "04-voltagent-awesome-design-md",
+        "05-thesysdev-openui"
+      ]
+    },
+    {
+      "id": "security-agents",
+      "title": "Security automation and access governance",
+      "supporting_repository_ids": [
+        "06-bittersecurity-decepticon",
+        "10-infisical-infisical"
+      ]
+    }
+  ],
+  "sources": {
+    "trending": "https://github.com/trending?since=weekly",
+    "api": "https://api.github.com/repos/{owner}/{repo}",
+    "corroboration": "Weekly Trending re-fetched; REST API metadata, commit SHAs, and README content checked."
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time: 2026-12-12 02:25 UTC; scope weekly; date range 2026-12-06 through 2026-12-12; ranking basis is matching weekly Trending star gains."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "The weekly list is led by an agent-operations breakout: stablyai/orca gained 19,578 stars, roughly twice the next entry. Local inference and agent-facing interface/design tooling are the other clear clusters, amid substantial roster turnover versus the previous weekly list."
+    },
+    {
+      "id": "01-stablyai-orca",
+      "kind": "repo",
+      "title": "stablyai/orca",
+      "rank": 1,
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "A cross-device workspace for running and supervising agent bots powered by your own Claude Code or Codex, with requests routed from Slack, Linear, or GitHub.",
+      "language": "TypeScript",
+      "stars_gained": 19578,
+      "total_stars": 175909,
+      "default_branch_commit": "313cb52e0d141693f597bb0d6b2b673f4acbca38",
+      "why_notable": "It leads this window by a wide margin: +19,578 stars, the strongest increase among all 18 weekly Trending entries.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Orca",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "id": "02-niko1221-strata",
+      "kind": "repo",
+      "title": "Niko1221/Strata",
+      "rank": 2,
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "One-click local inference for large models across consumer Windows, Linux, and Mac hardware.",
+      "language": "C++",
+      "stars_gained": 9831,
+      "total_stars": 60748,
+      "default_branch_commit": "7db50583baa0cb355bcb156cd51651260c771546",
+      "why_notable": "Second by weekly gains; the README emphasizes broad hardware support and fitting models across GPU memory and system RAM.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Strata",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "Niko1221/Strata"
+      ]
+    },
+    {
+      "id": "03-magnitudedev-magnitude",
+      "kind": "repo",
+      "title": "magnitudedev/magnitude",
+      "rank": 3,
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "An open inference engine that spreads models across GPU, RAM, and SSD to run on everyday computers.",
+      "language": "Rust",
+      "stars_gained": 7587,
+      "total_stars": 17640,
+      "default_branch_commit": "7b6ee6945995776aa16ea17b6eebad8363e3d0fc",
+      "why_notable": "Third by window gain and the most recurrent selected repository in the daily editions: it appeared in four daily reports.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Magnitude",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "magnitudedev/magnitude"
+      ]
+    },
+    {
+      "id": "04-voltagent-awesome-design-md",
+      "kind": "repo",
+      "title": "VoltAgent/awesome-design-md",
+      "rank": 4,
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A curated set of DESIGN.md files distilled from real websites and design systems for coding agents to follow.",
+      "language": "N/A - not available from GitHub",
+      "stars_gained": 6685,
+      "total_stars": 139224,
+      "default_branch_commit": "f263c872e7ca1d41581cfee762df0017ce9018cc",
+      "why_notable": "Fourth by weekly gains; it turns design tokens and visual rules into plain Markdown that agents can consume directly.",
+      "theme_ids": [
+        "agent-design"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Awesome Design M-D",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "VoltAgent/awesome-design-md"
+      ]
+    },
+    {
+      "id": "05-thesysdev-openui",
+      "kind": "repo",
+      "title": "thesysdev/openui",
+      "rank": 5,
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "A framework-agnostic generative UI system built around a compact, streaming-first language.",
+      "language": "TypeScript",
+      "stars_gained": 5928,
+      "total_stars": 22800,
+      "default_branch_commit": "d347e541969ff2757e9f699977e5177bbfa3eb97",
+      "why_notable": "Fifth by window gain, up nine positions in source rank versus the prior weekly observation; its README describes streamed component rendering across web, native, and chat surfaces.",
+      "theme_ids": [
+        "agent-design"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Open U-I",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "thesysdev/openui"
+      ]
+    },
+    {
+      "id": "06-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "An autonomous red-team security agent with a web workspace bringing terminal, browser, Ghidra, and BloodHound together.",
+      "language": "Python",
+      "stars_gained": 3748,
+      "total_stars": 11061,
+      "default_branch_commit": "f5321cc2c64e706adbb51c4271e2e114a4109314",
+      "why_notable": "Sixth by weekly gains; its README identifies a transition toward Rust and a desktop app, so the Python primary-language label is a snapshot, not a roadmap claim.",
+      "theme_ids": [
+        "security-agents"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "Decepticon",
+      "unique_caveat": "README says the project is being ported to Rust; current GitHub primary language is Python.",
+      "enrichment": null,
+      "refs": [
+        "BitterSecurity/Decepticon"
+      ]
+    },
+    {
+      "id": "07-langbot-app-langbot",
+      "kind": "repo",
+      "title": "langbot-app/LangBot",
+      "rank": 7,
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "An open-source platform for deploying AI agents and workflows across chat platforms including Slack, Discord, Telegram, WeChat, and Lark.",
+      "language": "Python",
+      "stars_gained": 3346,
+      "total_stars": 23106,
+      "default_branch_commit": "225c241a4e24f1f2f9506a1f92bceb6d9ee6e5ce",
+      "why_notable": "Seventh by weekly gains and present in three daily editions; its differentiator is putting agents inside messaging channels with workflow and knowledge-base integrations.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "LangBot",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "langbot-app/LangBot"
+      ]
+    },
+    {
+      "id": "08-jesdga95-basalt",
+      "kind": "repo",
+      "title": "jesdga95/basalt",
+      "rank": 8,
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "A local inference engine for NVIDIA Blackwell GPUs, including multi-GPU and system-RAM offload.",
+      "language": "C++",
+      "stars_gained": 3232,
+      "total_stars": 6145,
+      "default_branch_commit": "3b7ac661059ae18d34c12624209f8f7e05fd10fe",
+      "why_notable": "Eighth by weekly gains; it is a hardware-specific counterpoint to broader local-inference projects and recurred in two daily editions.",
+      "theme_ids": [
+        "local-inference"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "Basalt",
+      "unique_caveat": "Hardware support is specifically centered on NVIDIA Blackwell; this is not a general consumer-GPU engine.",
+      "enrichment": null,
+      "refs": [
+        "jesdga95/basalt"
+      ]
+    },
+    {
+      "id": "09-andrewyng-openworker",
+      "kind": "repo",
+      "title": "andrewyng/openworker",
+      "rank": 9,
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "A desktop agent app and harness SDK for building agentic desktop and web applications, with approvals, tools, streaming, and durable sessions.",
+      "language": "Python",
+      "stars_gained": 2919,
+      "total_stars": 23212,
+      "default_branch_commit": "0c3de6c0a1be7ff2ca84f753e2286074bd1ff189",
+      "why_notable": "Ninth by weekly gains; the README combines a desktop product with a reusable SDK and configurable permissions; it appeared in two daily editions.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "OpenWorker",
+      "unique_caveat": "The desktop app is described by its README as open beta.",
+      "enrichment": null,
+      "refs": [
+        "andrewyng/openworker"
+      ]
+    },
+    {
+      "id": "10-infisical-infisical",
+      "kind": "repo",
+      "title": "Infisical/infisical",
+      "rank": 10,
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "An open-source security infrastructure platform for secrets, certificates, privileged access, and AI-agent access.",
+      "language": "TypeScript",
+      "stars_gained": 2684,
+      "total_stars": 33782,
+      "default_branch_commit": "ea7b2461f40b32835afaf284dde10e9a9132e9f5",
+      "why_notable": "Tenth by weekly gains; it broadens the security theme beyond offensive agents into secrets and access governance, and appeared in two daily editions.",
+      "theme_ids": [
+        "security-agents"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Infisical",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "Infisical/infisical"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "Local inference: Magnitude, Strata, Basalt. Agent workflows: Orca, OpenWorker, LangBot. Agent-facing UI/design: OpenUI and awesome-design-md. Security: Decepticon and Infisical. Selected-entry language tally: Python 3, TypeScript 2, C++ 2, Rust 1, one unavailable.",
+      "themes": [
+        {
+          "id": "local-inference",
+          "title": "Local inference across hardware",
+          "supporting_repository_ids": [
+            "02-niko1221-strata",
+            "03-magnitudedev-magnitude",
+            "08-jesdga95-basalt"
+          ]
+        },
+        {
+          "id": "agent-workflows",
+          "title": "Agents as operational software",
+          "supporting_repository_ids": [
+            "01-stablyai-orca",
+            "07-langbot-app-langbot",
+            "09-andrewyng-openworker"
+          ]
+        },
+        {
+          "id": "agent-design",
+          "title": "UI and design systems for agents",
+          "supporting_repository_ids": [
+            "04-voltagent-awesome-design-md",
+            "05-thesysdev-openui"
+          ]
+        },
+        {
+          "id": "security-agents",
+          "title": "Security automation and access governance",
+          "supporting_repository_ids": [
+            "06-bittersecurity-decepticon",
+            "10-infisical-infisical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Against the 2026-12-05 weekly signal (7 days elapsed), 3 of 13 entries repeat: Orca, awesome-design-md, OpenUI. Fifteen are entrants; ten prior entries exited. Weekly gains changed +5,367 for Orca (rank 7→12), +3,396 for awesome-design-md (3→6), and +4,542 for OpenUI (12→3). Eight selected repositories were in the daily rollup: Magnitude four appearances; OpenUI, Decepticon, LangBot three each; Strata, Basalt, OpenWorker, Infisical two each. Orca and awesome-design-md were absent."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "This is a high-turnover weekly snapshot, not a largely unchanged roster: only three names overlap with the previous weekly observation, while agent-workflow momentum leads and local inference forms a strong cluster. The daily editions covered most selected projects, especially Magnitude, but Orca’s weekly gain stands apart."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "The GitHub Trending weekly page was independently re-fetched and matched for membership and weekly gains. GitHub REST API metadata, current default-branch commits, and current README files were checked for ten entries. Snapshot delta_7d was unavailable and delta_30d null; collection-time totals are reported. awesome-design-md and Unsloth were each one star higher at the later page check."
+    }
+  ]
+}

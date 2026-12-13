@@ -1,0 +1,290 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "daily",
+  "date": "2026-12-13",
+  "title": "arXiv Giant Watch - Daily - 2026-12-13",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/daily/arxiv-giant-watch-summary-daily-2026-12-13.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Today's notable arXiv papers cluster around auditable, evidence-grounded multimodal reasoning and efficient agentic/robotic deployment, with several industrial-scale systems from Alibaba, Meta, and Google. The strongest signals are explicit evidence bottlenecks, capability-aware tool use, and lightweight multi-view integration for vision-language-action models."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+      "arxiv_id": "2612.17180",
+      "authors": [
+        "Naixuan Huang",
+        "Huihui Fang",
+        "Ziyuan Yang",
+        "Si Yong Yeo",
+        "Zhiqi Shen"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba-NTU Global e-Sustainability CorpLab (ANGEL) , Nanyang Technological University , Singapore"
+      ],
+      "problem": "Surgical video QA methods map video-question pairs directly to answers through a single black-box pass, hiding evidence selection, auditing, and reasoning.",
+      "method": "SEAL decomposes video-to-answer into three auditable stages: structured semantic evidence and task-specialized feature groups, a question-aware evidence auditing module producing an inspectable structure cue, and VLM answer generation guided by the clip and audited cue.",
+      "key_result": "On CataractVQA and PSI-AVA, SEAL outperforms the strongest fine-tuned baselines by up to 7.74 percentage points in Overall Accuracy and 11.48 percentage points in Overall F1, and remains effective across answer models and input modalities.",
+      "caveat": "Results are reported on two surgical datasets; generalization beyond these benchmarks and question taxonomies is not established in the abstract.",
+      "why_it_matters": "It makes evidence selection explicit and auditable before answer generation, a template for trustworthy multimodal clinical QA.",
+      "refs": [
+        "2612.17180"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning",
+      "arxiv_id": "2612.16930",
+      "authors": [
+        "Jingyi Wang",
+        "Lele Xie",
+        "Song-Li Wu",
+        "Huining Yuan",
+        "Jiyong Li",
+        "Zhilin Huang",
+        "Ziqiang Dong",
+        "Yang Yang",
+        "Guanjun Jiang",
+        "Xiao-Ping Zhang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Qwen Business Unit of Alibaba"
+      ],
+      "problem": "Agentic visual reasoning with external tools suffers from unnecessary tool invocation and redundant low-yield tool interactions that inflate cost.",
+      "method": "CARTER is a reinforcement learning framework using a lightweight internal probe on pre-generation hidden states to guide direct reasoning, a correctness-conditioned adherence advantage, and a relative efficiency advantage favoring lower-cost correct trajectories.",
+      "key_result": "Across 12 benchmarks, CARTER improves average task accuracy by 2.21–2.31 percentage points and reduces average tool calls per query by 76.38%–90.89% versus baselines.",
+      "caveat": "Efficiency gains are measured against the paper's chosen baselines; the abstract does not detail failure cases or benchmark-specific variance.",
+      "why_it_matters": "It targets the cost side of tool-augmented multimodal agents, showing accuracy can improve while tool usage drops sharply.",
+      "refs": [
+        "2612.16930"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "RRL-HOI: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection",
+      "arxiv_id": "2612.16593",
+      "authors": [
+        "Yongchao Xu",
+        "Junfeng Wang",
+        "Jiawei Liu",
+        "Yufei Zheng",
+        "Sen Tao",
+        "Tao Jiang",
+        "Jiangbo Ai",
+        "Jin Zhang",
+        "Zheng-Jun Zha"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group"
+      ],
+      "problem": "Applying MLLMs directly to open-vocabulary HOI detection is destabilized by language-prior hallucinations and coupled localization-semantic errors.",
+      "method": "RRL-HOI trains MLLMs with a verify-and-revise self-correction policy using structured edits over localization, human-object pairing, and interaction semantics, optimized with GRPO under a composite reward.",
+      "key_result": "Experiments on two standard open-vocabulary HOI detection benchmarks demonstrate effectiveness; code is publicly available.",
+      "caveat": "The abstract reports effectiveness qualitatively without numeric margins, and evaluation is limited to two benchmarks.",
+      "why_it_matters": "It reframes open-vocabulary interaction detection as an explicit reflective decision process rather than single-step generation.",
+      "refs": [
+        "2612.16593"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "arxiv_id": "2612.16144",
+      "authors": [
+        "Yijiang Liu",
+        "Jie Fan",
+        "Takehiko Nagakura"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google"
+      ],
+      "problem": "Film editing breaks continuous camera motion, visual overlap, and scene coverage, making conventional 3D reconstruction difficult.",
+      "method": "Film2World couples semantic world modeling by a VLM with geometric reconstruction, using object-based and setting-based paths to align shots, constrain camera orientation, and fill gaps via incremental video inpainting.",
+      "key_result": "Evaluation against film observations and real filming locations demonstrates coherent recovery of geometry and spatial relationships.",
+      "caveat": "The abstract reports qualitative coherence without quantitative metrics or baseline comparisons.",
+      "why_it_matters": "It shows semantic and geometric reasoning can jointly reconstruct spaces from deliberately discontinuous edited footage.",
+      "refs": [
+        "2612.16144"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "arxiv_id": "2612.15996",
+      "authors": [
+        "Sohyun An",
+        "Jieyu Lin",
+        "Anxhelo Diko",
+        "Ziyun Li",
+        "Vikas Natesh",
+        "Gianmarco Ottavi",
+        "Ennio Salemi",
+        "Cho-Jui Hsieh",
+        "Yuchen Cui",
+        "Chiao Liu",
+        "Barbara De Salvo",
+        "Stefano Ambrogio"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "Conventional multi-view processing in VLA models increases visual encoding costs and floods the VLM with visual tokens.",
+      "method": "EE-VLA assigns lightweight visual experts to additional cameras, each extracting one compact token that conditions action generation while bypassing the large VLM; experts can run in parallel or near cameras.",
+      "key_result": "On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA reaches 66.3% success with GR00T N1.7 versus 66.1% conventional and 51.2% single-camera; with π0.5 it reaches 59.2% versus 45.2%. Scaling one to five cameras raises inference FLOPs by only 25.0% versus 214.5% conventionally.",
+      "caveat": "Results span three manipulation benchmarks with two host models; broader robot embodiments and real-world deployment are not established in the abstract.",
+      "why_it_matters": "It offers a scalable way to exploit multi-view perception in robotics without the usual compute blowup.",
+      "refs": [
+        "2612.15996"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+      "arxiv_id": "2612.15966",
+      "authors": [
+        "Huanran Li",
+        "Zeinab Sadeghipour",
+        "Majid Laali",
+        "Sait Cakmak",
+        "Elizabeth Santorella",
+        "Maximilian Balandat",
+        "Houssam Nassif"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)",
+        "Meta Platforms, Inc. ,"
+      ],
+      "problem": "Surrogate-based benchmarking of black-box optimization is only useful if conclusions transfer to the replaced objective.",
+      "method": "Using 585 industrial Ads-ranking tuning datasets, the authors fit nine surrogate models and compare Bayesian Optimization against Random Search on induced objectives, using the documented BO advantage under direct evaluation as a diagnostic anchor.",
+      "key_result": "Predictive and ranking fidelity are dissociable: tree-based surrogates generalize best under cross-validation but recover the anchor ordering less reliably than linear surrogates; with fewer than 30 samples no surrogate class recovers the anchor consistently.",
+      "caveat": "Findings come from one industrial Ads-ranking domain; transfer to other BBO settings is not demonstrated.",
+      "why_it_matters": "It warns that cross-validated surrogate accuracy alone cannot certify a benchmark, a methodological caution for applied optimization research.",
+      "refs": [
+        "2612.15966"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+      "arxiv_id": "2612.15929",
+      "authors": [
+        "Yue Zhang",
+        "Jingyi Guan",
+        "Fei Jia",
+        "Hangjun Xu",
+        "Yucheng Liu",
+        "Vinodh Kumar Sunkara",
+        "Parsa Saadatpanah",
+        "Vijay Pappu"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "Industrial multi-stage recommendation faces compounding scalability, sparsity, and predictability challenges as candidate corpora expand.",
+      "method": "Hierarchical Semantic Residual Learning allocates model capacity across coarse-to-fine semantic tiers: coarse tiers produce stable baseline predictions on shared semantic units, while finer tiers apply regularized lightweight residual refinements.",
+      "key_result": "HSRL was tested in Meta's recommender system at retrieval and ranking stages, showing gains across offline and online A/B experiments plus improved scalability, stability, and predictability under incremental updates.",
+      "caveat": "Evaluation is confined to Meta's ads stack; the abstract gives no numeric effect sizes.",
+      "why_it_matters": "It proposes a general capacity-allocation pattern for large-scale retrieval and ranking under growth and sparsity.",
+      "refs": [
+        "2612.15929"
+      ]
+    },
+    {
+      "id": "08-paper",
+      "kind": "paper",
+      "rank": 8,
+      "title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
+      "arxiv_id": "2612.15729",
+      "authors": [
+        "Gangzhen Qian",
+        "Janet Sung",
+        "Zhi Jing",
+        "Rong Bao"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google LLC Mountain View , USA"
+      ],
+      "problem": "Dialogue judges can identify a factual error yet miss what the user reported about the answer, and their evidence use is poorly audited.",
+      "method": "A pilot testing whether judges follow explicit rules for four observable outcomes in scripted dialogues about Earth's seasons and IPv6 address length, manipulating fact cards and abstention warnings.",
+      "key_result": "On the evaluation wording of a 2,304-response pilot, GPT-4.1 mini judged factual correctness accurately in 1,126 of 1,152 responses but the outcome in only 496; unnecessary abstentions accounted for 554 of its 656 outcome errors.",
+      "caveat": "This is a small scripted pilot with specific models and topics; the abstract does not claim broad generalization.",
+      "why_it_matters": "It exposes a gap between factual correctness and outcome judgment in LLM judges, motivating explicit evidence contracts.",
+      "refs": [
+        "2612.15729"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Explicit evidence auditing and grounding before generation (SEAL, Auditing Evidence Use in LLM Judges)",
+        "Efficient tool and compute use in multimodal agents (CARTER, Edge-Expert VLA)",
+        "Reinforcement learning for structured visual reasoning and self-correction (CARTER, RRL-HOI)",
+        "Industrial-scale deployment and benchmarking caution (HSRL, Surrogate Choice Shapes BBO Benchmarking)"
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today's set emphasizes making multimodal systems more inspectable and more economical: evidence bottlenecks, capability-aware tool use, and lightweight multi-view experts. Industrial labs contribute most of the deployment-oriented work, while the methodological caution on surrogate benchmarking is a useful counterweight to headline gains."
+    }
+  ]
+}

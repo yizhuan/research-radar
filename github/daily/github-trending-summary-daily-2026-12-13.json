@@ -1,0 +1,768 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-13",
+  "title": "GitHub Trending Summary - Daily - 2026-12-13",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-13.md",
+  "entry_count": 12,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-13T11:30:12Z",
+  "ranking_basis": "GitHub Trending daily stars gained; ascending rank order is descending stars_gained, source rank breaks ties.",
+  "ranking_explanation": "The matching daily Trending page is the primary signal. The persistence-weighted score is not used to rank. Snapshot deltas are secondary context and are null when unavailable.",
+  "global_caveat": "A daily snapshot measures reported stars gained in GitHub Trending’s daily view, not durable adoption or independent project quality. The page was independently re-fetched and matched all 12 signal entries and gain figures. Repository star totals and default-branch commits were read later via GitHub REST. First-party README claims and caveats are not independent audits.",
+  "source_urls": [
+    "https://github.com/trending?since=daily",
+    "https://api.github.com/repos/{owner}/{repo}",
+    "https://api.github.com/repos/{owner}/{repo}/commits/{default_branch}"
+  ],
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-12.signals.json",
+    "previous_date": "2026-12-12",
+    "previous_generated_at": "2026-12-12T11:30:11Z",
+    "elapsed_days": 1,
+    "repeated_count": 6,
+    "current_count": 12,
+    "previous_count": 12,
+    "new_repositories": [
+      "abhinavxd/libredesk",
+      "AlexsJones/llmfit",
+      "antoniaci/blackbird",
+      "KeygraphHQ/shannon",
+      "MervinPraison/PraisonAI",
+      "shiyu-coder/Kronos"
+    ],
+    "dropped_repositories": [
+      "BaaRai/ARTEX",
+      "CopilotKit/OpenBot",
+      "langbot-app/LangBot",
+      "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "weave-os/router",
+      "zed-industries/gpui"
+    ],
+    "repeat_changes": [
+      {
+        "repo": "twobirdsfly/Hentai-Park",
+        "rank_previous": 12,
+        "rank_current": 4,
+        "rank_change": 8,
+        "stars_gained_previous": 1638,
+        "stars_gained_current": 1618,
+        "stars_gained_change": -20,
+        "total_stars_change": 1611
+      },
+      {
+        "repo": "DietrichGebert/ponytail",
+        "rank_previous": 10,
+        "rank_current": 2,
+        "rank_change": 8,
+        "stars_gained_previous": 1110,
+        "stars_gained_current": 1323,
+        "stars_gained_change": 213,
+        "total_stars_change": 1269
+      },
+      {
+        "repo": "mksglu/context-mode",
+        "rank_previous": 1,
+        "rank_current": 1,
+        "rank_change": 0,
+        "stars_gained_previous": 1273,
+        "stars_gained_current": 1067,
+        "stars_gained_change": -206,
+        "total_stars_change": 1030
+      },
+      {
+        "repo": "cloudflare/security-audit-skill",
+        "rank_previous": 6,
+        "rank_current": 3,
+        "rank_change": 3,
+        "stars_gained_previous": 1418,
+        "stars_gained_current": 835,
+        "stars_gained_change": -583,
+        "total_stars_change": 802
+      },
+      {
+        "repo": "koala73/worldmonitor",
+        "rank_previous": 7,
+        "rank_current": 5,
+        "rank_change": 2,
+        "stars_gained_previous": 608,
+        "stars_gained_current": 606,
+        "stars_gained_change": -2,
+        "total_stars_change": 594
+      },
+      {
+        "repo": "NousResearch/hermes-agent",
+        "rank_previous": 9,
+        "rank_current": 8,
+        "rank_change": 1,
+        "stars_gained_previous": 336,
+        "stars_gained_current": 342,
+        "stars_gained_change": 6,
+        "total_stars_change": 535
+      }
+    ]
+  },
+  "themes": [
+    {
+      "id": "agent-context",
+      "title": "Coding-agent workflow and context control",
+      "content": "Ponytail (multi-agent engineering prompt), Context Mode (local context retrieval), Hermes Agent and PraisonAI represent agent runtime, workflow and local/private-use tooling.",
+      "repository_ids": [
+        "02-dietrichgebert-ponytail",
+        "03-mksglu-context-mode",
+        "06-nousresearch-hermes-agent",
+        "12-mervinpraison-praisonai"
+      ]
+    },
+    {
+      "id": "agent-security",
+      "title": "Agent-assisted security testing",
+      "content": "Cloudflare security-audit-skill and Shannon apply coding agents to code review, audit or penetration testing; Blackbird is an OSINT counterpoint.",
+      "repository_ids": [
+        "04-cloudflare-security-audit-skill",
+        "09-keygraphhq-shannon",
+        "11-antoniaci-blackbird"
+      ]
+    },
+    {
+      "id": "local-models",
+      "title": "Local AI and domain models",
+      "content": "llmfit focuses on hardware-aware model selection, PraisonAI on local/offline agents, and Kronos on a financial-market foundation model.",
+      "repository_ids": [
+        "07-alexsjones-llmfit",
+        "10-shiyu-coder-kronos",
+        "12-mervinpraison-praisonai"
+      ]
+    },
+    {
+      "id": "live-intelligence",
+      "title": "Live data and intelligence products",
+      "content": "WorldMonitor combines a real-time dashboard with REST and MCP surfaces; it is the main non-agent infrastructure signal among the leaders.",
+      "repository_ids": [
+        "05-koala73-worldmonitor"
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "title": "Focused, self-hostable product tooling",
+      "content": "LibreDesk packages customer support as a single binary; Hentai-Park is a cross-platform adult-media aggregation client.",
+      "repository_ids": [
+        "01-twobirdsfly-hentai-park",
+        "08-abhinavxd-libredesk"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time 2026-12-13T11:30:12Z; daily window 2026-12-13 through 2026-12-13; ranked by the matching GitHub Trending daily stars-gained figure."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "The clearest signal is coding-agent infrastructure: Ponytail, Context Mode and Cloudflare’s audit skill all sit among the top four by daily gains, while Hentai-Park leads the day at +1,618. The lead group is mostly persistent rather than wholly new: all five top gainers also appeared in the previous daily snapshot."
+    },
+    {
+      "id": "01-twobirdsfly-hentai-park",
+      "kind": "repo",
+      "title": "twobirdsfly/Hentai-Park",
+      "rank": 1,
+      "source_rank": 4,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "A cross-platform adult-media discovery and library client spanning search, reading, playback, subscriptions and offline downloads.",
+      "language": "TypeScript",
+      "stars_gained": 1618,
+      "total_stars": 10561,
+      "default_branch": "main",
+      "default_branch_commit": "0a4c83cb79899dbad76da4605c769a417f4de27a",
+      "why_notable": "Returning: source Trending rank 12→4 (+8); window gains 1,638→1,618 (-20) over 1 day.",
+      "theme_ids": [
+        "consumer-media"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Hentai Park",
+      "unique_caveat": "18+ product; README says material is sourced from third-party sites and is not hosted by the project.",
+      "enrichment": {
+        "architecture_summary": "Cross-platform client aggregating third-party media services into discovery, viewing, library and offline workflows. README identifies Android phone as the only fully recommended daily-use target.",
+        "core_components": [
+          "cross-site search and discovery",
+          "reader/player and subscriptions",
+          "downloads and library/privacy controls"
+        ],
+        "workflow": "Discover or search a source, open/read/play an item, save/follow it, and optionally download for offline use.",
+        "design_pattern": "Multi-source media client; platform maturity varies.",
+        "source_refs": [
+          "https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md"
+        ]
+      },
+      "refs": [
+        "twobirdsfly/Hentai-Park"
+      ],
+      "delta_1d": 1613,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 8,
+        "stars_gained_change": -20,
+        "stars_total_change": 1611
+      },
+      "editorial_summary": "Adult-content aggregation client; README says Android phone is the only daily-use platform with mature testing, while other clients remain prototype/limited."
+    },
+    {
+      "id": "02-dietrichgebert-ponytail",
+      "kind": "repo",
+      "title": "DietrichGebert/ponytail",
+      "rank": 2,
+      "source_rank": 2,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "An agent skill that encourages minimal, repository-aware implementation and supplies review, audit and task-to-PR commands.",
+      "language": "JavaScript",
+      "stars_gained": 1323,
+      "total_stars": 211172,
+      "default_branch": "main",
+      "default_branch_commit": "5cc61361772831d090f2f4c37129580d3be692ff",
+      "why_notable": "Returning: source Trending rank 10→2 (+8); window gains 1,110→1,323 (+213) over 1 day.",
+      "theme_ids": [
+        "agent-engineering"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "ponytail",
+      "unique_caveat": "README benchmark claims are project-reported and should not be read as independent evaluation.",
+      "enrichment": {
+        "architecture_summary": "A shared agent prompt and command set distributed through host-specific plugin/skill adapters.",
+        "core_components": [
+          "always-on minimal-change prompt",
+          "review and whole-repository audit commands",
+          "task-to-PR workflow with fresh review rounds"
+        ],
+        "workflow": "Understand affected code and data flow; prefer an existing/native solution; implement the minimum safe change; add a small test where logic warrants it; optionally review or audit.",
+        "design_pattern": "Instruction-first, multi-agent adapter with explicit “do less, but safely” guardrails.",
+        "source_refs": [
+          "https://github.com/DietrichGebert/ponytail/blob/main/README.md"
+        ]
+      },
+      "refs": [
+        "DietrichGebert/ponytail"
+      ],
+      "delta_1d": 1269,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 8,
+        "stars_gained_change": 213,
+        "stars_total_change": 1269
+      },
+      "editorial_summary": "One shared prompt is adapted to multiple coding agents; its “ladder” checks existing code and native/platform options before adding implementation, while preserving security and tests."
+    },
+    {
+      "id": "03-mksglu-context-mode",
+      "kind": "repo",
+      "title": "mksglu/context-mode",
+      "rank": 3,
+      "source_rank": 1,
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "A local coding-agent plugin that keeps raw tool output out of the model context and indexes it for retrieval.",
+      "language": "JavaScript",
+      "stars_gained": 1067,
+      "total_stars": 38376,
+      "default_branch": "main",
+      "default_branch_commit": "0e40a7b2404ddffebf8b69dd822a904fc3d37aa4",
+      "why_notable": "Returning: source Trending rank 1→1 (+0); window gains 1,273→1,067 (-206) over 1 day.",
+      "theme_ids": [
+        "agent-context"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "context mode",
+      "unique_caveat": "",
+      "enrichment": {
+        "architecture_summary": "Local hooks and sandboxed tool execution persist full outputs in a local SQLite FTS5 index and expose targeted retrieval to coding agents.",
+        "core_components": [
+          "agent integrations/hooks",
+          "local sandbox",
+          "SQLite FTS5 search and retrieval"
+        ],
+        "workflow": "Run tool work locally, keep full output in the local index, and provide the agent only the relevant retrieved portion.",
+        "design_pattern": "Local-first context compression/retrieval; no telemetry claimed by project.",
+        "source_refs": [
+          "https://github.com/mksglu/context-mode/blob/main/README.md"
+        ]
+      },
+      "refs": [
+        "mksglu/context-mode"
+      ],
+      "delta_1d": 1030,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 5,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": -206,
+        "stars_total_change": 1030
+      },
+      "editorial_summary": "Runs hooks, a sandbox and search locally; stores full outputs in SQLite FTS5 and returns selected context to the agent, with zero telemetry stated by the project."
+    },
+    {
+      "id": "04-cloudflare-security-audit-skill",
+      "kind": "repo",
+      "title": "cloudflare/security-audit-skill",
+      "rank": 4,
+      "source_rank": 3,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A multi-phase coding-agent skill for codebase security audits and CI review of changes.",
+      "language": "JavaScript",
+      "stars_gained": 835,
+      "total_stars": 86602,
+      "default_branch": "main",
+      "default_branch_commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "why_notable": "Returning: source Trending rank 6→3 (+3); window gains 1,418→835 (-583) over 1 day.",
+      "theme_ids": [
+        "agent-security"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "security audit skill",
+      "unique_caveat": "Project documentation says default findings are strong leads, not proof; audit duration and model costs can be material.",
+      "enrichment": {
+        "architecture_summary": "A coding-agent skill that scopes an audit, then optionally orchestrates isolated agents and sandbox reproduction for findings.",
+        "core_components": [
+          "whole-repository audit",
+          "change/CI review",
+          "multi-phase isolated-agent workflow",
+          "sandbox validation and machine-readable findings"
+        ],
+        "workflow": "Ask for an audit or branch review; the agent describes cost/scope; perform code review; reproduce findings in deeper workflow; report attack path, impact and fix with independent check.",
+        "design_pattern": "Human-gated, staged security analysis with independent verification; default audit does not execute code.",
+        "source_refs": [
+          "https://github.com/cloudflare/security-audit-skill/blob/main/README.md"
+        ]
+      },
+      "refs": [
+        "cloudflare/security-audit-skill"
+      ],
+      "delta_1d": 802,
+      "delta_7d": 3964,
+      "delta_30d": null,
+      "days_trending_30d": 17,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 3,
+        "stars_gained_change": -583,
+        "stars_total_change": 802
+      },
+      "editorial_summary": "Uses isolated agents and sandbox reproduction in deeper audits; outputs attack paths, fixes and an independent second check. README notes default audits do not execute code and findings need confirmation."
+    },
+    {
+      "id": "05-koala73-worldmonitor",
+      "kind": "repo",
+      "title": "koala73/worldmonitor",
+      "rank": 5,
+      "source_rank": 5,
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "A real-time global intelligence dashboard with a REST API and MCP server for geopolitical, conflict, shipping and market signals.",
+      "language": "TypeScript",
+      "stars_gained": 606,
+      "total_stars": 93788,
+      "default_branch": "main",
+      "default_branch_commit": "3c371496dcd14d4329e428ee3c7fddc718df5c3f",
+      "why_notable": "Returning: source Trending rank 7→5 (+2); window gains 608→606 (-2) over 1 day.",
+      "theme_ids": [
+        "live-intelligence"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "worldmonitor",
+      "unique_caveat": "",
+      "enrichment": {
+        "architecture_summary": "A web-based real-time intelligence dashboard complemented by REST and MCP interfaces.",
+        "core_components": [
+          "news aggregation and monitoring dashboard",
+          "REST API",
+          "MCP server",
+          "domain variants for global, tech, finance, commodity and energy views"
+        ],
+        "workflow": "Monitor live events and infrastructure signals through a dashboard or consume data through API/MCP surfaces.",
+        "design_pattern": "Multi-domain situational-awareness dashboard with agent/tool integrations.",
+        "source_refs": [
+          "https://github.com/koala73/worldmonitor/blob/main/README.md"
+        ]
+      },
+      "refs": [
+        "koala73/worldmonitor"
+      ],
+      "delta_1d": 594,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 2,
+        "stars_gained_change": -2,
+        "stars_total_change": 594
+      },
+      "editorial_summary": "A unified situational-awareness interface with multiple web variants and API/MCP access, according to its first-party README."
+    },
+    {
+      "id": "06-nousresearch-hermes-agent",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent",
+      "rank": 6,
+      "source_rank": 8,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "A general-purpose agent framework and runtime.",
+      "language": "Python",
+      "stars_gained": 342,
+      "total_stars": 271358,
+      "default_branch": "main",
+      "default_branch_commit": "8dda6c9fdfd56de8fb3972330745d32e2538c699",
+      "why_notable": "Returning: source Trending rank 9→8 (+1); window gains 336→342 (+6) over 1 day.",
+      "theme_ids": [
+        "agent-engineering"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 6,
+      "spoken_name": "hermes agent",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "NousResearch/hermes-agent"
+      ],
+      "delta_1d": 535,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 1,
+        "stars_gained_change": 6,
+        "stars_total_change": 535
+      },
+      "editorial_summary": "The repository positions itself as an agent that grows with the user; full architecture was not used for this brief."
+    },
+    {
+      "id": "07-alexsjones-llmfit",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit",
+      "rank": 7,
+      "source_rank": 7,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "A Rust CLI to compare hundreds of models and providers against the user’s available hardware.",
+      "language": "Rust",
+      "stars_gained": 193,
+      "total_stars": 39978,
+      "default_branch": "main",
+      "default_branch_commit": "13a4d0f65083a599f8aa8244442506a10e6f4812",
+      "why_notable": "New to the daily roster on 2026-12-13; 193 stars gained in the matching daily Trending view.",
+      "theme_ids": [
+        "local-models"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 7,
+      "spoken_name": "llmfit",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "AlexsJones/llmfit"
+      ],
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "editorial_summary": "Hardware-fit discovery in one command; the primary description is concise and detailed architecture was not needed for ranking."
+    },
+    {
+      "id": "08-abhinavxd-libredesk",
+      "kind": "repo",
+      "title": "abhinavxd/libredesk",
+      "rank": 8,
+      "source_rank": 12,
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "A self-hosted customer-support desk packaged as a single binary.",
+      "language": "Go",
+      "stars_gained": 169,
+      "total_stars": 3812,
+      "default_branch": "main",
+      "default_branch_commit": "b3d3dc490feec003cfa2f61bbedc364526fee6cc",
+      "why_notable": "New to the daily roster on 2026-12-13; 169 stars gained in the matching daily Trending view.",
+      "theme_ids": [
+        "developer-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 8,
+      "spoken_name": "libredesk",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "abhinavxd/libredesk"
+      ],
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "editorial_summary": "A compact deployment alternative to hosted support desks; detailed architecture was not used for this brief."
+    },
+    {
+      "id": "09-keygraphhq-shannon",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon",
+      "rank": 9,
+      "source_rank": 6,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "An AI-assisted web/API penetration-testing project that analyzes source code and attempts exploits to validate vulnerabilities.",
+      "language": "TypeScript",
+      "stars_gained": 78,
+      "total_stars": 53099,
+      "default_branch": "main",
+      "default_branch_commit": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+      "why_notable": "New to the daily roster on 2026-12-13; 78 stars gained in the matching daily Trending view.",
+      "theme_ids": [
+        "agent-security"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 9,
+      "spoken_name": "shannon",
+      "unique_caveat": "Security tool behavior and exploit claims were not independently tested.",
+      "enrichment": null,
+      "refs": [
+        "KeygraphHQ/shannon"
+      ],
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "editorial_summary": "Combines source-guided attack-vector discovery with exploit execution, per the repository description."
+    },
+    {
+      "id": "10-shiyu-coder-kronos",
+      "kind": "repo",
+      "title": "shiyu-coder/Kronos",
+      "rank": 10,
+      "source_rank": 9,
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "A foundation-model project focused on financial-market language/data.",
+      "language": "Python",
+      "stars_gained": 65,
+      "total_stars": 48895,
+      "default_branch": "master",
+      "default_branch_commit": "67b630e67f6a18c9e9be918d9b4337c960db1e9a",
+      "why_notable": "New to the daily roster on 2026-12-13; 65 stars gained in the matching daily Trending view.",
+      "theme_ids": [
+        "local-models"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "sparse",
+      "narration_priority": 10,
+      "spoken_name": "Kronos",
+      "unique_caveat": "No independent model-quality or backtest evaluation was performed.",
+      "enrichment": null,
+      "refs": [
+        "shiyu-coder/Kronos"
+      ],
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "editorial_summary": "The public description identifies its domain; detailed model evaluation was not performed for this trend snapshot."
+    },
+    {
+      "id": "11-antoniaci-blackbird",
+      "kind": "repo",
+      "title": "antoniaci/blackbird",
+      "rank": 11,
+      "source_rank": 11,
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool for searching social-network accounts by username and email.",
+      "language": "Python",
+      "stars_gained": 61,
+      "total_stars": 10555,
+      "default_branch": "main",
+      "default_branch_commit": "471ef970b4cd45378de1270c1b2b06687aa158b7",
+      "why_notable": "New to the daily roster on 2026-12-13; 61 stars gained in the matching daily Trending view.",
+      "theme_ids": [
+        "security-osint"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "sparse",
+      "narration_priority": 11,
+      "spoken_name": "blackbird",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "antoniaci/blackbird"
+      ],
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "editorial_summary": "Focused account-discovery workflow; repository description is the basis for the brief summary."
+    },
+    {
+      "id": "12-mervinpraison-praisonai",
+      "kind": "repo",
+      "title": "MervinPraison/PraisonAI",
+      "rank": 12,
+      "source_rank": 10,
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "An open-source Python agent framework marketed for private, offline use, including regulated-team scenarios.",
+      "language": "Python",
+      "stars_gained": 27,
+      "total_stars": 10149,
+      "default_branch": "main",
+      "default_branch_commit": "8b63d2f4106e13359f6748220e6966ed3f2d16aa",
+      "why_notable": "New to the daily roster on 2026-12-13; 27 stars gained in the matching daily Trending view.",
+      "theme_ids": [
+        "agent-engineering",
+        "local-models"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "sparse",
+      "narration_priority": 12,
+      "spoken_name": "PraisonAI",
+      "unique_caveat": "Offline/privacy claims are from the project description, not independently audited.",
+      "enrichment": null,
+      "refs": [
+        "MervinPraison/PraisonAI"
+      ],
+      "delta_1d": 30,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "editorial_summary": "The stated differentiator is offline/local operation; detailed architecture was not used for this brief."
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- Coding-agent workflow and context control: Ponytail (multi-agent engineering prompt), Context Mode (local context retrieval), Hermes Agent and PraisonAI represent agent runtime, workflow and local/private-use tooling.\n- Agent-assisted security testing: Cloudflare security-audit-skill and Shannon apply coding agents to code review, audit or penetration testing; Blackbird is an OSINT counterpoint.\n- Local AI and domain models: llmfit focuses on hardware-aware model selection, PraisonAI on local/offline agents, and Kronos on a financial-market foundation model.\n- Live data and intelligence products: WorldMonitor combines a real-time dashboard with REST and MCP surfaces; it is the main non-agent infrastructure signal among the leaders.\n- Focused, self-hostable product tooling: LibreDesk packages customer support as a single binary; Hentai-Park is a cross-platform adult-media aggregation client.\n- Languages: Python 4, JavaScript 3, TypeScript 3, Go 1, Rust 1.",
+      "themes": [
+        {
+          "id": "agent-context",
+          "title": "Coding-agent workflow and context control",
+          "content": "Ponytail (multi-agent engineering prompt), Context Mode (local context retrieval), Hermes Agent and PraisonAI represent agent runtime, workflow and local/private-use tooling.",
+          "repository_ids": [
+            "02-dietrichgebert-ponytail",
+            "03-mksglu-context-mode",
+            "06-nousresearch-hermes-agent",
+            "12-mervinpraison-praisonai"
+          ]
+        },
+        {
+          "id": "agent-security",
+          "title": "Agent-assisted security testing",
+          "content": "Cloudflare security-audit-skill and Shannon apply coding agents to code review, audit or penetration testing; Blackbird is an OSINT counterpoint.",
+          "repository_ids": [
+            "04-cloudflare-security-audit-skill",
+            "09-keygraphhq-shannon",
+            "11-antoniaci-blackbird"
+          ]
+        },
+        {
+          "id": "local-models",
+          "title": "Local AI and domain models",
+          "content": "llmfit focuses on hardware-aware model selection, PraisonAI on local/offline agents, and Kronos on a financial-market foundation model.",
+          "repository_ids": [
+            "07-alexsjones-llmfit",
+            "10-shiyu-coder-kronos",
+            "12-mervinpraison-praisonai"
+          ]
+        },
+        {
+          "id": "live-intelligence",
+          "title": "Live data and intelligence products",
+          "content": "WorldMonitor combines a real-time dashboard with REST and MCP surfaces; it is the main non-agent infrastructure signal among the leaders.",
+          "repository_ids": [
+            "05-koala73-worldmonitor"
+          ]
+        },
+        {
+          "id": "developer-tools",
+          "title": "Focused, self-hostable product tooling",
+          "content": "LibreDesk packages customer support as a single binary; Hentai-Park is a cross-platform adult-media aggregation client.",
+          "repository_ids": [
+            "01-twobirdsfly-hentai-park",
+            "08-abhinavxd-libredesk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the prior daily signal (2026-12-12; 1 elapsed day), 6 of 12 repositories repeat and six are new: abhinavxd/libredesk, AlexsJones/llmfit, antoniaci/blackbird, KeygraphHQ/shannon, MervinPraison/PraisonAI, shiyu-coder/Kronos. Six left the list: BaaRai/ARTEX, CopilotKit/OpenBot, langbot-app/LangBot, PathOfBuildingCommunity/PathOfBuilding-PoE2, weave-os/router, zed-industries/gpui. The top five by today's gains all repeat. Among returning repositories, source ranks moved: Hentai-Park 12→4 (+8), Ponytail 10→2 (+8), Context Mode stayed #1, Cloudflare’s skill 6→3 (+3), WorldMonitor 7→5 (+2), and Hermes Agent 9→8 (+1). Their daily gain figures changed respectively by −20, +213, −206, −583, −2 and +6; these are differences between daily observations, not separately measured growth rates. The roster therefore is not unchanged: half turned over, although the gain leaders persisted.",
+      "comparison_basis": {
+        "source": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-12.signals.json",
+        "date": "2026-12-12",
+        "elapsed_days": 1
+      }
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Agent-facing software remains the most coherent cluster, spanning context-window management, lean implementation, security review and local execution. At the same time, the largest single daily gain belongs to an adult-media client, and live intelligence, model discovery, financial AI, OSINT and self-hosted support show the breadth of the list. The top-gain cohort persisted despite six entrants and six exits, so this snapshot suggests continued demand in the agent tooling leaders alongside substantial churn below them."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "GitHub Trending daily URL independently re-fetched; 12/12 membership and daily gain figures matched. GitHub REST repository/default-branch commits verified for all 12; README checked for the leading five. Daily gains are the primary rank basis; persistence score is excluded. Non-null snapshot deltas are cited only where available. REST totals and commit SHAs post-date the 11:30 UTC signal capture."
+    }
+  ]
+}

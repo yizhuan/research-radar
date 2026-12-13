@@ -1,137 +1,130 @@
-# arXiv trending physics — 11 December 2026 batch
+# Notable recent physics papers — arXiv announcement 2026-12-11
 
 ## Headline
-The latest physics announcement batch is 11 December 2026 (10 ranked papers). Across this sample, formal theory and quantum many-body methods sit alongside new JWST and cold-atom observations; the recurring signal is work on extracting robust dynamics from complex systems. Agenda: quantum thermal stability and simulation, gravitation and cosmology, then laboratory and astronomical measurements. arXiv publishes no official trending chart, so this ordering is inferred from sparse attention signals: all ten selected papers have only 1–2 Semantic Scholar citations in the supplied snapshot, which is weak evidence for very recent work and is not a readership or importance measure.
+Nine notable papers from the latest supplied physics announcement batch (window: 2026-12-09 19:00 UTC–2026-12-10 19:00 UTC). The strongest recurring pattern is computational and mathematical tools being used to extract physics from complex systems; the agenda is turbulence and diffusion, noisy-fermion entanglement, quantum-code gates, then astrophysical and dark-matter constraints. This is an inferred ordering, not an official arXiv trending chart: the collector found no Hugging Face or Hacker News attention for this pool, and Semantic Scholar citation signals were unavailable, so popularity is not established and citation evidence is especially limited for such recent papers.
 
 ## Top papers (ranked)
-### 1. [The MOND research program: A white paper on status and prospects](https://arxiv.org/abs/2612.15663)
-- **Abstract:** This white paper reviews MOND’s low-acceleration explanation of galactic mass discrepancies, its empirical tests from Solar-System to cosmological scales, relativistic extensions, and simulation prospects.
+
+### 1. [Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction](https://arxiv.org/abs/2612.16505)
+- **Abstract:** The authors explain high-wavenumber errors in diffusion models for 2-D turbulence through a scale-dependent signal-to-noise crossover, testing the account across 28 models and proposing a scheduler tailored to a target spectrum.
+- **Authors:** Leonard Lupin-Jimenez, Tao Sato-Perry, Anish Sambamurthy, Ashesh Chattopadhyay
+- **arXiv:** `2612.16505v1` (published 2026-12-10T10:30:48Z; categories: `physics.comp-ph`, `cs.LG`, `physics.flu-dyn`, `physics.geo-ph`, `stat.ML`)
+- **Evidence for ranking:** Collector score 1.00, entirely from 4 cross-lists (score component 1.00); tied in the highest score tier. Its physics/ML/fluid-dynamics span and tested mechanism place it first among that tie, not evidence of readership. No HF upvotes or HN points/comments were found; citation signals were unavailable.
+- **Claimed result:** The authors report that the predicted crossover tracks experiments within a few wavenumbers across 28 DDPMs, and that bands are reconstructed in the predicted reverse order; they also find fourth-order statistics need not be accurate (arXiv abstract and full text).
+- **Evidence type:** Theoretical and computational; 2-D Navier–Stokes data and a 28-DDPM sweep over seven forcings and four scheduler exponents.
+- **Caveat:** The authors do not separate scheduler budget effects from the network’s intrinsic frequency bias or training-time from sampling-time budgets. Their analysis assumes piecewise power-law spectra and Gaussian noise, and tests unconditioned 2-D generation rather than 3-D or conditional super-resolution/rollout.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Computational & data methods; Plasma & fluid physics
+
+### 2. [When quasiparticles are not enough: Emergent integrability and exact entanglement dynamics in noisy fermions](https://arxiv.org/abs/2612.16447)
+- **Abstract:** For a periodic-noise free-fermion model, the author derives an exactly solvable spin description of noise-averaged entanglement dynamics and an expansion that adds correlated clusters beyond the diffusing-pair picture.
+- **Authors:** Vincenzo Alba
+- **arXiv:** `2612.16447v1` (published 2026-12-10T09:44:17Z; categories: `cond-mat.stat-mech`, `cond-mat.quant-gas`, `cond-mat.str-el`, `hep-th`, `quant-ph`)
+- **Evidence for ranking:** Collector score 1.00 from 4 cross-lists (score component 1.00), placing it in the highest score tier. Its condensed-matter, high-energy-theory and quantum-physics cross-list breadth and exact solvability are tie-break considerations, not popularity measures. No HF/HN attention was found; citations were unavailable.
+- **Claimed result:** The author derives a rational Gaudin model in the diffusive limit and verifies the large-time entropy expansion against numerical simulations; the proposed general-ν integrability is conjectured and checked for ν=3,4 (arXiv abstract and full text).
+- **Evidence type:** Theoretical; stochastic free-fermion model, Bethe-ansatz analysis and numerical checks of the entropy expansion.
+- **Caveat:** The general-ν Gaudin structure is conjectural beyond ν=3,4, and the ν→∞ QSSEP limit is not proved integrable. The paper identifies the derivation of connected clusters and extension to other initial states as open work.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Condensed matter & materials; Quantum information
+
+### 3. [Structure theorem and angle bound for transversal gates of quantum codes](https://arxiv.org/abs/2612.16341)
+- **Abstract:** The authors characterize logical actions of transversal diagonal gates for finite-dimensional quantum codes using integer-lattice quotients, give a detectability criterion for finiteness, and bound the total rotation angle of nontrivial gates.
+- **Authors:** Koki Ehara, Junichi Haruna
+- **arXiv:** `2612.16341v1` (published 2026-12-10T08:32:40Z; categories: `quant-ph`, `cond-mat.str-el`, `hep-lat`, `hep-th`, `math-ph`)
+- **Evidence for ranking:** Collector score 1.00 from 4 cross-lists (score component 1.00), in the highest score tier. The cross-field span and a general structural theorem break the tie; they do not indicate external readership. No HF/HN attention was found; citation signals were unavailable.
+- **Claimed result:** The authors identify the logical-action group as the Pontryagin dual of a code-defined quotient of integer lattices, prove a necessary-and-sufficient finiteness criterion, and derive a tight angle lower bound (arXiv abstract and full text).
+- **Evidence type:** Theoretical; mathematical analysis of arbitrary finite-dimensional subspace codes, with code examples.
+- **Caveat:** This is a structural theorem, not an experimental demonstration of a fault-tolerant implementation. The authors leave computation of the charge group for known code families and extensions to multi-qudit diagonal circuits and infinite-dimensional local spaces for future work.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Quantum information
+
+### 4. [The MOND research program: A white paper on status and prospects](https://arxiv.org/abs/2612.15663)
+- **Abstract:** This white paper reviews the empirical tests, theoretical models, simulations, successes and challenges of MOND across scales from the Solar System to cosmology; it is a synthesis, not a new measurement.
 - **Authors:** Federico Lelli, Luc Blanchet, Françoise Combes, W. J. G. de Blok, Harry Desmond, et al.
 - **arXiv:** `2612.15663v1` (published 2026-12-09T19:00:05Z; categories: `astro-ph.IM`, `astro-ph.CO`, `astro-ph.GA`, `gr-qc`, `hep-ph`, `hep-th`)
-- **Evidence for ranking:** Collector score 3.197 (components: citations 2.197, cross_lists 1.000); Semantic Scholar current total 2 citations, 0 influential citations; 5 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** The authors synthesize evidence and theory across scales, emphasizing MOND’s successful galaxy-scale relations while identifying major tests for relativistic models and cosmological simulations.
-- **Evidence type:** review; synthesis of observational tests, relativistic theories, and N-body/hydrodynamical simulations
-- **Caveat:** This is a white-paper synthesis rather than a new measurement; the authors identify galaxy clusters and cosmology as unresolved tests, and describe the paradigm as under construction.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Astrophysics, Cosmology & gravitation
+- **Evidence for ranking:** Collector score 1.00 with 5 cross-lists (score component 1.00), among the highest-tier candidates and the broadest cross-list count in this selected set. Its review status and cross-scale scope make it a notable synthesis, not a signal of readership. No HF/HN attention was found; citations were unavailable.
+- **Claimed result:** The authors survey MOND’s low-acceleration framework, reported galaxy-scale regularities, challenges across astrophysical scales, relativistic theories and simulation prospects; no new result is claimed (arXiv abstract).
+- **Evidence type:** Review; 346-page white paper covering empirical tests, theory and N-body/hydrodynamical simulations.
+- **Caveat:** A review of a contested research program does not itself establish MOND as the correct explanation of mass discrepancies; the abstract describes multiple possible underlying mechanisms and unresolved challenges.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Astrophysics; Cosmology & gravitation
 
-### 2. [Strings in AdS$_3$ beyond the tensionless point](https://arxiv.org/abs/2612.16036)
-- **Abstract:** The authors derive genus-zero correlators for spectrally flowed operators in the SL(2,R) WZW model by mapping their Ward identities and Knizhnik–Zamolodchikov equations to unflowed correlators.
-- **Authors:** Sergio Iguri, Nicolas Kovensky, Julian H. Toro
-- **arXiv:** `2612.16036v1` (published 2026-12-10T03:19:59Z; categories: `hep-th`)
-- **Evidence for ranking:** Collector score 2.079 (components: citations 1.386, influential_citations 0.693); Semantic Scholar current total 1 citation, 1 influential citation; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** They claim an all-insertion, all-spectral-flow solution for bosonic strings in AdS3 with pure NS–NS flux, including a proof of a previously conjectured four-point formula.
-- **Evidence type:** theoretical; analytic solution of local Ward identities and Knizhnik–Zamolodchikov equations in the SL(2,R) WZW worldsheet theory
-- **Caveat:** The result is a genus-zero worldsheet calculation in the pure NS–NS AdS3 setting, not an observational test; the reduction is to unflowed correlators and has specific regularity conditions.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Particle, nuclear & high-energy physics
+### 5. [Priming black hole perturbations for the strong field](https://arxiv.org/abs/2612.17318)
+- **Abstract:** The authors use finite-field arithmetic and rational reconstruction to extend a Kerr-orbit post-Newtonian waveform expansion into strong-field regimes where the conventional series encounters a convergence-limiting branch point.
+- **Authors:** Julio Parra-Martinez, Zihan Zhou
+- **arXiv:** `2612.17318v1` (published 2026-12-10T18:57:23Z; categories: `gr-qc`, `astro-ph.HE`, `hep-ph`, `hep-th`)
+- **Evidence for ranking:** Collector score 0.75 from 3 cross-lists (score component 0.75), tied in the next score tier. Strong-field waveform relevance and quantitative comparison with Teukolsky calculations are tie-break reasons; no independent attention signal was found. HF/HN attention was absent and citations unavailable.
+- **Claimed result:** The authors report agreement with numerical Teukolsky waveforms to numerical precision through the Schwarzschild light ring and to 11 digits through the ISCO for spin 0.9 (arXiv abstract).
+- **Evidence type:** Theoretical and computational; 500th post-Newtonian expansion, finite-field arithmetic, rational reconstruction and numerical Teukolsky comparison.
+- **Caveat:** The calculation is for a test mass on an equatorial circular Kerr orbit, not an observed inspiral; the authors present it as a route toward, rather than a completed prediction for, realistic extreme-mass-ratio inspirals.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Cosmology & gravitation; Astrophysics; Computational & data methods
 
-### 3. [Provably stable quantum thermal phases of matter](https://arxiv.org/abs/2612.17294)
-- **Abstract:** The authors prove low-temperature stability for a class of quantum stabilizer Hamiltonians under weak local perturbations, establishing free-energy analyticity, robust memory bottlenecks, and local-circuit equivalence of thermal states.
-- **Authors:** Chao Yin, Yaodong Li, Vedika Khemani, Tibor Rakovszky
-- **arXiv:** `2612.17294v1` (published 2026-12-10T18:50:59Z; categories: `quant-ph`, `cond-mat.stat-mech`, `math-ph`)
-- **Evidence for ranking:** Collector score 1.886 (components: citations 1.386, cross_lists 0.500); Semantic Scholar current total 1 citation, 0 influential citations; 2 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** A spacetime path-integral cluster expansion gives sufficient conditions for stability, covering the four-dimensional toric code and certain quantum LDPC codes.
-- **Evidence type:** theoretical; rigorous cluster-expansion proof using a spacetime path-integral representation of the quantum partition function
-- **Caveat:** The theorem applies only when the stated stabilizer/code conditions hold; the authors say it does not directly cover the 3D toric code, gapless phases, or several other memory models.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Quantum information, Condensed matter & materials
+### 6. [Data-driven Ionization-only Background Modeling and Mitigation in XENONnT](https://arxiv.org/abs/2612.17304)
+- **Abstract:** The XENONnT collaboration introduces a machine-learning model for backgrounds in ionization-only liquid-xenon searches and reports stronger electron-scattering light-dark-matter upper limits than an analysis without the new selections and background model.
+- **Authors:** E. Aprile, J. Aalbers, K. Abe, M. Abu Rmilah, M. Adrover, et al.
+- **arXiv:** `2612.17304v1` (published 2026-12-10T18:54:20Z; categories: `hep-ex`, `astro-ph.IM`, `physics.data-an`, `physics.ins-det`)
+- **Evidence for ranking:** Collector score 0.75 from 3 cross-lists (score component 0.75), tied in the next score tier. The direct detector analysis, published-result reference in the abstract and multi-signal background approach support its placement within the tie. No HF/HN attention was found; citations were unavailable.
+- **Claimed result:** The collaboration reports 90% CL upper limits for electron scattering via a light mediator from 0.04–10 GeV/c², improving by more than an order of magnitude over its comparison analysis (arXiv abstract).
+- **Evidence type:** Experimental; XENONnT S2-only data analyzed with conditional normalizing flows, neural networks and gradient-boosted trees.
+- **Caveat:** This is a limit, not a dark-matter detection. It is conditional on the detector-background model, analysis selections and light-mediator scattering assumptions.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Particle, nuclear & high-energy physics; Instrumentation & detectors; Computational & data methods
 
-### 4. [A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes](https://arxiv.org/abs/2612.16762)
-- **Abstract:** The author derives a non-Hawking exponential scale for high-frequency gravitational-wave energy reflected by a rotating Kerr black hole and tests the predicted mode amplitudes.
-- **Authors:** Jahed Abedi
-- **arXiv:** `2612.16762v1` (published 2026-12-10T13:39:15Z; categories: `gr-qc`, `astro-ph.HE`, `hep-th`)
-- **Evidence for ranking:** Collector score 1.886 (components: citations 1.386, cross_lists 0.500); Semantic Scholar current total 1 citation, 0 influential citations; 2 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** For the dominant mode, the analysis predicts a finite reflection decay scale as Hawking temperature tends to zero; a fit at spin j=0.998 gives 7.87 times the Hawking temperature.
-- **Evidence type:** theoretical; analytic high-frequency Kerr greybody/reflection calculation, with fitted decay scale and mode-amplitude ratios through (5,5); code and data are linked in the arXiv comment
-- **Caveat:** The result concerns a fixed-spin, high-frequency calculation and a fit at j=0.998; it is not a gravitational-wave detection or a measurement of reflection from an astrophysical black hole.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Cosmology & gravitation, Astrophysics
+### 7. [New interactions of high-energy cosmic neutrinos: From the Hubble scale to Earth](https://arxiv.org/abs/2612.17079)
+- **Abstract:** The authors model three new-interaction effects during high-energy neutrinos’ journey from extragalactic space through the Milky Way and Earth, then compare the resulting flavor and spectrum predictions with IceCube measurements.
+- **Authors:** Mauricio Bustamante, Maria Petropavlova, Sudipta Das, Sanjib Kumar Agarwalla
+- **arXiv:** `2612.17079v1` (published 2026-12-10T16:51:34Z; categories: `hep-ph`, `astro-ph.HE`, `hep-ex`, `hep-th`)
+- **Evidence for ranking:** Collector score 0.75 from 3 cross-lists (score component 0.75), tied in the next score tier. Full-path transport and a linked repository of digitized results support its relative placement; these are not popularity signals. No HF/HN attention was found; citations were unavailable.
+- **Claimed result:** For the tested mediator models, the authors find limits up to ten orders of magnitude weaker than earlier limits that omitted the full transport, and forecast possible future-telescope improvements by factors of 2–70 (arXiv abstract).
+- **Evidence type:** Computational; model-dependent neutrino transport and comparison with IceCube flavor-composition and spectrum measurements.
+- **Caveat:** The limits and projections depend on the mediator and interaction models considered; the abstract emphasizes that full transport materially weakens prior bounds, not that a new interaction has been observed.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Particle, nuclear & high-energy physics; Astrophysics; Computational & data methods
 
-### 5. [Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds](https://arxiv.org/abs/2612.17150)
-- **Abstract:** Using JWST near-infrared time series for young Orion substellar objects, the authors find variability in 29 of 36 dual-band targets and possible rotational periods for 14.
-- **Authors:** Allison M. McCarthy, Mary Anne Limbach, Andrew Vanderburg, Johanna M. Vos, Merle A. Schrader, et al.
-- **arXiv:** `2612.17150v1` (published 2026-12-10T17:26:36Z; categories: `astro-ph.EP`, `astro-ph.SR`)
-- **Evidence for ranking:** Collector score 1.636 (components: citations 1.386, cross_lists 0.250); Semantic Scholar current total 1 citation, 0 influential citations; 1 cross-list. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** The authors report variability down to estimated 2.9-Jupiter-mass objects and tentative evidence for a positive mass–period relation in this roughly 1-Myr population.
-- **Evidence type:** observational; JWST GO 8155 monitoring at 1.6 and 2.5 μm, focusing on 36 dual-band sources and 15 additional single-band targets
-- **Caveat:** Variability may be rotational, magnetic/accretion-driven, or caused by circum-substellar material; the mass–period relation is tentative and the authors call for longer continuous monitoring.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Astrophysics
+### 8. [Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum](https://arxiv.org/abs/2612.16183)
+- **Abstract:** Using simulations and a semi-analytic concentration model, the authors find that a blue-tilted primordial power spectrum can reproduce the high inferred concentrations of perturbers in two strong-lensing systems and constrain the model with other astrophysical bounds.
+- **Authors:** Jianhao Wu, Tsang Keung Chan, Samuel Lange, Haina Huang
+- **arXiv:** `2612.16183v1` (published 2026-12-10T06:06:34Z; categories: `astro-ph.CO`, `astro-ph.GA`, `gr-qc`, `hep-ph`)
+- **Evidence for ranking:** Collector score 0.75 from 3 cross-lists (score component 0.75), tied in the next score tier. Its use of two observed lens systems plus simulated/model comparison gives it cross-field relevance; no independent attention signal was found. HF/HN attention was absent and citations unavailable.
+- **Claimed result:** The authors report that their blue-tilted-spectrum simulations reproduce both systems’ concentrations within 1σ and combine lensing lower bounds with Milky Way-dwarf and Lyman-α upper bounds to restrict parameter space (arXiv abstract).
+- **Evidence type:** Observationally constrained computational/theoretical study; two strong-lensing systems, blue-tilted simulations, a semi-analytic concentration–mass model and external astrophysical bounds.
+- **Caveat:** The result depends on the assumed primordial-spectrum shape and concentration–mass modeling, and the reported lensing fit uses two systems; it is not independent confirmation of a new component of dark matter.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Cosmology & gravitation; Astrophysics
 
-### 6. [Asymptotic structure of Galilean AdS$_3$ gravity](https://arxiv.org/abs/2612.17148)
-- **Abstract:** The authors construct the asymptotic symmetry algebra and conserved charges for non-relativistic three-dimensional AdS gravity formulated with a doubly extended Newton–Hooke algebra.
-- **Authors:** Luis Avilés, Oscar Fuentealba, Diego Hidalgo, Pablo Rodríguez
-- **arXiv:** `2612.17148v1` (published 2026-12-10T17:23:43Z; categories: `hep-th`, `gr-qc`)
-- **Evidence for ranking:** Collector score 1.636 (components: citations 1.386, cross_lists 0.250); Semantic Scholar current total 1 citation, 0 influential citations; 1 cross-list. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** They find an infinite-dimensional Maxwell-algebra extension, a flat-limit extended Bargmann algebra, and a Cardy-like entropy formula for G-thermal states under a specified ground-state assumption.
-- **Evidence type:** theoretical; Chern–Simons formulation, canonical asymptotic-symmetry analysis, and holographic state counting
-- **Caveat:** The entropy recovery depends on treating the thermal Newton–Cartan geometry as the ground state of the sector; the work is a formal result within the proposed asymptotic setup.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Cosmology & gravitation
-
-### 7. [The Tasaki-Crooks fluctuation theorem for the heavy Fermi polaron](https://arxiv.org/abs/2612.16534)
-- **Abstract:** In a cesium-impurity/lithium-Fermi-gas experiment, the authors identify injection and ejection spectroscopy as forward and reverse processes and test the Tasaki–Crooks work-distribution relation.
-- **Authors:** Tobias Krom, Michael Rautenberg, Olivier Bleu, Eugen Dizer, Eleonora Lippi, et al.
-- **arXiv:** `2612.16534v1` (published 2026-12-10T10:59:43Z; categories: `cond-mat.quant-gas`, `cond-mat.stat-mech`)
-- **Evidence for ranking:** Collector score 1.636 (components: citations 1.386, cross_lists 0.250); Semantic Scholar current total 1 citation, 0 influential citations; 1 cross-list. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** Measured work distributions satisfy the fluctuation theorem across a broad interaction range, allowing extraction of the polaron free energy consistent with static-impurity theory.
-- **Evidence type:** experimental; injection/ejection spectroscopy of cesium impurities in a degenerate lithium Fermi gas
-- **Caveat:** The demonstration is in a specific impurity-mixture platform; the abstract gives no uncertainty budget, so quantitative precision and transfer to other many-body systems cannot be assessed from the abstract alone.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Condensed matter & materials
-
-### 8. [Coherent-core simulation for quantum dynamics](https://arxiv.org/abs/2612.17309)
-- **Abstract:** The authors introduce coherent-core simulation, which preserves full quantum dynamics in a quantity-relevant subsystem while modeling the rest of a system at lower computational cost.
-- **Authors:** Pablo Bermejo, M. Cerezo
-- **arXiv:** `2612.17309v1` (published 2026-12-10T18:55:26Z; categories: `quant-ph`)
-- **Evidence for ranking:** Collector score 1.386 (components: citations 1.386); Semantic Scholar current total 1 citation, 0 influential citations; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** They propose combining effective fields, stochastic trajectories, compressed quantum states, and simulations of multiple coherent subsystems to tailor dynamical calculations to observables.
-- **Evidence type:** computational; a proposed quantum-dynamics simulation framework and its component approximation strategies
-- **Caveat:** The abstract introduces a general framework but does not give quantitative accuracy or scaling benchmarks; performance depends on selecting a coherent core relevant to the target observable.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Quantum information, Computational & data methods
-
-### 9. [Coherent-core simulation of out-of-time-order correlators](https://arxiv.org/abs/2612.17283)
-- **Abstract:** The authors apply coherent-core simulation to first- and second-order out-of-time-order correlators for circuits run on Google’s Willow processor, reporting improved signal-to-noise and lower classical runtime than cited baselines.
-- **Authors:** Pablo Bermejo, M. Cerezo
-- **arXiv:** `2612.17283v1` (published 2026-12-10T18:46:24Z; categories: `quant-ph`)
-- **Evidence for ranking:** Collector score 1.386 (components: citations 1.386); Semantic Scholar current total 1 citation, 0 influential citations; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** They report SNR 13.93 for 40-qubit first-order OTOCs and reproduce 65-qubit second-order fluctuations against experimental data, challenging prior estimates of simulation cost and quantum advantage.
-- **Evidence type:** computational; coherent-core classical simulations benchmarked against reported Willow measurements and prior classical simulations
-- **Caveat:** The comparison depends on the selected OTOCs and benchmark protocol; the authors specifically note finite Pauli averages in the original benchmark and argue that quantum-advantage claims need reassessment.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Quantum information, Computational & data methods
-
-### 10. [Null octagon as hole gas](https://arxiv.org/abs/2612.17063)
-- **Abstract:** The author models the null octagon correlator in planar N=4 super-Yang–Mills as coupled flux tubes whose GKP-hole excitations form an exactly solvable Gaussian ensemble.
-- **Authors:** A. V. Belitsky
-- **arXiv:** `2612.17063v1` (published 2026-12-10T16:39:10Z; categories: `hep-th`)
-- **Evidence for ranking:** Collector score 1.386 (components: citations 1.386); Semantic Scholar current total 1 citation, 0 influential citations; 0 cross-lists. The candidate record contains no paper-level Hugging Face or Hacker News count.
-- **Claimed result:** The framework yields exact energy-mode variances and the double logarithm at arbitrary coupling, and reduces single logarithms to a non-perturbative crossing-bootstrap gauge-fixing principle with four-loop predictions for other heavy correlators.
-- **Evidence type:** theoretical; integrability/flux-tube dynamics, crossing relations, and an exactly solvable Gaussian ensemble
-- **Caveat:** The claims are analytic predictions in planar N=4 super-Yang–Mills and rely on the proposed flux-tube/crossing-bootstrap framework; the four-loop statements are predictions, not measurements.
-- **Announcement type:** new submission, 2026-12-11
-- **Themes:** Particle, nuclear & high-energy physics
+### 9. [Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots](https://arxiv.org/abs/2612.17341)
+- **Abstract:** Experiments on CdSe/CdS quantum dots in plasmonic nanocavities show anti-Stokes emission for pump photons up to 400 meV below the exciton, with observations supporting a surface-state-assisted trion-like emission pathway.
+- **Authors:** Lille Børresen, Zhenyao Jiang, Rowena Davies, Shijie Zhu, Ishaan Lohia, et al.
+- **arXiv:** `2612.17341v1` (published 2026-12-10T18:59:51Z; categories: `cond-mat.mes-hall`, `cond-mat.mtrl-sci`, `physics.optics`, `quant-ph`)
+- **Evidence for ranking:** Collector score 0.75 from 3 cross-lists (score component 0.75), tied in the next score tier. The unusual measured spectral shift and optics/materials/quantum-physics cross-listing support its placement; no independent attention signal was found. HF/HN attention was absent and citations unavailable.
+- **Claimed result:** The authors report a narrow excitation resonance, linear power dependence, faster prompt decay and correlated optical signatures that support their proposed charge-priming cycle (arXiv abstract).
+- **Evidence type:** Experimental; photoluminescence and ligand-Raman measurements on CdSe/CdS core/shell quantum dots embedded in plasmonic nanocavities.
+- **Caveat:** The trion-like surface-state pathway is supported by signatures and proposed by the authors, not uniquely established; the non-equilibrium interfacial energy-transfer mechanism remains an interpretation.
+- **Announcement type:** new submission, 2026-12-11 batch
+- **Themes:** Condensed matter & materials; Atomic, molecular & optical physics; Quantum information
 
 ## Trending Research Themes
-- **Quantum information and tractable quantum dynamics:** Yin et al. prove low-temperature stability under sufficient code conditions (2612.17294), while Bermejo and Cerezo develop coherent-core simulation and apply it to Willow OTOCs (2612.17309, 2612.17283). This is a theory/computation cluster, not an experimental demonstration of a new quantum advantage.
-- **Gravity across scales:** the MOND white paper reviews galactic through cosmological tests (2612.15663); a separate Kerr calculation derives a high-frequency reflection scale (2612.16762), and Galilean AdS3 work studies non-relativistic asymptotic symmetries (2612.17148). These are distinct theoretical regimes, not independent confirmations.
-- **Many-body physics measured through dynamics:** cesium-in-lithium spectroscopy tests a fluctuation theorem for Fermi polarons (2612.16534), while JWST time-series observations examine variability in young Orion substellar objects (2612.17150). The common thread is using time-dependent signals to infer underlying system properties, across very different scales.
-- **Formal high-energy theory:** the AdS3 string correlator construction (2612.16036) and the N=4 SYM null-octagon/flux-tube analysis (2612.17063) both use exact structure to control correlators, but in separate worldsheet and gauge-theory frameworks.
+
+- **Physics-guided computation:** A shared methodological thread is extracting better physical behavior from computational models. The turbulence study relates DDPM spectral error to a crossover in signal-to-noise and tests schedulers; XENONnT uses learned background models in a real rare-event search; the cosmic-neutrino paper combines transport across several environments. These are distinct applications, not independent validation of one technique.
+- **Quantum dynamics and fault tolerance:** The noisy-fermion paper maps averaged dynamics to integrable spin models and finds multipartite entanglement beyond quasiparticle pairs; the quantum-code paper gives algebraic conditions on transversal logical gates. Both are theoretical, but address separate issues—dynamics and error-corrected operations.
+- **Strong-field and small-scale cosmology:** The Kerr waveform calculation extends perturbative predictions into strong gravity; the lensing study tests a small-scale-enhanced primordial spectrum against two dense perturbers; the MOND white paper reviews tests from galaxies through cosmology. These are different frameworks and evidence types, not convergent confirmation of one gravitational model.
+- **Light–matter interfaces:** The quantum-dot work uses plasmonic confinement to access sub-gap anti-Stokes emission. Its proposed charged-state pathway is a candidate mechanism, not a demonstrated device capability.
 
 ## Open Problems and Research Directions
-- **Author-stated — MOND on cluster and cosmological scales:** the white paper says these regimes remain difficult and calls for high-precision cosmological simulations with hydrodynamics and baryonic processes. Such simulations could test halo statistics, weak-lensing spectra, and cluster analogues (2612.15663).
-- **Author-stated — quantum thermal stability beyond the proven class:** the stability proof does not directly cover the 3D toric code, gapless phases, or several self-correcting-memory models. Testing generalized excitation-removability conditions or combining the spacetime expansion with other stability methods is a concrete route proposed by the authors (2612.17294).
-- **Author-stated — disentangling Orion variability mechanisms:** the JWST study says longer continuous monitoring is needed to establish rotation periods and variability evolution. Follow-up time series can test whether periodic signatures persist and separate rotation from magnetic/accretion or circum-substellar contributions (2612.17150).
-- **Synthesis — validating OTOC-based quantum-advantage claims:** the coherent-core study reports strong classical reproduction of selected Willow OTOCs and identifies finite Pauli averages as a limitation of the prior benchmark. Re-evaluating the same observables with better-controlled reference estimates and benchmark protocols would test how broadly the advantage claim survives (2612.17283).
+
+- **Author-stated — disentangle sources of turbulence-model error:** The authors say their experiments do not separate scheduler-induced reconstruction budgets from intrinsic network frequency bias, nor training-time from sampling-time budgets. A useful next test is a controlled factorial comparison that varies each budget independently, then tests their spectrum-matched scheduler on conditional super-resolution or temporal rollout; the paper also identifies 3-D and non-Gaussian extensions as open (2612.16505).
+- **Author-stated — close the integrability and cluster-expansion gaps:** The noisy-fermion paper leaves a proof of the su(ν) Gaudin structure for general ν, calculation of connected clusters from Bethe ansatz, and proof for the ν→∞ QSSEP limit. Extending the analysis to other initial states and full counting statistics would test how robust the entanglement picture is (2612.16447).
+- **Author-stated — connect code structure to code families:** The quantum-code authors propose computing the charge group for known code families and extending the framework to multi-qudit diagonal gates and infinite-dimensional local spaces. Applying the lattice criterion across explicit code families could determine which abstract gate constraints are operationally useful (2612.16341).
+- **Evidence-tied synthesis — test astrophysical model dependence with independent regimes:** The lensing fit uses two systems and a blue-tilted-spectrum/concentration model, while the MOND paper surveys scale-dependent tests and the neutrino paper shows that transport assumptions can substantially change bounds. Additional lens systems and measurements at complementary scales, analyzed under explicitly compared models, would help determine which inferences are robust; this is a proposed direction, not a result reported by those papers (2612.16183, 2612.15663, 2612.17079).
 
 ## Takeaway
-This batch combines exact/theorem-driven physics with JWST and cold-atom measurements that infer system properties from time-dependent data. The most concrete cross-paper takeaway is methodological: rigorous theory and carefully chosen dynamical observables are being used to make otherwise inaccessible regimes testable.
+
+The best-supported cross-paper pattern is methodological: carefully structured computation and theory are being used to expose where simpler approximations fail, from high-wavenumber turbulence and noisy entanglement to detector backgrounds and neutrino transport. The collection provides little evidence of social or citation momentum, so it should be read as a cross-list- and result-informed sample of notable new work—not as a measured popularity chart or a comprehensive account of physics.
 
 ## Method and sources
-- **Window:** daily arXiv batch submitted/revised 2026-12-09T19:00:00Z through 2026-12-10T19:00:00Z; announcement 2026-12-11T01:00:00Z (11 December 2026). The report snapshot was generated at 2026-12-12T03:14:07Z UTC. The calendar date of this run was 12 December, for which no newer batch was present in the supplied signals file, so this uses the prior 11 December batch.
-- **Coverage:** the supplied collector covered physics.*, astro-ph.*, cond-mat.*, gr-qc, hep-ex, hep-lat, hep-ph, hep-th, nucl-ex, nucl-th, and quant-ph. Its candidate pool contained 518 papers; source statuses were all `ok` (arXiv 518, arXiv lookup 193, Semantic Scholar 517, Hugging Face 174, Hacker News 20).
-- **Ranking:** used the supplied candidate scores and score components as primary evidence; ties follow the candidate-file order. The collector declares weights of HF upvotes 3.0, HN points 1.5, HN comments 1.0, Semantic Scholar citations 2.0, influential citations 1.0, code stars 0.5, and cross-lists 0.25. For selected papers, the available paper-level signals were current Semantic Scholar citation totals and cross-list counts; no paper-level HF/HN metrics were present in those candidate records. Zero/absent attention signals are not interpreted as unimportance.
-- **Verification:** all ten selected primary arXiv abstract pages were retrieved and checked against ID/title; the arXiv API returned version/date/category/author/abstract metadata for all ten. The top three PDFs were downloaded and their introductory and concluding/limitations sections inspected. All ten are v1 new submissions, not revisions. HF and HN sources were available at the corpus level, but no item-level count for these ten was recorded.
-- **Sources:** supplied deterministic signals file: `/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-11.signals.json`; arXiv abstract pages linked in each entry; arXiv API metadata; Semantic Scholar attention values embedded in the supplied signals. The web extraction backend was unavailable in this runtime, so primary arXiv pages and PDFs were checked directly instead.
+
+- **Window:** 2026-12-09 19:00:00 UTC through 2026-12-10 19:00:00 UTC; announcement batch 2026-12-11 01:00:00 UTC. The report uses this prior batch because the supplied daily signal file is for 2026-12-11; it is not a same-day 2026-12-13 batch. Snapshot checked 2026-12-13 03:15 UTC.
+- **Archive scope:** The supplied collector covered `physics.*`, `astro-ph.*`, `cond-mat.*`, `gr-qc`, `hep-ex`, `hep-lat`, `hep-ph`, `hep-th`, `nucl-ex`, `nucl-th`, and `quant-ph`. Its arXiv source returned 518 records and a 150-candidate pool; all nine selected abstract pages were checked directly on arXiv, including version, submission timestamp, authors, abstract and categories. The three highest-ranked full texts were read in arXiv HTML.
+- **Ranking:** The collector’s file reports 0 candidates with social/citation attention (`with_attention: 0`). The selected records score 1.00 from 4–5 cross-lists or 0.75 from 3 cross-lists; the cited scores are the collector’s supplied score and component, driven entirely by cross-listing. Ties are ordered using cross-field relevance and concrete result type, not asserted popularity. Zero means no attention signal was found, not that a work is unimportant. No Semantic Scholar citation counts or influential-citation metrics are reported because that source was unavailable in the signal collection. The collector reports Hugging Face, Hacker News and arXiv lookup as available; no independent expert coverage is used here.
+- **Sources:** Candidate and score data: `/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-11.signals.json`. Primary abstract pages: the nine canonical arXiv links above. Full text for the leading three: `https://arxiv.org/html/2612.16505`, `https://arxiv.org/html/2612.16447`, `https://arxiv.org/html/2612.16341`. Semantic Scholar was unavailable to the collector; no attention is inferred from that absence.

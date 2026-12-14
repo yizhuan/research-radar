@@ -1,0 +1,747 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-14",
+  "title": "GitHub Trending Summary - Daily - 2026-12-14",
+  "source_report": "~/.research/github/daily/github-trending-summary-daily-2026-12-14.md",
+  "entry_count": 13,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily stars_gained, descending; source-rank breaks ties.",
+  "ranking_explanation": "The order follows the matching daily Trending view star gains; persistence-weighted scores are not used to rank.",
+  "global_caveat": "Snapshot of the daily Trending page fetched 2026-12-14 11:30 UTC. All 13 repositories, window gains, and displayed totals were independently re-fetched and matched. The REST API returned one-star-higher total for NousResearch/hermes-agent; Trending-view total is used. Snapshot deltas are project observations, not independently verified window gains.",
+  "comparison_basis": {
+    "source": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-13.signals.json",
+    "date": "2026-12-13",
+    "elapsed_days": 1,
+    "repeated_count": 6,
+    "current_count": 13,
+    "previous_count": 12,
+    "new_repositories": [
+      "Alishahryar1/free-claude-code",
+      "Genymobile/scrcpy",
+      "heygen-com/hyperframes",
+      "horizon-rust/horizon",
+      "openai/openai-cookbook",
+      "openai/skills",
+      "qbittorrent/qBittorrent"
+    ],
+    "dropped_repositories": [
+      "antoniaci/blackbird",
+      "cloudflare/security-audit-skill",
+      "DietrichGebert/ponytail",
+      "koala73/worldmonitor",
+      "MervinPraison/PraisonAI",
+      "shiyu-coder/Kronos"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "rank_and_gain_changes": {
+      "twobirdsfly/Hentai-Park": {
+        "seen_in_previous": true,
+        "rank_change": -3,
+        "stars_gained_change": 1770,
+        "stars_total_change": 3338
+      },
+      "mksglu/context-mode": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 457,
+        "stars_total_change": 1472
+      },
+      "abhinavxd/libredesk": {
+        "seen_in_previous": true,
+        "rank_change": 9,
+        "stars_gained_change": 604,
+        "stars_total_change": 766
+      },
+      "NousResearch/hermes-agent": {
+        "seen_in_previous": true,
+        "rank_change": -2,
+        "stars_gained_change": 334,
+        "stars_total_change": 618
+      },
+      "KeygraphHQ/shannon": {
+        "seen_in_previous": true,
+        "rank_change": -3,
+        "stars_gained_change": 594,
+        "stars_total_change": 662
+      },
+      "AlexsJones/llmfit": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 360,
+        "stars_total_change": 544
+      }
+    }
+  },
+  "source_validation": {
+    "trending_url": "https://github.com/trending?since=daily",
+    "fetched_at": "2026-12-14T11:30:03Z",
+    "http_status": 200,
+    "matched_repository_count": 13,
+    "all_window_gains_match": true,
+    "all_total_stars_match": true,
+    "rest_api_repository_and_branch_sha_checks": 13
+  },
+  "themes": [
+    {
+      "id": "agent-workflows-and-tools",
+      "title": "Agent workflows and tooling",
+      "supporting_repository_ids": [
+        "02-heygen-com-hyperframes",
+        "03-mksglu-context-mode",
+        "05-nousresearch-hermes-agent",
+        "08-alishahryar1-free-claude-code",
+        "10-openai-skills",
+        "12-openai-openai-cookbook"
+      ],
+      "summary": "Six listed repositories span agent skills, context management, multi-provider agent runtimes, API examples, and agent-enabled video authoring; context-mode and HyperFrames lead the daily gain ranking."
+    },
+    {
+      "id": "model-access-and-local-inference",
+      "title": "Model access and local inference",
+      "supporting_repository_ids": [
+        "07-alexsjones-llmfit",
+        "08-alishahryar1-free-claude-code"
+      ],
+      "summary": "llmfit focuses on matching models to local hardware; free-claude-code advertises multi-harness access to free model usage, which is a distinct access pattern rather than local inference."
+    },
+    {
+      "id": "agentic-creative-media",
+      "title": "Agentic creative media",
+      "supporting_repository_ids": [
+        "02-heygen-com-hyperframes"
+      ],
+      "summary": "HyperFrames makes editable HTML-to-video workflows available to coding agents and is the second-highest daily gainer."
+    },
+    {
+      "id": "security-automation",
+      "title": "Security automation",
+      "supporting_repository_ids": [
+        "06-keygraphhq-shannon"
+      ],
+      "summary": "Shannon applies source-aware analysis and exploit validation to web application/API security."
+    },
+    {
+      "id": "self-hosted-business-software",
+      "title": "Self-hosted business software",
+      "supporting_repository_ids": [
+        "04-abhinavxd-libredesk"
+      ],
+      "summary": "LibreDesk packages a customer-support desk around shared inbox, channels, and automation."
+    },
+    {
+      "id": "cross-platform-consumer-software",
+      "title": "Cross-platform consumer software",
+      "supporting_repository_ids": [
+        "01-twobirdsfly-hentai-park",
+        "09-genymobile-scrcpy",
+        "13-qbittorrent-qbittorrent"
+      ],
+      "summary": "Hentai-Park, scrcpy, and qBittorrent represent practical client software beyond the dominant agent tooling theme."
+    },
+    {
+      "id": "rust-reimplementation",
+      "title": "Rust reimplementation",
+      "supporting_repository_ids": [
+        "11-horizon-rust-horizon"
+      ],
+      "summary": "Horizon describes a Minecraft rewrite in Rust; llmfit is another Rust project among the 13 entries."
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Today’s strongest measured daily gain is twobirdsfly/Hentai-Park (+3,388), followed by heygen-com/hyperframes (+2,731) and mksglu/context-mode (+1,524). The main technology signal remains agent-oriented software, alongside AI video creation, security automation, and self-hosted applications; rankings and gains were independently matched against the live daily Trending page."
+    },
+    {
+      "id": "01-twobirdsfly-hentai-park",
+      "kind": "repo",
+      "title": "twobirdsfly/Hentai-Park",
+      "rank": 1,
+      "source_rank": 7,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_gained": 3388,
+      "total_stars": 13897,
+      "default_branch": "main",
+      "default_branch_commit": "9f7ed72c39b10bc5c12a9fad7620d26f188504b9",
+      "why_notable": "Returned from yesterday; source rank down 3 places to #7, and the displayed daily gain figure +1,770 versus the prior observation (observations one day apart).",
+      "theme_ids": [
+        "cross-platform-consumer-software"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Hentai-Park",
+      "delta_1d": 3336,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -3,
+        "stars_gained_change": 1770,
+        "stars_total_change": 3338
+      },
+      "enrichment": {
+        "source_type": "current first-party README/docs",
+        "retrieved_at": "2026-12-14T11:30:03Z",
+        "default_branch_commit": "9f7ed72c39b10bc5c12a9fad7620d26f188504b9",
+        "architecture_summary": "Cross-platform client organized around multi-site discovery/search, media reading and playback, subscriptions, offline downloads, and privacy/backup controls.",
+        "core_components": [
+          "cross-site search and site adapters",
+          "reading and video/audio playback",
+          "library, subscriptions, and offline downloads",
+          "privacy, backup, and platform clients"
+        ],
+        "workflow": "Discover/search across supported third-party sites, open/read/watch, then save or subscribe and optionally download for offline use.",
+        "design_pattern": "A multi-source content client that normalizes discovery and library workflows across site-specific services.",
+        "source_refs": [
+          "https://github.com/twobirdsfly/Hentai-Park/blob/9f7ed72c39b10bc5c12a9fad7620d26f188504b9/README.md",
+          "https://github.com/twobirdsfly/Hentai-Park/blob/9f7ed72c39b10bc5c12a9fad7620d26f188504b9/docs/PLATFORMS.md"
+        ]
+      },
+      "refs": [
+        "https://github.com/twobirdsfly/Hentai-Park",
+        "https://github.com/twobirdsfly/Hentai-Park/commit/9f7ed72c39b10bc5c12a9fad7620d26f188504b9"
+      ],
+      "unique_caveat": "The README recommends the Android phone app for daily use; tablet and other platform builds are still described as prototypes. Content is sourced from third parties."
+    },
+    {
+      "id": "02-heygen-com-hyperframes",
+      "kind": "repo",
+      "title": "heygen-com/hyperframes",
+      "rank": 2,
+      "source_rank": 1,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_gained": 2731,
+      "total_stars": 102558,
+      "default_branch": "main",
+      "default_branch_commit": "23bea59cbd6abd2234ec7df76b9630187db6f2ef",
+      "why_notable": "New entrant to today's list, with +2,731 stars shown for the daily window (source rank #1).",
+      "theme_ids": [
+        "agent-workflows-and-tools",
+        "agentic-creative-media"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "hyperframes",
+      "delta_1d": 1472,
+      "delta_7d": 5660,
+      "delta_30d": null,
+      "days_trending_30d": 15,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "enrichment": {
+        "source_type": "current first-party README/docs",
+        "retrieved_at": "2026-12-14T11:30:03Z",
+        "default_branch_commit": "23bea59cbd6abd2234ec7df76b9630187db6f2ef",
+        "architecture_summary": "Agent-oriented video authoring built around editable HTML-based projects rendered to MP4, with a Studio UI and reusable examples/blocks documented in the README.",
+        "core_components": [
+          "HTML-authored video scenes",
+          "MP4 rendering",
+          "editable project workflow",
+          "Studio app and reusable blocks/catalog"
+        ],
+        "workflow": "Prompt or edit a video project, produce an editable result, then render/export video.",
+        "design_pattern": "Treat web markup as a programmable, editable video timeline that coding agents can author.",
+        "source_refs": [
+          "https://github.com/heygen-com/hyperframes/blob/23bea59cbd6abd2234ec7df76b9630187db6f2ef/README.md",
+          "https://hyperframes.heygen.com/introduction"
+        ]
+      },
+      "refs": [
+        "https://github.com/heygen-com/hyperframes",
+        "https://github.com/heygen-com/hyperframes/commit/23bea59cbd6abd2234ec7df76b9630187db6f2ef"
+      ]
+    },
+    {
+      "id": "03-mksglu-context-mode",
+      "kind": "repo",
+      "title": "mksglu/context-mode",
+      "rank": 3,
+      "source_rank": 2,
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_gained": 1524,
+      "total_stars": 39848,
+      "default_branch": "main",
+      "default_branch_commit": "239e87fbcab100e33332ced312b9bd4ea250264e",
+      "why_notable": "Returned from yesterday; source rank down 1 place to #2, and the displayed daily gain figure +457 versus the prior observation (observations one day apart).",
+      "theme_ids": [
+        "agent-workflows-and-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "context-mode",
+      "delta_1d": 1472,
+      "delta_7d": 4640,
+      "delta_30d": null,
+      "days_trending_30d": 6,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 457,
+        "stars_total_change": 1472
+      },
+      "enrichment": {
+        "source_type": "current first-party README/docs",
+        "retrieved_at": "2026-12-14T11:30:03Z",
+        "default_branch_commit": "239e87fbcab100e33332ced312b9bd4ea250264e",
+        "architecture_summary": "A local coding-agent plugin runs tool work in a sandbox, stores full outputs in a per-project SQLite/FTS5 index, and returns selected or code-filtered results to agent context.",
+        "core_components": [
+          "local sandbox and hooks",
+          "SQLite/FTS5 searchable output index",
+          "agent-facing retrieval tools",
+          "Code Mode for programmatic filtering"
+        ],
+        "workflow": "Capture tool output locally, index it, then search or execute a short script to return only the relevant result to the agent.",
+        "design_pattern": "Keep large tool results outside the model context and expose just-in-time retrieval; README says operation is local and zero-telemetry.",
+        "source_refs": [
+          "https://github.com/mksglu/context-mode/blob/239e87fbcab100e33332ced312b9bd4ea250264e/README.md"
+        ]
+      },
+      "refs": [
+        "https://github.com/mksglu/context-mode",
+        "https://github.com/mksglu/context-mode/commit/239e87fbcab100e33332ced312b9bd4ea250264e"
+      ]
+    },
+    {
+      "id": "04-abhinavxd-libredesk",
+      "kind": "repo",
+      "title": "abhinavxd/libredesk",
+      "rank": 4,
+      "source_rank": 3,
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars_gained": 773,
+      "total_stars": 4578,
+      "default_branch": "main",
+      "default_branch_commit": "554b77bd6125e83a8262c7ad49a5ab506b0b7b3a",
+      "why_notable": "Returned from yesterday; source rank up 9 places to #3, and the displayed daily gain figure +604 versus the prior observation (observations one day apart).",
+      "theme_ids": [
+        "self-hosted-business-software"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "libredesk",
+      "delta_1d": 766,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 9,
+        "stars_gained_change": 604,
+        "stars_total_change": 766
+      },
+      "enrichment": {
+        "source_type": "current first-party README/docs",
+        "retrieved_at": "2026-12-14T11:30:03Z",
+        "default_branch_commit": "554b77bd6125e83a8262c7ad49a5ab506b0b7b3a",
+        "architecture_summary": "Self-hosted customer-support software distributed as a single application binary, with documented Docker deployment provisioning the app alongside Postgres and Redis.",
+        "core_components": [
+          "shared inbox for email, live chat, and WhatsApp",
+          "help center and AI assistance",
+          "automation, assignment, and SLA workflows",
+          "API, webhooks, permissions, and reporting"
+        ],
+        "workflow": "Unify inbound channels in a shared inbox, route/automate conversations, and use help-center and agent-assist tools to resolve them.",
+        "design_pattern": "An all-in-one self-hosted support desk with a single-binary app and external data/cache services in the documented Docker setup.",
+        "source_refs": [
+          "https://github.com/abhinavxd/libredesk/blob/554b77bd6125e83a8262c7ad49a5ab506b0b7b3a/README.md"
+        ]
+      },
+      "refs": [
+        "https://github.com/abhinavxd/libredesk",
+        "https://github.com/abhinavxd/libredesk/commit/554b77bd6125e83a8262c7ad49a5ab506b0b7b3a"
+      ]
+    },
+    {
+      "id": "05-nousresearch-hermes-agent",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent",
+      "rank": 5,
+      "source_rank": 10,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_gained": 676,
+      "total_stars": 271976,
+      "default_branch": "main",
+      "default_branch_commit": "13c9d6764fb9d9ef1a231c6f97fe40cbb8e8c34c",
+      "why_notable": "Returned from yesterday; source rank down 2 places to #10, and the displayed daily gain figure +334 versus the prior observation (observations one day apart).",
+      "theme_ids": [
+        "agent-workflows-and-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "hermes-agent",
+      "delta_1d": 619,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -2,
+        "stars_gained_change": 334,
+        "stars_total_change": 618
+      },
+      "enrichment": {
+        "source_type": "current first-party README/docs",
+        "retrieved_at": "2026-12-14T11:30:03Z",
+        "default_branch_commit": "13c9d6764fb9d9ef1a231c6f97fe40cbb8e8c34c",
+        "architecture_summary": "A multi-provider agent with terminal and messaging interfaces, a gateway, subagent delegation, scheduled automations, and a learning loop based on memory, session search, and skill creation.",
+        "core_components": [
+          "CLI/TUI and messaging gateway",
+          "provider integrations",
+          "memory and session search",
+          "skill authoring/improvement",
+          "cron scheduler and isolated subagents"
+        ],
+        "workflow": "Run from terminal or messaging platforms, delegate or schedule tasks, and retain/reuse knowledge through memory and agent-created skills.",
+        "design_pattern": "One agent runtime spanning multiple channels and providers, with persistent learning and automation integrated into the interaction loop.",
+        "source_refs": [
+          "https://github.com/NousResearch/hermes-agent/blob/13c9d6764fb9d9ef1a231c6f97fe40cbb8e8c34c/README.md",
+          "https://hermes-agent.nousresearch.com/docs/"
+        ]
+      },
+      "refs": [
+        "https://github.com/NousResearch/hermes-agent",
+        "https://github.com/NousResearch/hermes-agent/commit/13c9d6764fb9d9ef1a231c6f97fe40cbb8e8c34c"
+      ]
+    },
+    {
+      "id": "06-keygraphhq-shannon",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon",
+      "rank": 6,
+      "source_rank": 9,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_gained": 672,
+      "total_stars": 53760,
+      "default_branch": "main",
+      "default_branch_commit": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+      "why_notable": "Returned from yesterday; source rank down 3 places to #9, and the displayed daily gain figure +594 versus the prior observation (observations one day apart).",
+      "theme_ids": [
+        "security-automation"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 6,
+      "spoken_name": "shannon",
+      "delta_1d": 662,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -3,
+        "stars_gained_change": 594,
+        "stars_total_change": 662
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/KeygraphHQ/shannon",
+        "https://github.com/KeygraphHQ/shannon/commit/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0"
+      ]
+    },
+    {
+      "id": "07-alexsjones-llmfit",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit",
+      "rank": 7,
+      "source_rank": 8,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_gained": 553,
+      "total_stars": 40521,
+      "default_branch": "main",
+      "default_branch_commit": "c48e5e29fe823ccd65a6fab5be1b3f83b0cd256e",
+      "why_notable": "Returned from yesterday; source rank down 1 place to #8, and the displayed daily gain figure +360 versus the prior observation (observations one day apart).",
+      "theme_ids": [
+        "model-access-and-local-inference"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 7,
+      "spoken_name": "llmfit",
+      "delta_1d": 544,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 360,
+        "stars_total_change": 544
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/AlexsJones/llmfit",
+        "https://github.com/AlexsJones/llmfit/commit/c48e5e29fe823ccd65a6fab5be1b3f83b0cd256e"
+      ]
+    },
+    {
+      "id": "08-alishahryar1-free-claude-code",
+      "kind": "repo",
+      "title": "Alishahryar1/free-claude-code",
+      "rank": 8,
+      "source_rank": 6,
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_gained": 500,
+      "total_stars": 79604,
+      "default_branch": "main",
+      "default_branch_commit": "9f0697dd3c6c4177448266f1f0e7c8980a66c2c3",
+      "why_notable": "New entrant to today's list, with +500 stars shown for the daily window (source rank #6).",
+      "theme_ids": [
+        "agent-workflows-and-tools",
+        "model-access-and-local-inference"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 8,
+      "spoken_name": "free-claude-code",
+      "delta_1d": 464,
+      "delta_7d": 1704,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/Alishahryar1/free-claude-code",
+        "https://github.com/Alishahryar1/free-claude-code/commit/9f0697dd3c6c4177448266f1f0e7c8980a66c2c3"
+      ]
+    },
+    {
+      "id": "09-genymobile-scrcpy",
+      "kind": "repo",
+      "title": "Genymobile/scrcpy",
+      "rank": 9,
+      "source_rank": 13,
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars_gained": 165,
+      "total_stars": 157450,
+      "default_branch": "master",
+      "default_branch_commit": "3d624f8bab1295f3e8afc104296024128f62189a",
+      "why_notable": "New entrant to today's list, with +165 stars shown for the daily window (source rank #13).",
+      "theme_ids": [
+        "cross-platform-consumer-software"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "thin",
+      "narration_priority": 9,
+      "spoken_name": "scrcpy",
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/Genymobile/scrcpy",
+        "https://github.com/Genymobile/scrcpy/commit/3d624f8bab1295f3e8afc104296024128f62189a"
+      ]
+    },
+    {
+      "id": "10-openai-skills",
+      "kind": "repo",
+      "title": "openai/skills",
+      "rank": 10,
+      "source_rank": 5,
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars_gained": 99,
+      "total_stars": 29626,
+      "default_branch": "main",
+      "default_branch_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "why_notable": "New entrant to today's list, with +99 stars shown for the daily window (source rank #5).",
+      "theme_ids": [
+        "agent-workflows-and-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "thin",
+      "narration_priority": 10,
+      "spoken_name": "skills",
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/openai/skills",
+        "https://github.com/openai/skills/commit/49f948faa9258a0c61caceaf225e179651397431"
+      ]
+    },
+    {
+      "id": "11-horizon-rust-horizon",
+      "kind": "repo",
+      "title": "horizon-rust/horizon",
+      "rank": 11,
+      "source_rank": 4,
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_gained": 87,
+      "total_stars": 12246,
+      "default_branch": "main",
+      "default_branch_commit": "7255e4cbbb5f6f1db526b4a51f22906a0fc212f3",
+      "why_notable": "New entrant to today's list, with +87 stars shown for the daily window (source rank #4).",
+      "theme_ids": [
+        "rust-reimplementation"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "thin",
+      "narration_priority": 11,
+      "spoken_name": "horizon",
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/horizon-rust/horizon",
+        "https://github.com/horizon-rust/horizon/commit/7255e4cbbb5f6f1db526b4a51f22906a0fc212f3"
+      ]
+    },
+    {
+      "id": "12-openai-openai-cookbook",
+      "kind": "repo",
+      "title": "openai/openai-cookbook",
+      "rank": 12,
+      "source_rank": 12,
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars_gained": 70,
+      "total_stars": 77922,
+      "default_branch": "main",
+      "default_branch_commit": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
+      "why_notable": "New entrant to today's list, with +70 stars shown for the daily window (source rank #12).",
+      "theme_ids": [
+        "agent-workflows-and-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "thin",
+      "narration_priority": 12,
+      "spoken_name": "openai-cookbook",
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/openai/openai-cookbook",
+        "https://github.com/openai/openai-cookbook/commit/70ddb44b10ae224e8ae03e4c8a046c41957a7462"
+      ]
+    },
+    {
+      "id": "13-qbittorrent-qbittorrent",
+      "kind": "repo",
+      "title": "qbittorrent/qBittorrent",
+      "rank": 13,
+      "source_rank": 11,
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars_gained": 40,
+      "total_stars": 42469,
+      "default_branch": "master",
+      "default_branch_commit": "43e6f7180b9df103827b3080593448acbc0249b9",
+      "why_notable": "New entrant to today's list, with +40 stars shown for the daily window (source rank #11).",
+      "theme_ids": [
+        "cross-platform-consumer-software"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "thin",
+      "narration_priority": 13,
+      "spoken_name": "qBittorrent",
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "enrichment": null,
+      "refs": [
+        "https://github.com/qbittorrent/qBittorrent",
+        "https://github.com/qbittorrent/qBittorrent/commit/43e6f7180b9df103827b3080593448acbc0249b9"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agent workflows and tooling:** Six listed repositories span agent skills, context management, multi-provider agent runtimes, API examples, and agent-enabled video authoring; context-mode and HyperFrames lead the daily gain ranking.\n- **Model access and local inference:** llmfit focuses on matching models to local hardware; free-claude-code advertises multi-harness access to free model usage, which is a distinct access pattern rather than local inference.\n- **Agentic creative media:** HyperFrames makes editable HTML-to-video workflows available to coding agents and is the second-highest daily gainer.\n- **Security automation:** Shannon applies source-aware analysis and exploit validation to web application/API security.\n- **Self-hosted business software:** LibreDesk packages a customer-support desk around shared inbox, channels, and automation.\n- **Cross-platform consumer software:** Hentai-Park, scrcpy, and qBittorrent represent practical client software beyond the dominant agent tooling theme.\n- **Rust reimplementation:** Horizon describes a Minecraft rewrite in Rust; llmfit is another Rust project among the 13 entries.\n- **Languages:** TypeScript 3, Python 3, Rust 2, JavaScript 1, Go 1, C 1, Jupyter Notebook 1, C++ 1 across the 13 listed repositories (Jupyter Notebook is counted separately from Python)."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "extra",
+      "title": "Notable Shifts",
+      "content": "The prior daily snapshot (2026-12-13; one day earlier) shares 6 of today’s 13 repositories; 7 are new entrants and 6 from yesterday’s list exited. Among returning projects, LibreDesk rose from source rank #12 to #3 (+9 places) and its displayed daily-gain figure increased by 604; Hentai-Park fell #4→#7 while its figure rose by 1,770; context-mode fell #1→#2 (+457 to its figure); Hermes Agent fell #8→#10 (+334); Shannon fell #6→#9 (+594); and llmfit fell #7→#8 (+360). These are differences between daily observations, not additional independently measured daily growth. The list is materially reshuffled, not largely unchanged."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The daily leaderboard is led by unusually large gains for Hentai-Park and HyperFrames, while agent workflow infrastructure remains a repeated theme through context-mode, Hermes Agent, and other entrants. The mix also includes a self-hosted support desk, an AI pentesting tool, and established utility projects, so the snapshot is broader than a single agent category."
+    }
+  ]
+}

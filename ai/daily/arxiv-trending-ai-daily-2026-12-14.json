@@ -1,0 +1,84 @@
+{
+  "schema": "arxiv-trending-ai/v1",
+  "category": "AI",
+  "window": "daily",
+  "date": "2026-12-14",
+  "title": "AI on arXiv — Announcement 14 December 2026: 1 notable recent paper on real-device GUI agents",
+  "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-14.md",
+  "entry_count": 1,
+  "entry_noun": "paper",
+  "global_caveat": "arXiv has no official trending chart, so ordering is inferred from available attention signals; citation evidence is limited for recent papers, and Semantic Scholar was unavailable for this run.",
+  "sources": {
+    "signals_file": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-14.signals.json",
+    "arxiv_listing_collection": "unavailable (HTTP 429)",
+    "semantic_scholar": "unavailable (HTTP 429)",
+    "huggingface": "available",
+    "hacker_news": "available"
+  },
+  "sections": [
+    {
+      "id": "2612.18323",
+      "kind": "paper",
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.18323",
+      "arxiv_id": "2612.18323",
+      "arxiv_version": 1,
+      "published": "2026-12-11T10:50:41Z",
+      "categories": {
+        "primary": "cs.AI",
+        "cross_lists": ["cs.LG"]
+      },
+      "authors": [
+        "Teng Wang",
+        "Qiqiang Lin",
+        "Hongjiang Chen",
+        "Jinxiang Xia",
+        "Jiamu Zhou",
+        "Xiaoyun Mo",
+        "Junjie Wu",
+        "Jiaye Wang",
+        "Yingyun Cui",
+        "Heyuan Huang",
+        "Jihong Wang",
+        "Xiangmou Qu",
+        "Jiaxin Yin",
+        "Mingzhi Wang",
+        "Jiadeng Huang",
+        "Yin Zhao",
+        "Haoyu Zhang",
+        "Weiwen Liu",
+        "Zhuosheng Zhang",
+        "Weinan Zhang",
+        "Xingyu Lou",
+        "Jun Wang"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks",
+        "Efficient inference & systems"
+      ],
+      "abstract": "ColorGUI combines a mobile-agent harness, failure-driven procedural knowledge, harness-aware training data, and offline/online reinforcement learning; the authors report strong results on an internal 1,000-task benchmark and MobileWorld, as well as latency reductions from asynchronous memory compression.",
+      "claimed_contribution": "The paper presents a production-oriented agent that co-evolves its model and execution harness, with a harness-aware data flywheel, decision-level offline RL, online RL, validated SOP knowledge evolution, and asynchronous memory compression.",
+      "unique_caveat": "The authors report a 1.1 percentage-point decline in out-of-domain success after online RL relative to the offline checkpoint and identify broader application coverage as a need; headline results also include a manually authored internal benchmark.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-14",
+      "attention_signals": {
+        "hacker_news_points": 1,
+        "hacker_news_comments": 0,
+        "hacker_news_stories": 1,
+        "cross_lists": 1,
+        "collector_score": 1.29,
+        "score_components": {
+          "hn_points": 1.04,
+          "cross_lists": 0.25
+        }
+      },
+      "refs": [
+        "https://arxiv.org/abs/2612.18323",
+        "https://arxiv.org/html/2612.18323",
+        "https://news.ycombinator.com/item?id=50884524"
+      ]
+    }
+  ]
+}

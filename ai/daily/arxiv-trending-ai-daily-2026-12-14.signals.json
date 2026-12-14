@@ -1,0 +1,105 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "ai",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-10T19:00:00Z",
+    "end": "2026-12-11T19:00:00Z",
+    "announced": "2026-12-14T01:00:00Z",
+    "announcement_date": "2026-12-14"
+  },
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "stat.ML",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO",
+    "cs.NE",
+    "cs.MA"
+  ],
+  "generated_at": "2026-12-14T03:05:01Z",
+  "sources": {
+    "arxiv": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Unknown Error"
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 118
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 30
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 147
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: "
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 1,
+  "with_attention": 1,
+  "candidates": [
+    {
+      "arxiv_id": "2612.18323",
+      "version": "1",
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "authors": [
+        "Teng Wang",
+        "Qiqiang Lin",
+        "Hongjiang Chen",
+        "Jinxiang Xia",
+        "Jiamu Zhou",
+        "Xiaoyun Mo",
+        "Junjie Wu",
+        "Jiaye Wang",
+        "Yingyun Cui",
+        "Heyuan Huang",
+        "Jihong Wang",
+        "Xiangmou Qu"
+      ],
+      "published": "2026-12-11T10:50:41Z",
+      "updated": "2026-12-11T10:50:41Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.18323",
+      "comment": "",
+      "abstract": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness. The Harness coordinates knowledge-conditioned planning, stepwise action generation, and asynchronous memory compression, while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model parameters. To align training and deployment, we establish a Harness-aware data flywheel that collects real-device trajectories across more than 100 applications and continuously adapts training data to model and Harness updates. Our post-training pipeline combines decision-level offline RL, which optimizes the Operator using more than 150K training samples without additional application execution, with online RL, which jointly optimizes the Operator and Compressor through real-device rollouts on about 1.5K verifiable tasks across real applications and trace-grounded mock apps. To assess real-world",
+      "signals": {
+        "cross_lists": 1,
+        "hn": {
+          "points": 1,
+          "comments": 0,
+          "stories": 1,
+          "url": "https://news.ycombinator.com/item?id=50884524"
+        }
+      },
+      "score": 1.29,
+      "score_components": {
+        "hn_points": 1.04,
+        "cross_lists": 0.25
+      }
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

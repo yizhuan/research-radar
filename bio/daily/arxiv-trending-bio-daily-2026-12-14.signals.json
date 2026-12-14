@@ -1,0 +1,271 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-10T19:00:00Z",
+    "end": "2026-12-11T19:00:00Z",
+    "announced": "2026-12-14T01:00:00Z",
+    "announcement_date": "2026-12-14"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-14T03:08:51Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 8
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 118
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 30
+    },
+    "arxiv_lookup": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 8,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.17958",
+      "version": "1",
+      "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
+      "authors": [
+        "Ajay MNV Penmatsa",
+        "Neerav Kaushal"
+      ],
+      "published": "2026-12-11T04:19:23Z",
+      "updated": "2026-12-11T04:19:23Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "cs.CL",
+        "q-bio.BM",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17958",
+      "comment": "21 pages, 7 figures, 6 tables",
+      "abstract": "Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here we introduce FragBART, to our knowledge the first encoder-decoder molecular generator pretrained on Sequential Attachment-based Fragment Embedding (SAFE) strings using whole chemical fragments as the masking unit of a denoising objective. Across 75 models spanning 25 corruption settings, we show that unconditional generation depends critically on exposing the model to fully masked encoder inputs during training: without this exposure, raw Frechet ChemNet Distance (FCD) is 15- to 84-fold worse. Under a shared evaluation protocol, FragBART reproduces 61% fewer training molecules and yields 21% more genuinely novel molecules than a SAFE decoder-only model trained on identical data, with no detectable difference in raw FCD after correction for multiple comparisons. However, direct reconstruction experiments reveal that the fragment-level objective does not produce strong fragment-level competence. Withheld fragments are recovered only 5-19% of the time, approximately twice a cross-molecule permutation baseline, while ",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.18157",
+      "version": "1",
+      "title": "Inferring cell-cell signaling interaction by integrating spatiotemporal dynamics of gene expression and cell morphology",
+      "authors": [
+        "Yixuan Chen",
+        "Hongli Wang",
+        "Guoye Guan"
+      ],
+      "published": "2026-12-11T08:33:41Z",
+      "updated": "2026-12-11T08:33:41Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "q-bio.CB",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.18157",
+      "comment": "46 pages,7 figures,5 supplementary figures,2 tables,5 supplementary tables",
+      "abstract": "Intercellular signal transduction, where ligands bind to receptors to trigger cellular responses, is a crucial regulatory mechanism for a wide range of physiological processes. However, constrained by the molecular complexity and technological difficulties, it remains challenging to systematically resolve ligand-receptor cell pairs and link them to downstream physiological events. Here, we developed a data-driven computational framework integrating single-cell gene expression profiles, spatial constraints, and three-dimensional cell morphology to systematically infer cell-cell signaling events. Illustrated with Wnt signaling during Caenorhabditis elegans embryogenesis, 126 putative signaling pairs involving 29 candidate receptor cells are identified. Fluorescent reporter profiles covering 412 genes and a single-cell transcriptomic dataset covering over 20,000 genes provide complementary evidence of daughter-cell expression divergence. Candidate signaling pairs were associated with several developmental processes, including bilateral symmetry among embryonic progenitors of larval Wnt-responsive cells, apoptotic fate divergence with putative engulfment by sister or cousin cells, and ",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.18089",
+      "version": "1",
+      "title": "Statistical mechanics of the Krebs cycle reversal",
+      "authors": [
+        "Sahraoui Chaieb",
+        "Romain Attal"
+      ],
+      "published": "2026-12-11T07:25:24Z",
+      "updated": "2026-12-11T07:25:24Z",
+      "primary_category": "cond-mat.stat-mech",
+      "categories": [
+        "cond-mat.stat-mech",
+        "physics.bio-ph",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.18089",
+      "comment": "22 pages, 5 figures",
+      "abstract": "A driven chemical cycle can reverse its direction of circulation. We ask whether this reversal is a nonequilibrium phase transition, with the cycle current as the order parameter. An example is the tricarboxylic acid (Krebs) cycle, whose reversal by elevated \\COtwo{} can appear switch-like. We model the cycle as an open autocatalytic ring with feed, leakage and a reducing drive. At fixed rates, the convexity of the large-deviation rate function excludes the coexistence of states with opposite cycle currents. This conclusion holds at any coupling strength when a stable slow variable is eliminated adiabatically. Each reductive turn adds one intermediate to the ring. At steady state, the cycle therefore runs reductively when leakage exceeds the feed and oxidatively when the feed exceeds leakage. We prove that the steady state is unique at fixed drive, and a numerical parameter sweep finds a single steady state and no hysteresis. In this model, the reversal is a smooth crossover, not a phase transition. The reaction currents change sign in succession, and the \\COtwo{} level at which the cycle current vanishes scales as the $-3/2$ power of the reducing drive.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.18360",
+      "version": "1",
+      "title": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
+      "authors": [
+        "David Calhas",
+        "Sara Calhas",
+        "Petroula Proitsi",
+        "Aleksander Sadikov"
+      ],
+      "published": "2026-12-11T11:26:39Z",
+      "updated": "2026-12-11T11:26:39Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.18360",
+      "comment": "",
+      "abstract": "Amyloid (A$β$) and misfolded tau (Tau) proteins spread through the brain's anatomical connections and drive the atrophy and clinical decline of Alzheimer's disease. Recently developed network models reproduce this spreading, but do not predict when a patient will progress to dementia. We jointly model regional A$β$ and Tau dynamics, MRI-derived brain atrophy, and time to dementia using a graph-based ordinary differential equation framework initialised from baseline PET measurements. The model matches regional Cox baselines in ADNI and transfers to NACC without refitting, and its hazard recovers a Braak-like Tau and default-mode A$β$ topography. The anatomical graph is marginally better than random edge swaps, and patient-specific rates are equivalent to the population model. Overall, these results suggest that the risk of dementia is already encoded in the spatial pattern of pathology at the first scan, and that simulating its biology makes this risk interpretable, specifically identifying regional trajectories and risk maps, at no cost in predictive accuracy. Code is available at github.com/DCalhas/survival_graph_diffusion.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.17576",
+      "version": "1",
+      "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+      "authors": [
+        "Alex Souza Carvalho",
+        "Alessandro S. Nascimento"
+      ],
+      "published": "2026-12-10T19:20:04Z",
+      "updated": "2026-12-10T19:20:04Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17576",
+      "comment": "",
+      "abstract": "Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $SE(3)$-equivariant graph neural networks for molecular generation, recent Latent Diffusion Model (LDM) architectures have demonstrated that unconstrained, Transformer-based networks operating over continuous latent spaces can achieve competitive generative performance. Such two-stage frameworks typically pair a high-capacity Variational Autoencoder (VAE) with an accompanying Diffusion Transformer (DiT). Drawing inspiration from the paradigm of Small Language Models (SLMs), rooted in targeted parameter reduction to yield competitive representational capability at lower computational cost, we investigate the parameter and dimensional ablation of the open LDM molecular generator All-atom Diffusion Transformer (ADiT). We construct a controlled hierarchy of ablated VAE configurations, reducing model depth, hidden dimensions, and continuous latent channel bottlenecks down to compact variants of 6.5M and 1.65M parameters. When evaluat",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.18426",
+      "version": "1",
+      "title": "Estimation of Internodal Connectivity from Seizure Progression",
+      "authors": [
+        "Gerald K. Cooray"
+      ],
+      "published": "2026-12-11T12:33:06Z",
+      "updated": "2026-12-11T12:33:06Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.18426",
+      "comment": "",
+      "abstract": "Stereo-EEG (sEEG) is used to map the epileptic network before epilepsy surgery, but clinical analysis usually stops at the seizure onset zone (SOZ), and the network through which seizures spread is rarely described. We estimate the directed connectivity between sEEG channels from the way seizures propagate across them. Each channel is assigned, second by second, one of three states (baseline, seizure or postictal), and the states evolve as a Markov chain in which the transition probabilities of each channel depend on the previous states of all channels through directed Potts couplings. The couplings of a channel with itself describe its excitability and persistence, and the couplings between channels the drive from one channel to another. In simulated networks of up to 40 channels, the SOZ was identified from about 10 seizures when there was a single onset zone and from about 40 when there were three, and true connections were distinguished from absent ones with a ROC AUC of at least 0.97 at 80 seizures. Weak links between separate networks were the hardest to recover: a Bayesian inversion found all six such links in a three-network model only with 500 seizures, far more than an sE",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.17899",
+      "version": "1",
+      "title": "Canine extrahepatic portosystemic shunt attenua-tion modeled with one-dimensional computational fluid dynamics",
+      "authors": [
+        "Schuyler Brennan",
+        "Nathan C. Nelson",
+        "Sohee Bae",
+        "Mette S. Olufsen"
+      ],
+      "published": "2026-12-11T02:52:08Z",
+      "updated": "2026-12-11T02:52:08Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17899",
+      "comment": "",
+      "abstract": "Congenital extrahepatic portosystemic shunts (EHPSS) are vascular anomalies characterized by an abnormal vessel that connects the portal and systemic venous circulations. EHPSS are most com-mon in puppies of small, purebred dog breeds, and surgical attenuation is the treatment of choice. To improve patient-specific surgical planning for EHPSS dogs, we built a 1-dimensional computational fluid dynamics (1D CFD) model that simulates hemodynamics in the portal networks of EHPSS dogs pre- and post-surgery. We simulated two surgical treatments: instantaneous complete occlusion and gradual attenuation. Our model predicted severe portal hypertension following instantaneous complete occlusion and only a slight increase in pressure following gradual attenuation. Under the latter conditions, we coupled the 1D CFD model to a growth and remodeling (G&R) model, which simulated portal vasculature growth as blood flow was gradually redirected through the liver by assuming vessels self-regulate to maintain constant wall shear stress. Thus, this study develops the first slow-time G&R model driven by an entirely 1D CFD model. With further valida-tion, this approach could support patient-specific sur",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.17687",
+      "version": "1",
+      "title": "Circadian immune rhythms shape daily oscillations in human biological age",
+      "authors": [
+        "Su Young Lim",
+        "Wei Qiu"
+      ],
+      "published": "2026-12-10T21:22:21Z",
+      "updated": "2026-12-10T21:22:21Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17687",
+      "comment": "",
+      "abstract": "Blood-based aging clocks are increasingly used to evaluate longevity interventions. Epigenetic age has been reported to vary across the day, but why it oscillates, whether transcriptomic clocks also cycle, and whether fixed-hour sampling prevents bias remain unclear. Here, we scored 34 epigenetic and transcriptomic aging clocks across more than 2,000 serial blood DNA methylation and RNA samples from multiple human time-series cohorts. Fifteen epigenetic clocks oscillated over 24 hours, with standard age-predicting and pace-of-aging models peaking during the day alongside neutrophils; none remained rhythmic in purified neutrophils or after cell-composition adjustment, showing that these oscillations reflect shifting leukocyte proportions rather than cell-intrinsic methylation cycling. Transcriptomic clocks oscillated on a separate schedule, peaking in the afternoon and lowest at night as naive T cell-associated transcripts declined in peripheral blood. Within a normal day, collection time alone shifted predicted age by several years. By contrast, sleep and bed-rest interventions left 24-hour mean age unchanged, instead altering circadian phase and shifting the transcriptomic age wav",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

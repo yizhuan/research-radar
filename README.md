@@ -23,7 +23,7 @@ Source: `/home/yizhuan/.research`
 
 ## Giant Watch
 
-- **Daily**: [giant-watch-summary-daily-2026-12-13](giant-watch/daily/giant-watch-summary-daily-2026-12-13.md) — 2026-12-13
+- **Daily**: [giant-watch-summary-daily-2026-12-14](giant-watch/daily/giant-watch-summary-daily-2026-12-14.md) — 2026-12-14
 - **Monthly**: [giant-watch-summary-monthly-2026-11-30](giant-watch/monthly/giant-watch-summary-monthly-2026-11-30.md) — 2026-11-30
 - **Weekly**: [giant-watch-summary-weekly-2026-12-12](giant-watch/weekly/giant-watch-summary-weekly-2026-12-12.md) — 2026-12-12
 

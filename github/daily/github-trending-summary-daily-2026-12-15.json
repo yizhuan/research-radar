@@ -1,0 +1,534 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-15",
+  "title": "GitHub Trending Summary - Daily - 2026-12-15",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-15.md",
+  "entry_count": 11,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily stars_gained, descending; source rank breaks ties.",
+  "ranking_explanation": "Entries are ordered by the daily Trending “stars today” value, independently matched against a fresh fetch of https://github.com/trending?since=daily. The persistence-weighted score did not determine rank. Total stars are the values shown on the re-fetched Trending page.",
+  "global_caveat": "The independent Trending page re-fetch matched all 11 candidate names, source ranks, and daily gains. Star totals can move between signal collection and page re-fetch; the Markdown uses the re-fetched page totals. Daily attention is not evidence of quality or sustained adoption. README-based enrichment is limited to five repositories; no DeepWiki enrichment was used.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-14.signals.json",
+    "previous_date": "2026-12-14",
+    "previous_generated_at": "2026-12-14T11:30:13Z",
+    "elapsed_days": 1,
+    "previous_count": 13,
+    "current_count": 11,
+    "repeated_count": 5,
+    "repeated_repositories": [
+      "NousResearch/hermes-agent",
+      "heygen-com/hyperframes",
+      "horizon-rust/horizon",
+      "mksglu/context-mode",
+      "twobirdsfly/Hentai-Park"
+    ],
+    "entrants": [
+      "BitterSecurity/Decepticon",
+      "danieldaeschle/rusty-teams",
+      "mattpocock/skills",
+      "obra/superpowers",
+      "openai/plugins",
+      "shiyu-coder/Kronos"
+    ],
+    "exits": [
+      "AlexsJones/llmfit",
+      "Alishahryar1/free-claude-code",
+      "Genymobile/scrcpy",
+      "KeygraphHQ/shannon",
+      "abhinavxd/libredesk",
+      "openai/openai-cookbook",
+      "openai/skills",
+      "qbittorrent/qBittorrent"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "rank_and_gain_changes": {
+      "NousResearch/hermes-agent": {
+        "previous_trending_rank": 10,
+        "current_trending_rank": 3,
+        "stars_gained_previous_observation": 676,
+        "stars_gained_current_observation": 671,
+        "stars_gained_change": -5
+      },
+      "heygen-com/hyperframes": {
+        "previous_trending_rank": 1,
+        "current_trending_rank": 2,
+        "stars_gained_previous_observation": 2731,
+        "stars_gained_current_observation": 3188,
+        "stars_gained_change": 457
+      },
+      "horizon-rust/horizon": {
+        "previous_trending_rank": 4,
+        "current_trending_rank": 4,
+        "stars_gained_previous_observation": 87,
+        "stars_gained_current_observation": 1215,
+        "stars_gained_change": 1128
+      },
+      "mksglu/context-mode": {
+        "previous_trending_rank": 2,
+        "current_trending_rank": 7,
+        "stars_gained_previous_observation": 1524,
+        "stars_gained_current_observation": 970,
+        "stars_gained_change": -554
+      },
+      "twobirdsfly/Hentai-Park": {
+        "previous_trending_rank": 7,
+        "current_trending_rank": 5,
+        "stars_gained_previous_observation": 3388,
+        "stars_gained_current_observation": 2655,
+        "stars_gained_change": -733
+      }
+    }
+  },
+  "themes": [
+    {
+      "id": "agent-development-workflows",
+      "title": "Agent development and workflow tooling",
+      "supporting_repo_ids": [
+        "NousResearch/hermes-agent",
+        "obra/superpowers",
+        "mattpocock/skills",
+        "mksglu/context-mode"
+      ],
+      "content": "Four entries center on agent workflow: Hermes Agent, Superpowers, Matt Pocock’s skills collection, and Context Mode. They span an agent platform, a skills/methodology framework, reusable skills, and local context management."
+    },
+    {
+      "id": "ai-video-authoring",
+      "title": "AI-assisted video authoring",
+      "supporting_repo_ids": [
+        "heygen-com/hyperframes"
+      ],
+      "content": "HyperFrames is the clearest media-creation outlier: an AI video editor built around writing HTML and rendering video, with agent-assisted creation/editing."
+    },
+    {
+      "id": "offensive-security",
+      "title": "Autonomous red-team security",
+      "supporting_repo_ids": [
+        "BitterSecurity/Decepticon"
+      ],
+      "content": "Decepticon is the leading source-rank project and explicitly positions itself as an autonomous red-team agent; this is a single-project signal, not evidence of a broad security cluster."
+    },
+    {
+      "id": "rust-native-apps",
+      "title": "Rust rewrites and native clients",
+      "supporting_repo_ids": [
+        "horizon-rust/horizon",
+        "danieldaeschle/rusty-teams"
+      ],
+      "content": "Two Rust repositories point to a narrower systems/native-app thread: a Minecraft rewrite and a native Microsoft Teams client."
+    },
+    {
+      "id": "adult-media-client",
+      "title": "Adult-media aggregation client",
+      "supporting_repo_ids": [
+        "twobirdsfly/Hentai-Park"
+      ],
+      "content": "HentaiPark is a cross-platform adult-content client; its own README qualifies platform readiness, recommending Android phone for everyday use."
+    },
+    {
+      "id": "financial-ml",
+      "title": "Financial-market foundation model",
+      "supporting_repo_ids": [
+        "shiyu-coder/Kronos"
+      ],
+      "content": "Kronos represents a finance/ML niche as a foundation model for financial-market language, based on its repository description."
+    },
+    {
+      "id": "openai-plugins",
+      "title": "OpenAI plugin repository",
+      "supporting_repo_ids": [
+        "openai/plugins"
+      ],
+      "content": "OpenAI Plugins appears at the bottom of this gain-ranked set; the brief repository description is insufficient to infer broader technical significance."
+    }
+  ],
+  "sources": {
+    "primary": "https://github.com/trending?since=daily",
+    "corroboration": "Independent HTML fetch of matching daily Trending page; GitHub REST API repo metadata/default-branch commits; current README files for five narration-priority repos.",
+    "signal_file": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-15.signals.json",
+    "snapshot_time_utc": "2026-12-15T11:30:15Z",
+    "independent_trending_fetch_utc": "2026-12-15T11:31:18Z"
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time 2026-12-15 11:30 UTC; daily scope; date range 2026-12-15 through 2026-12-15. Ranked by matching GitHub Trending daily stars gained; source rank breaks ties."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "AI video creation led the daily gains with HyperFrames at +3,188 stars, followed by HentaiPark (+2,655) and Decepticon (+1,689). The list also clusters around agent workflows, with two Rust projects and smaller finance-ML and media-client signals."
+    },
+    {
+      "id": "01-heygen-com-hyperframes",
+      "kind": "repo",
+      "title": "heygen-com/hyperframes",
+      "rank": 1,
+      "trending_rank": 2,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_gained": 3188,
+      "total_stars": 105706,
+      "default_branch_commit": "f27187ee3ac58d0a93dd03df119a5a61a2c934fc",
+      "why_notable": "The daily gain lead (3,188) and 16 trending days in the last 30; it remained in the top two, though it slipped one source-rank place as its observed window gain rose by 457.",
+      "theme_ids": [
+        "ai-video-authoring"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "HyperFrames",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    {
+      "id": "02-twobirdsfly-hentai-park",
+      "kind": "repo",
+      "title": "twobirdsfly/Hentai-Park",
+      "rank": 2,
+      "trending_rank": 5,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_gained": 2655,
+      "total_stars": 16476,
+      "default_branch_commit": "9a4bc37551c4b20973a36b868ae9648a95ee74c0",
+      "why_notable": "Second by daily gains (2,655), but down 733 versus the prior observation and up two source-rank places from #7 to #5; its README says Android phone is the only platform recommended for everyday use.",
+      "theme_ids": [
+        "adult-media-client"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "HentaiPark",
+      "unique_caveat": "README identifies Android phone as the only currently recommended everyday platform; other platform builds are at prototype/preview stages.",
+      "enrichment": null,
+      "refs": [
+        "twobirdsfly/Hentai-Park"
+      ]
+    },
+    {
+      "id": "03-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 3,
+      "trending_rank": 1,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 1689,
+      "total_stars": 14589,
+      "default_branch_commit": "37498c82d828f00a3c81211ae6f0ae5fa859e984",
+      "why_notable": "It topped GitHub Trending by source rank (#1) and drew 1,689 stars today; it is a new entrant to this daily candidate set, and its README says a Rust port is underway.",
+      "theme_ids": [
+        "offensive-security"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Decepticon",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "BitterSecurity/Decepticon"
+      ]
+    },
+    {
+      "id": "04-horizon-rust-horizon",
+      "kind": "repo",
+      "title": "horizon-rust/horizon",
+      "rank": 4,
+      "trending_rank": 4,
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_gained": 1215,
+      "total_stars": 13435,
+      "default_branch_commit": "895b6c605ad3cb4bdfc5759df3145a70cdad4465",
+      "why_notable": "A repeat entry moved from 87 to 1,215 stars gained between observations while holding source rank #4; the project describes a Rust rewrite of Minecraft 26.3.",
+      "theme_ids": [
+        "rust-native-apps"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "medium",
+      "narration_priority": 8,
+      "spoken_name": "Horizon",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "horizon-rust/horizon"
+      ]
+    },
+    {
+      "id": "05-mksglu-context-mode",
+      "kind": "repo",
+      "title": "mksglu/context-mode",
+      "rank": 5,
+      "trending_rank": 7,
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_gained": 970,
+      "total_stars": 40790,
+      "default_branch_commit": "c6820171db03b36225bc4fbc222c8be96ba8fca5",
+      "why_notable": "Still present but its daily gain fell from 1,524 to 970 and its source rank fell from #2 to #7; the README describes a local plugin that keeps tool output outside coding-agent context.",
+      "theme_ids": [
+        "agent-development-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Context Mode",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "mksglu/context-mode"
+      ]
+    },
+    {
+      "id": "06-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 6,
+      "trending_rank": 9,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_gained": 904,
+      "total_stars": 347678,
+      "default_branch_commit": "295a2de07ad67c3a37665d2784377a030dcffac4",
+      "why_notable": "A new entrant to this candidate list with 904 stars today, extending the skills/workflow tooling theme.",
+      "theme_ids": [
+        "agent-development-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "medium",
+      "narration_priority": 7,
+      "spoken_name": "Matt Pocock Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "mattpocock/skills"
+      ]
+    },
+    {
+      "id": "07-nousresearch-hermes-agent",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent",
+      "rank": 7,
+      "trending_rank": 3,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_gained": 671,
+      "total_stars": 272581,
+      "default_branch_commit": "9f1f497c987e206806335f666ff405dac2acecad",
+      "why_notable": "Its source rank climbed from #10 to #3 while the observed daily-gain figure was nearly flat (676 to 671), making the rank advance more notable than a new acceleration signal.",
+      "theme_ids": [
+        "agent-development-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Hermes Agent",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "NousResearch/hermes-agent"
+      ]
+    },
+    {
+      "id": "08-danieldaeschle-rusty-teams",
+      "kind": "repo",
+      "title": "danieldaeschle/rusty-teams",
+      "rank": 8,
+      "trending_rank": 10,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars_gained": 616,
+      "total_stars": 1412,
+      "default_branch_commit": "c88148ebe851b529caea4eec815ec1b4f39bbd2b",
+      "why_notable": "A first-seen-today native Teams client adds a consumer desktop-app counterpoint to the Rust rewrite trend.",
+      "theme_ids": [
+        "rust-native-apps"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "medium",
+      "narration_priority": 9,
+      "spoken_name": "Rusty Teams",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "danieldaeschle/rusty-teams"
+      ]
+    },
+    {
+      "id": "09-obra-superpowers",
+      "kind": "repo",
+      "title": "obra/superpowers",
+      "rank": 9,
+      "trending_rank": 6,
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "stars_gained": 589,
+      "total_stars": 338114,
+      "default_branch_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "why_notable": "A new entrant with 589 stars today, and a sustained presence across 25 of the last 30 days; persistence is context, not the ranking basis.",
+      "theme_ids": [
+        "agent-development-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "medium",
+      "narration_priority": 6,
+      "spoken_name": "Superpowers",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "obra/superpowers"
+      ]
+    },
+    {
+      "id": "10-shiyu-coder-kronos",
+      "kind": "repo",
+      "title": "shiyu-coder/Kronos",
+      "rank": 10,
+      "trending_rank": 8,
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars_gained": 321,
+      "total_stars": 49301,
+      "default_branch_commit": "67b630e67f6a18c9e9be918d9b4337c960db1e9a",
+      "why_notable": "A new entrant with 321 stars today, bringing a market-language foundation-model project into an otherwise agent- and tooling-heavy list.",
+      "theme_ids": [
+        "financial-ml"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "medium",
+      "narration_priority": 10,
+      "spoken_name": "Kronos",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "shiyu-coder/Kronos"
+      ]
+    },
+    {
+      "id": "11-openai-plugins",
+      "kind": "repo",
+      "title": "openai/plugins",
+      "rank": 11,
+      "trending_rank": 11,
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_gained": 62,
+      "total_stars": 8864,
+      "default_branch_commit": "b81fd9eb0c96f5cfa06cab4479560bdec4c52592",
+      "why_notable": "A low-gain new entrant (62 today); its short repository description does not establish what the project currently contains or how it is used.",
+      "theme_ids": [
+        "openai-plugins"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "sparse",
+      "narration_priority": 11,
+      "spoken_name": "OpenAI Plugins",
+      "unique_caveat": "Repository description is too brief to establish scope or implementation details.",
+      "enrichment": null,
+      "refs": [
+        "openai/plugins"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- Agent development and workflow tooling: Four entries center on agent workflow: Hermes Agent, Superpowers, Matt Pocock’s skills collection, and Context Mode. They span an agent platform, a skills/methodology framework, reusable skills, and local context management.\n- AI-assisted video authoring: HyperFrames is the clearest media-creation outlier: an AI video editor built around writing HTML and rendering video, with agent-assisted creation/editing.\n- Autonomous red-team security: Decepticon is the leading source-rank project and explicitly positions itself as an autonomous red-team agent; this is a single-project signal, not evidence of a broad security cluster.\n- Rust rewrites and native clients: Two Rust repositories point to a narrower systems/native-app thread: a Minecraft rewrite and a native Microsoft Teams client.\n- Adult-media aggregation client: HentaiPark is a cross-platform adult-content client; its own README qualifies platform readiness, recommending Android phone for everyday use.\n- Financial-market foundation model: Kronos represents a finance/ML niche as a foundation model for financial-market language, based on its repository description.\n- OpenAI plugin repository: OpenAI Plugins appears at the bottom of this gain-ranked set; the brief repository description is insufficient to infer broader technical significance.\n- Languages: 3 Python, 2 TypeScript, 2 JavaScript, 2 Rust, and 2 Shell among 11 entries.",
+      "themes": [
+        {
+          "id": "agent-development-workflows",
+          "title": "Agent development and workflow tooling",
+          "supporting_repo_ids": [
+            "NousResearch/hermes-agent",
+            "obra/superpowers",
+            "mattpocock/skills",
+            "mksglu/context-mode"
+          ],
+          "content": "Four entries center on agent workflow: Hermes Agent, Superpowers, Matt Pocock’s skills collection, and Context Mode. They span an agent platform, a skills/methodology framework, reusable skills, and local context management."
+        },
+        {
+          "id": "ai-video-authoring",
+          "title": "AI-assisted video authoring",
+          "supporting_repo_ids": [
+            "heygen-com/hyperframes"
+          ],
+          "content": "HyperFrames is the clearest media-creation outlier: an AI video editor built around writing HTML and rendering video, with agent-assisted creation/editing."
+        },
+        {
+          "id": "offensive-security",
+          "title": "Autonomous red-team security",
+          "supporting_repo_ids": [
+            "BitterSecurity/Decepticon"
+          ],
+          "content": "Decepticon is the leading source-rank project and explicitly positions itself as an autonomous red-team agent; this is a single-project signal, not evidence of a broad security cluster."
+        },
+        {
+          "id": "rust-native-apps",
+          "title": "Rust rewrites and native clients",
+          "supporting_repo_ids": [
+            "horizon-rust/horizon",
+            "danieldaeschle/rusty-teams"
+          ],
+          "content": "Two Rust repositories point to a narrower systems/native-app thread: a Minecraft rewrite and a native Microsoft Teams client."
+        },
+        {
+          "id": "adult-media-client",
+          "title": "Adult-media aggregation client",
+          "supporting_repo_ids": [
+            "twobirdsfly/Hentai-Park"
+          ],
+          "content": "HentaiPark is a cross-platform adult-content client; its own README qualifies platform readiness, recommending Android phone for everyday use."
+        },
+        {
+          "id": "financial-ml",
+          "title": "Financial-market foundation model",
+          "supporting_repo_ids": [
+            "shiyu-coder/Kronos"
+          ],
+          "content": "Kronos represents a finance/ML niche as a foundation model for financial-market language, based on its repository description."
+        },
+        {
+          "id": "openai-plugins",
+          "title": "OpenAI plugin repository",
+          "supporting_repo_ids": [
+            "openai/plugins"
+          ],
+          "content": "OpenAI Plugins appears at the bottom of this gain-ranked set; the brief repository description is insufficient to infer broader technical significance."
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-14 daily signal, 5 of 11 repositories repeat from the prior 13; 6 entered and 8 dropped out. HyperFrames moved from source rank #1 to #2 while its observed window gain rose 457 (2,731→3,188); HentaiPark moved #7→#5 while its gain fell 733 (3,388→2,655); Context Mode fell #2→#7 and its gain fell 554 (1,524→970); Hermes Agent rose #10→#3 while its gain was almost flat (676→671, -5); Horizon stayed #4 while its gain rose 1,128 (87→1,215). These gain changes are differences between two observations one day apart, not independently measured daily growth. New entrants: BitterSecurity/Decepticon, danieldaeschle/rusty-teams, mattpocock/skills, obra/superpowers, openai/plugins, shiyu-coder/Kronos. Exits: AlexsJones/llmfit, Alishahryar1/free-claude-code, Genymobile/scrcpy, KeygraphHQ/shannon, abhinavxd/libredesk, openai/openai-cookbook, openai/skills, qbittorrent/qBittorrent."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The strongest signal is split between creative media tooling and agent-centric development, with Decepticon’s top source rank adding a notable security-agent strand. The daily list changed substantially rather than simply rotating a stable set, but leading projects remain: HyperFrames is still near the top, and the workflow cluster remains visible. Treat the smaller one-off entries as early attention signals, not established technology-wide shifts."
+    }
+  ]
+}

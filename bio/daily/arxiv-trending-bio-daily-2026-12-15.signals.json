@@ -1,0 +1,323 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-11T19:00:00Z",
+    "end": "2026-12-14T19:00:00Z",
+    "announced": "2026-12-15T01:00:00Z",
+    "announcement_date": "2026-12-15"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-15T03:10:01Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 9
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 101
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 35
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 135
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 9,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.19710",
+      "version": "1",
+      "title": "Generalized Hierarchical Block Encoding for Matrix Product State Compression of Arbitrary-Dimensional Data",
+      "authors": [
+        "Max G. Richter",
+        "Myron Theocharakis",
+        "Alan Piovesana",
+        "Aaron Sander"
+      ],
+      "published": "2026-12-12T06:54:13Z",
+      "updated": "2026-12-12T06:54:13Z",
+      "primary_category": "physics.data-an",
+      "categories": [
+        "physics.data-an",
+        "cs.IT",
+        "physics.med-ph",
+        "quant-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19710",
+      "comment": "17 pages, 11 figures",
+      "abstract": "Scientific imaging and simulation produce arrays that are large, multi-dimensional and costly to store, and the redundancy worth exploiting runs across all of their axes at once. Quantum-inspired methods such as matrix product states (MPS) are emerging as compressors for such data, but the existing MPS encodings inherit a restrictive geometry from their origin in quantum physics, typically requiring power-of-two dimensions. Real measurements rarely have such dimensions and must be padded before they can be compressed this way, which wastes much of what the method saves. Here we overcome this restriction and introduce the Generalized Hierarchical Block Encoding (G-HBE), which factorizes each axis into primes and assembles a balanced hierarchy of blocks, mapping an array of any shape and any number of axes onto an MPS. We benchmark it on 2D, 3D and 4D magnetic resonance data against classical compressors. Compressing a four-dimensional fMRI image as a single tensor reaches compression ratio 21.6 at matched image quality, against 3.1 when the same block is compressed volume by volume, and the gain grows with each axis kept whole. G-HBE passes zfp on all three datasets and SZ3 on the f",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.20243",
+      "version": "1",
+      "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
+      "authors": [
+        "Greg Bisbjerg",
+        "Lauren Dominello",
+        "Patrick Li",
+        "Douglas McDonough",
+        "Steven Qian",
+        "Alhassan S. Yasin"
+      ],
+      "published": "2026-12-12T21:02:55Z",
+      "updated": "2026-12-12T21:02:55Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.20243",
+      "comment": "9 pages, 7 figures, 6 tables",
+      "abstract": "Intraoperative ultrasound (ioUS) is an inexpensive, real-time alternative to intraoperative MRI for guiding glioma resection, but its images are noisy, contain artifacts, and offer low contrast between healthy and tumorous tissue, which makes automated tumor delineation challenging. Prior work on the Brain Tumor Intraoperative Ultrasound (BraTioUS) dataset has shown that deep learning can segment gliomas in ioUS, reaching a median Dice similarity coefficient (DSC) of 0.90 with nnU-Net. In this study we evaluate three state-of-the-art architectures, YOLO26, nnU-Net, and MedSAM2, on BraTioUS under a patient-level split and investigate model chaining, in which YOLO26 first localizes each tumor with a bounding box that is then used either to prompt MedSAM2 or to crop the input to nnU-Net. Chaining raised the mean DSC of MedSAM2 from 0.572 to 0.908, and its median DSC of 0.939 is 0.039 above the published baseline. A five-fold nnU-Net ensemble reached a median DSC of 0.959 on full images and 0.933 when chained with YOLO26, and nnU-Net trained on cropped images reached its best epoch at epoch 77 instead of 930. The assembled YOLO26, nnU-Net pipeline segments a full image in 1.054 s on av",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.19276",
+      "version": "1",
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "authors": [
+        "Yuyan Zhang",
+        "Yiling Zhou",
+        "Xinyuan Zhu",
+        "Jiadong Lu",
+        "Xinting Hu",
+        "Fuli Feng"
+      ],
+      "published": "2026-12-11T19:05:25Z",
+      "updated": "2026-12-11T19:05:25Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19276",
+      "comment": "20 pages, 5 Main Figures, 5 Extended Data Figures, and 2 Extended Data Tables",
+      "abstract": "Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two communities remain poorly connected, leaving predictors slow to incorporate new experimental data and predictions struggling to reach wet-lab researchers. To bridge this divide, we present Agentic-TPH, a multi-agent framework establishing a virtual dry-wet loop across distributed laboratories. Specialized agents continuously curate binding data from new studies, retrain predictors and recommend candidate pMHCs and TCRs to researchers. Agentic-TPH assembled a cross-species paired TCR-pMHC dataset 3.15 times the largest published, achieved relative AUROC gains from continual updates of 13.2% on an external benchmark and 22%-29% on closely related unseen peptides, and reached 44.3% mean top-100 target recall on researchers' subsequent studies. By continually linking predictor development and wet-lab research, Agentic-TPH supports community-scale TCR-pMHC discovery.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.19554",
+      "version": "1",
+      "title": "Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size",
+      "authors": [
+        "Cornelio Salvador III Salinas",
+        "Pengfei Guo",
+        "Can Zhao",
+        "Pooyan Sahbaee",
+        "Ehsan Abadi",
+        "Ehsan Samei",
+        "Daguang Xu",
+        "William P. Segars"
+      ],
+      "published": "2026-12-12T02:02:41Z",
+      "updated": "2026-12-12T02:02:41Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19554",
+      "comment": "",
+      "abstract": "Purpose: Virtual imaging trials require virtual patient populations that replicate the anatomical and body-size variability found in real populations. Traditional human modeling relies on a time-consuming process involving scan acquisition, organ segmentation and registration, and model refinement, making large-scale population expansion less feasible. The purpose of this study was to develop a scalable framework for creating whole-body virtual patient models using a conditional latent diffusion model (DukeGen-BMI). Methods and Materials: This study used a training dataset of 2500 whole-body CT patients selected to form a population with a wide range of heights and weights. The bodies were augmented using grid warps and converted into embeddings using a pretrained encoder. These patients were paired with a body-size metric that served as the condition for the latent diffusion model. Cross-attention and classifier-free guidance were utilized to improve adherence to this condition. The realism of the generated patients was characterized using two proposed metrics. CT simulation was performed on the generated patients to demonstrate the utility of body-size-controlled generation. Resu",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.19311",
+      "version": "1",
+      "title": "Lessons Learnt and Quantified: Residual Connections, Similarity Losses and Cross-Modality Reuse",
+      "authors": [
+        "Andreas Maier",
+        "Sheethal Bhat",
+        "Daniel Mosig",
+        "Timo Tischer",
+        "Benedikt Kleinsasser",
+        "Martin Schicht",
+        "Elke Lütjen-Drecoll",
+        "Siming Bayer"
+      ],
+      "published": "2026-12-11T19:38:17Z",
+      "updated": "2026-12-11T19:38:17Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19311",
+      "comment": "Submitted to MIDL 2027. 10 pages main text, appendix with qualitative transfer figures. Code: https://github.com/akmaier/vessel_improve",
+      "abstract": "Modular networks with known operators promise reuse across imaging modalities. Fu's full method uses a U-Net-type preprocessing net followed by Frangi-Net for vessel extraction. Treating the identity as a known operator, we relate residual gradient steps and similarity-regularized image minimizers to explicit and implicit Euler updates of the same gradient flow for general differentiable downstream mappings under smoothness assumptions. We study 18 labelled datasets from eight modality groups, evaluating one-to-one transfer from CHASE_DB1 and RECOVERY-FA19 to each source's 17 other datasets with source models and thresholds fixed. We compare Fu's original configuration, Revised Fu (residual), Revised Fu (similarity), U-Net, nnU-Net, and Fu's nnU-Net. Both revised forms use nnU-Net's training recipe. The preprocessing net preserves image characteristics while reinforcing vessels in our and nnU-Net's pipelines. The identity ablation yields close mean transfer scores for both forms, above the variant without identity, corroborating their first-order correspondence; in-domain Dice is unchanged. Qualitative evidence supports complementary, combinable routes to reuse through known-operat",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.19888",
+      "version": "1",
+      "title": "Priming anti-tumor immunity via nutritional adjuvant therapy: A mathematical modeling and virtual cohort study regarding metabolic competition",
+      "authors": [
+        "Liuyu Wang",
+        "Chenghang Li",
+        "Xiyin Liang",
+        "Jinzhi Lei"
+      ],
+      "published": "2026-12-12T11:49:24Z",
+      "updated": "2026-12-12T11:49:24Z",
+      "primary_category": "q-bio.TO",
+      "categories": [
+        "q-bio.TO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19888",
+      "comment": "23 pages, 9 figures",
+      "abstract": "Although immunotherapy has revolutionized cancer treatment, its efficacy is frequently constrained by the metabolically hostile tumor microenvironment (TME). An important contributor is competition for shared nutrients between rapidly proliferating tumor cells and metabolically active immune effector cells. We investigated how nutritional intervention modulates this competition to favor antitumor immunity by developing and calibrating a tumor-immune model with dynamic nutritional regulation. Combining bifurcation analysis with simulations in a heterogeneous virtual mouse cohort, we compared different nutrient delivery strategies. The model predicts that nutritional regulation can generate bistability, making treatment outcomes sensitive to intervention timing and initial conditions. At the same cumulative dose, a larger initial nutrient input followed by gradual tapering produced better tumor control than constant infusion. The simulations suggest that the larger initial input accelerates T cell expansion, allowing the immune response to reduce tumor burden before nutrient delivery declines. This work provides a quantitative framework for studying nutritional modulation of tumor-im",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.19686",
+      "version": "1",
+      "title": "Quantitative time-of-flight cascade gamma-ray imaging of 225Ac on a 148-cm long-axial-field-of-view PET: a Monte Carlo feasibility study with 3D rotational-hyperboloid reconstruction",
+      "authors": [
+        "Xiangxi Meng",
+        "Xin Zhao",
+        "Zhengkun Dong",
+        "Zhao Wang",
+        "Hui Liu",
+        "Zhaoheng Xie"
+      ],
+      "published": "2026-12-12T06:07:50Z",
+      "updated": "2026-12-12T06:07:50Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19686",
+      "comment": "15 pages, 5 figures, 4 tables",
+      "abstract": "Targeted alpha-particle therapy with 225Ac (T1/2 = 9.92 d) delivers potent efficacy, yet direct post-therapy dosimetry remains constrained by low administered activities (4-20 MBq) and the absence of beta+ emission. Time-of-flight cascade gamma-ray imaging (TOF-CGI) exploits the 465.14 and 1567.08 keV cascade of 209Tl -> 209Pb* (2.09% branch, 0.33 ps intermediate half-life) on ring PET detectors, but standard-axial-field-of-view scanners offer limited sensitivity (76.6 cps/MBq) and lack physical corrections for non-collinear cascade coincidences. We establish an end-to-end OpenGATE 10.1.1 Monte Carlo simulation and 3D rotational-hyperboloid list-mode OSEM framework on a 148.2 cm long-axial-field-of-view (LAFOV) total-body TOF-PET architecture with 411,264 Lu1.8Y0.2SiO5 crystals and 50 keV-triggered 576-crystal block summation. Each coincidence constrains the decay site to one sheet of a two-sheeted hyperboloid with depth-of-interaction-compensated crystal foci, combined with an overflow-free exponentially modified Gaussian timing kernel, dual-energy attenuation, 3D solid-angle sensitivity, delayed-window randoms, model-based single scatter, and residual 3D PSF modeling, accelerated",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.19563",
+      "version": "1",
+      "title": "Disjointed aging-associated transcriptomic changes and local cell-type fraction shifts across mammals and invertebrates",
+      "authors": [
+        "Abolfazl Alipour"
+      ],
+      "published": "2026-12-12T02:14:49Z",
+      "updated": "2026-12-12T02:14:49Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19563",
+      "comment": "",
+      "abstract": "Aging may not share one uniform signature across cell types, tissues, organs, and species. We tested this from four angles: within-cell concentration of transcription on certain genes, agreement of gene changes across cell types, tissues, and species, changes in cell-type fractions, and whole-profile drift. Data cover maturity to old age in humans (30 to 97 years) and mice (18 to 30 months), plus fly and worm. Within single cells, expression concentrated on fewer genes with age in human heart and blood: spread and mature-silent ectopic counts fell in both, and Shannon entropy fell in blood. In brain the pattern did not hold: no overall change across 21 cell types, and microglia, the one significant type, moved the other way in this exploratory single-cohort analysis. Agreement of transcriptomic signatures within one tissue held in mouse, fly, and worm, but not in human. Across tissues it held only in fly. In mouse-human pairs, genes and functions went in opposite directions more often than chance allows. Cell-type fractions shifted in few types except in fly, where the signal was broad: of 577 fractions tested (114 mouse, 285 human, 162 fly, 16 worm), 39 passed correction. Three ma",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.19396",
+      "version": "1",
+      "title": "Solid tissue-mimicking phantoms with long-term photostability for PpIX fluorescence imaging systems",
+      "authors": [
+        "Yucheng Bian",
+        "Silvère Ségaud",
+        "Hélio M. Gil",
+        "Matthew Elliot",
+        "Jonathan Shapey",
+        "Tom Vercauteren",
+        "Graeme J. Stasiuk",
+        "Sebastien Ourselin",
+        "Yijing Xie"
+      ],
+      "published": "2026-12-11T21:16:49Z",
+      "updated": "2026-12-11T21:16:49Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19396",
+      "comment": "",
+      "abstract": "PpIX fluorescence-guided glioma resection outperforms white-light-guided surgery, and emerging quantitative approaches aim to push PpIX detection beyond human visual sensitivity. However, no standardised, long-term photostable tissue-mimicking phantom with PpIX characteristics exists for benchmarking and validating novel imaging systems. We aimed to fill this gap by developing solid, long-term photostable fluorescent phantoms that mimic the optical properties of brain tumours and the fluorescence characteristics of PpIX in glioma, to assess the sensitivity and detection limits of imaging systems for PpIX detection. Phantoms were fabricated with varying quantum dot (QD) concentrations to mimic the wide range of PpIX fluorescence in glioma. To evaluate quantification capability, a set of CdSe/ZnS QD phantoms with a fixed QD concentration and varying optical properties was also developed. Fluorescence emission spectra were measured with a spectrofluorometer over 12 weeks, and the phantoms were tested on an in-house multispectral fluorescence imaging (MSI) system and a commercial surgical microscope. The QD phantom sets mimicked realistic optical properties of gliomas and other brain t",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

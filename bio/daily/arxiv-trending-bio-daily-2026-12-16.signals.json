@@ -1,0 +1,449 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-14T19:00:00Z",
+    "end": "2026-12-15T19:00:00Z",
+    "announced": "2026-12-16T01:00:00Z",
+    "announcement_date": "2026-12-16"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-16T03:09:12Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 13
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 96
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 16
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 110
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 13,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.23830",
+      "version": "1",
+      "title": "Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow",
+      "authors": [
+        "Dana Lavacot",
+        "Yuxuan Xu",
+        "Fanwei Kong"
+      ],
+      "published": "2026-12-15T06:18:53Z",
+      "updated": "2026-12-15T06:18:53Z",
+      "primary_category": "physics.comp-ph",
+      "categories": [
+        "physics.comp-ph",
+        "cs.LG",
+        "physics.flu-dyn",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23830",
+      "comment": "",
+      "abstract": "Fluid flows within moving and deforming biological structures play a critical role in physiological function. In cardiovascular systems, characterizing blood flow patterns provides insights into cardiac function and disease. While advances in medical imaging enable detailed characterization of patient-specific anatomy and motion, accurately and efficiently measuring the corresponding flow fields remains challenging. Computational fluid dynamics offers an alternative but requires hemodynamic boundary conditions that are often incompletely measured. Moreover, incomplete observations may not uniquely determine the underlying flow field, motivating a probabilistic approach to flow reconstruction. We present CardioFlowGen, a physics-informed generative framework that combines a common-template representation, conditional neural fields, and latent diffusion to learn distributions of spatiotemporal flow fields across moving and anatomically varying domains. During inference, sparse velocity measurements, moving-wall boundary conditions, and continuity constraints guide the generation of flow fields within unseen moving anatomies. Experiments in idealized blood vessels and realistic left v",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.23696",
+      "version": "1",
+      "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
+      "authors": [
+        "Geonhee Ryu",
+        "Hyunmin Lee",
+        "Hiromasa Funato",
+        "Masashi Yanagisawa",
+        "Staci J. Kim",
+        "Hyukpyo Hong",
+        "Dae Wook Kim"
+      ],
+      "published": "2026-12-15T04:13:29Z",
+      "updated": "2026-12-15T04:13:29Z",
+      "primary_category": "math.DS",
+      "categories": [
+        "math.DS",
+        "q-bio.QM",
+        "stat.ML"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23696",
+      "comment": "Main text consists of 25 pages and 7 figures. In addition, Supplementary Information consists of 24 pages and 7 figures",
+      "abstract": "Biophysical systems often evolve under unknown time-varying influences. Learning such non-autonomous dynamics from limited and sparsely sampled observations is particularly challenging, as it requires not only reconstructing nonlinear state dynamics but also resolving how the dynamics themselves change over time. To address this challenge, we combine Koopman theory, which represents nonlinear dynamics as linear evolution in a function space, with hierarchical representation learning. The proposed method, Koopman Identification of Non-autonomous Dynamics (KIND), linearizes and then autonomizes the dynamics across state, Koopman, and latent spaces. This hierarchy yields interpretable low-dimensional representations of non-autonomous dynamics and reconstructs continuous trajectories from a single initial condition. This continuous reconstruction works even over time horizons beyond the training window, as KIND learns the underlying governing dynamics rather than merely interpolating between discrete measurements. We demonstrate the effectiveness of KIND on nonlinear and chaotic systems, including a non-autonomous Lorenz attractor, where it consistently achieves lower reconstruction er",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.23455",
+      "version": "1",
+      "title": "Estimating counts and their uncertainty with generalized adjusted probabilistic classify and count",
+      "authors": [
+        "Andrew Baumgartner",
+        "Jared C. Roach",
+        "Alexandra Ralevski",
+        "Sevda Molani",
+        "Qi Wei",
+        "Trust Odia",
+        "Noa Rappaport",
+        "Lance Pflieger",
+        "Leroy Hood",
+        "Peter Tarczy-Hornoch",
+        "Jennifer Hadlock"
+      ],
+      "published": "2026-12-14T23:39:40Z",
+      "updated": "2026-12-14T23:39:40Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23455",
+      "comment": "28 pages, 5 figures",
+      "abstract": "Estimating the count or prevalence of a discrete class is a fundamental problem across science, medicine, policy, and industry. Applications include quantifying cancerous cells in a tissue, planning for screening outreach in population of patients at high risk for undiagnosed chronic disease, and risk-enriched sampling for defects on an assembly line. Existing quantifier algorithms, such as adjusted probabilistic classify and count (APCC) and its variance-optimized form (APCCv), estimate only a single population-level prevalence. Applying that global prevalence to a specific stratum forces every subgroup to share the population average, undermining the real-world use of these algorithms for risk stratification. We introduce generalized adjusted probabilistic classify and count (GAPCC). GAPCC partitions the classifier score space into bins, estimates a local prevalence in each bin, and assigns a per-item adjusted probability to every item in each bin. By anchoring its total sum to the highly optimized estimate from APCCv, GAPCC preserves global accuracy while enabling count estimation and confidence intervals on arbitrary score-defined subsets. Most count estimation methods return a",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.23259",
+      "version": "1",
+      "title": "BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts",
+      "authors": [
+        "Sebastian Musiał",
+        "Michał Szymocha",
+        "Matthias Zeppelzauer",
+        "Bartosz Zieliński",
+        "Tomasz Danel",
+        "Dawid Rymarczyk"
+      ],
+      "published": "2026-12-14T19:58:16Z",
+      "updated": "2026-12-14T19:58:16Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23259",
+      "comment": "43 pages, 39 figures (including supplementary material)",
+      "abstract": "Retrieving molecules from Cell Painting images, and images from molecules, is becoming a standard tool for linking chemistry to cell biology. But a match alone says little: to understand a mechanism or improve a drug candidate, scientists need to know which chemical group causes which cellular change. Current retrieval models cannot answer this, nor let scientists steer the search toward the effect they care about. To make this possible, we introduce BRUSH, which represents molecules and cells in a shared space of interpretable concepts. Each concept has two faces: on the molecular side, it is expressed by chemical fragments, and on the image side, by prototypical cells in a single fluorescence channel. Every retrieval can therefore be traced to the fragments, concepts, and individual cells behind it. Moreover, a scientist can steer the retrieval by removing a fragment from the query molecule or excluding the cells that carry a concept from the query well, and directly observe how the ranking changes. BRUSH outperforms black-box retrieval models while using a fraction of their parameters. On a synthetic screen with predefined causes, it recovers the true fragment, cellular change, ",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.24103",
+      "version": "1",
+      "title": "Accelerated Yeast Hybridization Platform",
+      "authors": [
+        "Matthias Le Bec",
+        "Eleonora Secchi",
+        "Lucio Isa"
+      ],
+      "published": "2026-12-15T09:43:23Z",
+      "updated": "2026-12-15T09:43:23Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.24103",
+      "comment": "12 pages, 3 main figures, 3 supplementary figures",
+      "abstract": "Classical yeast breeding enables non-GMO strain improvement by harnessing yeast sexual reproduction. However, homothallic strains-which are prevalent among wild and industrial Saccharomyces cerevisiae lineages-can switch their mating type and self-fertilise, which prevents the use of mass-mating protocols and requires manual micromanipulation of individual spores, drastically restricting the breeding throughput. Here, we present a high-throughput hybridization platform using sequential capillarity-assisted particle assembly (sCAPA) to generate over a thousand spore pairs per square millimetre. Microscopy time-lapse imaging confirms that spore physical proximity promotes direct cross-mating immediately upon germination, reaching a 96% hybridization success rate among viable, compatible spore pairs. We isolate the non-GMO hybrids and simplify downstream automated screening by developing a spore-surface fluorescent staining method and achieve single-pair sorting via fluorescence-activated cell sorting (FACS) into 96-well plates. PCR analysis confirms the generation of outbred hybrids from a homothallic parental line. This physical micro-patterning strategy reduces a major labour bottl",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.23929",
+      "version": "1",
+      "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
+      "authors": [
+        "Yijingxiu Lu",
+        "Yin Li",
+        "Wuyu Yang",
+        "Xinyu Chen",
+        "Tianyuan Wang"
+      ],
+      "published": "2026-12-15T07:34:47Z",
+      "updated": "2026-12-15T07:34:47Z",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23929",
+      "comment": "accepted by NeurIPS 2026 AI4DD",
+      "abstract": "Predicting antibody-antigen interfaces directly from sequence is challenging because residue-residue contacts are sparse, the interface depends on the specific antibody-antigen pair, and predictions must remain consistent between residue-pair contacts and residue-level binding sites. We present EPIC, a geometry-aware multi-task framework for predicting antibody-antigen contacts, paratopes, and epitopes from sequence inputs. EPIC combines pretrained protein language model representations with sequence-derived geometry obtained from predicted monomer structures, without requiring experimentally determined structures at inference time. Its geometry-aware interleaved interaction block integrates dense sequence self-attention with geometry-aware self-attention over local distance, direction, and relative-orientation features, and uses contact-gated cross-attention to enable information exchange conditioned on the specific antibody-antigen pair. A low-rank pair decoder models residue-pair interactions, while pairwise contact supervision and antibody- and antigen-side marginal supervision jointly constrain a shared representation of the interface. Task-specific readouts produce contact, p",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.23719",
+      "version": "1",
+      "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+      "authors": [
+        "Junseok Lee",
+        "Yunhak Oh",
+        "Namkyeong Lee",
+        "Hyunchul Kim",
+        "Chanyoung Park"
+      ],
+      "published": "2026-12-15T04:43:27Z",
+      "updated": "2026-12-15T04:43:27Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23719",
+      "comment": "AAAI-27 accepted",
+      "abstract": "Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding-relevant compatibility signals during token-based reconstruction. Motivated by a free-energy decomposition of the antibody-antigen complex, we introduce two complementary consistency objectives: a sequence-compatibility term based on inverse-folding distributions and a structural-compatibility term based on distogram distributions. Both are obtained from decoder heads already present in the tokenizer, requiring no additional pretrained scoring model or architectural modification. We evaluate the proposed method on the Rosetta AntibodyDesign (R",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.23375",
+      "version": "1",
+      "title": "Redefining Sequencing Data Representation Enables Efficient Storage and Scalable Computational Omics",
+      "authors": [
+        "Adrian Tkachenko",
+        "Sepehr Salem",
+        "Zulal Bingol",
+        "Mohammed Nayeem Uddin",
+        "Ayotomiwa Ezekiel Adeniyi",
+        "Akshat Prasanna",
+        "Alexander Zelikovsky",
+        "Gagandeep Singh",
+        "Serghei Mangul",
+        "Can Alkan",
+        "Mohammed Alser"
+      ],
+      "published": "2026-12-14T22:09:22Z",
+      "updated": "2026-12-14T22:09:22Z",
+      "primary_category": "cs.PF",
+      "categories": [
+        "cs.PF",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23375",
+      "comment": "",
+      "abstract": "Genome sequencing produces bases and quality scores as inseparable observations, yet all dominant sequencing data formats including FASTQ, SAM, and BAM, along with every compression tool, store them as independent fields. This decoupling creates pervasive bottlenecks in storage, transfer, analysis, and cloud cost. We introduce FASTR, a lossless representation that couples each nucleotide with its quality score into a single numeric value through a compact encoding that adapts to the quality score alphabet of each sequencing platform. FASTR reduces file size by up to 4.42x without compression, is format- and compression-agnostic, and integrates with existing tools such as minimap2 with no computational overhead. Across eight widely used compression tools and genomic formats, FASTR improves compression speed by up to 10x and cuts full round-trip processing time by up to 3.33x. FASTR reduces cloud costs by up to 35% and provides the representational foundation for scalable computational omics.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.23153",
+      "version": "1",
+      "title": "The AKT1-MMP9 self-reinforcing pathological loop in neurological Long COVID",
+      "authors": [
+        "Suvojit Hazra",
+        "Nilkanta Chakrabarti"
+      ],
+      "published": "2026-12-14T19:00:07Z",
+      "updated": "2026-12-14T19:00:07Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN",
+        "q-bio.NC"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23153",
+      "comment": "29 pages, 2 figures, 1 table; includes Supplementary File S1. Review with in silico analysis of public PBMC transcriptomic data (GEO: GSE251849)",
+      "abstract": "Long COVID (LC) is a multisystem syndrome characterized by persistent fatigue, neurocognitive dysfunction and neurovascular changes following SARS-CoV-2 infection, yet its precise molecular mechanisms remain unclear. This review proposes a literature-derived reciprocal AKT1-MMP9 network wherein intracellular AKT1 functions as a central signaling hub and extracellular MMP9 as its principal proteolytic effector. This network may integrate four interconnected pathological processes, viz. neuroinflammation and immune dysregulation, impaired autophagy and mitophagy, mitochondrial dysfunction with metabolic and bioenergetic failure associated with regional cerebral hypometabolism and neurovascular dysfunction involving extracellular matrix remodeling and blood-brain barrier impairment. Host factors, sex-specific endocrine signaling, neurotrophin imbalance and extracellular vesicle-mediated cargo transport may further modulate these processes, although much of the supporting evidence derives from non-CNS and non-COVID models. Further, our in silico analysis of a public PBMC transcriptomic dataset from individuals with LC-associated cognitive impairment reveals a stepwise pattern linking A",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.23713",
+      "version": "1",
+      "title": "Traveling Wave Analysis of a Data-Informed Model of Tumor Invasion with Cell-Cell Interaction Mediated Phenotypic Switching",
+      "authors": [
+        "Mubasher Rashid",
+        "Sabira Ali",
+        "B V Rathish Kumar",
+        "Malay Banerjee",
+        "Gopinath Sadhu",
+        "Mohit Kumar Jolly"
+      ],
+      "published": "2026-12-15T04:35:08Z",
+      "updated": "2026-12-15T04:35:08Z",
+      "primary_category": "q-bio.CB",
+      "categories": [
+        "q-bio.CB"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23713",
+      "comment": "24 pages, 7 figures",
+      "abstract": "Understanding how phenotypic heterogeneity and cellular plasticity regulate tumor invasion is essential for characterizing the spatiotemporal dynamics of cancer progression. Here, we develop a three phenotype reaction diffusion model of tumor invasion within the go or grow framework supported by time course single cell RNA sequencing data from lung, prostate, and ovarian cancer cell lines. Numerical simulations of the spatial model reveal phenotype specific traveling wave profiles. We derive analytical expressions for the minimum invasion speed under three distinct phenotypic switching regimes and demonstrate close agreement with numerical estimates. Our analysis further reveals that the directionality of phenotypic transitions can substantially alter invasion speed, highlighting the importance of cellular plasticity beyond migratory capacity alone. Finally, using approximate solution of traveling wave system, we show that the spatial transition from normal tissue ahead of the invasion front to an established tumor region behind it can be explained through a heteroclinic connection between the tumor free and tumor associated states. Collectively, our findings provide insights into ",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.23602",
+      "version": "1",
+      "title": "A Differentiable Framework for Simultaneous Optimization of Catheter Positioning, Trajectory Curvature, and Dwell Times in HDR Brachytherapy",
+      "authors": [
+        "Joseph B. Schulz",
+        "Bryan P. Bednarz",
+        "John M. Floberg",
+        "Kristin A. Bradley",
+        "Jordan M. Slagowski"
+      ],
+      "published": "2026-12-15T02:38:23Z",
+      "updated": "2026-12-15T02:38:23Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23602",
+      "comment": "28 pages, 8 figures, 2 tables",
+      "abstract": "Background: High dose rate (HDR) brachytherapy planning is traditionally performed sequentially, with dwell times optimized after catheter implantation. Purpose: To develop a framework for simultaneous catheter position selection, continuous path bending, and dwell time optimization through a differentiable dose kernel, and to evaluate computation time and catheter number reduction at comparable plan quality. Methods: This proof of principle study included one HDR prostate and one gynecologic case. Automatic differentiation computed gradients for dwell times and bounded catheter shifts and bends in one backward pass. A differentiable catheter count penalty suppressed weakly loaded candidates, while coordinate gradients adjusted the positions and bends of retained paths within the same objective. The penalty was increased gradually until a specified number of catheters remained, and those catheters were then refined without it. Results: For gynecologic planning at matched high-risk clinical target volume (HR-CTV) D90, 5 moving catheters replaced 8 clinical catheters and lowered every organ at risk (OAR) D2cc by 0.13 to 0.38 Gy. The homogeneity index rose from 0.52 to 0.72 and the co",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.23280",
+      "version": "1",
+      "title": "Experimental evaluation of silicon tracers as a method of online proton therapy monitoring",
+      "authors": [
+        "Magdalena Kołodziej",
+        "Stephan Brons",
+        "Barbara Kołodziej-Czubacka",
+        "Katarzyna Rusiecka",
+        "Aleksandra Wrońska"
+      ],
+      "published": "2026-12-14T20:16:17Z",
+      "updated": "2026-12-14T20:16:17Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23280",
+      "comment": "15 pages, 7 figures",
+      "abstract": "Purpose: To experimentally verify a proton therapy monitoring method, which is based on detecting characteristic prompt-gamma (PG) quanta originating from a beam-activated silicon tumour tracer, and to assess the method sensitivity to beam range shifts. Methods: A PMMA phantom containing a tumour-mimicking insert with 2% silicon mass concentration was irradiated with proton beams of increasing energies, corresponding to Bragg peak (BP) positions before, inside and after the insert volume. PG spectra were acquired with a high-purity germanium detector. The 1.78 MeV silicon line was quantified to assess the number of PG quanta measured for each energy. The irradiation was then repeated with an additional 4-mm PMMA slab in front of the phantom, and the range shift resulting from such a modification was assessed. Results: The silicon peak was clearly resolved for at least $3\\times10^{11}$ protons. The measured silicon signal followed the simulated depth profile: it emerged when the BP entered the insert, increased with BP depth in the insert and decreased beyond the distal insert boundary. A beam range shift of 2.65$\\pm$0.72 mm was detected for the nominal 4 mm. Conclusions: This first",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.23235",
+      "version": "1",
+      "title": "VesiBlot: Label-free proteoform profiling of individual extracellular vesicles",
+      "authors": [
+        "Yanjun Yang",
+        "Luyao Zhao",
+        "Yingchuan Zhang",
+        "Yaochao Zheng",
+        "Pouria Fattahi",
+        "Yao Yao",
+        "Wenxuan Zhong",
+        "Ping Ma",
+        "Leidong Mao",
+        "Kenan Song",
+        "Yong Teng",
+        "Yiping Zhao"
+      ],
+      "published": "2026-12-14T19:37:25Z",
+      "updated": "2026-12-14T19:37:25Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.23235",
+      "comment": "",
+      "abstract": "Extracellular vesicles (EVs) mediate intercellular communication through their molecular cargo, yet how different molecular forms of a protein are distributed among individual vesicles is poorly understood. Here we introduce VesiBlot, a label-free platform that combines microscale electrophoresis with surface-enhanced Raman spectroscopy to profile proteins and distinguish their molecular forms within individual EVs. Vertical electrotransfer preserves electrophoretic separation, linking protein-specific vibrational fingerprints to apparent molecular mass. We profile six proteins in small EVs and five in large oncosomes derived from four head and neck cancer cell lines. The distributions of vimentin and programmed death-ligand 1 (PD-L1) in small EV populations agree closely with nanoflow cytometry measurements. Despite comparable overall vimentin positivity (38.2% and 42.2%), two small EV populations differ substantially in the prevalence of the vimentin species with higher apparent molecular mass (35.8% and 13.0%). The co-occurrence of electrophoretically distinct PD-L1 species also differs between small EVs and large oncosomes. These findings show that measurements of total protein",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

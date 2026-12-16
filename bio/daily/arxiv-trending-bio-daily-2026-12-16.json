@@ -1,0 +1,617 @@
+{
+  "schema": "arxiv-trending-bio-report/v1",
+  "category": "bio",
+  "window": "daily",
+  "date": "2026-12-16",
+  "title": "Notable biology and biomedicine papers — arXiv announcement batch, 16 December 2026",
+  "source_report": "/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-16.md",
+  "entry_count": 16,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart; this is an inferred, relevance-ranked selection from an incomplete biomedical corpus, not a readership ranking. Many biomedical preprints appear on bioRxiv or medRxiv.",
+  "date_range": {
+    "start": "2026-12-14T19:00:00Z",
+    "end": "2026-12-15T19:00:00Z"
+  },
+  "announcement_time_utc": "2026-12-16T01:00:00Z",
+  "snapshot_time_utc": "2026-12-16T03:09:29Z",
+  "uses_prior_announcement_batch": false,
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Notable biology and biomedicine papers — arXiv announcement batch, 16 December 2026",
+      "rank": 0,
+      "url": null,
+      "summary": "This batch contains 16 relevant new submissions or revisions. The strongest recurring pattern is computational modeling and interpretable data methods alongside experimental platforms for molecular and cellular measurement. Agenda: sequence/structure prediction and omics tools, then experimental cell biology and biomedical applications. arXiv has no official trending chart; this is an inferred, relevance-ranked selection from incomplete biomedical coverage, not a readership ranking. No candidate had a recorded Hugging Face or Hacker News attention hit in the supplied signal pool."
+    },
+    {
+      "id": "01-physics-informed-diffusion-model-for-reconstructing-spatio-temporal-card",
+      "kind": "paper",
+      "title": "Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.23830",
+      "arxiv_id": "2612.23830",
+      "arxiv_version": "v1",
+      "published": "2026-12-15T06:18:53Z",
+      "categories": [
+        "physics.comp-ph",
+        "cs.LG",
+        "physics.flu-dyn",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Lavacot, Dana",
+        "Xu, Yuxuan",
+        "Kong, Fanwei"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Quantitative methods"
+      ],
+      "abstract": "CardioFlowGen uses a physics-informed diffusion model to generate distributions of flow fields in moving cardiovascular geometries from sparse velocity data and physical constraints.",
+      "claimed_contribution": "The authors report reconstruction experiments in stationary and deforming vessels and anatomically realistic moving left ventricles, including held-out anatomies; their PDF describes comparisons with CFD references and sparse/synthetic measurements.",
+      "unique_caveat": "This is computational validation against reference simulations, not a patient study or validation against clinical outcomes; performance depends on available conditioning and boundary information.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.75, entirely from 3 cross-lists; strongest cross-list breadth in the pool. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23830",
+        "https://arxiv.org/pdf/2612.23830"
+      ]
+    },
+    {
+      "id": "02-brush-bottleneck-retrieval-using-stain-level-human-interpretable-concept",
+      "kind": "paper",
+      "title": "BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.23259",
+      "arxiv_id": "2612.23259",
+      "arxiv_version": "v1",
+      "published": "2026-12-14T19:58:16Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Musiał, Sebastian",
+        "Szymocha, Michał",
+        "Zeppelzauer, Matthias",
+        "Zieliński, Bartosz",
+        "Danel, Tomasz",
+        "Rymarczyk, Dawid"
+      ],
+      "themes": [
+        "Molecular & cell biology",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "BRUSH links chemical fragments to interpretable Cell Painting concepts to make molecule–cell-image retrieval inspectable and steerable.",
+      "claimed_contribution": "The authors report improved cross-modal retrieval against their baselines and concept-level attribution; on the synthetic FunnyCells benchmark with predefined causes, BRUSH recovers the planted fragment–phenotype links. The PDF reports results across three random seeds for retrieval metrics.",
+      "unique_caveat": "Synthetic causal recovery and interpretable retrieval do not establish that a retrieved fragment causes a real biological mechanism; validation is bounded by the evaluated screens and benchmarks.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.50, entirely from 2 cross-lists. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23259",
+        "https://arxiv.org/pdf/2612.23259"
+      ]
+    },
+    {
+      "id": "03-estimating-counts-and-their-uncertainty-with-generalized-adjusted-probab",
+      "kind": "paper",
+      "title": "Estimating counts and their uncertainty with generalized adjusted probabilistic classify and count",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.23455",
+      "arxiv_id": "2612.23455",
+      "arxiv_version": "v1",
+      "published": "2026-12-14T23:39:40Z",
+      "categories": [
+        "stat.ME",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Baumgartner, Andrew",
+        "Roach, Jared C.",
+        "Ralevski, Alexandra",
+        "Molani, Sevda",
+        "Wei, Qi",
+        "Odia, Trust",
+        "Rappaport, Noa",
+        "Pflieger, Lance",
+        "Hood, Leroy",
+        "Tarczy-Hornoch, Peter",
+        "Hadlock, Jennifer"
+      ],
+      "themes": [
+        "Quantitative methods",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "GAPCC estimates class counts and uncertainty for score-defined subgroups under prior-probability shift by combining local estimates with a globally adjusted prevalence.",
+      "claimed_contribution": "The authors report experiments on simulated and real data, with up to 15-fold lower RMSE on targeted subsets than comparison methods and near-nominal interval coverage for moderate-to-large subsets.",
+      "unique_caveat": "The authors' PDF reports degraded interval performance for smaller expected counts; the method estimates population counts and is not itself a diagnostic or a clinical decision rule.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.50, entirely from 2 cross-lists. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23455",
+        "https://arxiv.org/pdf/2612.23455"
+      ]
+    },
+    {
+      "id": "04-vesiblot-label-free-proteoform-profiling-of-individual-extracellular-ves",
+      "kind": "paper",
+      "title": "VesiBlot: Label-free proteoform profiling of individual extracellular vesicles",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.23235",
+      "arxiv_id": "2612.23235",
+      "arxiv_version": "v1",
+      "published": "2026-12-14T19:37:25Z",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Yang, Yanjun",
+        "Zhao, Luyao",
+        "Zhang, Yingchuan",
+        "Zheng, Yaochao",
+        "Fattahi, Pouria",
+        "Yao, Yao",
+        "Zhong, Wenxuan",
+        "Ma, Ping",
+        "Mao, Leidong",
+        "Song, Kenan",
+        "Teng, Yong",
+        "Zhao, Yiping",
+        "Liu, Yang"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Molecular & cell biology",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "VesiBlot combines microscale electrophoresis and surface-enhanced Raman spectroscopy to distinguish protein forms in individual extracellular vesicles.",
+      "claimed_contribution": "The authors profile proteins in small vesicles and large oncosomes from four head-and-neck cancer cell lines and report agreement for selected measurements with nanoflow cytometry.",
+      "unique_caveat": "The evidence is from a limited set of cell lines and analytes; the reported agreement for selected protein measurements does not establish performance in patient samples.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "No recorded HF/HN attention or citation signal (score 0.00); ranked for direct experimental relevance to single-vesicle protein measurements. Zero score is not evidence of low scientific importance.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23235",
+        "https://arxiv.org/pdf/2612.23235"
+      ]
+    },
+    {
+      "id": "05-accelerated-yeast-hybridization-platform",
+      "kind": "paper",
+      "title": "Accelerated Yeast Hybridization Platform",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.24103",
+      "arxiv_id": "2612.24103",
+      "arxiv_version": "v1",
+      "published": "2026-12-15T09:43:23Z",
+      "categories": [
+        "physics.bio-ph",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Bec, Matthias Le",
+        "Secchi, Eleonora",
+        "Isa, Lucio"
+      ],
+      "themes": [
+        "Molecular & cell biology",
+        "Quantitative methods"
+      ],
+      "abstract": "A micro-patterned spore-pairing and sorting workflow aims to increase throughput in non-GMO Saccharomyces cerevisiae hybridization.",
+      "claimed_contribution": "The authors report over a thousand spore pairs per square millimetre and 96% hybridization among viable, compatible pairs, with microscopy, FACS sorting, and PCR used in the workflow.",
+      "unique_caveat": "The 96% denominator is viable, compatible pairs, not all spores; the abstract does not establish scale-up performance across diverse industrial strains.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.25, entirely from 1 cross-list; selected for direct experimental relevance. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.24103",
+        "https://arxiv.org/pdf/2612.24103"
+      ]
+    },
+    {
+      "id": "06-redefining-sequencing-data-representation-enables-efficient-storage-and",
+      "kind": "paper",
+      "title": "Redefining Sequencing Data Representation Enables Efficient Storage and Scalable Computational Omics",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.23375",
+      "arxiv_id": "2612.23375",
+      "arxiv_version": "v1",
+      "published": "2026-12-14T22:09:22Z",
+      "categories": [
+        "cs.PF",
+        "q-bio.GN"
+      ],
+      "authors": [
+        "Tkachenko, Adrian",
+        "Salem, Sepehr",
+        "Bingol, Zulal",
+        "Uddin, Mohammed Nayeem",
+        "Adeniyi, Ayotomiwa Ezekiel",
+        "Prasanna, Akshat",
+        "Zelikovsky, Alexander",
+        "Singh, Gagandeep",
+        "Mangul, Serghei",
+        "Alkan, Can",
+        "Alser, Mohammed"
+      ],
+      "themes": [
+        "DNA & genomics",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "FASTR losslessly couples nucleotide calls with quality scores to improve genomic sequencing data storage and processing efficiency.",
+      "claimed_contribution": "The authors report up to 4.42× smaller files without compression, up to 10× faster compression, and up to 3.33× faster round trips across eight compression tools and genomic formats.",
+      "unique_caveat": "These are benchmark claims; the abstract does not specify how representative the tested platforms and workloads are of production sequencing pipelines.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.25, entirely from 1 cross-list. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23375",
+        "https://arxiv.org/pdf/2612.23375"
+      ]
+    },
+    {
+      "id": "07-epic-epitope-paratope-interleaved-contact-learning-for-antibody-antigen",
+      "kind": "paper",
+      "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.23929",
+      "arxiv_id": "2612.23929",
+      "arxiv_version": "v1",
+      "published": "2026-12-15T07:34:47Z",
+      "categories": [
+        "cs.CE",
+        "q-bio.BM"
+      ],
+      "authors": [
+        "Lu, Yijingxiu",
+        "Li, Yin",
+        "Yang, Wuyu",
+        "Chen, Xinyu",
+        "Wang, Tianyuan"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "EPIC jointly predicts antibody–antigen residue contacts, paratopes, and epitopes from sequences using learned representations and predicted geometric features.",
+      "claimed_contribution": "The authors report best contact AUROC and recall on SAbDab2, an additional AsEP evaluation, and performance on paratope AUROC comparable to a sequence-only predictor.",
+      "unique_caveat": "EPIC trails methods using experimental structures in epitope ranking; outputs are computational predictions, not experimentally verified binding interfaces.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.25, entirely from 1 cross-list; arXiv comment says accepted by NeurIPS 2026 AI4DD. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23929",
+        "https://arxiv.org/pdf/2612.23929"
+      ]
+    },
+    {
+      "id": "08-free-energy-inspired-tokenization-of-antibody-antigen-complexes",
+      "kind": "paper",
+      "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.23719",
+      "arxiv_id": "2612.23719",
+      "arxiv_version": "v1",
+      "published": "2026-12-15T04:43:27Z",
+      "categories": [
+        "q-bio.BM",
+        "cs.LG"
+      ],
+      "authors": [
+        "Lee, Junseok",
+        "Oh, Yunhak",
+        "Lee, Namkyeong",
+        "Kim, Hyunchul",
+        "Park, Chanyoung"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "A structure tokenizer adds sequence- and structure-compatibility objectives intended to preserve antibody–antigen binding information in discrete representations.",
+      "claimed_contribution": "On the Rosetta AntibodyDesign benchmark, the authors report improvements in Binding-lDDT and DockQ, lower I-RMSD, and transfer of the learned tokens to downstream antibody modeling.",
+      "unique_caveat": "Benchmark improvements do not demonstrate experimentally improved antibody binding or therapeutic performance.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.25, entirely from 1 cross-list; arXiv comment says accepted by AAAI-27. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23719",
+        "https://arxiv.org/pdf/2612.23719"
+      ]
+    },
+    {
+      "id": "09-traveling-wave-analysis-of-a-data-informed-model-of-tumor-invasion-with",
+      "kind": "paper",
+      "title": "Traveling Wave Analysis of a Data-Informed Model of Tumor Invasion with Cell-Cell Interaction Mediated Phenotypic Switching",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.23713",
+      "arxiv_id": "2612.23713",
+      "arxiv_version": "v1",
+      "published": "2026-12-15T04:35:08Z",
+      "categories": [
+        "q-bio.CB"
+      ],
+      "authors": [
+        "Rashid, Mubasher",
+        "Ali, Sabira",
+        "Kumar, B V Rathish",
+        "Banerjee, Malay",
+        "Sadhu, Gopinath",
+        "Jolly, Mohit Kumar"
+      ],
+      "themes": [
+        "Molecular & cell biology",
+        "Omics & single-cell methods",
+        "Quantitative methods"
+      ],
+      "abstract": "A three-phenotype reaction–diffusion model explores how phenotype switching changes predicted tumor invasion waves, informed by time-course single-cell RNA-seq.",
+      "claimed_contribution": "The authors derive invasion-speed expressions for switching regimes and report agreement with numerical estimates, using single-cell time-course data from lung, prostate, and ovarian cancer cell lines to inform the model.",
+      "unique_caveat": "The invasion findings are mathematical-model results, not direct measurements of tumor invasion or clinical progression.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "No recorded HF/HN attention or citation signal (score 0.00); included for its direct cancer-cell modeling and single-cell data connection. Zero score is not evidence of low scientific importance.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23713",
+        "https://arxiv.org/pdf/2612.23713"
+      ]
+    },
+    {
+      "id": "10-identifying-non-autonomous-dynamics-via-hierarchical-koopman-representat",
+      "kind": "paper",
+      "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.23696",
+      "arxiv_id": "2612.23696",
+      "arxiv_version": "v1",
+      "published": "2026-12-15T04:13:29Z",
+      "categories": [
+        "math.DS",
+        "q-bio.QM",
+        "stat.ML"
+      ],
+      "authors": [
+        "Ryu, Geonhee",
+        "Lee, Hyunmin",
+        "Funato, Hiromasa",
+        "Yanagisawa, Masashi",
+        "Kim, Staci J.",
+        "Hong, Hyukpyo",
+        "Kim, Dae Wook"
+      ],
+      "themes": [
+        "Quantitative methods",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "KIND models time-varying dynamics and is applied to mouse EEG recordings to examine nonlinear reorganization across sleep-state transitions.",
+      "claimed_contribution": "The authors report lower reconstruction error than baselines on simulated systems and a recurring non-autonomous pattern across two independent mouse EEG cohorts.",
+      "unique_caveat": "The sleep result is a computational analysis of mouse EEG and does not establish a clinical marker or a molecular mechanism.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.50, entirely from 2 cross-lists. No HF/HN attention hit or citation evidence was recorded; ranked lower because the application is physiological/neuroscience rather than molecular biology.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23696",
+        "https://arxiv.org/pdf/2612.23696"
+      ]
+    },
+    {
+      "id": "11-statistical-mechanics-of-the-krebs-cycle-reversal",
+      "kind": "paper",
+      "title": "Statistical mechanics of the Krebs cycle reversal",
+      "rank": 11,
+      "url": "https://arxiv.org/abs/2612.18089",
+      "arxiv_id": "2612.18089",
+      "arxiv_version": "v2",
+      "published": "2026-12-11T07:25:24Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "physics.bio-ph",
+        "q-bio.MN"
+      ],
+      "authors": [
+        "Sahraoui Chaieb",
+        "Romain Attal"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Quantitative methods"
+      ],
+      "abstract": "An open autocatalytic-ring model of the Krebs cycle predicts a smooth switch between reductive and oxidative circulation rather than a phase transition.",
+      "claimed_contribution": "The authors use analytical arguments and a numerical parameter sweep to report a unique steady state and no hysteresis in this model, with reversal set by feed and leakage rates.",
+      "unique_caveat": "The conclusion is specific to a simplified theoretical reaction-cycle model; it is not experimental evidence that the biochemical Krebs cycle behaves this way in cells.",
+      "announcement_type": "revision, 2026-12-16 batch",
+      "evidence_for_ranking": "Added from the paginated arXiv last-updated query; v2 was revised inside the window. It was not scored in the supplied signal file; no candidate-level attention evidence is available.",
+      "refs": [
+        "https://arxiv.org/abs/2612.18089",
+        "https://arxiv.org/pdf/2612.18089"
+      ]
+    },
+    {
+      "id": "12-reclassification-is-all-you-missed-surfacing-variant-reinterpretation-ne",
+      "kind": "paper",
+      "title": "Reclassification Is All You Missed: Surfacing Variant Reinterpretation Need in Online Health Communities at Population Scale",
+      "rank": 12,
+      "url": "https://arxiv.org/abs/2611.07054",
+      "arxiv_id": "2611.07054",
+      "arxiv_version": "v2",
+      "published": "2026-11-04T19:13:45Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "q-bio.GN"
+      ],
+      "authors": [
+        "Kamalakkannan Ravi",
+        "Mengshu Nie",
+        "Annapurna Poduri",
+        "Cong Liu"
+      ],
+      "themes": [
+        "DNA & genomics",
+        "Biomedical & translational medicine",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "PRISM screens public health-community posts for discussion of genetic variants later reclassified in ClinVar and drafts disclaimer-bearing outreach messages in a no-contact study.",
+      "claimed_contribution": "Across 3.9 million posts from 32 communities, the authors report 123 candidate classification differences; on 30 held-out message drafts, a clinician judged 27 factually grounded and 15 fit to send.",
+      "unique_caveat": "This was a no-contact dry run; a small draft-review set does not show that outreach is safe, effective, or appropriate in real clinical care.",
+      "announcement_type": "revision, 2026-12-16 batch",
+      "evidence_for_ranking": "Added from the paginated arXiv last-updated query; v2 was revised inside the window and its arXiv comment reports acceptance at AAAI-27 AI for Social Impact. It was not scored in the supplied signal file; no candidate-level attention evidence is available.",
+      "refs": [
+        "https://arxiv.org/abs/2611.07054",
+        "https://arxiv.org/pdf/2611.07054"
+      ]
+    },
+    {
+      "id": "13-the-akt1-mmp9-self-reinforcing-pathological-loop-in-neurological-long-co",
+      "kind": "paper",
+      "title": "The AKT1-MMP9 self-reinforcing pathological loop in neurological Long COVID",
+      "rank": 13,
+      "url": "https://arxiv.org/abs/2612.23153",
+      "arxiv_id": "2612.23153",
+      "arxiv_version": "v1",
+      "published": "2026-12-14T19:00:07Z",
+      "categories": [
+        "q-bio.MN",
+        "q-bio.NC"
+      ],
+      "authors": [
+        "Hazra, Suvojit",
+        "Chakrabarti, Nilkanta"
+      ],
+      "themes": [
+        "Molecular & cell biology",
+        "RNA & transcriptomics",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "A literature review proposes an AKT1–MMP9 molecular network for neurological Long COVID and adds exploratory analysis of a public PBMC transcriptomic dataset.",
+      "claimed_contribution": "The authors synthesize proposed signaling links and report preliminary peripheral transcriptomic support for an AKT1-associated inflammation-to-BBB/matrix pathway pattern.",
+      "unique_caveat": "The authors note that much supporting mechanistic evidence comes from non-CNS and non-COVID models; the PBMC analysis is hypothesis-generating and does not validate a CNS mechanism or treatment.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "Supplied signal score 0.25, entirely from 1 cross-list. No HF/HN attention hit or citation evidence was recorded.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23153",
+        "https://arxiv.org/pdf/2612.23153"
+      ]
+    },
+    {
+      "id": "14-cerebral-artery-wall-displacement-and-strain-from-4d-mri",
+      "kind": "paper",
+      "title": "Cerebral Artery Wall Displacement and Strain from 4D MRI",
+      "rank": 14,
+      "url": "https://arxiv.org/abs/2610.37253",
+      "arxiv_id": "2610.37253",
+      "arxiv_version": "v2",
+      "published": "2026-10-27T13:52:06Z",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "authors": [
+        "Anika Paul",
+        "Sjoerd B. Vos",
+        "Mostafa Jamshidian",
+        "Adam Wittek",
+        "Karol Miller"
+      ],
+      "themes": [
+        "Medical physics & imaging",
+        "Biomedical & translational medicine",
+        "Quantitative methods"
+      ],
+      "abstract": "A registration-based kinematic pipeline estimates cerebral artery wall displacement and circumferential strain from 7 T 4D phase-contrast MRI.",
+      "claimed_contribution": "Across 17 datasets, the authors report sub-millimetre wall-normal displacement and estimate circumferential strain after correcting for bulk vessel motion.",
+      "unique_caveat": "The authors state that results are sensitive to segmentation, resampling, and registration choices and require future ground-truth verification.",
+      "announcement_type": "revision, 2026-12-16 batch",
+      "evidence_for_ranking": "Added from the paginated arXiv last-updated query; v2 was revised inside the window. It was not scored in the supplied signal file; no candidate-level attention evidence is available.",
+      "refs": [
+        "https://arxiv.org/abs/2610.37253",
+        "https://arxiv.org/pdf/2610.37253"
+      ]
+    },
+    {
+      "id": "15-a-differentiable-framework-for-simultaneous-optimization-of-catheter-pos",
+      "kind": "paper",
+      "title": "A Differentiable Framework for Simultaneous Optimization of Catheter Positioning, Trajectory Curvature, and Dwell Times in HDR Brachytherapy",
+      "rank": 15,
+      "url": "https://arxiv.org/abs/2612.23602",
+      "arxiv_id": "2612.23602",
+      "arxiv_version": "v1",
+      "published": "2026-12-15T02:38:23Z",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "authors": [
+        "Schulz, Joseph B.",
+        "Bednarz, Bryan P.",
+        "Floberg, John M.",
+        "Bradley, Kristin A.",
+        "Slagowski, Jordan M."
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Quantitative methods"
+      ],
+      "abstract": "A differentiable optimization framework jointly adjusts catheter paths and dwell times for high-dose-rate brachytherapy plans.",
+      "claimed_contribution": "In a proof-of-principle comparison using one prostate and one gynecologic case, the authors report fewer moving catheters at matched target coverage in the gynecologic case and changes in organ-at-risk dose metrics.",
+      "unique_caveat": "Two planning cases are insufficient to establish robustness, clinical benefit, or generalizability; this is not a treatment recommendation.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "No recorded HF/HN attention or citation signal (score 0.00); included for direct relevance to treatment-planning methods. Zero score is not evidence of low scientific importance.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23602",
+        "https://arxiv.org/pdf/2612.23602"
+      ]
+    },
+    {
+      "id": "16-experimental-evaluation-of-silicon-tracers-as-a-method-of-online-proton",
+      "kind": "paper",
+      "title": "Experimental evaluation of silicon tracers as a method of online proton therapy monitoring",
+      "rank": 16,
+      "url": "https://arxiv.org/abs/2612.23280",
+      "arxiv_id": "2612.23280",
+      "arxiv_version": "v1",
+      "published": "2026-12-14T20:16:17Z",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "authors": [
+        "Kołodziej, Magdalena",
+        "Brons, Stephan",
+        "Kołodziej-Czubacka, Barbara",
+        "Rusiecka, Katarzyna",
+        "Wrońska, Aleksandra"
+      ],
+      "themes": [
+        "Medical physics & imaging",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "A phantom experiment tests prompt-gamma detection from a silicon tracer as a possible monitor of proton-beam range shifts.",
+      "claimed_contribution": "In a PMMA phantom with a tumour-mimicking insert, the authors report detecting a nominal 4-mm range shift as 2.65 ± 0.72 mm using the silicon prompt-gamma line.",
+      "unique_caveat": "This is a phantom experiment; the authors identify required count statistics and detector rate capability as limitations, and no patient monitoring performance is shown.",
+      "announcement_type": "new submission, 2026-12-16 batch",
+      "evidence_for_ranking": "No recorded HF/HN attention or citation signal (score 0.00); included for direct experimental medical-physics relevance. Zero score is not evidence of low scientific importance.",
+      "refs": [
+        "https://arxiv.org/abs/2612.23280",
+        "https://arxiv.org/pdf/2612.23280"
+      ]
+    },
+    {
+      "id": "80-trending-research-themes",
+      "kind": "themes",
+      "title": "Trending Research Themes",
+      "rank": 0,
+      "url": null,
+      "summary": "- **Interpretable computational methods tied to biological measurements:** BRUSH connects molecular fragments with cell-image phenotypes; FASTR targets sequencing-data handling; EPIC and Free-Energy-Inspired Tokenization learn antibody–antigen representations. These are distinct modeling and infrastructure contributions, not evidence of a single validated pipeline.\n- **From sparse signals to inferred biological states:** CardioFlowGen reconstructs flow fields from sparse measurements and constraints; GAPCC estimates subgroup counts under distribution shift; KIND models time-varying EEG dynamics. Each is an inference method with domain-specific validation boundaries.\n- **Experimental resolution of molecular heterogeneity:** VesiBlot reports proteoform differences among individual vesicles, while the yeast platform measures hybridization and develops a higher-throughput sorting workflow. Both report laboratory experiments, but in different biological systems.\n- **Translational physics remains preclinical:** The silicon-tracer work uses a phantom, and the brachytherapy optimizer uses two planning cases. Neither establishes patient benefit."
+    },
+    {
+      "id": "81-open-problems-and-research-directions",
+      "kind": "opportunities",
+      "title": "Open Problems and Research Directions",
+      "rank": 0,
+      "url": null,
+      "summary": "- **External validation of inferred states:** CardioFlowGen could be tested on independently acquired patient 4D-flow MRI or other measured velocity fields across sites, with prespecified sparse-data conditions and calibration of uncertainty. GAPCC could be assessed on additional labeled datasets with small subgroup counts and strong distribution shift, reporting interval coverage by subgroup.\n- **Test interpretability experimentally:** For BRUSH, prospectively perturb predicted chemical fragments and measure the corresponding cell phenotypes across replicate plates and laboratories. This would test whether concept-level explanations predict causal effects rather than only retrieval structure.\n- **Establish single-vesicle assay robustness:** For VesiBlot, compare proteoform calls with orthogonal assays across more vesicle sources and donors, quantify detection limits and repeatability, and assess whether sample preparation changes apparent molecular-mass distributions.\n- **Test generalization beyond benchmarks:** FASTR needs end-to-end evaluation across sequencing platforms and downstream tools; EPIC and the antibody tokenizer could be assessed on independent complexes with prospective biochemical binding assays. These would distinguish computational benchmark performance from practical biological utility.\n- **Separate models from biology and care:** The Krebs-cycle reversal model invites direct biochemical measurements of cycle currents across controlled feed/leakage and CO₂ conditions. PRISM would require larger, independently adjudicated draft reviews and governance/consent work before any contact study; the current work is explicitly no-contact. These are research proposals, not clinical guidance."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "rank": 0,
+      "url": null,
+      "summary": "This batch is more notable for methods than for demonstrated external popularity: computational reconstruction, interpretable molecular–cell links, and data-efficient assays recur, while much of the strongest translational evidence remains in silico, benchmark-based, or phantom/preclinical. Treat the rankings as an evidence-limited reading list, not a measure of readership or clinical readiness."
+    }
+  ]
+}

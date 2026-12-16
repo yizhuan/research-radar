@@ -1,0 +1,514 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-16",
+  "title": "GitHub Trending Summary - Daily - 2026-12-16",
+  "source_report": "~/.research/github/daily/github-trending-summary-daily-2026-12-16.md",
+  "entry_count": 11,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-16T11:30:12Z",
+  "ranking_basis": "GitHub Trending daily stars gained, corroborated with snapshot deltas where available",
+  "ranking_explanation": "Repositories are ordered by stars_gained from the matching daily Trending view, descending; persistence-weighted scores do not affect rank. The report excludes the agentic RAG course as course noise. Source rank is separately recorded.",
+  "global_caveat": "Current totals can change between page and REST API fetches; report totals use the independently re-fetched Trending page. delta_30d is unavailable for all candidates. The repeated-signal changes compare two same-window observations one day apart and are not independent one-day growth measurements. Six new candidates appeared, but one course was excluded from the ranked report.",
+  "comparison_basis": {
+    "source_path": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-15.signals.json",
+    "source_date": "2026-12-15",
+    "elapsed_days": 1,
+    "repeated_count": 6,
+    "current_count": 12,
+    "previous_count": 11,
+    "new_repositories": [
+      "Zaneris/passenger",
+      "aquasecurity/trivy",
+      "gofiber/fiber",
+      "jamwithai/production-agentic-rag-course",
+      "shanraisshan/claude-code-best-practice",
+      "vllm-project/vllm-ascend"
+    ],
+    "dropped_repositories": [
+      "mksglu/context-mode",
+      "NousResearch/hermes-agent",
+      "obra/superpowers",
+      "shiyu-coder/Kronos",
+      "twobirdsfly/Hentai-Park"
+    ],
+    "rank_and_gain_changes_are_observation_differences_not_daily_growth": true
+  },
+  "themes": [
+    {
+      "id": "agent-skills-and-plugins",
+      "title": "Coding-agent skills, plugins, and interfaces",
+      "content": "mattpocock/skills, openai/plugins, shanraisshan/claude-code-best-practice, Decepticon, Rusty Teams, and Passenger show interest in reusable agent workflows, extensibility, or agent-facing tooling.",
+      "repository_ids": [
+        "01-bittersecurity-decepticon",
+        "03-mattpocock-skills",
+        "05-danieldaeschle-rusty-teams",
+        "06-openai-plugins",
+        "07-zaneris-passenger",
+        "08-shanraisshan-claude-code-best-practice"
+      ]
+    },
+    {
+      "id": "ai-video-authoring",
+      "title": "AI-assisted video authoring",
+      "content": "HyperFrames turns web technologies into editable MP4 projects and explicitly targets both coding-agent and Studio workflows.",
+      "repository_ids": [
+        "02-heygen-com-hyperframes"
+      ]
+    },
+    {
+      "id": "rust-native-apps",
+      "title": "Rust-native applications and reimplementation",
+      "content": "Horizon and Rusty Teams are distinct Rust desktop/game efforts, both among the day’s highest-gain repositories.",
+      "repository_ids": [
+        "04-horizon-rust-horizon",
+        "05-danieldaeschle-rusty-teams"
+      ]
+    },
+    {
+      "id": "developer-ide-tooling",
+      "title": "Agent-enabled developer IDEs",
+      "content": "Passenger bundles C#/.NET debugging, profiling, Hot Reload, and an MCP surface for coding agents.",
+      "repository_ids": [
+        "07-zaneris-passenger"
+      ]
+    },
+    {
+      "id": "security-scanning",
+      "title": "Security and software supply-chain scanning",
+      "content": "Trivy brings vulnerability, misconfiguration, secret, and SBOM scanning into the day’s new low-gain arrivals.",
+      "repository_ids": [
+        "09-aquasecurity-trivy"
+      ]
+    },
+    {
+      "id": "inference-infrastructure",
+      "title": "Hardware-specific inference infrastructure",
+      "content": "vllm-ascend is a community plugin for the vLLM stack on Huawei Ascend hardware; its daily gain is small.",
+      "repository_ids": [
+        "11-vllm-project-vllm-ascend"
+      ]
+    },
+    {
+      "id": "web-backend",
+      "title": "Go web backends",
+      "content": "Fiber represents a conventional web-framework counterpoint to agent-oriented projects.",
+      "repository_ids": [
+        "10-gofiber-fiber"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time: 2026-12-16 11:30 UTC. Scope: Daily. Date range: 2026-12-16 through 2026-12-16. Ranking basis: GitHub Trending daily stars gained, corroborated with snapshot deltas where available."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Decepticon leads the day by daily Trending gains (+2,615), while the strongest source-rank jump among returning repositories belongs to openai/plugins, now #1 after #11 yesterday. The leading themes are agent workflows, agent-assisted video creation, and Rust-native applications; however, the day’s 12-entry list also contains several newly surfaced, lower-gain infrastructure projects."
+    },
+    {
+      "id": "01-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 1,
+      "source_rank": 6,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous red-team agent. Its current README describes a Docker Compose-backed CLI and a broader web workspace; the project says its Rust port and desktop app are in progress.",
+      "content": "Autonomous red-team agent. Its current README describes a Docker Compose-backed CLI and a broader web workspace; the project says its Rust port and desktop app are in progress.",
+      "language": "Python",
+      "stars_gained": 2615,
+      "total_stars": 17150,
+      "default_branch": "main",
+      "default_branch_commit": "2436796bfdc0ad88ceed9f416881605f9c58c4a5",
+      "why_notable": "Highest daily gain, up from +1,689 in the prior signal; it has appeared in 11 of the last 30 tracked days, and remains a multi-day leader despite moving from Trending source rank #1 to #6.",
+      "theme_ids": [
+        "agent-skills-and-plugins"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Decepticon",
+      "unique_caveat": "The README says the Rust port and desktop app are in progress.",
+      "enrichment": null,
+      "refs": [
+        "BitterSecurity/Decepticon"
+      ]
+    },
+    {
+      "id": "02-heygen-com-hyperframes",
+      "kind": "repo",
+      "title": "heygen-com/hyperframes",
+      "rank": 2,
+      "source_rank": 3,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor and framework for rendering HTML, CSS, JavaScript, and media into MP4; README emphasizes editable, deterministic projects and workflows with coding agents or Studio.",
+      "content": "Open-source AI video editor and framework for rendering HTML, CSS, JavaScript, and media into MP4; README emphasizes editable, deterministic projects and workflows with coding agents or Studio.",
+      "language": "TypeScript",
+      "stars_gained": 2126,
+      "total_stars": 107767,
+      "default_branch": "main",
+      "default_branch_commit": "5cdb400e521811c51487be64e3bbda6f85c056d1",
+      "why_notable": "Still a major sustained leader (17 trending days in the last 30), but its window-gain figure fell from +3,188 and its source rank slipped from #2 to #3.",
+      "theme_ids": [
+        "ai-video-authoring"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "HyperFrames",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    {
+      "id": "03-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 3,
+      "source_rank": 5,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Small, composable engineering skills for coding agents; the README describes model-agnostic, editable workflows distributed across several agent clients.",
+      "content": "Small, composable engineering skills for coding agents; the README describes model-agnostic, editable workflows distributed across several agent clients.",
+      "language": "Shell",
+      "stars_gained": 1313,
+      "total_stars": 348951,
+      "default_branch": "main",
+      "default_branch_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "why_notable": "Its window-gain figure rose from +904 and source rank improved from #9 to #5, making this the clearest returning signal for reusable agent skills.",
+      "theme_ids": [
+        "agent-skills-and-plugins"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Matt Pocock Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "mattpocock/skills"
+      ]
+    },
+    {
+      "id": "04-horizon-rust-horizon",
+      "kind": "repo",
+      "title": "horizon-rust/horizon",
+      "rank": 4,
+      "source_rank": 8,
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten from scratch in Rust; the project says existing worlds and servers are supported, with a separate mod system and dedicated server.",
+      "content": "Minecraft 26.3 rewritten from scratch in Rust; the project says existing worlds and servers are supported, with a separate mod system and dedicated server.",
+      "language": "Rust",
+      "stars_gained": 1040,
+      "total_stars": 14454,
+      "default_branch": "main",
+      "default_branch_commit": "81adc99232c5216b1d90e73743dd4a9311859831",
+      "why_notable": "It remains in the top eight after three tracked days, though its gain figure eased from +1,215 and its source rank moved from #4 to #8.",
+      "theme_ids": [
+        "rust-native-apps"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Horizon",
+      "unique_caveat": "Requires the user to own Minecraft: Java Edition.",
+      "enrichment": null,
+      "refs": [
+        "horizon-rust/horizon"
+      ]
+    },
+    {
+      "id": "05-danieldaeschle-rusty-teams",
+      "kind": "repo",
+      "title": "danieldaeschle/rusty-teams",
+      "rank": 5,
+      "source_rank": 2,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "Native Microsoft Teams client written in Rust; README details a cross-platform client and MCP integration.",
+      "content": "Native Microsoft Teams client written in Rust; README details a cross-platform client and MCP integration.",
+      "language": "Rust",
+      "stars_gained": 830,
+      "total_stars": 2221,
+      "default_branch": "main",
+      "default_branch_commit": "e166a406054fce874a072781d6c30ef1cc84b626",
+      "why_notable": "A sharp source-rank rise from #10 to #2, with the daily gain figure increasing from +616; the README cautions that it is unofficial and that calls remain unstable.",
+      "theme_ids": [
+        "rust-native-apps",
+        "agent-skills-and-plugins"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Rusty Teams",
+      "unique_caveat": "Unofficial client; README flags calls as unstable and dependence on changeable Teams web APIs.",
+      "enrichment": null,
+      "refs": [
+        "danieldaeschle/rusty-teams"
+      ]
+    },
+    {
+      "id": "06-openai-plugins",
+      "kind": "repo",
+      "title": "openai/plugins",
+      "rank": 6,
+      "source_rank": 1,
+      "url": "https://github.com/openai/plugins",
+      "description": "Curated examples of Codex plugins. The current README describes a plugin/marketplace layout with manifests and optional skills, MCP configuration, agents, commands, and hooks.",
+      "content": "Curated examples of Codex plugins. The current README describes a plugin/marketplace layout with manifests and optional skills, MCP configuration, agents, commands, and hooks.",
+      "language": "JavaScript",
+      "stars_gained": 621,
+      "total_stars": 9471,
+      "default_branch": "main",
+      "default_branch_commit": "b81fd9eb0c96f5cfa06cab4479560bdec4c52592",
+      "why_notable": "It now ranks #1 on GitHub Trending, up from #11, and its window-gain figure grew from +62 in the previous signal.",
+      "theme_ids": [
+        "agent-skills-and-plugins"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "OpenAI Plugins",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "openai/plugins"
+      ]
+    },
+    {
+      "id": "07-zaneris-passenger",
+      "kind": "repo",
+      "title": "Zaneris/passenger",
+      "rank": 7,
+      "source_rank": 7,
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "Open-source C#/.NET IDE with debugger, profiler, Hot Reload, and agent-facing MCP support.",
+      "content": "Open-source C#/.NET IDE with debugger, profiler, Hot Reload, and agent-facing MCP support.",
+      "language": "C#",
+      "stars_gained": 521,
+      "total_stars": 1656,
+      "default_branch": "main",
+      "default_branch_commit": "ebfb2ddc0514906abea8374f41753f4511570493",
+      "why_notable": "A new entry with a relatively broad IDE feature set, including a coding-agent interface; current primary-page metadata and default-branch commit were checked.",
+      "theme_ids": [
+        "developer-ide-tooling",
+        "agent-skills-and-plugins"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "Passenger",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "Zaneris/passenger"
+      ]
+    },
+    {
+      "id": "08-shanraisshan-claude-code-best-practice",
+      "kind": "repo",
+      "title": "shanraisshan/claude-code-best-practice",
+      "rank": 8,
+      "source_rank": 4,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "Practical guide and implementations for Claude Code agents, commands, skills, hooks, and workflows.",
+      "content": "Practical guide and implementations for Claude Code agents, commands, skills, hooks, and workflows.",
+      "language": "HTML",
+      "stars_gained": 160,
+      "total_stars": 70652,
+      "default_branch": "main",
+      "default_branch_commit": "cee187ab7d46154f86f301749adfafbfdb5cc6c4",
+      "why_notable": "A new entry whose documentation organizes Claude Code practices alongside example implementations, rather than only listing links.",
+      "theme_ids": [
+        "agent-skills-and-plugins"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "Claude Code Best Practice",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "shanraisshan/claude-code-best-practice"
+      ]
+    },
+    {
+      "id": "09-aquasecurity-trivy",
+      "kind": "repo",
+      "title": "aquasecurity/trivy",
+      "rank": 9,
+      "source_rank": 11,
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Scanner for vulnerabilities, misconfigurations, secrets, and SBOMs across containers, Kubernetes, code, and cloud.",
+      "content": "Scanner for vulnerabilities, misconfigurations, secrets, and SBOMs across containers, Kubernetes, code, and cloud.",
+      "language": "Go",
+      "stars_gained": 48,
+      "total_stars": 40297,
+      "default_branch": "main",
+      "default_branch_commit": "0cb44f24eb14681cef9b9ad0fcfd97b5127b1591",
+      "why_notable": "A new, lower-gain security-tool entry; it broadens today’s agent-heavy mix into established software supply-chain security.",
+      "theme_ids": [
+        "security-scanning"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "sparse",
+      "narration_priority": 9,
+      "spoken_name": "Trivy",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "aquasecurity/trivy"
+      ]
+    },
+    {
+      "id": "10-gofiber-fiber",
+      "kind": "repo",
+      "title": "gofiber/fiber",
+      "rank": 10,
+      "source_rank": 12,
+      "url": "https://github.com/gofiber/fiber",
+      "description": "Express-inspired web framework written in Go.",
+      "content": "Express-inspired web framework written in Go.",
+      "language": "Go",
+      "stars_gained": 27,
+      "total_stars": 40456,
+      "default_branch": "main",
+      "default_branch_commit": "1c96e078d73ef0e9b21144a1338d097da0165da3",
+      "why_notable": "Newly present near the bottom of the daily gain ranking, a counterpoint to the AI-agent concentration.",
+      "theme_ids": [
+        "web-backend"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "sparse",
+      "narration_priority": 10,
+      "spoken_name": "Fiber",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "gofiber/fiber"
+      ]
+    },
+    {
+      "id": "11-vllm-project-vllm-ascend",
+      "kind": "repo",
+      "title": "vllm-project/vllm-ascend",
+      "rank": 11,
+      "source_rank": 10,
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community hardware plugin for running vLLM on Huawei Ascend.",
+      "content": "Community hardware plugin for running vLLM on Huawei Ascend.",
+      "language": "Python",
+      "stars_gained": 6,
+      "total_stars": 3291,
+      "default_branch": "main",
+      "default_branch_commit": "106b00882723142637bd8a5ad16076a479f0c207",
+      "why_notable": "A new, modest-gain signal for hardware-specific inference support; the low daily gain is not evidence of broad momentum by itself.",
+      "theme_ids": [
+        "inference-infrastructure"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "sparse",
+      "narration_priority": 11,
+      "spoken_name": "vLLM Ascend",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "vllm-project/vllm-ascend"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Coding-agent skills, plugins, and interfaces:** mattpocock/skills, openai/plugins, shanraisshan/claude-code-best-practice, Decepticon, Rusty Teams, and Passenger show interest in reusable agent workflows, extensibility, or agent-facing tooling.\n- **AI-assisted video authoring:** HyperFrames turns web technologies into editable MP4 projects and explicitly targets both coding-agent and Studio workflows.\n- **Rust-native applications and reimplementation:** Horizon and Rusty Teams are distinct Rust desktop/game efforts, both among the day’s highest-gain repositories.\n- **Agent-enabled developer IDEs:** Passenger bundles C#/.NET debugging, profiling, Hot Reload, and an MCP surface for coding agents.\n- **Security and software supply-chain scanning:** Trivy brings vulnerability, misconfiguration, secret, and SBOM scanning into the day’s new low-gain arrivals.\n- **Hardware-specific inference infrastructure:** vllm-ascend is a community plugin for the vLLM stack on Huawei Ascend hardware; its daily gain is small.\n- **Go web backends:** Fiber represents a conventional web-framework counterpoint to agent-oriented projects.\n- **Languages:** Among these 11 filtered entries: Python 2, Rust 2, Go 2, TypeScript 1, Shell 1, JavaScript 1, C# 1, and HTML 1.",
+      "themes": [
+        {
+          "id": "agent-skills-and-plugins",
+          "title": "Coding-agent skills, plugins, and interfaces",
+          "content": "mattpocock/skills, openai/plugins, shanraisshan/claude-code-best-practice, Decepticon, Rusty Teams, and Passenger show interest in reusable agent workflows, extensibility, or agent-facing tooling.",
+          "repository_ids": [
+            "01-bittersecurity-decepticon",
+            "03-mattpocock-skills",
+            "05-danieldaeschle-rusty-teams",
+            "06-openai-plugins",
+            "07-zaneris-passenger",
+            "08-shanraisshan-claude-code-best-practice"
+          ]
+        },
+        {
+          "id": "ai-video-authoring",
+          "title": "AI-assisted video authoring",
+          "content": "HyperFrames turns web technologies into editable MP4 projects and explicitly targets both coding-agent and Studio workflows.",
+          "repository_ids": [
+            "02-heygen-com-hyperframes"
+          ]
+        },
+        {
+          "id": "rust-native-apps",
+          "title": "Rust-native applications and reimplementation",
+          "content": "Horizon and Rusty Teams are distinct Rust desktop/game efforts, both among the day’s highest-gain repositories.",
+          "repository_ids": [
+            "04-horizon-rust-horizon",
+            "05-danieldaeschle-rusty-teams"
+          ]
+        },
+        {
+          "id": "developer-ide-tooling",
+          "title": "Agent-enabled developer IDEs",
+          "content": "Passenger bundles C#/.NET debugging, profiling, Hot Reload, and an MCP surface for coding agents.",
+          "repository_ids": [
+            "07-zaneris-passenger"
+          ]
+        },
+        {
+          "id": "security-scanning",
+          "title": "Security and software supply-chain scanning",
+          "content": "Trivy brings vulnerability, misconfiguration, secret, and SBOM scanning into the day’s new low-gain arrivals.",
+          "repository_ids": [
+            "09-aquasecurity-trivy"
+          ]
+        },
+        {
+          "id": "inference-infrastructure",
+          "title": "Hardware-specific inference infrastructure",
+          "content": "vllm-ascend is a community plugin for the vLLM stack on Huawei Ascend hardware; its daily gain is small.",
+          "repository_ids": [
+            "11-vllm-project-vllm-ascend"
+          ]
+        },
+        {
+          "id": "web-backend",
+          "title": "Go web backends",
+          "content": "Fiber represents a conventional web-framework counterpoint to agent-oriented projects.",
+          "repository_ids": [
+            "10-gofiber-fiber"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-15 signal (one day elapsed), six of today’s 12 repositories repeat and six are new; five prior entries exited. Among repeats, source-rank/gain observations changed as follows: Decepticon #1→#6 and +1,689→+2,615; HyperFrames #2→#3 and +3,188→+2,126; mattpocock/skills #9→#5 and +904→+1,313; Horizon #4→#8 and +1,215→+1,040; Rusty Teams #10→#2 and +616→+830; openai/plugins #11→#1 and +62→+621. These are differences between same-window observations, not independent measurements of one-day star growth. Entrants were Passenger, Trivy, Fiber, the agentic RAG course, claude-code-best-practice, and vllm-ascend; the course is omitted from the ranked list as course noise. Exits were mksglu/context-mode, NousResearch/hermes-agent, obra/superpowers, shiyu-coder/Kronos, and twobirdsfly/Hentai-Park."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today’s strongest signal is sustained demand for agent-oriented development tools, but the leaders are not all interchangeable: the list spans a red-team agent, reusable coding skills, a Codex plugin collection, and agent-enabled creative tooling. Rust also stands out through two high-gain native projects. The roster changed materially from yesterday, so this is a mixed snapshot of returning momentum and new arrivals rather than a stable leaderboard."
+    },
+    {
+      "id": "95-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary source: https://github.com/trending?since=daily (independently re-fetched; 12 repository membership, ranks, and gains matched). Corroboration: GitHub REST repository and default-branch commit endpoints for all candidates. Comparison basis: /home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-15.signals.json. Matching daily Trending gains are the ranking basis; snapshot delta_1d was available for the six returning entries and null for the other six; delta_30d was unavailable for all. The agentic RAG course was filtered as course noise."
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-17",
+  "title": "GitHub Trending Summary - Daily - 2026-12-17",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-17.md",
+  "entry_count": 11,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily star gains, descending; source rank breaks ties. Snapshot deltas corroborate only when available.",
+  "ranking_explanation": "The primary ranking is each repository’s “stars today” figure in the independently re-fetched https://github.com/trending?since=daily page. The page’s 11 entries, source order, and gains matched the dated signals file exactly. Persistence score was not used to rank.",
+  "global_caveat": "This is a single-day GitHub Trending snapshot (generated 2026-12-17T11:30:13Z), not an estimate of future momentum. Independent Trending re-fetch corroborated all 11 entries and daily gain figures; repository REST API data supplied current default-branch commits. Snapshot deltas are unavailable where null and must not be interpreted as zero.",
+  "themes": [
+    {
+      "id": "agent-workflows",
+      "title": "Agent skills, plugins, and engineering workflows",
+      "repos": [
+        "mattpocock/skills",
+        "shanraisshan/claude-code-best-practice",
+        "openai/plugins",
+        "obra/superpowers",
+        "google-gemini/gemini-skills",
+        "Zaneris/passenger"
+      ],
+      "content": "Agent-facing software is the clearest cluster: reusable skills and practices (mattpocock/skills; shanraisshan/claude-code-best-practice), a structured Codex plugin marketplace (openai/plugins), an agent workflow/methodology (obra/superpowers), Gemini API skills, and an IDE exposing an MCP server (Zaneris/passenger). The README evidence points toward modular add-ons and workflow scaffolding rather than one monolithic coding agent.",
+      "supporting_repository_ids": [
+        "02-mattpocock-skills",
+        "03-shanraisshan-claude-code-best-practice",
+        "04-openai-plugins",
+        "06-obra-superpowers",
+        "11-google-gemini-gemini-skills",
+        "08-zaneris-passenger"
+      ]
+    },
+    {
+      "id": "security-tools",
+      "title": "Security automation and scanning",
+      "repos": [
+        "BitterSecurity/Decepticon",
+        "aquasecurity/trivy"
+      ],
+      "content": "Security is represented by two different tools: Decepticon positions itself as an autonomous red-team agent, while Trivy scans containers, filesystems, repositories, Kubernetes and related targets for vulnerabilities, misconfiguration, secrets and SBOM-related issues.",
+      "supporting_repository_ids": [
+        "01-bittersecurity-decepticon",
+        "09-aquasecurity-trivy"
+      ]
+    },
+    {
+      "id": "native-cross-platform-tools",
+      "title": "Native and cross-platform software",
+      "repos": [
+        "danieldaeschle/rusty-teams",
+        "Zaneris/passenger",
+        "commaai/openpilot"
+      ],
+      "content": "Beyond agent tooling, this list includes a Rust desktop Teams client, a cross-platform .NET IDE, and openpilot’s robotics/driver-assistance stack—evidence of interest across local productivity software and physical-world systems, not a single shared technical stack.",
+      "supporting_repository_ids": [
+        "05-danieldaeschle-rusty-teams",
+        "08-zaneris-passenger",
+        "10-commaai-openpilot"
+      ]
+    },
+    {
+      "id": "go-web-infrastructure",
+      "title": "Go web and infrastructure tooling",
+      "repos": [
+        "gofiber/fiber",
+        "aquasecurity/trivy"
+      ],
+      "content": "Go appears in both a mature Express-inspired web framework (Fiber) and the security scanner Trivy, a smaller but distinct infrastructure-oriented counterweight to the agent-workflow concentration.",
+      "supporting_repository_ids": [
+        "07-gofiber-fiber",
+        "09-aquasecurity-trivy"
+      ]
+    }
+  ],
+  "comparison_basis": {
+    "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-16.signals.json",
+    "date": "2026-12-16",
+    "elapsed_days": 1,
+    "repeated_count": 8,
+    "previous_count": 12,
+    "current_count": 11,
+    "entrants": [
+      "commaai/openpilot",
+      "google-gemini/gemini-skills",
+      "obra/superpowers"
+    ],
+    "exits": [
+      "heygen-com/hyperframes",
+      "horizon-rust/horizon",
+      "jamwithai/production-agentic-rag-course",
+      "vllm-project/vllm-ascend"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2026-12-17 11:30 UTC; Scope: Daily; Date range: 2026-12-17 through 2026-12-17 (UTC); Ranking basis: Matching GitHub Trending daily star gains; snapshot deltas used only as corroboration where available."
+    },
+    {
+      "id": "01-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Today’s matching daily Trending view is led by agent-oriented tooling: the top four daily gainers are an autonomous red-team agent, reusable engineering skills, Claude Code practices and OpenAI plugins. The day is not a wholesale roster reset: eight of yesterday’s twelve repositories remain, with three entrants and four exits."
+    },
+    {
+      "id": "01-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 1,
+      "source_rank": 10,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 1432,
+      "total_stars": 18555,
+      "default_branch": "main",
+      "default_branch_commit": "28fa6657a2161a4f1baa1773c85b6f6da69225be",
+      "why_notable": "Led the matching Trending view by daily gains (+1,432), even as its source rank fell four places and its gains eased by 1,183 versus the prior observation.",
+      "theme_ids": [
+        "security-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Decepticon",
+      "refs": [
+        "BitterSecurity/Decepticon",
+        "BitterSecurity/Decepticon README"
+      ],
+      "content": "**[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)  - Autonomous Hacking Agent for Red Team**\n\n  **Language:** Python | **Stars gained in window:** +1,432 | **Total stars:** 18,555 | **Why notable:** Led the matching Trending view by daily gains (+1,432), even as its source rank fell four places and its gains eased by 1,183 versus the prior observation.",
+      "delta_1d": 1408,
+      "delta_7d": 8176,
+      "delta_30d": null,
+      "days_trending_30d": 12,
+      "enrichment": null
+    },
+    {
+      "id": "02-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 2,
+      "source_rank": 2,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_gained": 1341,
+      "total_stars": 350240,
+      "default_branch": "main",
+      "default_branch_commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "why_notable": "Rose three source ranks to #2; daily gains increased by 28 to +1,341, keeping reusable agent skills among the strongest signals.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "skills",
+      "refs": [
+        "mattpocock/skills",
+        "mattpocock/skills README"
+      ],
+      "content": "**[mattpocock/skills](https://github.com/mattpocock/skills)  - Skills for Real Engineers. Straight from my .agents directory.**\n\n  **Language:** Shell | **Stars gained in window:** +1,341 | **Total stars:** 350,240 | **Why notable:** Rose three source ranks to #2; daily gains increased by 28 to +1,341, keeping reusable agent skills among the strongest signals.",
+      "delta_1d": 1289,
+      "delta_7d": 6213,
+      "delta_30d": null,
+      "days_trending_30d": 5,
+      "enrichment": null
+    },
+    {
+      "id": "03-shanraisshan-claude-code-best-practice",
+      "kind": "repo",
+      "title": "shanraisshan/claude-code-best-practice",
+      "rank": 3,
+      "source_rank": 3,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_gained": 1270,
+      "total_stars": 71896,
+      "default_branch": "main",
+      "default_branch_commit": "cee187ab7d46154f86f301749adfafbfdb5cc6c4",
+      "why_notable": "Moved up one source rank and its daily gains jumped by 1,110 to +1,270, the sharpest gain acceleration among returning repositories.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "claude-code-best-practice",
+      "refs": [
+        "shanraisshan/claude-code-best-practice",
+        "shanraisshan/claude-code-best-practice README"
+      ],
+      "content": "**[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)  - from vibe coding to agentic engineering - practice makes claude perfect**\n\n  **Language:** HTML | **Stars gained in window:** +1,270 | **Total stars:** 71,896 | **Why notable:** Moved up one source rank and its daily gains jumped by 1,110 to +1,270, the sharpest gain acceleration among returning repositories.",
+      "delta_1d": 1244,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "enrichment": null
+    },
+    {
+      "id": "04-openai-plugins",
+      "kind": "repo",
+      "title": "openai/plugins",
+      "rank": 4,
+      "source_rank": 1,
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_gained": 1238,
+      "total_stars": 10682,
+      "default_branch": "main",
+      "default_branch_commit": "b81fd9eb0c96f5cfa06cab4479560bdec4c52592",
+      "why_notable": "Held source rank #1 while daily gains rose by 617 to +1,238; its README describes a plugin collection with manifests and optional skills, MCP, agents and hooks.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "plugins",
+      "refs": [
+        "openai/plugins",
+        "openai/plugins README"
+      ],
+      "content": "**[openai/plugins](https://github.com/openai/plugins)  - OpenAI Plugins**\n\n  **Language:** JavaScript | **Stars gained in window:** +1,238 | **Total stars:** 10,682 | **Why notable:** Held source rank #1 while daily gains rose by 617 to +1,238; its README describes a plugin collection with manifests and optional skills, MCP, agents and hooks.",
+      "delta_1d": 1212,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "enrichment": null
+    },
+    {
+      "id": "05-danieldaeschle-rusty-teams",
+      "kind": "repo",
+      "title": "danieldaeschle/rusty-teams",
+      "rank": 5,
+      "source_rank": 5,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars_gained": 669,
+      "total_stars": 2880,
+      "default_branch": "main",
+      "default_branch_commit": "06323ee78be4ded388b1e34828d044b48fa00fec",
+      "why_notable": "Still a strong cross-platform Rust desktop-app signal at +669, though it fell three source ranks and daily gains declined by 161.",
+      "theme_ids": [
+        "native-cross-platform-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "rusty-teams",
+      "refs": [
+        "danieldaeschle/rusty-teams",
+        "danieldaeschle/rusty-teams README"
+      ],
+      "content": "**[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)  - A fast, native Microsoft Teams chat client.**\n\n  **Language:** Rust | **Stars gained in window:** +669 | **Total stars:** 2,880 | **Why notable:** Still a strong cross-platform Rust desktop-app signal at +669, though it fell three source ranks and daily gains declined by 161.",
+      "delta_1d": 660,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "enrichment": null,
+      "unique_caveat": "The README says it is unofficial/not affiliated with Microsoft and relies on Teams web APIs that can change."
+    },
+    {
+      "id": "06-obra-superpowers",
+      "kind": "repo",
+      "title": "obra/superpowers",
+      "rank": 6,
+      "source_rank": 11,
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_gained": 576,
+      "total_stars": 339443,
+      "default_branch": "main",
+      "default_branch_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "why_notable": "A new entry in this comparison with +576 daily gains; it has appeared on 27 of the last 30 days, making it a sustained trend rather than a one-day newcomer.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "superpowers",
+      "refs": [
+        "obra/superpowers",
+        "obra/superpowers README"
+      ],
+      "content": "**[obra/superpowers](https://github.com/obra/superpowers)  - An agentic skills framework & software development methodology that works.**\n\n  **Language:** Shell | **Stars gained in window:** +576 | **Total stars:** 339,443 | **Why notable:** A new entry in this comparison with +576 daily gains; it has appeared on 27 of the last 30 days, making it a sustained trend rather than a one-day newcomer.",
+      "delta_1d": 521,
+      "delta_7d": 3680,
+      "delta_30d": null,
+      "days_trending_30d": 27,
+      "enrichment": null
+    },
+    {
+      "id": "07-gofiber-fiber",
+      "kind": "repo",
+      "title": "gofiber/fiber",
+      "rank": 7,
+      "source_rank": 6,
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars_gained": 388,
+      "total_stars": 40836,
+      "default_branch": "main",
+      "default_branch_commit": "3fa5fc30acfd6e2074b61e43b0814f4343ec2eb1",
+      "why_notable": "Rose six source ranks, with daily gains up by 361 to +388; it is the list’s Go web-framework counterpoint to the agent-heavy leaders.",
+      "theme_ids": [
+        "go-web-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "fiber",
+      "refs": [
+        "gofiber/fiber",
+        "gofiber/fiber README"
+      ],
+      "content": "**[gofiber/fiber](https://github.com/gofiber/fiber)  - ⚡️ Express inspired web framework written in Go**\n\n  **Language:** Go | **Stars gained in window:** +388 | **Total stars:** 40,836 | **Why notable:** Rose six source ranks, with daily gains up by 361 to +388; it is the list’s Go web-framework counterpoint to the agent-heavy leaders.",
+      "delta_1d": 380,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "enrichment": null
+    },
+    {
+      "id": "08-zaneris-passenger",
+      "kind": "repo",
+      "title": "Zaneris/passenger",
+      "rank": 8,
+      "source_rank": 9,
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars_gained": 388,
+      "total_stars": 2038,
+      "default_branch": "main",
+      "default_branch_commit": "c2b57fa5cceaf88c439b2f6443dde904c3c2aaa0",
+      "why_notable": "Returned in the comparison at +388, down 133 daily gains and two source ranks; its README highlights an integrated .NET IDE with debugger, profiler, Hot Reload and agent-accessible tooling.",
+      "theme_ids": [
+        "agent-workflows",
+        "native-cross-platform-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "passenger",
+      "refs": [
+        "Zaneris/passenger",
+        "Zaneris/passenger README"
+      ],
+      "content": "**[Zaneris/passenger](https://github.com/Zaneris/passenger)  - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.**\n\n  **Language:** C# | **Stars gained in window:** +388 | **Total stars:** 2,038 | **Why notable:** Returned in the comparison at +388, down 133 daily gains and two source ranks; its README highlights an integrated .NET IDE with debugger, profiler, Hot Reload and agent-accessible tooling.",
+      "delta_1d": 382,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "enrichment": null
+    },
+    {
+      "id": "09-aquasecurity-trivy",
+      "kind": "repo",
+      "title": "aquasecurity/trivy",
+      "rank": 9,
+      "source_rank": 8,
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars_gained": 366,
+      "total_stars": 40657,
+      "default_branch": "main",
+      "default_branch_commit": "207ada7fabf5373de4ac2cae62d7de09d7afc7ad",
+      "why_notable": "Rose three source ranks and daily gains increased by 318 to +366; its broad scanner targets make security tooling a meaningful secondary theme.",
+      "theme_ids": [
+        "security-tools",
+        "go-web-infrastructure"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "trivy",
+      "refs": [
+        "aquasecurity/trivy",
+        "aquasecurity/trivy README"
+      ],
+      "content": "**[aquasecurity/trivy](https://github.com/aquasecurity/trivy)  - Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more**\n\n  **Language:** Go | **Stars gained in window:** +366 | **Total stars:** 40,657 | **Why notable:** Rose three source ranks and daily gains increased by 318 to +366; its broad scanner targets make security tooling a meaningful secondary theme.",
+      "delta_1d": 360,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "enrichment": null
+    },
+    {
+      "id": "10-commaai-openpilot",
+      "kind": "repo",
+      "title": "commaai/openpilot",
+      "rank": 10,
+      "source_rank": 7,
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars_gained": 359,
+      "total_stars": 64918,
+      "default_branch": "master",
+      "default_branch_commit": "6c03e6e9c2501340804721e3d69432996ac21758",
+      "why_notable": "A new entry at +359, bringing a robotics and driver-assistance project into an otherwise agent-tooling-heavy daily list.",
+      "theme_ids": [
+        "native-cross-platform-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "openpilot",
+      "refs": [
+        "commaai/openpilot",
+        "commaai/openpilot README"
+      ],
+      "content": "**[commaai/openpilot](https://github.com/commaai/openpilot)  - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.**\n\n  **Language:** Python | **Stars gained in window:** +359 | **Total stars:** 64,918 | **Why notable:** A new entry at +359, bringing a robotics and driver-assistance project into an otherwise agent-tooling-heavy daily list.",
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "enrichment": null,
+      "unique_caveat": "The README setup requires supported comma hardware, a supported vehicle and a car harness; this is not a general-purpose software-only install."
+    },
+    {
+      "id": "11-google-gemini-gemini-skills",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills",
+      "rank": 11,
+      "source_rank": 4,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars_gained": 242,
+      "total_stars": 5618,
+      "default_branch": "main",
+      "default_branch_commit": "32f0a3c7d56e1fe5f72e6b8205d6f00ec5c34212",
+      "why_notable": "A new entry at +242; its README frames the skills as a way to supply current Gemini API/SDK guidance to agents.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 11,
+      "spoken_name": "gemini-skills",
+      "refs": [
+        "google-gemini/gemini-skills",
+        "google-gemini/gemini-skills README"
+      ],
+      "content": "**[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)  - Skills for the Gemini API, SDK and model/agent interactions**\n\n  **Language:** Python | **Stars gained in window:** +242 | **Total stars:** 5,618 | **Why notable:** A new entry at +242; its README frames the skills as a way to supply current Gemini API/SDK guidance to agents.",
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "enrichment": null
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agent skills, plugins, and engineering workflows:** Agent-facing software is the clearest cluster: reusable skills and practices (mattpocock/skills; shanraisshan/claude-code-best-practice), a structured Codex plugin marketplace (openai/plugins), an agent workflow/methodology (obra/superpowers), Gemini API skills, and an IDE exposing an MCP server (Zaneris/passenger). The README evidence points toward modular add-ons and workflow scaffolding rather than one monolithic coding agent.\n- **Security automation and scanning:** Security is represented by two different tools: Decepticon positions itself as an autonomous red-team agent, while Trivy scans containers, filesystems, repositories, Kubernetes and related targets for vulnerabilities, misconfiguration, secrets and SBOM-related issues.\n- **Native and cross-platform software:** Beyond agent tooling, this list includes a Rust desktop Teams client, a cross-platform .NET IDE, and openpilot’s robotics/driver-assistance stack—evidence of interest across local productivity software and physical-world systems, not a single shared technical stack.\n- **Go web and infrastructure tooling:** Go appears in both a mature Express-inspired web framework (Fiber) and the security scanner Trivy, a smaller but distinct infrastructure-oriented counterweight to the agent-workflow concentration.\n- Languages: Python (3); Shell (2); Go (2); HTML (1), JavaScript (1), Rust (1) and C# (1) across these 11 listed repositories."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-16 signal (one elapsed day), 8 repositories repeat; entrants are commaai/openpilot, google-gemini/gemini-skills and obra/superpowers, while exits are heygen-com/hyperframes, horizon-rust/horizon, jamwithai/production-agentic-rag-course and vllm-project/vllm-ascend. The roster is substantially familiar, but rank and gain moved: Decepticon remained a high-gain leader while falling from source rank 6 to 10 and losing 1,183 daily gains; skills rose three ranks (+28 gains); Claude Code Best Practice gained 1,110 more stars and rose one rank; OpenAI/plugins held #1 while gaining 617 more; Rusty Teams fell three ranks (-161); Fiber rose six (+361); Passenger fell two (-133); and Trivy rose three (+318). These are differences between daily observations, not separately measured growth rates. Superpowers is a new entry in the comparison but has trended on 27 of the last 30 days."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The strongest evidence is continued demand for agent-ready engineering context—skills, plugins and repeatable development processes—rather than a single model or language dominating the list. Red-team/security tooling is also gaining attention, while Rust desktop software, a .NET IDE, Go web infrastructure and robotics provide distinct counterpoints. Because the roster largely overlaps yesterday’s, treat today mainly as a change in momentum within an established set, not a completely new trend."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary source: https://github.com/trending?since=daily, independently fetched at 2026-12-17 11:30 UTC; full list, ranks and gains matched signals. Corroboration: GitHub REST API repo and default-branch commit endpoints for all listed repos, plus README content. Ranked by matching daily Trending star gains; delta_1d available for 9/11, delta_7d for 3/11, delta_30d for 0/11. Comparison against 2026-12-16 signal; no freshness warning, and independent re-fetch matched."
+    }
+  ]
+}

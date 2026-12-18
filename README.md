@@ -1,11 +1,11 @@
 # What's trending in Github, AI, math, and physics - Daily updates
 
-Generated: 2026-12-17 11:32
+Generated: 2026-12-18 03:15
 Source: `/home/yizhuan/.research`
 
 ## Ai
 
-- **Daily**: [arxiv-trending-ai-daily-2026-12-16](ai/daily/arxiv-trending-ai-daily-2026-12-16.md) — 2026-12-16
+- **Daily**: [arxiv-trending-ai-daily-2026-12-18](ai/daily/arxiv-trending-ai-daily-2026-12-18.md) — 2026-12-18
 - **Monthly**: [arxiv-trending-ai-monthly-2026-11-27](ai/monthly/arxiv-trending-ai-monthly-2026-11-27.md) — 2026-11-27
 - **Weekly**: [arxiv-trending-ai-weekly-2026-12-10](ai/weekly/arxiv-trending-ai-weekly-2026-12-10.md) — 2026-12-10
 

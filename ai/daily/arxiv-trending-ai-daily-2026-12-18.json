@@ -1,0 +1,112 @@
+{
+  "schema": "arxiv-trending-ai/v1",
+  "category": "ai",
+  "window": "daily",
+  "date": "2026-12-18",
+  "title": "AI | arXiv announcement batch 2026-12-18 — 5 notable recent papers",
+  "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-18.md",
+  "entry_count": 5,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart, so this ordering is inferred from sparse signals—only cross-list breadth distinguished these candidates, with no matched external-attention signals and limited citation evidence for very recent papers.",
+  "sections": [
+    {
+      "id": "2612.27710",
+      "kind": "paper",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.27710",
+      "arxiv_id": "2612.27710",
+      "arxiv_version": "1",
+      "published": "2026-12-17T01:06:13Z",
+      "categories": ["cs.CL", "cs.AI", "cs.CY", "cs.DL", "cs.LG"],
+      "authors": ["Rohith Reddy Bellibatlu", "Manpreet Singh", "Rahul Joshi"],
+      "themes": ["Evaluation & benchmarks", "Safety & alignment"],
+      "abstract": "The authors audit 44 clinical-agent benchmarks with two LLM coders and find that coder-to-coder agreement exceeds agreement with published expert labels, while agent-specific checklist items lack expert labels.",
+      "claimed_contribution": "The authors present MedAgentCheck and compare two LLM coders’ scores with published expert labels on identical benchmark-item cells; they recommend external-reference checks for LLM-assisted benchmark audits.",
+      "unique_caveat": "The authors call MedAgentCheck exploratory, say its screening utility is unestablished, and note that agent-specific items have no expert labels.",
+      "refs": [
+        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.27710"},
+        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.27710"}
+      ]
+    },
+    {
+      "id": "2612.28372",
+      "kind": "paper",
+      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.28372",
+      "arxiv_id": "2612.28372",
+      "arxiv_version": "1",
+      "published": "2026-12-17T10:45:54Z",
+      "categories": ["cs.MA", "cs.AI", "cs.CL", "cs.CY"],
+      "authors": ["Mingjie Bi", "Haiyan Feng", "Yuqiao Du", "Huacong Tang", "Junjie Liao", "Yipeng Kang", "Fangwei Zhong", "Zhou Ziheng"],
+      "themes": ["Agents & reasoning", "Safety & alignment", "Evaluation & benchmarks"],
+      "abstract": "FAIR-ALLOC tracks resource-allocation decisions across feedback-driven trajectories and reports that stable total transfers can conceal recipient-level redistribution, while no tested agent configuration guarantees that prompted fairness priorities persist.",
+      "claimed_contribution": "The authors introduce a paired-game, trajectory-level audit that separates allocation plans, recipient acceptance, redistribution, and moral-profile fidelity across five backbones and four agent architectures.",
+      "unique_caveat": "The authors state that the two games are controlled abstractions, LLM-generated stakeholder scores do not represent affected populations, and the results support diagnostics rather than real-world moral ranking.",
+      "refs": [
+        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28372"},
+        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.28372"}
+      ]
+    },
+    {
+      "id": "2612.28113",
+      "kind": "paper",
+      "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.28113",
+      "arxiv_id": "2612.28113",
+      "arxiv_version": "1",
+      "published": "2026-12-17T07:47:07Z",
+      "categories": ["cs.LG", "cs.CR", "cs.DS", "math.OC"],
+      "authors": ["Hilal Asi", "Vitaly Feldman", "Satyen Kale", "Tomer Koren", "Mihir Singhal", "Kunal Talwar"],
+      "themes": ["Training & adaptation", "Safety & alignment"],
+      "abstract": "The paper gives an online expert-advice algorithm that achieves near-optimal regret with only polylogarithmically many expert subscriptions against oblivious adversaries, and derives related differential-privacy guarantees.",
+      "claimed_contribution": "The authors prove polylogarithmically many subscriptions suffice for near-optimal regret against oblivious adversaries, give a lower bound, and apply the result to private online prediction and fixed-dimensional online convex optimization.",
+      "unique_caveat": "The guarantees assume an oblivious adversary; the authors show adaptive adversaries can require linearly many subscriptions, and their convex-optimization reduction has a large polynomial dependence on dimension and running time.",
+      "refs": [
+        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28113"},
+        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.28113"}
+      ]
+    },
+    {
+      "id": "2612.28106",
+      "kind": "paper",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.28106",
+      "arxiv_id": "2612.28106",
+      "arxiv_version": "1",
+      "published": "2026-12-17T07:40:36Z",
+      "categories": ["cs.AI", "cs.CL", "cs.LG", "cs.SD"],
+      "authors": ["Harsh Pare", "Naman Jain", "Jayakrishna Sahit Patnala", "Sachin Kumar Singh", "Siddharth Batra"],
+      "themes": ["Multimodal & vision-language", "Evaluation & benchmarks", "Agents & reasoning"],
+      "abstract": "DECIDE uses 570 production AI-human call recordings to build 4,867 questions for audio-based decisions such as intent, routing, tool choice, turn-taking, and voice properties, then evaluates 25 audio and transcript models on accuracy, latency, and cost.",
+      "claimed_contribution": "The authors introduce an audio-decision benchmark and DECIDE Balance Score (DBS), combining accuracy, latency, and run cost for voice-agent decisions.",
+      "unique_caveat": "The full dataset and original recordings remain private under deployment agreements; reproducibility is limited to a public sample and hosted evaluation.",
+      "refs": [
+        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28106"},
+        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.28106"}
+      ]
+    },
+    {
+      "id": "2612.28038",
+      "kind": "paper",
+      "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.28038",
+      "arxiv_id": "2612.28038",
+      "arxiv_version": "1",
+      "published": "2026-12-17T06:49:19Z",
+      "categories": ["cs.CL", "cs.AI", "cs.DS", "cs.LG"],
+      "authors": ["Haoxuan Jia", "Yingguang Yang", "Yang Liu", "Shang Luo", "Chenhao Wu", "Yangming Li", "Yancheng Chen", "Kefu Xu", "Congjing Ran", "Hao Peng", "Philip S. Yu", "Bin Chong"],
+      "themes": ["Efficient inference & systems", "Agents & reasoning"],
+      "abstract": "The authors model context eviction as a cache-aware rent-or-buy problem and propose LazySweep, which stays within 6.8% of the hindsight-optimal schedule across 7,215 sessions and seven price ratios, with five preregistered live SWE-bench runs.",
+      "claimed_contribution": "The authors separate identifying dead context from deciding when to remove it, prove a competitive bound for LazySweep, and report near-optimal schedules across replayed sessions and a small live-agent evaluation.",
+      "unique_caveat": "The live-agent result comprises five preregistered runs; the reported performance evidence is bounded to the tested sessions, price ratios, and SWE-bench setup.",
+      "refs": [
+        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28038"}
+      ]
+    }
+  ]
+}

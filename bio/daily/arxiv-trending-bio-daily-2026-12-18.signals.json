@@ -1,0 +1,295 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-16T19:00:00Z",
+    "end": "2026-12-17T19:00:00Z",
+    "announced": "2026-12-18T01:00:00Z",
+    "announcement_date": "2026-12-18"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-18T03:15:25Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 8
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 89
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 15
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 101
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 8,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.28415",
+      "version": "1",
+      "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
+      "authors": [
+        "Fraser Eadie",
+        "Lewis D. Walker",
+        "Dylan Fowler",
+        "Matthew P. Gibbins",
+        "Carsten Schulte",
+        "Gail McConnell",
+        "Giuseppe Di Caprio",
+        "Akhil Kallepalli"
+      ],
+      "published": "2026-12-17T11:11:28Z",
+      "updated": "2026-12-17T11:11:28Z",
+      "primary_category": "physics.optics",
+      "categories": [
+        "physics.optics",
+        "physics.bio-ph",
+        "physics.comp-ph",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28415",
+      "comment": "24 pages, 10 figures",
+      "abstract": "Fourier ptychography microscopy (FPM) enables high-resolution imaging across large fields of view by adapting a conventional microscope's illumination hardware to provide multi-angle illumination. Using PyTorch, we simulate both conventional FPM and polarisation-sensitive FPM (PS-FPM) to image isotropic and anisotropic biological specimens. We enhance the investigation of specimens exhibiting anisotropic properties, such as birefringence, retardance and slow-axis orientation. We additionally improve PS-FPM using open-source simulations and reconstruction algorithms. Subsequently, we present and experimentally validate open-source (Python) software for both FPM (isotropic) and PS-FPM. We combine embedded pupil function recovery with data-driven calibration of illumination geometry and lens aberrations, vectorial reconstruction of the two orthogonal field components, and an untrained, physics-informed convolutional network that refines the low-frequency phase against measured data. We successfully measure the retardance and slow axis orientation of gelatin fibres and detect hemozoin in P. falciparum-infected red blood cells by measuring the effective linear anisotropy.",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.27769",
+      "version": "1",
+      "title": "Does the Pulse Know Your Age? A Subject-Level, Covariate-Controlled Re-analysis of a Public TCM Pulse-Diagnosis Dataset",
+      "authors": [
+        "Chi-Sheng Chen",
+        "Yi-Wei Liao",
+        "Kang-Lin Hsieh",
+        "Wei-An Hou",
+        "Sheng-Chieh Huang"
+      ],
+      "published": "2026-12-17T02:22:03Z",
+      "updated": "2026-12-17T02:22:03Z",
+      "primary_category": "eess.SP",
+      "categories": [
+        "eess.SP",
+        "cs.CE",
+        "q-bio.TO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.27769",
+      "comment": "",
+      "abstract": "Digital pulse-diagnosis devices record the radial pressure pulse that a practitioner of traditional Chinese medicine (TCM) palpates at the wrist. A public dataset of such recordings was proposed for vascular-age estimation, and a later study reported a coefficient of determination of 0.93 on it. We re-analysed the \\NMain{} usable people of the \\NAll-subject release with subject-level cross-validation, a baseline of cuff blood pressure, body-mass index and sex, and frozen encoders with a linear read-out. Adding a mean-beat template to the baseline reduced the mean absolute error of age from \\MaeCov{} to \\MaeTplC{} years (paired difference \\CADiff{}, 95\\% CI \\CALo{} to \\CAHi{}), and the gain held with heart rate in the baseline. With the dataset authors' pipeline, splitting pulse cycles instead of people raised $R^2$ from \\LkRtwoSub{} to \\LkRtwoCyc{}, and blood pressure and sex alone reached $R^2=\\LkCovRtwoCyc$ under cycle splits. With the covariates included, no foundation model was distinguishable from the mean beat, and the photoplethysmography (PPG) model PaPaGei did not beat the same network with random weights; in post hoc comparisons with their own random weights, MOMENT was t",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.27632",
+      "version": "1",
+      "title": "Calibrated Bounds for Virtual Population Predictions in Model-Informed Drug Development",
+      "authors": [
+        "Lin Wang",
+        "Nan Miles Xi"
+      ],
+      "published": "2026-12-16T23:11:51Z",
+      "updated": "2026-12-16T23:11:51Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-bio.QM",
+        "stat.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.27632",
+      "comment": "",
+      "abstract": "Virtual populations of mechanistic models inform dosing and combination decisions in drug development. Many weightings of a simulated pool reproduce the same trial summaries yet disagree about untested regimens. We bound a prediction over all reweighted populations that fit the calibration data and stay within a deviation limit of a reference population. Linear or conic programs give the bounds and the populations that attain them. Calibrating the limit on K past extrapolation problems gives coverage of at least K/(K+1) for the observed outcome of an exchangeable new problem. A two-level model handles differences between trials. A design rule ranks candidate studies. In a published pharmacokinetic and pharmacodynamic model of alirocumab, calibrated bounds contained 11 of 12 held-out outcomes from six trials, against 9 for error bands with the same guarantee and similar width. They contained all 7 outcomes from four trials that the model never used. In a quantitative systems pharmacology model of atopic dermatitis, we capped each weight at twice its reference value without calibration. Populations that fit all 136 calibration targets at least as closely as the reference population p",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.28193",
+      "version": "1",
+      "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
+      "authors": [
+        "Favour O. Igwezeke",
+        "Mary A. Adewunmi"
+      ],
+      "published": "2026-12-17T08:43:36Z",
+      "updated": "2026-12-17T08:43:36Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28193",
+      "comment": "Accepted at the NeurIPS 2026 Workshop: I Can't Believe It's Not Better (ICBINB): Failure Modes of AI in Biology",
+      "abstract": "Drug-target interaction (DTI) models are often evaluated on held-out interactions for which the drug and target have each appeared elsewhere during training. Such warm-start evaluation establishes that the exact edge is unseen, but not whether the relationship is supported by analogous training interactions. We introduce relational support, a training-relative evaluation approach that distinguishes familiarity with individual drugs and targets from familiarity with their relationships. Using 1,584,215 positive interactions derived from BindingDB, we construct a positive-edge holdout containing 80,094 warm/warm interactions with valid molecular and protein similarity representations. We quantify marginal drug and target familiarity, same-endpoint support, and cross-endpoint relational support using chirality-aware molecular fingerprints and full-length protein sequence identity. We evaluate three DTI representation families (MoLFormer+ESM-2, ChemBERTa+ESM-2, and Morgan fingerprints+ESM-2) under an identical supervised prediction head that never receives relational-support quantities as input. Across all three families, matched average precision was higher for high- than low-relation",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.28021",
+      "version": "1",
+      "title": "Benchmarking the Upright CT in the World First Clinical Ultra-Compact Upright Proton Therapy System",
+      "authors": [
+        "Zhuoran Jiang",
+        "Samuel Graham",
+        "Adam Johansson",
+        "Veng Jean Heng",
+        "Xianjin Dai",
+        "Susan M Hiniker",
+        "Yuan James Rao",
+        "Billy W Loo",
+        "Lei Xing",
+        "Murat Surucu",
+        "Yong Yang",
+        "Cynthia Fu-Yu Chuang"
+      ],
+      "published": "2026-12-17T06:38:53Z",
+      "updated": "2026-12-17T06:38:53Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28021",
+      "comment": "",
+      "abstract": "Purpose: To characterize imaging, mechanical, and proton-specific performance of Marie upright CT integrated into a clinically operating ultra-compact upright proton therapy system. Methods: Commissioning included CTDI measurements, mechanical testing of scanner, 6DOF platform, and chair, and isocenter alignment during chair rotation. Eight ACR phantom scans assessed longitudinal image quality. Catphan 504 scans evaluated scanner-tilt effects and compared upright CT with GE and Siemens supine CTs. The upright HU-to-SPR calibration, derived using a CIRS 062M phantom, was compared with both supine CT curves. CT-derived water-equivalent thickness (WET) was compared with 227-MeV proton range-shift measurements in ex-vivo tissues and tissue-like phantoms. Results: At 120kVp, upright CTDI was 21.45 mGy (head) and 10.54 mGy (abdomen). Mechanical performance met AAPM TG-66 criteria. Imaging-to-radiation isocenter offsets were 1.00 and 0.84 mm at 0- and 5-deg backrest angles, respectively. Across longitudinal ACR scans, all image quality metrics passed the vendor-specified criteria except that CNR was slightly below 1.0 in 2/8 scans, and polyethylene HU exceeded the acceptance limit in 6/8.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.27901",
+      "version": "1",
+      "title": "Supervised Calibration of Microbiome Network Scores with Partial Experimental Measurements",
+      "authors": [
+        "Daniel Agyapong"
+      ],
+      "published": "2026-12-17T04:50:05Z",
+      "updated": "2026-12-17T04:50:05Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.27901",
+      "comment": "17 pages, 7 figures, 3 tables",
+      "abstract": "Co-occurrence network interaction labels are extremely difficult to obtain due to its vast costs. Typically, biologists would have to study say two organisms under controlled experimental conditions to obtain their interaction. This limitation has motivated extensive research into algorithms for inferring microbial networks from abundance data. With most of these algorithms being entirely unsupervised (due to lack of ground-truth labels) and using simulated data or network consistency to validate the accuracy of their inferred network. These present a great challenge as to whether their inferred network corresponds to the real experimental interaction labels. We propose LENS, Label-Enriched Network Scores, as a partial measurement procedure to help improve the accuracy of networks inferred especially in the rare case of existence of some ground truth labelled data. LENS begins with the equal mean of score percentiles from some existing algorithms (PLNNetwork, Poisson neighborhood selection, and SparCC) and updates this reference through centred ridge logistic regression, with pair abundance features entering only when supported by the labels. We evaluated the procedure with stratif",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.27725",
+      "version": "1",
+      "title": "First imaging characterization of a 160-crystal dual-panel cross-strip CZT PET system",
+      "authors": [
+        "Greyson Shoop",
+        "Gregory R. Romanchek",
+        "Praveen G. Bharathi",
+        "Max Teicheira",
+        "Ryan Herbst",
+        "Shiva Abbaszadeh"
+      ],
+      "published": "2026-12-17T01:22:35Z",
+      "updated": "2026-12-17T01:22:35Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.27725",
+      "comment": "30 pages, 12 figures, 8 tables",
+      "abstract": "Background: Cross-strip cadmium zinc telluride (CZT) detectors offer three-dimensional positioning and high energy resolution for positron emission tomography (PET). We evaluate a scaled-up dual-panel PET scanner in which each panel holds eighty $40 \\times 40 \\times 5$ mm$^3$ CZT crystals (five columns of sixteen), giving $20 \\times 8$ cm$^2$ of CZT per panel and 40 mm of thickness along the incident photon direction. Energy and coincidence time resolution were measured on the assembled system, spatial resolution with a $^{22}$Na point source, and image quality with an $^{18}$F-FDG-filled NEMA NU 4-2008 phantom acquired at eight rotational orientations and reconstructed with normalization-corrected MLEM without attenuation or scatter correction. Results: Energy resolution over 4,682 calibrated anode channels was $6.9 \\pm 1.8$% FWHM at 511 keV and $5.5 \\pm 1.4$% at 662 keV. Coincidence time resolution was 291 ns FWHM without time calibration and 90 ns after a per-cathode time calibration applied to independent data. At the center of the field of view the reconstructed spatial resolution was 1.44, 3.14 and 1.59 mm FWHM along the in-panel horizontal, orthogonal-panel and vertical dire",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.27676",
+      "version": "1",
+      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+      "authors": [
+        "Yijie Zhang",
+        "Pengcheng Li",
+        "Yanyi Wang",
+        "Lingdong Shen",
+        "Tongyue Xu",
+        "Wenjie Yan",
+        "Qi Liu",
+        "Dongxu Zhang",
+        "Jue Wang",
+        "Tang Liu",
+        "Shaohua Ma",
+        "Asher Qin"
+      ],
+      "published": "2026-12-17T00:18:21Z",
+      "updated": "2026-12-17T00:18:21Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.27676",
+      "comment": "",
+      "abstract": "Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across monomer and complex benchmarks, ComplexMPNN improves sequence recovery and refolding performance. Context analyses show that its predictions respond to partner sequences and local chemistry. Experimental tests identified rhodopsin designs with pigmentation indicating successful expression and zinc-finger designs with DNA-binding activity. By allowing interacting proteins and nucleic acids to be designed together, ComplexMPNN provides a basis for developing new protein-RNA and protein-DNA recognition pairs. Such pairs could support synthetic gene circuits in which individual regulators recognize distinct target sequences, allowing different gen",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

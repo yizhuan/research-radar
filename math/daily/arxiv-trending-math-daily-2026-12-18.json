@@ -3,10 +3,225 @@
   "category": "math",
   "window": "daily",
   "date": "2026-12-18",
-  "title": "arXiv Mathematics — 18 December 2026 (data-integrity exception)",
+  "title": "arXiv mathematics — daily notable papers, 18 December 2026",
   "source_report": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-18.md",
-  "entry_count": 0,
+  "entry_count": 6,
   "entry_noun": "papers",
-  "global_caveat": "No paper ranking is provided. The supplied signal candidate IDs do not match the live arXiv Mathematics recent listing, the leading signal candidate is not found on arXiv, and inspected live-list submission times precede the signal file's stated window. Attention and citation metrics cannot be mapped to eligible papers.",
-  "sections": []
+  "global_caveat": "This is an inferred ordering, not an official arXiv trending chart. The supplied collector recorded no external-attention signals for candidates and Semantic Scholar citation evidence was unavailable; a zero score is not evidence of unimportance, and citations are especially limited for these recent papers.",
+  "sections": [
+    {
+      "id": "2612.29359",
+      "kind": "paper",
+      "title": "Contractive orbit closures and the classification of totally geodesic submanifolds of Teichmuller space",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.29359",
+      "arxiv_id": "2612.29359",
+      "arxiv_version": "1",
+      "published": "2026-12-17T18:41:27Z",
+      "categories": [
+        "math.GT",
+        "math.AG",
+        "math.CV",
+        "math.DG",
+        "math.DS"
+      ],
+      "authors": [
+        "Paul Apisa",
+        "Longsong Jia"
+      ],
+      "themes": [
+        "Geometry & topology"
+      ],
+      "abstract": "The authors construct four primitive rank-two orbit closures and report classifications of totally geodesic submanifolds and of rank-at-least-two invariant subvarieties in principal strata of abelian and quadratic differentials.",
+      "claimed_result": "The authors construct four new primitive rank-two orbit closures, classify totally geodesic subvarieties of Teichmuller space, and classify rank-at-least-two invariant subvarieties in principal strata; their paper also proves that contractive invariant subvarieties of rank at least three are trivial and that rank-at-least-two invariant subvarieties are contractive exactly when they are Hurwitz-Hecke.",
+      "assumptions_and_setting": "Teichmuller dynamics of strata of abelian and quadratic differentials; the general contractivity theorem is conditional on the invariant subvariety being contractive, while the stated classification of invariant subvarieties concerns principal strata and rank at least two.",
+      "unique_caveat": "The paper does not establish that every invariant subvariety is contractive; its broad classification statements should not be extended beyond the stated strata and hypotheses.",
+      "evidence_for_ranking": "Supplied collector score 1.00, entirely the weighted cross-list component (4 cross-lists × 0.25); selected among the top tied-score papers for its multiple concrete classification claims.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-18",
+      "refs": [
+        "https://arxiv.org/abs/2612.29359",
+        "https://arxiv.org/html/2612.29359"
+      ]
+    },
+    {
+      "id": "2612.29346",
+      "kind": "paper",
+      "title": "Screening operators and Lie algebra symmetry of q-characters",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.29346",
+      "arxiv_id": "2612.29346",
+      "arxiv_version": "1",
+      "published": "2026-12-17T18:35:17Z",
+      "categories": [
+        "math.QA",
+        "hep-th",
+        "math-ph",
+        "math.RT",
+        "nlin.SI"
+      ],
+      "authors": [
+        "Edward Frenkel",
+        "David Hernandez"
+      ],
+      "themes": [
+        "Algebra & number theory",
+        "Mathematical physics"
+      ],
+      "abstract": "For a simply-laced quantum affine algebra, the authors extend screening operators to a Grothendieck ring, prove the Serre relations, and recover a Borel Lie-algebra action whose invariants describe the finite-dimensional representation ring.",
+      "claimed_result": "The authors prove that extended screening operators satisfy the Serre relations for the nilpotent Lie subalgebra and use them to define a Borel action on the Grothendieck ring of category O; the finite-dimensional representation ring is described by invariants of this action.",
+      "assumptions_and_setting": "The proved construction is for simply-laced quantum affine algebras and the relevant Borel category O; the authors note that the full Lie-algebra action is made explicit in the sl2 case.",
+      "unique_caveat": "The proposed action in the non-simply-laced case is a conjecture, not a result of this paper.",
+      "evidence_for_ranking": "Supplied collector score 1.00, entirely the weighted cross-list component (4 cross-lists × 0.25); tied at the highest score, with placement based on the concrete algebra-action and invariant-ring claims.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-18",
+      "refs": [
+        "https://arxiv.org/abs/2612.29346",
+        "https://arxiv.org/html/2612.29346"
+      ]
+    },
+    {
+      "id": "2612.29417",
+      "kind": "paper",
+      "title": "Continuous non-invertible symmetries in the Potts model",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.29417",
+      "arxiv_id": "2612.29417",
+      "arxiv_version": "1",
+      "published": "2026-12-17T18:57:02Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "hep-th",
+        "math.QA",
+        "quant-ph"
+      ],
+      "authors": [
+        "Arkya Chatterjee",
+        "Nathanan Tantivasadakarn"
+      ],
+      "themes": [
+        "Mathematical physics",
+        "Algebra & number theory"
+      ],
+      "abstract": "The authors construct continuous families of non-invertible symmetries for the 1+1-dimensional Q-state Potts model for Q ≥ 4, showing that they commute with the Hamiltonian away from criticality and with disorder, and imply Hilbert-space fragmentation for Q ≥ 5.",
+      "claimed_result": "The authors construct matrix-product-operator symmetries from quantum permutation groups; these commute with Potts Hamiltonians for arbitrary couplings, explain degeneracies beyond invertible S_Q symmetry, and yield exponentially many independent conserved quantities for Q ≥ 5.",
+      "assumptions_and_setting": "A 1+1D Q-state Potts chain; the new continuous symmetries are claimed for Q ≥ 4, while the Hilbert-space-fragmentation conclusion is for Q ≥ 5.",
+      "unique_caveat": "The paper's finite-size degeneracy examples include numerical spectra at sizes L = 8 and 10; those illustrations are not themselves a proof of every spectral degeneracy claim.",
+      "evidence_for_ranking": "Supplied collector score 1.00, entirely the weighted cross-list component (4 cross-lists × 0.25); tied at the highest score, with placement based on the explicit symmetry construction and fragmentation consequence.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-18",
+      "refs": [
+        "https://arxiv.org/abs/2612.29417",
+        "https://arxiv.org/html/2612.29417"
+      ]
+    },
+    {
+      "id": "2612.29319",
+      "kind": "paper",
+      "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.29319",
+      "arxiv_id": "2612.29319",
+      "arxiv_version": "1",
+      "published": "2026-12-17T18:21:47Z",
+      "categories": [
+        "stat.ML",
+        "cs.DS",
+        "cs.LG",
+        "math.ST",
+        "stat.ME"
+      ],
+      "authors": [
+        "Syamantak Kumar",
+        "Purnamrita Sarkar",
+        "Kevin Tian",
+        "Yusong Zhu"
+      ],
+      "themes": [
+        "Probability & statistics",
+        "Machine learning theory"
+      ],
+      "abstract": "The authors give a polynomial-time posterior sampler for a Gaussian mixture model with k=o(d) isotropic Gaussian components under a Dirichlet mixing-weight prior, even at signal levels where clustering is impossible.",
+      "claimed_result": "The authors construct a polynomial-time sampler for posterior draws in a GMM over R^d with k=o(d), random isotropic means and covariance σ²I, for every σ>0; their stated sample and runtime bounds are n=d³·poly(k,1+σ) and nd²·poly(k,1+σ), respectively.",
+      "assumptions_and_setting": "Component means are i.i.d. N(0,I_d/d), covariance is σ²I_d, and mixing weights have a Dirichlet prior; the authors also report an extension to nonuniform Dirichlet priors.",
+      "unique_caveat": "The guarantee is for this structured Gaussian-mixture model; it does not assert a polynomial-time posterior sampler for arbitrary mixtures or priors.",
+      "evidence_for_ranking": "Supplied collector score 1.00, entirely the weighted cross-list component (4 cross-lists × 0.25); the abstract supplies a concrete polynomial-time algorithm beyond the clusterability threshold.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-18",
+      "refs": [
+        "https://arxiv.org/abs/2612.29319"
+      ]
+    },
+    {
+      "id": "2612.29331",
+      "kind": "paper",
+      "title": "Classification of quantum codes from symmetry and duality",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.29331",
+      "arxiv_id": "2612.29331",
+      "arxiv_version": "1",
+      "published": "2026-12-17T18:30:52Z",
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "math-ph",
+        "math.AT"
+      ],
+      "authors": [
+        "Alexander Essery",
+        "Nikolas P. Breuckmann"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Mathematical physics",
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The authors classify equivariant quantum codes satisfying Poincare duality, identifying them up to coarse-graining, ancillas, and constant-depth Clifford circuits through their topological charges, and extend homological-code classification to hyperbolic settings.",
+      "claimed_result": "The authors claim that an equivariant code satisfying Poincare duality is determined, up to the stated equivalences, by its group of topological charges; they also show equivariant CSS codes in D-dimensional hyperbolic space are equivalent to copies of homological codes under a constant-depth local Clifford circuit.",
+      "assumptions_and_setting": "Equivariant stabilizer codes with the paper's Poincare-duality hypothesis; the hyperbolic-space statement is for CSS codes, with a separate extension for 2D codes with metachecks.",
+      "unique_caveat": "The classification is not asserted for arbitrary quantum codes without the Poincare-duality and equivariance assumptions.",
+      "evidence_for_ranking": "Supplied collector score 0.75, entirely the weighted cross-list component (3 cross-lists × 0.25); placed ahead of the other 0.75 paper for its explicit classification theorem and constructive circuit consequence.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-18",
+      "refs": [
+        "https://arxiv.org/abs/2612.29331"
+      ]
+    },
+    {
+      "id": "2612.29324",
+      "kind": "paper",
+      "title": "Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.29324",
+      "arxiv_id": "2612.29324",
+      "arxiv_version": "1",
+      "published": "2026-12-17T18:24:59Z",
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech",
+        "cs.DM",
+        "math.CO"
+      ],
+      "authors": [
+        "Lukas Haller",
+        "Roderich Moessner",
+        "Pieter W. Claeys"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics",
+        "Mathematical physics"
+      ],
+      "abstract": "The authors give a constructive classification of local-complementation orbits for labeled distance-hereditary graphs, yielding entanglement classes for the associated graph states and proving a conjecture of Bouchet within this graph family.",
+      "claimed_result": "The authors show that the strong split tree and one invariant bit per junction determine each orbit, with 2^β orbits for β junctions; they report linear-time algorithms for deciding local equivalence, computing normal forms, and orbit sizes.",
+      "assumptions_and_setting": "Labeled distance-hereditary graphs and corresponding stabilizer graph states; the entanglement statement extends to stabilizer states of entanglement width at most one.",
+      "unique_caveat": "The classification is specific to distance-hereditary graphs; the associated Bouchet conjecture is false for general graphs.",
+      "evidence_for_ranking": "Supplied collector score 0.75, entirely the weighted cross-list component (3 cross-lists × 0.25); the abstract gives an explicit classification and efficient algorithms.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-18",
+      "refs": [
+        "https://arxiv.org/abs/2612.29324"
+      ]
+    }
+  ]
 }

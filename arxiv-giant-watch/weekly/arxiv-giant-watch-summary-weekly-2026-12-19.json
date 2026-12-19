@@ -1,0 +1,504 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "weekly",
+  "date": "2026-12-19",
+  "title": "arXiv Giant Watch - Weekly - 2026-12-19",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/weekly/arxiv-giant-watch-summary-weekly-2026-12-19.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "This week's notable work spans autonomous scientific research, adaptive agent training and test-time search, long-horizon software agents, image generation, attention efficiency, and online forecasting. Several papers report strong benchmark gains, though many results are benchmark-specific or internally evaluated."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "arxiv_id": "2612.18501",
+      "authors": [
+        "Yixiong Chen",
+        "Yue Ma",
+        "Shujia Liang",
+        "Bo Liu",
+        "Yichen Feng",
+        "Xinyi Bai",
+        "Yitong Li",
+        "Xinyang Han",
+        "Yuetai Li",
+        "Cara Li",
+        "Yiyou Sun",
+        "Sunan Xiang",
+        "Weichen Zhang",
+        "Zhuofeng Li",
+        "Bartłomiej Czech",
+        "Xiaoyan Fan",
+        "Huanhai Zhou",
+        "Uday Singh",
+        "Huta Banjade",
+        "Somnath Das",
+        "Kenneth Shum",
+        "Yunlin Peng",
+        "Kangkai Liang",
+        "Jionghao Wang",
+        "Kaouther Tlili",
+        "Liangchen Yan",
+        "Chenzhuo Xue",
+        "Yixian Chen",
+        "Hodjat Mariji",
+        "Yufeng Wang",
+        "Yuan He",
+        "Xiao Huang",
+        "Ke Lin",
+        "Ru Wang",
+        "Jinduo Zhang",
+        "Morteza Ahmadi",
+        "Lakhan Bainsla",
+        "Shizai Chu",
+        "Sergei Dyda",
+        "Paul Escapil-Inchauspé",
+        "Chao Han",
+        "Kangqiao Liu",
+        "Nisha Sheoran",
+        "Khuram Walayat",
+        "Chongyuan Xu",
+        "Saiyang Zhang",
+        "Chengqi Zhang",
+        "Zehong Zhao",
+        "Min Chen",
+        "Xiao Cui",
+        "Chan Li",
+        "Xinge Liu",
+        "Zheng Miao",
+        "Shang Wang",
+        "Fu Xu",
+        "Lida Xu",
+        "Zhongyi Yang",
+        "Allen Zang",
+        "Minhan Gao",
+        "Fubin Yan",
+        "Ruxuan Dong",
+        "Jingxu Xie",
+        "Liheng Lai",
+        "Anthony Qin",
+        "Yifan Wang",
+        "Ted Rothschild",
+        "Anwesha Mishra",
+        "Rudra Bharat",
+        "Muktahal Birring",
+        "Robert S. MacKay",
+        "Radha Poovendran",
+        "Péter Kránitz",
+        "Alan Yuille"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Harvard University , 9 Google ,"
+      ],
+      "problem": "Measuring whether autonomous AI agents can make verifiable progress on open physics problems when the optimal solution is unknown.",
+      "method": "A benchmark of 50 physics research tasks (41 open problems) with literature or verified research references, programmatic verifiers, expert review, adversarial verifier testing, and trajectory audits; 20 model-harness configurations evaluated over 1,200 runs with a six-hour budget per task.",
+      "key_result": "Agents advanced beyond established research references on 30 of 41 open problems, and the experiments yielded 35 new scientific results identified through independent verification and literature comparison, including optimal distances for seven quantum error-correcting code-table entries, proofs of periodic three-body orbits, and a five-equal-positive-charge configuration with more equilibrium points than conjectured by Maxwell.",
+      "caveat": "Results are benchmark- and verifier-dependent, and the abstract notes agents were more successful at advancing existing results through proofs and certified computations than through new constructions or optimization.",
+      "why_it_matters": "It offers a concrete, verifier-backed way to assess autonomous AI research in physics and reports independently verified new results rather than only benchmark scores.",
+      "refs": [
+        "2612.18501"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "arxiv_id": "2612.21970",
+      "authors": [
+        "Yichuan Wang",
+        "Zhifei Li",
+        "Fangzhou Zhao",
+        "Jiacheng Zhu",
+        "Shuhua Yu",
+        "Tianyu Liu",
+        "Davide Italiano",
+        "Ravi Netravali",
+        "Tri Dao",
+        "Alex Dimakis",
+        "Ion Stoica",
+        "Matei Zaharia",
+        "Joseph E. Gonzalez"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "Fixed agentic RL tasks become trivially solved or remain out of reach as the policy improves, providing no learning signal and causing performance plateaus.",
+      "method": "ArtRL adaptively rewrites each training task's instruction, environment, reference solution, and verifier when it gives no signal, using trace-guided rewriting, two-level task memory, decoupled blind verification, and asynchronous task refresh alongside RL.",
+      "key_result": "With RL alone on 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, versus 31.0% for fixed-task RL, and raises 35B-A3B and 122B-A10B from 31.7% and 42.9% to 46.1% and 56.0%.",
+      "caveat": "The abstract reports gains on selected benchmarks and models and describes the approach as a step toward recursive self-improvement; broader generalization and long-term stability are not established here.",
+      "why_it_matters": "It turns training tasks into an adaptive part of the RL loop, addressing the plateau problem in long-horizon agent training.",
+      "refs": [
+        "2612.21970"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "arxiv_id": "2612.21487",
+      "authors": [
+        "Zirui Wang",
+        "Shishir G. Patil",
+        "Han Zhang",
+        "Wen Ye",
+        "Shixing Yu",
+        "Yichuan Wang",
+        "Qiuyang Mang",
+        "Tianyi Jin",
+        "Junwei Yu",
+        "Jiaxin Ge",
+        "Qi Qi",
+        "Vishrav Chaudhary",
+        "Trevor Darrell",
+        "Joseph E. Gonzalez",
+        "Ankit Ramchandani"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "Independent sampling in test-time scaling explores diverse solutions but cannot use prior failures, while sequential revision uses failures but loses diversity and can get trapped by failed reasoning.",
+      "method": "Failure Logit Extrapolation (FLEx), a training-free contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially, studied alongside four ways to combine the two sampling strategies.",
+      "key_result": "Across six math, coding, and instruction-following benchmarks and eight models from 4B to 235B parameters, FLEx improves solve@8 by 3.3pp over independent sampling and 11.5pp over sequential sampling on average, and increases answer diversity by 5.9pp on four math benchmarks.",
+      "caveat": "Gains are averaged across the reported benchmarks and models; the abstract does not establish uniform improvement on every task or model.",
+      "why_it_matters": "It shows that failed attempts can be exploited at inference time without training, with direct benefits for rejection sampling and post-training pipelines.",
+      "refs": [
+        "2612.21487"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "arxiv_id": "2612.28290",
+      "authors": [
+        "Siqi Miao",
+        "Xuehan Xiong",
+        "Youbao Tang",
+        "Bo Wu",
+        "Pan Li",
+        "Ting Yu"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "probable",
+      "attribution_evidence": [
+        "https://huggingface.co/google"
+      ],
+      "problem": "Training search agents to retain findings over long searches, judge evidence sufficiency, and choose tools and queries requires repeated costly searches and questions that stay challenging as the agent improves.",
+      "method": "Cirrus-Search-35B is trained from Qwen3.5-35B-A3B using its own searches to refine training questions, a local environment approximating live web search over 645 million documents, evidence graphs from hyperlinked Wikipedia articles, two synthesis loops, SFT cold start, and asynchronous RL with outcome-gated rewards.",
+      "key_result": "On an internal evaluation set, accuracy rises from 46.8% after SFT to 69.6% after the first RL round and 73.1% after a second round guided by the updated policy; the model scores 95.5% on fixed-corpus BrowseComp-Plus and 85.6% on live-search BrowseComp.",
+      "caveat": "Organization attribution is a probable Hugging Face organization match, not a confirmed affiliation; several headline results are on an internal evaluation set, and the multi-agent configuration is reported separately.",
+      "why_it_matters": "It demonstrates a policy-guided task-synthesis loop for search agents and reports strong results at the 35B scale, including transfer to live search.",
+      "refs": [
+        "2612.28290"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "arxiv_id": "2612.18943",
+      "authors": [
+        "Shengming Yin",
+        "Zhening Liu",
+        "Ningyuan Tang",
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Chenyang Zhu",
+        "Kun Yan",
+        "Xiao Xu",
+        "Jiahao Li",
+        "Kaiyuan Gao",
+        "Yuxiang Chen",
+        "Jie Zhang",
+        "Xiaoyue Chen",
+        "Zikai Zhou",
+        "Lihan Jiang",
+        "Donghao Zhou",
+        "Shuo Cao",
+        "Zihao Liu",
+        "Binxuan Zhao",
+        "Jiahao Wang",
+        "Qihang Ai",
+        "Rui Song",
+        "Yitong Wang",
+        "Zhendong Wang",
+        "Yan Shu",
+        "Zhouyang Li",
+        "Niantong Li",
+        "Weixu Qiao",
+        "Guangzheng Hu",
+        "Hu Wei",
+        "Yanan Wang",
+        "Bing Zhao",
+        "Yunfei Mao",
+        "Siyu Wang",
+        "Hongqing Chen",
+        "Chang Si",
+        "Zhixiang Ruan",
+        "Xing Wang",
+        "Langshi Chen",
+        "Man Yuan",
+        "Deqing Li",
+        "Yujia Wu",
+        "Keyue Jiang",
+        "Xingrui Wang",
+        "Kuan Zhou",
+        "Yu Wu",
+        "Hao Meng",
+        "Xiaofei Sun",
+        "Na Ni",
+        "Zenan Liu",
+        "Tingkun Wen",
+        "Xiaoxiao Xu",
+        "Lin Qu",
+        "Dayiheng Liu",
+        "An Yang",
+        "Fei Zong",
+        "Hongzhu Shi",
+        "Hai Xu",
+        "Wei Wang",
+        "Yichang Zhang",
+        "Jiamang Wang",
+        "Lionel M. Ni",
+        "Heung-Yeung Shum",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "probable",
+      "attribution_evidence": [
+        "https://huggingface.co/Qwen"
+      ],
+      "problem": "Open image generation models tend to excel in specific verticals, while proprietary general-purpose pipelines are opaque and computationally heavy, leaving a need for a general, fast, strong open foundation model.",
+      "method": "Qwen-Image-2.1 unifies text-to-image generation, single- and multi-image editing, and transparent image generation using latent-aligned RGB and RGBA VAEs, decoupled RGB–RGBA post-training with on-policy distillation, and hybrid-granularity causal attention with reusable static KV caches.",
+      "key_result": "For 1024x1024 generation with eight same-resolution reference images, the hybrid attention yields a 6.70x end-to-end speedup over the full-attention baseline, and the model ranks first among open-source models on both text-to-image and single-image editing in LMArena.",
+      "caveat": "Organization attribution is a probable Hugging Face organization match, not a confirmed affiliation; the abstract reports LMArena rankings and a specific speedup configuration rather than a broad independent evaluation.",
+      "why_it_matters": "It targets a unified open image-generation foundation model with transparent-image support and substantially faster inference for multi-reference editing.",
+      "refs": [
+        "2612.18943"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries",
+      "arxiv_id": "2612.23859",
+      "authors": [
+        "Chenghao Sun",
+        "Yingcheng Shi",
+        "Yongbin Li",
+        "Xinmin Liu",
+        "Yihong Dong",
+        "Jibao Xie",
+        "Xander Xu",
+        "Hu Wei",
+        "Shiwen Ni",
+        "Min Yang",
+        "Yu Ding"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group",
+        "Alibaba Token Hub , Alibaba Group"
+      ],
+      "problem": "Long-horizon software agents rely on context compaction, but sparse terminal rewards conflate pre-compaction history with later decisions, making outcome and efficiency credit hard to localize.",
+      "method": "Hinge treats compaction boundaries as comparison points, sampling alternative continuations from a shared pre-compaction history to separate credit for accumulated history from credit for subsequent decisions and to localize efficiency feedback.",
+      "key_result": "With Qwen3.5-9B and a 64k working context, Hinge achieves success rates of 37.66%, 52.40%, and 36.80% on SWE-rebench, SWE-bench Verified, and SWE-bench Multilingual, outperforming CompactionRL (PPO) and GRPO; on tasks solved by both Hinge and GRPO, it uses 30.7–39.1% fewer environment actions and 7.6–21.7% fewer generated tokens.",
+      "caveat": "Results are reported for a specific 9B model and 64k context on three software benchmarks; the abstract does not establish transfer to other model scales or domains.",
+      "why_it_matters": "It provides a principled way to assign credit across context compaction boundaries, improving both success and efficiency for long-horizon software agents.",
+      "refs": [
+        "2612.23859"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "BCA: Bidirectional Causal Attention",
+      "arxiv_id": "2612.22625",
+      "authors": [
+        "Bailin Wang",
+        "Chong Wang"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "Causal attention reuses a frozen KV cache efficiently, but earlier keys cannot absorb right context observed after them, limiting bidirectional decoding without re-encoding the prefix.",
+      "method": "Bidirectional Causal Attention (BCA) encodes each key's right context with segmental linear attention, uses attention folding to rewrite the right-context contribution as a query–key dot product, and keeps decoding append-only with dedicated kernels.",
+      "key_result": "On a compute-optimal ladder from 3e18 to 1e21 FLOPs, full attention needs 15–26% more compute to match BCA's loss; BCA also improves long-context performance on RULER up to 128K and mitigates the accuracy drop of standard causal attention on value-before-key retrieval.",
+      "caveat": "The abstract reports training-step comparability with dedicated kernels and specific compute and long-context evaluations; broader deployment and kernel availability are not established here.",
+      "why_it_matters": "It offers a native way to combine causal decoding efficiency with bidirectional context, with reported compute and long-context benefits.",
+      "refs": [
+        "2612.22625"
+      ]
+    },
+    {
+      "id": "08-paper",
+      "kind": "paper",
+      "rank": 8,
+      "title": "Near-Optimal Regret in U-Calibration for Every Proper Loss",
+      "arxiv_id": "2612.25866",
+      "authors": [
+        "Rafael Frongillo",
+        "Haipeng Luo",
+        "Nishant A. Mehta",
+        "Jon Schneider"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Research"
+      ],
+      "problem": "It is unknown whether a single online forecasting algorithm can achieve minimax optimal regret for every proper loss, partly because the minimax regret rate for an arbitrary proper loss was not known.",
+      "method": "The authors propose a single algorithm and provide a general characterization of minimax regret for an arbitrary proper loss, analyzing simultaneous regret across bounded and unbounded proper losses.",
+      "key_result": "The algorithm simultaneously achieves, up to a K log T factor where K is the number of labels, the optimal regret for every proper loss, and the gap can be removed in many common cases.",
+      "caveat": "The main guarantee includes a K log T factor in general; truly universal optimality is established only for the common loss classes where the gap is removed.",
+      "why_it_matters": "It advances U-calibration toward a single universally near-optimal forecasting algorithm and supplies a simple characterization of minimax regret for arbitrary proper losses.",
+      "refs": [
+        "2612.25866"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Adaptive training loops for agents: ArtRL rewrites tasks online, Cirrus-Search-35B synthesizes harder questions from its own searches, and Hinge localizes credit at compaction boundaries.",
+        "Exploiting failure and feedback at inference or training time: FLEx uses failed attempts in test-time search, while Hinge and ArtRL derive learning signals from where agents fail or stall.",
+        "Efficient long-context and long-horizon execution: BCA adds bidirectional context to causal attention, and Hinge targets efficient long-horizon software-agent rollouts.",
+        "Open foundation models and benchmarks: Qwen-Image-2.1 targets a general open image-generation model, while OpenPhysics-Bench provides verifier-backed evaluation of autonomous AI research."
+      ]
+    },
+    {
+      "id": "85-daily-continuity",
+      "kind": "continuity",
+      "title": "Daily-Edition Continuity",
+      "content": {
+        "summary": "The supplied rollup contains 1 daily edition(s), dated 2026-12-13. It covered 8 papers; none can be called recurring across multiple daily editions from this evidence, and no entry has more than one appearance. None of the papers selected for this weekly report overlaps the daily-edition list. Weekly ranking remains based on this week's evidence.",
+        "daily_entries": [
+          {
+            "arxiv_id": "2612.17180",
+            "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 1
+          },
+          {
+            "arxiv_id": "2612.16930",
+            "title": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 2
+          },
+          {
+            "arxiv_id": "2612.16593",
+            "title": "RRL-HOI: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 3
+          },
+          {
+            "arxiv_id": "2612.16144",
+            "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 4
+          },
+          {
+            "arxiv_id": "2612.15996",
+            "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 5
+          },
+          {
+            "arxiv_id": "2612.15966",
+            "title": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 6
+          },
+          {
+            "arxiv_id": "2612.15929",
+            "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 7
+          },
+          {
+            "arxiv_id": "2612.15729",
+            "title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
+            "appearances": 1,
+            "dates": [
+              "2026-12-13"
+            ],
+            "best_daily_rank": 8
+          }
+        ],
+        "recurring_entries": [],
+        "weekly_selected_overlap": []
+      }
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The strongest signals this week are in agent training and inference: adaptive task synthesis, failure-aware search, and compaction-aware credit assignment all report meaningful gains over fixed or naive baselines. Generative media and attention efficiency also advanced, with Qwen-Image-2.1 and BCA reporting concrete speed or compute benefits. Several headline numbers remain benchmark-specific or come from internal evaluations, so independent replication is still needed."
+    }
+  ]
+}

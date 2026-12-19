@@ -20,23 +20,23 @@
     "cs.BI",
     "physics.med-ph"
   ],
-  "generated_at": "2026-12-18T03:15:25Z",
+  "generated_at": "2026-12-19T03:11:07Z",
   "sources": {
     "arxiv": {
       "status": "ok",
-      "count": 8
+      "count": 16
     },
     "huggingface": {
       "status": "ok",
-      "count": 89
+      "count": 143
     },
     "hacker_news": {
       "status": "ok",
-      "count": 15
+      "count": 29
     },
     "arxiv_lookup": {
       "status": "ok",
-      "count": 101
+      "count": 167
     },
     "semantic_scholar": {
       "status": "error",
@@ -52,9 +52,42 @@
     "code_stars": 0.5,
     "cross_lists": 0.25
   },
-  "pool_size": 8,
+  "pool_size": 16,
   "with_attention": 0,
   "candidates": [
+    {
+      "arxiv_id": "2612.29218",
+      "version": "1",
+      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+      "authors": [
+        "Johan Fredin Haslum",
+        "Alán F. Muñoz",
+        "Cihan Ruan",
+        "Anne E. Carpenter",
+        "Shantanu Singh",
+        "Runxi Shen"
+      ],
+      "published": "2026-12-17T17:33:38Z",
+      "updated": "2026-12-17T17:33:38Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "q-bio.QM",
+        "q-bio.SC"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29218",
+      "comment": "42 pages, 10 figures, 15 tables. See https://github.com/carpenter-shen-lab/mislocus for the benchmark, https://github.com/carpenter-shen-lab/mislocus-paper for reproduction code, and https://huggingface.co/datasets/carpenter-shen-lab/MisLocus (https://doi.org/10.57967/hf/12509) for the dataset",
+      "abstract": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization, but benchmarking image representations for automated detection requires data for reference (healthy) proteins and their variants, with replicates that separate biological signal from technical variation. We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. It contains approximately 3.3 million single-cell images, covering 250 reference proteins and 1,291 variants, with experimental replicates spanning imaging wells, plates, and batches. We evaluate 19 image representations from five model families (CellProfiler, Cytoself, SubCell, MorphEM, and DINOv3), including handcrafted features, pretrained representations, and models retrained or fine-tuned on MisLocus, alongside four intensity and cell-count baselines. We assess representations along three complementary axes: detecting variant-induced mislocalizations, testing agreement between mislocalization scores and clinical pathogenicity, and organizing reference proteins by annotated subcellular localization. We find that n",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
     {
       "arxiv_id": "2612.28415",
       "version": "1",
@@ -87,6 +120,43 @@
       "score": 0.75,
       "score_components": {
         "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.29308",
+      "version": "1",
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+      "authors": [
+        "Xavier A Velez",
+        "Audrey Weigle",
+        "Qichen Li",
+        "Zuzana Koscova",
+        "Haoqi Sun",
+        "Shenghan Wen",
+        "Umakanth Katwa",
+        "Robert Thomas",
+        "Dennis Hwang",
+        "Lynn M Trotti",
+        "Emmanuel Mignot",
+        "Reza Sameni"
+      ],
+      "published": "2026-12-17T18:15:51Z",
+      "updated": "2026-12-17T18:15:51Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29308",
+      "comment": "",
+      "abstract": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evaluated using age-conditioned AUROC (AC-AUROC) on data from a held-out institution. Identical data and evaluation across teams enabled comparison of modeling choices. We analyzed 41 submissions by tracing training and inference code with large language model assistance and manual verification. A 26-item rubric captured architecture, training objectives, signal and annotation inputs, and demographics. A five-class architectural taxonomy explained 26% of performance-rank variance, and we profiled 700 library calls. Teams combining classical machine learning with custom neural networks, without pretrained foundation models, achieved the highest AC-AUROC (mean 0.70 vs. 0.61-0.65; FDR-adjusted q = 0.018). Custom representation learning had the strongest positive association with performance (FDR-a",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
       }
     },
     {
@@ -147,6 +217,88 @@
       }
     },
     {
+      "arxiv_id": "2612.29391",
+      "version": "1",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "authors": [
+        "Sai T. Reddy",
+        "Evangelos Stamkopoulos",
+        "Théo Schifferli",
+        "Thomas Bikias"
+      ],
+      "published": "2026-12-17T18:50:48Z",
+      "updated": "2026-12-17T18:50:48Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29391",
+      "comment": "Complete 1-to-1 bilingual code/molecular manuscript (Supplementary File S3) and code: [https://github.com/Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM) ; weights and 91.1M-variant benchmark: [https://huggingface.co/SFM-BIIE-ETHZ](https://huggingface.co/SFM-BIIE-ETHZ)",
+      "abstract": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational learning across 11,065 Python problems (verifier false-pass error <1%), 1.24M candidate programs, 78.2M single-token deep mutational scanning variants, and 12.9M combinatorial variants under cluster-disjoint splits. On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29045",
+      "version": "1",
+      "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+      "authors": [
+        "Maia S. Kapur",
+        "Bram Stone",
+        "Angela Cintolesi",
+        "Timothy Boe"
+      ],
+      "published": "2026-12-17T16:14:58Z",
+      "updated": "2026-12-17T16:14:58Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29045",
+      "comment": "35 pages, 4 figures, 1 table, and Supporting Information",
+      "abstract": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the field does not yet have diagnostics with known error rates for monitoring closed-loop experiments for batch effects, despite several common techniques for pre-processing plate data. We explore how batch effects, and standard ways of correcting for them, change outcomes in an AI-driven SDL, and the detection performance of 37 candidate diagnostics. We built a closed-loop simulator calibrated to published wet-lab data. We ran 27,000 campaigns crossing batch effect levels, pre-processing methods and learner-acquisition architectures including BacterAI and ART and scored diagnostic performance as well as total regret (missed discoveries versus a baseline). We found that data pre-processing methods impaired model accuracy and performance as much as the batch effect. For example, per-plate centering removed the batch effect but cost ART a fixed 19 percent of discoveries at every magnitude, inclu",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.28643",
+      "version": "1",
+      "title": "More molecules, less information?",
+      "authors": [
+        "William Bialek",
+        "Thomas Gregor"
+      ],
+      "published": "2026-12-17T13:22:15Z",
+      "updated": "2026-12-17T13:22:15Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN",
+        "physics.bio-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28643",
+      "comment": "5 pages, 3 figures",
+      "abstract": "Information flow through biochemical and genetic networks is limited by the small numbers of molecules involved. Extracting the maximum possible information from these few molecules requires ``matching'' between the distribution of inputs and the behavior of the network itself. If cells achieve the optimal match under natural conditions, artificially increasing the number of molecules at the input can decrease information transmission even though the system should be less noisy. Calculations in a simple model suggest that this counterintuitive effect is small but observable.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
       "arxiv_id": "2612.28193",
       "version": "1",
       "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
@@ -171,6 +323,99 @@
       "score_components": {
         "cross_lists": 0.25
       }
+    },
+    {
+      "arxiv_id": "2612.29091",
+      "version": "1",
+      "title": "An AI-Based Simulator for Radiotherapy Plan Review Training: Development and International Validation Study",
+      "authors": [
+        "Skylar S. Gay",
+        "Tucker J. Netherton",
+        "Angela Giselvania",
+        "J. Garin D. L. Linggo",
+        "Kartika Erida Brohet",
+        "Jeannete Parkes",
+        "Henriette Burger",
+        "Christoph Trauernicht",
+        "Nanette Joubert",
+        "Zhiqian H. Yu",
+        "Anuja Jhingran",
+        "Beth M. Beadle"
+      ],
+      "published": "2026-12-17T16:37:40Z",
+      "updated": "2026-12-17T16:37:40Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29091",
+      "comment": "20 pages, 5 figures, 6 tables",
+      "abstract": "Purpose: Rising global demand for radiotherapy requires substantially more trained clinicians. However, traditional clinic-based education is difficult to scale because it relies on one-to-one supervision and coordinating busy clinical schedules, and may offer limited case diversity and delayed feedback. To address these challenges, we developed and evaluated a web-based, artificial intelligence (AI)-driven simulator for interactive, deliberate practice in radiotherapy plan-quality review. Methods and Materials: In a two-phase educational study, the platform dynamically simulated suboptimal head and neck (HN) and gynecological (GYN) radiotherapy plans, which users reviewed and iteratively improved using natural-language directives. Phase 1 evaluated 16 local clinical physicists and radiation therapists over one week. Phase 2 enrolled 61 international radiation oncology residents over one month. The primary educational outcome was paired change in plan-review assessment scores from baseline to follow-up. Secondary outcomes included self-reported confidence and usability. Results: Among users who completed training, local participants' mean scores increased by 17.5 percentage points ",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.28900",
+      "version": "1",
+      "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+      "authors": [
+        "Latent Labs Team",
+        "Daniella Pretorius",
+        "Simon Mathis",
+        "Rebecca Bartke-Croughan",
+        "Amir Motmaen",
+        "Bridget Li",
+        "Rokas Elijošius",
+        "James Vuckovic",
+        "Jonathan Crabbé",
+        "Henry Kenlay",
+        "Prasanth Kumar",
+        "Akshay Subramanian"
+      ],
+      "published": "2026-12-17T15:17:04Z",
+      "updated": "2026-12-17T15:17:04Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28900",
+      "comment": "Includes supplementary information with 15 supplementary figures",
+      "abstract": "Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibitors. Designed antibodies to a KRAS G12V peptide-MHC complex enable T-cell-mediated killing of cells displaying the cancer-associated peptide at picomolar concentrations while sparing those displaying the wild-type peptide, which differs by only a single amino acid. Forty bispecific constructs assembled from independently designed binding regions engage both targets simultaneously across three bispecific architectures and without further optimization. These advances reflect Latent-X3's design precision and reliability, demonstrated further by selective binding across seven targets, three experimental structures matching the designed antibody",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.28727",
+      "version": "1",
+      "title": "A reference-guided dose prediction method modeling trade-off variation: proof-of-concept study in prostate volumetric-modulated arc therapy",
+      "authors": [
+        "Lin Ma",
+        "Huan Amanda Liu",
+        "Pragalv Karki",
+        "Andrew Foong",
+        "Mingli Chen",
+        "Weiguo Lu"
+      ],
+      "published": "2026-12-17T14:07:06Z",
+      "updated": "2026-12-17T14:07:06Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28727",
+      "comment": "",
+      "abstract": "Reference-guided dose-volume histogram prediction can model trade-off variation using historical plans, but extending this concept to spatial dose distributions requires learning trade-off information from anatomy and dose images. We developed DeepTuning, in which a prior encoder processes contours to generate anatomical features and a population-average trade-off representation, while a posterior encoder processes contours and dose to derive a dose-specific representation. Their difference defines a reference-derived trade-off displacement that guides dose prediction for a new patient. The two-dimensional model was trained and evaluated on 99 prostate volumetric-modulated arc therapy cases, each with pro-conformal and pro-sparing plans. Feature displacements from one reference case guided predictions for 31 test patients. Posterior reconstruction evaluated feature learning, direct application assessed trade-off guidance, surface fitting to ground truth measured prediction accuracy, and reference-patch translations tested positional sensitivity. Posterior reconstruction achieved cohort-mean 2 mm/2% gamma passing rates of 96.8% and 96.1%. Direct application produced mean in-field re",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
     },
     {
       "arxiv_id": "2612.28021",

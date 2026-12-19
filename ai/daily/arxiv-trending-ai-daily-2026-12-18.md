@@ -1,83 +1,154 @@
-# AI | arXiv announcement batch 2026-12-18 — 5 notable recent papers
+# AI | arXiv announcement batch 2026-12-18 — 12 inferred-trending papers
 
-The strongest shared thread is better auditing of agent decisions and behavior over time, alongside work on audio-based decisions and compute-aware inference. We’ll start with evaluation, then look at fairness, privacy-aware learning, and agent efficiency. Global caveat: arXiv has no official trending chart, so this ordering is inferred from sparse signals—only cross-list breadth distinguished these candidates, with no matched external-attention signals and limited citation evidence for very recent papers.
+The strongest pattern today is embodied AI moving toward tougher evaluations of persistent worlds and real interaction, alongside practical work on agents that act more cheaply or locally. We’ll look at world and robot benchmarks, then agent systems, on-device inference, and faster visual/action generation. Global caveat: arXiv has no official trending chart; this is an inferred ordering from corroborated attention signals, with limited citation evidence for very recent papers.
 
 ## Top papers (ranked)
 
-### 1. [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](https://arxiv.org/abs/2612.27710)
-- **Abstract:** The authors audit 44 clinical-agent benchmarks with two LLM coders and find that coder-to-coder agreement exceeds agreement with published expert labels, while agent-specific checklist items lack expert labels.
-- **Authors:** Rohith Reddy Bellibatlu, Manpreet Singh, Rahul Joshi
-- **arXiv:** `2612.27710v1` (published 2026-12-17T01:06:13Z; categories: `cs.CL`, `cs.AI`, `cs.CY`, `cs.DL`, `cs.LG`)
-- **Evidence for ranking:** Signal score 1.00; its only score component was cross-list breadth 1.00 (four cross-lists), the largest in the candidate pool.
-- **Claimed contribution:** The authors present MedAgentCheck and compare two LLM coders’ scores with published expert labels on identical benchmark-item cells; they recommend external-reference checks for LLM-assisted benchmark audits.
-- **Caveat:** The authors call MedAgentCheck exploratory, say its screening utility is unestablished, and note that agent-specific items have no expert labels.
+### 1. [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238)
+- **Abstract:** WorldAtlas unifies evaluation of persistent world-generation systems across image, video, 3D/4D, and interactive paradigms using 5,000 world specifications and tests for quality, consistency, physical plausibility, control, and memory.
+- **Authors:** Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang et al.
+- **arXiv:** `2612.29238v1` (published 2026-12-17T17:43:42Z; categories: `cs.CV`)
+- **Evidence for ranking:** Hugging Face Papers lists 56 upvotes and 1 comment; the associated code repository lists 175 GitHub stars. Collector score 14.714 (weighted components: HF upvotes 12.129 + code stars 2.585), highest among candidates with attention in this batch. [HF Papers](https://huggingface.co/papers/2612.29238) · [code](https://github.com/OpenEnvision/WorldAtlas)
+- **Claimed contribution:** The authors introduce a shared next-state protocol and audited metrics for comparing 44 models/variants across world-generation interfaces (arXiv abstract and paper, Sections 1 and 5).
+- **Caveat:** The authors warn that proxy inputs for unsupported native controls can constrain what a system can express, so results under those substitutions reflect interface limits as well as generation capability (paper, benchmark protocol).
 - **Announcement type:** new submission, announcement-batch date 2026-12-18
-- **Themes:** Evaluation & benchmarks; Safety & alignment
+- **Themes:** Evaluation & benchmarks; Multimodal & vision-language
 
-### 2. [FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems](https://arxiv.org/abs/2612.28372)
-- **Abstract:** FAIR-ALLOC tracks resource-allocation decisions across feedback-driven trajectories and reports that stable total transfers can conceal recipient-level redistribution, while no tested agent configuration guarantees that prompted fairness priorities persist.
-- **Authors:** Mingjie Bi, Haiyan Feng, Yuqiao Du, Huacong Tang, Junjie Liao et al.
-- **arXiv:** `2612.28372v1` (published 2026-12-17T10:45:54Z; categories: `cs.MA`, `cs.AI`, `cs.CL`, `cs.CY`)
-- **Evidence for ranking:** Signal score 0.75, entirely from cross-list breadth (three cross-lists); newest submission among papers tied at this score.
-- **Claimed contribution:** The authors introduce a paired-game, trajectory-level audit that separates allocation plans, recipient acceptance, redistribution, and moral-profile fidelity across five backbones and four agent architectures.
-- **Caveat:** The authors state that the two games are controlled abstractions, LLM-generated stakeholder scores do not represent affected populations, and the results support diagnostics rather than real-world moral ranking.
-- **Announcement type:** new submission, announcement-batch date 2026-12-18
-- **Themes:** Agents & reasoning; Safety & alignment; Evaluation & benchmarks
-
-### 3. [A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions](https://arxiv.org/abs/2612.28113)
-- **Abstract:** The paper gives an online expert-advice algorithm that achieves near-optimal regret with only polylogarithmically many expert subscriptions against oblivious adversaries, and derives related differential-privacy guarantees.
-- **Authors:** Hilal Asi, Vitaly Feldman, Satyen Kale, Tomer Koren, Mihir Singhal, Kunal Talwar
-- **arXiv:** `2612.28113v1` (published 2026-12-17T07:47:07Z; categories: `cs.LG`, `cs.CR`, `cs.DS`, `math.OC`)
-- **Evidence for ranking:** Signal score 0.75, entirely from cross-list breadth (three cross-lists); second-newest submission among the papers tied at this score.
-- **Claimed contribution:** The authors prove polylogarithmically many subscriptions suffice for near-optimal regret against oblivious adversaries, give a lower bound, and apply the result to private online prediction and fixed-dimensional online convex optimization.
-- **Caveat:** The guarantees assume an oblivious adversary; the authors show adaptive adversaries can require linearly many subscriptions, and their convex-optimization reduction has a large polynomial dependence on dimension and running time.
-- **Announcement type:** new submission, announcement-batch date 2026-12-18
-- **Themes:** Training & adaptation; Safety & alignment
-
-### 4. [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106)
-- **Abstract:** DECIDE uses 570 production AI-human call recordings to build 4,867 questions for audio-based decisions such as intent, routing, tool choice, turn-taking, and voice properties, then evaluates 25 audio and transcript models on accuracy, latency, and cost.
-- **Authors:** Harsh Pare, Naman Jain, Jayakrishna Sahit Patnala, Sachin Kumar Singh, Siddharth Batra
-- **arXiv:** `2612.28106v1` (published 2026-12-17T07:40:36Z; categories: `cs.AI`, `cs.CL`, `cs.LG`, `cs.SD`)
-- **Evidence for ranking:** Signal score 0.75, entirely from cross-list breadth (three cross-lists); third-newest submission among the papers tied at this score.
-- **Claimed contribution:** The authors introduce an audio-decision benchmark and DECIDE Balance Score (DBS), combining accuracy, latency, and run cost for voice-agent decisions.
-- **Caveat:** The full dataset and original recordings remain private under deployment agreements; reproducibility is limited to a public sample and hosted evaluation.
-- **Announcement type:** new submission, announcement-batch date 2026-12-18
-- **Themes:** Multimodal & vision-language; Evaluation & benchmarks; Agents & reasoning
-
-### 5. [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](https://arxiv.org/abs/2612.28038)
-- **Abstract:** The authors model context eviction as a cache-aware rent-or-buy problem and propose LazySweep, which stays within 6.8% of the hindsight-optimal schedule across 7,215 sessions and seven price ratios, with five preregistered live SWE-bench runs.
-- **Authors:** Haoxuan Jia, Yingguang Yang, Yang Liu, Shang Luo, Chenhao Wu et al.
-- **arXiv:** `2612.28038v1` (published 2026-12-17T06:49:19Z; categories: `cs.CL`, `cs.AI`, `cs.DS`, `cs.LG`)
-- **Evidence for ranking:** Signal score 0.75, entirely from cross-list breadth (three cross-lists); oldest submission among the papers tied at this score.
-- **Claimed contribution:** The authors separate identifying dead context from deciding when to remove it, prove a competitive bound for LazySweep, and report near-optimal schedules across replayed sessions and a small live-agent evaluation.
-- **Caveat:** The live-agent result comprises five preregistered runs; the reported performance evidence is bounded to the tested sessions, price ratios, and SWE-bench setup.
+### 2. [ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://arxiv.org/abs/2612.29160)
+- **Abstract:** ESPA combines hierarchical expert caching, incremental context reuse, bounded search, and sandboxed authorization to run very large models locally, reporting a 1.6T-parameter model on a 24-GB-GPU laptop and a 748B model on a 12-GB phone.
+- **Authors:** Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu, Yufan Deng et al.
+- **arXiv:** `2612.29160v1` (published 2026-12-17T17:08:15Z; categories: `cs.AI`)
+- **Evidence for ranking:** Hugging Face Papers lists 63 upvotes and 1 comment; the collector records 20 GitHub stars. Collector score 13.999 (weighted components: HF upvotes 12.477 + code stars 1.522). [HF Papers](https://huggingface.co/papers/2612.29160)
+- **Claimed contribution:** The authors propose an on-device assistant stack that reduces redundant model, context, and retrieval data movement while restricting sensitive-data access to user-authorized operations (arXiv abstract and paper, Sections 1 and 5).
+- **Caveat:** The authors state that the evaluation does not measure answer correctness from retrieved passages, subsequent full-page fetches, or end-to-end model-in-the-loop latency; passage selection is lexical and search latency depends on external engines (paper, Limitations).
 - **Announcement type:** new submission, announcement-batch date 2026-12-18
 - **Themes:** Efficient inference & systems; Agents & reasoning
 
+### 3. [ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817)
+- **Abstract:** ARC-AGI-3D benchmarks abstract-goal task execution across 12 scenes and 48 tasks, reporting a top-agent solve rate of 45.8% versus 88.1% for human participants and only 4/240 emergency successes.
+- **Authors:** Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao et al.
+- **arXiv:** `2612.28817v1` (published 2026-12-17T14:40:56Z; categories: `cs.RO`, `cs.AI`)
+- **Evidence for ranking:** Hugging Face Papers lists 71 upvotes and 1 comment; the candidate is cross-listed in cs.AI and the collector records 4 GitHub stars. Collector score 13.885 (weighted components: HF upvotes 12.830 + code stars 0.805 + cross-list 0.250). [HF Papers](https://huggingface.co/papers/2612.28817) · [benchmark](https://www.cardinal-agi.com/benchmark/arc-agi-3d)
+- **Claimed contribution:** The authors provide matched standard/abstract prompts and high-level/native control tracks to test rule discovery, planning, memory, transfer, and emergency response in simulated 3D environments (arXiv abstract and paper, Sections 1 and 5).
+- **Caveat:** The authors used one public seed for the costly High-Level evaluation; the Native track currently demonstrates privileged-state replay rather than autonomous observation-only visuomotor benchmarking (paper, Limitations and outlook).
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Evaluation & benchmarks; Robotics & control
+
+### 4. [Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132)
+- **Abstract:** Recurva formalizes recursive self-improvement as nested, auditable improvement loops with separated visible feedback and sealed evaluation, and its Harness² case study improves CyberGym reproduction from 28.47% to 42.87% but shows no significant gain on Harvey LAB.
+- **Authors:** Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan, Zhuang Yu et al.
+- **arXiv:** `2612.29132v1` (published 2026-12-17T16:56:37Z; categories: `cs.CL`)
+- **Evidence for ranking:** Hugging Face Papers lists 47 upvotes and 1 comment; the collector records 32 GitHub stars. Collector score 13.362 (weighted components: HF upvotes 11.614 + code stars 1.748). [HF Papers](https://huggingface.co/papers/2612.29132)
+- **Claimed contribution:** The authors contribute an algorithm-independent protocol with modular loop layers, held-out evaluation, hierarchical resource accounting, immutable snapshots, and persistent logs for testing whether an improver itself improves (arXiv abstract).
+- **Caveat:** In the reported Harvey LAB case, objective online feedback is absent and baseline headroom is scarce; the authors also observe that inner-loop updates can overfit visible feedback without held-out generalization (arXiv abstract).
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Agents & reasoning; Evaluation & benchmarks
+
+### 5. [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)
+- **Abstract:** PEAR-Go trains robot-use agents with verifiable atomic tasks and a thinking-allowance reward, then drops completed subtask context; the authors report lower training and inference costs with higher LIBERO and zero-shot RoboLab success.
+- **Authors:** Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang
+- **arXiv:** `2612.29072v1` (published 2026-12-17T16:26:37Z; categories: `cs.RO`)
+- **Evidence for ranking:** Hugging Face Papers lists 40 upvotes and 2 comments; the collector records 50 GitHub stars. Collector score 13.107 (weighted components: HF upvotes 11.141 + code stars 1.966). [HF Papers](https://huggingface.co/papers/2612.29072) · [code](https://github.com/czg1225/PEAR-Go)
+- **Claimed contribution:** The authors propose Atomic-Task Training, Thinking Allowance Reward, and Action-aware Context Dropping to reduce robot-agent training and inference costs (arXiv abstract).
+- **Caveat:** The reported evidence is limited to LIBERO and zero-shot RoboLab; the abstract does not report deployment on physical robots, and the arXiv comment labels the work in progress.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Robotics & control; Training & adaptation; Efficient inference & systems
+
+### 6. [COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://arxiv.org/abs/2612.27404)
+- **Abstract:** COOK-E evaluates long-horizon human–robot kitchen collaboration and reports that robot-human teams underperform humans working alone on average, with manipulation errors, planning gaps, and inference latency compounding.
+- **Authors:** Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim, Junsu Kim et al.
+- **arXiv:** `2612.27404v1` (published 2026-12-16T19:04:53Z; categories: `cs.RO`)
+- **Evidence for ranking:** Hugging Face Papers lists 47 upvotes and 2 comments; the collector records 17 GitHub stars. Collector score 13.059 (weighted components: HF upvotes 11.614 + code stars 1.445). [HF Papers](https://huggingface.co/papers/2612.27404) · [project](https://worv-ai.github.io/COOK-E/)
+- **Claimed contribution:** The authors introduce five collaborative kitchen tasks and an adaptive VLM-based partner, measuring completion, team efficiency, human burden, delayed time, robot contribution, and response (arXiv abstract).
+- **Caveat:** The benchmark covers five kitchen tasks and uses an adaptive VLM/state-engine partner; the results do not establish performance across the broader range of human-robot collaboration settings.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Robotics & control; Evaluation & benchmarks
+
+### 7. [AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://arxiv.org/abs/2612.29408)
+- **Abstract:** AutoCV-Bench tests whether frontier models can build deployable vision systems across 46 application problems; results reach human references on average but vary by agent setup, and hidden shifts, noisy labels, and multi-model pipelines remain difficult.
+- **Authors:** Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria, Diaa Addeen Abuhani et al.
+- **arXiv:** `2612.29408v1` (published 2026-12-17T18:54:49Z; categories: `cs.CV`)
+- **Evidence for ranking:** Hugging Face Papers lists 39 upvotes and 2 comments; the collector records 32 GitHub stars. Collector score 12.815 (weighted components: HF upvotes 11.067 + code stars 1.748). [HF Papers](https://huggingface.co/papers/2612.29408)
+- **Claimed contribution:** The authors compare end-to-end Independent CV Agents with models guiding a fixed coding agent, using six domains, expert references, and compute budgets (arXiv abstract).
+- **Caveat:** The authors report that performance depends on problem formulation, visual representation, spatial decomposition, and adaptation; the benchmark results do not imply reliable autonomous vision engineering under hidden shifts or noisy labels.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Agents & reasoning; Evaluation & benchmarks; Multimodal & vision-language
+
+### 8. [Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://arxiv.org/abs/2612.29005)
+- **Abstract:** Agentic Behavioral Perception frames dyadic nonverbal analysis as active investigation and reports that co-evolved concise guidelines and tools improve discovery and attribution on held-out dialogues, while broad shift discovery and tight-budget salience ranking remain unresolved.
+- **Authors:** Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang
+- **arXiv:** `2612.29005v1` (published 2026-12-17T15:58:28Z; categories: `cs.CL`, `cs.CV`)
+- **Evidence for ranking:** Hugging Face Papers lists 39 upvotes and 1 comment; the paper is cross-listed in cs.CV and the collector records 5 GitHub stars. Collector score 12.213 (weighted components: HF upvotes 11.067 + code stars 0.896 + cross-list 0.250). [HF Papers](https://huggingface.co/papers/2612.29005) · [project](https://junjie-chen.info/agentic-behavioral-perception)
+- **Claimed contribution:** The authors release DyadKit and SubtleLens and study cross-family transfer of evolved multimodal extraction and query harnesses (arXiv abstract).
+- **Caveat:** The authors explicitly leave broad shift discovery and salience ranking under tight budgets unresolved; their evidence is based on held-out dialogues and tested model families.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Agents & reasoning; Multimodal & vision-language; Evaluation & benchmarks
+
+### 9. [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)
+- **Abstract:** The author argues that machine-learning education should shift emphasis from producing analyses toward judging them, drawing on a census of 224 introductory AI/ML modules at 134 German public institutions.
+- **Authors:** Jörg Frochte
+- **arXiv:** `2612.28743v1` (published 2026-12-17T14:12:56Z; categories: `cs.CY`, `cs.LG`)
+- **Evidence for ranking:** Hacker News listed the paper at 60 points and 60 comments; it is cross-listed in cs.LG. Collector score 10.527 (weighted components: HN points 6.166 + HN comments 4.111 + cross-list 0.250). This is the strongest discussion-based signal among the selected entries. [Hacker News](https://news.ycombinator.com/item?id=50948271)
+- **Claimed contribution:** The author documents how pre-agent course handbooks assess interpretation, baselines, and practical work, and proposes principles for practical assessment when students can use agents (arXiv abstract).
+- **Caveat:** The census is a snapshot of publicly documented introductory modules at German public institutions before agents became available; it is not a representative survey of all countries, institutions, or current curricula.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Evaluation & benchmarks; Training & adaptation
+
+### 10. [StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://arxiv.org/abs/2612.29130)
+- **Abstract:** StereoGraft converts frozen text-to-video generators into stereo video generators by depth-guided branching and periodic view alignment, reporting improved stereo quality on Wan 2.1 and faster generation than the closest training-free baseline.
+- **Authors:** Israel Ben David, Noam Issachar, Matan Levy, Dani Lischinski
+- **arXiv:** `2612.29130v1` (published 2026-12-17T16:53:57Z; categories: `cs.CV`)
+- **Evidence for ranking:** Hugging Face Papers lists 19 upvotes and 1 comment; the collector records 16 GitHub stars. Collector score 10.404 (weighted components: HF upvotes 8.987 + code stars 1.417). [HF Papers](https://huggingface.co/papers/2612.29130) · [project](https://www.ibendavid.com/stereograft/)
+- **Claimed contribution:** The authors introduce a donor-chain sampling mechanism for shared surfaces and disoccluded regions and also apply it to video-to-stereo conversion (arXiv abstract).
+- **Caveat:** Evaluation spans two video backbones, Wan 2.1 and LTX-2.3; the abstract does not establish generality across a wider range of generators or stereo displays.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Multimodal & vision-language; Efficient inference & systems
+
+### 11. [DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)
+- **Abstract:** DirectAct replaces iterative denoising with direct single-pass action-chunk prediction and reports near-baseline control success across two model settings, including four real-world Franka tasks, while accelerating the action expert 7.74–9.47×.
+- **Authors:** Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong, Bin Xiao et al.
+- **arXiv:** `2612.29037v1` (published 2026-12-17T16:11:43Z; categories: `cs.RO`, `cs.LG`)
+- **Evidence for ranking:** Hugging Face Papers lists 18 upvotes and 1 comment; the paper is cross-listed in cs.LG and the collector records 12 GitHub stars. Collector score 10.365 (weighted components: HF upvotes 8.833 + code stars 1.282 + cross-list 0.250). [HF Papers](https://huggingface.co/papers/2612.29037) · [code](https://github.com/iPPLab/DirectAct)
+- **Claimed contribution:** The authors directly supervise full action chunks while preserving the conditioning backbone and action-expert architecture, avoiding noise sampling, velocity integration, and teacher distillation (arXiv abstract).
+- **Caveat:** Results cover two model architectures and a bounded set of simulated benchmarks plus four Franka tasks; broader robot and task generality remains to be tested.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Robotics & control; Efficient inference & systems
+
+### 12. [EMCoP: Efficient Multi-Task Cooperative Perception](https://arxiv.org/abs/2612.29142)
+- **Abstract:** EMCoP uses one reinforcement-learning policy to coordinate feature sharing across cooperative-perception tasks, reporting up to 73% less communication than full sharing in V2X-Sim cooperative driving.
+- **Authors:** Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy
+- **arXiv:** `2612.29142v1` (published 2026-12-17T17:01:25Z; categories: `cs.CV`, `cs.LG`, `cs.RO`)
+- **Evidence for ranking:** Hugging Face Papers lists 15 upvotes and 1 comment; the paper is cross-listed in cs.LG and cs.RO and the collector records 8 GitHub stars. Collector score 9.917 (weighted components: HF upvotes 8.318 + code stars 1.099 + cross-lists 0.500). [HF Papers](https://huggingface.co/papers/2612.29142)
+- **Claimed contribution:** The authors optimize communication jointly across tasks according to downstream path errors and collisions, reusing recently received information when it remains sufficient (arXiv abstract).
+- **Caveat:** The abstract reports cooperative-driving experiments on V2X-Sim; it does not establish performance in real-world deployments or other cooperative-perception domains.
+- **Announcement type:** new submission, announcement-batch date 2026-12-18
+- **Themes:** Robotics & control; Efficient inference & systems
+
 ## Trending Research Themes
 
-- **Evaluation is moving from endpoint scores toward evidence and trajectories.** The medical-benchmark audit checks coder scores against expert labels and documentary evidence (#1); FAIR-ALLOC tracks who receives resources as feedback changes decisions (#2); DECIDE evaluates decisions inside audio calls rather than only text transcripts (#4). This is a recurring methodological emphasis in this selected set, not evidence of a field-wide breakthrough.
-- **Agent performance is being treated as a system property.** FAIR-ALLOC varies backbone, architecture, memory, and feedback (#2); DECIDE includes audio, conversation state, latency, and cost (#4); Mark Now, Sweep Later studies how cache behavior changes agent context-management costs (#5).
-- **Resource budgets are explicit at both algorithm and runtime levels.** A Few Experts Suffice reduces the number of distinct experts used while retaining regret guarantees under stated assumptions (#3); LazySweep balances cache-read rent against recomputation cost (#5). These are distinct theoretical and systems methods, not one unified approach.
-- **The selected five span cs.CL (two primary categories), cs.MA, cs.AI, and cs.LG; the full candidate pool was larger in cs.AI and cs.LG.** In the 352-candidate pool, category memberships overlap: cs.AI 78, cs.LG 73, cs.CV 39, cs.CL 34, cs.RO 18, stat.ML 12, cs.MA 7, and cs.NE 1.
+- **Embodied evaluation is expanding beyond success-at-one-task.** WorldAtlas tests consistency and controllability over time; ARC-AGI-3D tests abstract goals, transfer, and emergencies; COOK-E measures collaboration and human burden. These works expose different gaps rather than establishing one shared benchmark standard.
+- **Agents are increasingly treated as complete, inspectable systems.** Recurva isolates whether an improvement loop generalizes; AutoCV-Bench tests agents building vision pipelines; Agentic Behavioral Perception evolves the tools and guidelines used to inspect dyadic behavior. The methodological shift is toward auditing the harness and evidence path, not just final answer accuracy.
+- **Efficiency is being optimized at multiple layers.** ESPA targets memory movement, context reuse, and retrieval; PEAR-Go cuts robot-agent training and context costs; DirectAct removes iterative action denoising; StereoGraft branches stereo views during generation; EMCoP budgets inter-agent communication. These are distinct approaches with task-specific evidence.
+- **Category concentration is visible in this inferred top 12:** four papers have primary category `cs.RO`, four `cs.CV`, two `cs.CL`, one `cs.AI`, and one `cs.CY` (cross-listed in `cs.LG`). This is the selected ranking, not the category distribution of all 679 candidates. The ML-education paper is an isolated but strongly discussed cross-listed contribution, not evidence of a general curriculum trend.
 
 ## Open Problems and Research Directions
 
-- **LLM-based benchmark coders may agree with each other without matching expert judgments.** The audit's agent-specific checklist items lack expert labels, and the authors say the screening utility is unestablished (#1). A useful follow-up is a preregistered, independently scored set of clinical-agent benchmarks with shared evidence packets and expert labels for agent-specific items.
-- **Fairness signals can be incomplete or proxy-based.** FAIR-ALLOC's controlled games omit institutions and affected populations; its LLM-generated stakeholder scores are not population judgments (#2). Extend the tests with domain-specific allocation rules, affected-party participation, and real institutional review before using such measures in consequential settings.
-- **Voice-agent evaluation faces a reproducibility boundary.** DECIDE's full call dataset is private (#4). A privacy-preserving, independently reproducible evaluation set—or secure multi-party benchmark access—could test whether reported accuracy/latency trade-offs generalize across languages, domains, and deployment conditions.
-- **Online-learning guarantees leave quantitative gaps.** The authors leave open whether the subscription bound can avoid dependence on the horizon and whether polylogarithmic regret overhead can be removed; their adaptive-adversary result is substantially harder (#3). Follow-up theory could sharpen these bounds and test intermediate adversary models.
-- **Cache-aware context eviction needs broader live-system evidence.** LazySweep's live result is based on five runs (#5). Replicate over more agents and tasks, vary cache prices and tool-result lifetimes, and compare against adaptive baselines to test whether replay gains transfer to deployed workloads.
+- **Open problem — robust, comparable embodied evaluation:** WorldAtlas finds persistent mismatches between visual quality and world consistency, while proxy controls can confound generation ability with interface limits; ARC-AGI-3D reports a single public seed and lacks autonomous observation-only Native-track evaluation. **Research direction —** test multi-seed, held-out control tasks across native and proxy interfaces, reporting both interface coverage and long-horizon physical/causal consistency (WorldAtlas; ARC-AGI-3D).
+- **Open problem — system-level evidence for personal agents:** ESPA’s evaluation does not establish retrieved-answer correctness or model-in-the-loop latency. **Research direction —** measure end-to-end task success, tool calls, network delay, authorization behavior, and recovery under realistic user-approved workflows (ESPA).
+- **Open problem — self-improvement can overfit visible feedback:** Recurva reports no significant gain in a setting without objective online feedback and observes inner-loop overfitting; Agentic Behavioral Perception leaves broad shift discovery and tight-budget salience ranking open. **Research direction —** build held-out task suites with calibrated feedback and test transfer across model families, tasks, budgets, and changing environments (Recurva; Agentic Behavioral Perception).
+- **Open problem — robot efficiency results remain task-bounded:** PEAR-Go, DirectAct, and EMCoP report gains on specific simulation suites, model architectures, or a small physical-robot evaluation. **Research direction —** replicate with more robot embodiments and tasks, physical deployment, and matched compute/communication budgets (PEAR-Go; DirectAct; EMCoP).
+- **Open problem — autonomous specialist construction remains brittle:** AutoCV-Bench identifies hidden distribution shifts, noisy labels, and trained multi-model pipelines as difficult; COOK-E finds that manipulation, planning, and latency failures compound in collaboration. **Research direction —** test joint robustness and recovery protocols under distribution shift, human interruptions, and time pressure rather than scoring only completed tasks (AutoCV-Bench; COOK-E).
 
 ## Takeaway
 
-Today's evidence favors a cautious read: the most salient common thread in this set is measuring how agent decisions are formed, supported, revised, and paid for—not a single new model architecture. Because the available ranking signal is cross-list breadth rather than observed external attention, treat the ordering as a way to prioritize reading, not as a popularity chart.
+The strongest signal today is not a single new model family but a cluster of work making agentic and embodied systems measurable, controllable, and more efficient. The attention evidence favors this reading, but the ranking is a short-window proxy: benchmark results, system claims, and cross-domain transfer still need independent replication.
 
 ## Method and sources
 
-- **Window:** 2026-12-16 19:00:00 UTC through 2026-12-17 19:00:00 UTC; arXiv announcement batch issued 2026-12-18 01:00:00 UTC. Snapshot time: 2026-12-18 03:12:46 UTC. This is today's batch, not a prior batch.
-- **Corpus:** `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, and `cs.MA`; candidate pool 352 records spanning all eight categories. Category membership counts overlap for cross-listed papers.
-- **Signals:** `/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-18.signals.json`. The collector's refreshed run found 0 candidates with external attention signals. Hugging Face (88 records) and Hacker News (15) collection completed, but no candidate matched an attention signal; scores for the ranked entries came only from cross-list breadth (weight 0.25 per cross-list in the collector, with log-damped scoring). A zero score means no external attention was found, not that a paper is unimportant. Semantic Scholar was unavailable in the refreshed run (HTTP 429), so citation counts were not available. The originally supplied snapshot had an arXiv 429 and an empty pool; refreshing succeeded for arXiv (352 records).
-- **Ranking:** inferred, not official; score descending, then first-submission timestamp for ties. No social signal or citation count is presented as popularity. The five selected papers' arXiv abstract pages are linked above; full text was also checked for the top three where available.
-- **arXiv query:** `cat:cs.AI OR cat:cs.LG OR cat:stat.ML OR cat:cs.CL OR cat:cs.CV OR cat:cs.RO OR cat:cs.NE OR cat:cs.MA`, sorted by submitted date descending.
+- **Window:** 2026-12-16 19:00:00 UTC through 2026-12-17 19:00:00 UTC; announcement batch issued 2026-12-18 01:00:00 UTC. The report snapshot is 2026-12-19 03:08:53 UTC. Since the current date is Saturday, 2026-12-19, this daily report uses the prior announcement batch dated 2026-12-18.
+- **Corpus:** `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, and `cs.MA`; the supplied collector covered 679 candidates, with 38 carrying detected attention signals.
+- **Signals:** Primary ranking evidence is `/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-18.signals.json`. Candidates are ordered by its transparent score, with HF upvotes weighted 3.0, Hacker News points 1.5, HN comments 1.0, Semantic Scholar citations 2.0, influential citations 1.0, code stars 0.5, and cross-lists 0.25. Each entry reports the actual attention values and score used; a zero score would mean no detected external attention, not that a paper is unimportant. Hugging Face collection (143 records), Hacker News collection (29), arXiv lookup (129), and the arXiv pool (679) were available. Semantic Scholar was unavailable in this snapshot (HTTP 429), so no citation totals or velocity were used.
+- **Ranking interpretation:** The order is inferred, not official; arXiv has no official trending chart. It is not a most-read or most-downloaded ranking. Signal values are snapshot totals, not gains during the announcement window.
+- **arXiv category query:** `cat:cs.AI OR cat:cs.LG OR cat:stat.ML OR cat:cs.CL OR cat:cs.CV OR cat:cs.RO OR cat:cs.NE OR cat:cs.MA`, sorted by submitted date descending.
+- **Verification:** Each of the 12 selected entries was checked against its arXiv abstract page. The introductions/results/limitations of the top three PDFs were also read. Cross-listing and new-submission dates are taken from their arXiv pages and the supplied collector metadata.
 - **Core category pages:** [cs.AI](https://arxiv.org/list/cs.AI/recent), [cs.LG](https://arxiv.org/list/cs.LG/recent), [stat.ML](https://arxiv.org/list/stat.ML/recent), [cs.CL](https://arxiv.org/list/cs.CL/recent), [cs.CV](https://arxiv.org/list/cs.CV/recent), [cs.RO](https://arxiv.org/list/cs.RO/recent), [cs.NE](https://arxiv.org/list/cs.NE/recent), [cs.MA](https://arxiv.org/list/cs.MA/recent).

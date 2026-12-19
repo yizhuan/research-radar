@@ -3,110 +3,119 @@
   "category": "ai",
   "window": "daily",
   "date": "2026-12-18",
-  "title": "AI | arXiv announcement batch 2026-12-18 — 5 notable recent papers",
+  "title": "AI | arXiv announcement batch 2026-12-18 — 12 inferred-trending papers",
   "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-18.md",
-  "entry_count": 5,
+  "entry_count": 12,
   "entry_noun": "papers",
-  "global_caveat": "arXiv has no official trending chart, so this ordering is inferred from sparse signals—only cross-list breadth distinguished these candidates, with no matched external-attention signals and limited citation evidence for very recent papers.",
+  "global_caveat": "arXiv has no official trending chart; this is an inferred ordering from corroborated attention signals, with limited citation evidence for very recent papers. Semantic Scholar citation data was unavailable for this snapshot.",
   "sections": [
     {
-      "id": "2612.27710",
-      "kind": "paper",
-      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
-      "rank": 1,
-      "url": "https://arxiv.org/abs/2612.27710",
-      "arxiv_id": "2612.27710",
-      "arxiv_version": "1",
-      "published": "2026-12-17T01:06:13Z",
-      "categories": ["cs.CL", "cs.AI", "cs.CY", "cs.DL", "cs.LG"],
-      "authors": ["Rohith Reddy Bellibatlu", "Manpreet Singh", "Rahul Joshi"],
-      "themes": ["Evaluation & benchmarks", "Safety & alignment"],
-      "abstract": "The authors audit 44 clinical-agent benchmarks with two LLM coders and find that coder-to-coder agreement exceeds agreement with published expert labels, while agent-specific checklist items lack expert labels.",
-      "claimed_contribution": "The authors present MedAgentCheck and compare two LLM coders’ scores with published expert labels on identical benchmark-item cells; they recommend external-reference checks for LLM-assisted benchmark audits.",
-      "unique_caveat": "The authors call MedAgentCheck exploratory, say its screening utility is unestablished, and note that agent-specific items have no expert labels.",
-      "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.27710"},
-        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.27710"}
-      ]
+      "id": "2612.29238", "kind": "paper", "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence", "rank": 1, "url": "https://arxiv.org/abs/2612.29238",
+      "arxiv_id": "2612.29238", "arxiv_version": "1", "published": "2026-12-17T17:43:42Z", "categories": ["cs.CV"],
+      "authors": ["Juanxi Tian", "Jiadong Hou", "Xin Lin", "Baiang Li", "Boxue Yang", "et al."], "themes": ["Evaluation & benchmarks", "Multimodal & vision-language"],
+      "abstract": "WorldAtlas unifies evaluation of persistent world-generation systems across image, video, 3D/4D, and interactive paradigms using 5,000 world specifications and tests for quality, consistency, physical plausibility, control, and memory.",
+      "claimed_contribution": "The authors introduce a shared next-state protocol and audited metrics for comparing 44 models/variants across world-generation interfaces.",
+      "unique_caveat": "The authors warn that proxy inputs for unsupported native controls can constrain what a system can express, so results under those substitutions reflect interface limits as well as generation capability.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29238"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29238"},{"label":"Project","url":"https://openenvision.org/WorldAtlas"},{"label":"Code","url":"https://github.com/OpenEnvision/WorldAtlas"}]
     },
     {
-      "id": "2612.28372",
-      "kind": "paper",
-      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
-      "rank": 2,
-      "url": "https://arxiv.org/abs/2612.28372",
-      "arxiv_id": "2612.28372",
-      "arxiv_version": "1",
-      "published": "2026-12-17T10:45:54Z",
-      "categories": ["cs.MA", "cs.AI", "cs.CL", "cs.CY"],
-      "authors": ["Mingjie Bi", "Haiyan Feng", "Yuqiao Du", "Huacong Tang", "Junjie Liao", "Yipeng Kang", "Fangwei Zhong", "Zhou Ziheng"],
-      "themes": ["Agents & reasoning", "Safety & alignment", "Evaluation & benchmarks"],
-      "abstract": "FAIR-ALLOC tracks resource-allocation decisions across feedback-driven trajectories and reports that stable total transfers can conceal recipient-level redistribution, while no tested agent configuration guarantees that prompted fairness priorities persist.",
-      "claimed_contribution": "The authors introduce a paired-game, trajectory-level audit that separates allocation plans, recipient acceptance, redistribution, and moral-profile fidelity across five backbones and four agent architectures.",
-      "unique_caveat": "The authors state that the two games are controlled abstractions, LLM-generated stakeholder scores do not represent affected populations, and the results support diagnostics rather than real-world moral ranking.",
-      "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28372"},
-        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.28372"}
-      ]
+      "id": "2612.29160", "kind": "paper", "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices", "rank": 2, "url": "https://arxiv.org/abs/2612.29160",
+      "arxiv_id": "2612.29160", "arxiv_version": "1", "published": "2026-12-17T17:08:15Z", "categories": ["cs.AI"],
+      "authors": ["Zhixuan Liu", "Ziyue Xu", "Yixing Zhang", "Zhuoyu Wu", "Yufan Deng", "et al."], "themes": ["Efficient inference & systems", "Agents & reasoning"],
+      "abstract": "ESPA combines hierarchical expert caching, incremental context reuse, bounded search, and sandboxed authorization to run very large models locally, reporting a 1.6T-parameter model on a 24-GB-GPU laptop and a 748B model on a 12-GB phone.",
+      "claimed_contribution": "The authors propose an on-device assistant stack that reduces redundant model, context, and retrieval data movement while restricting sensitive-data access to user-authorized operations.",
+      "unique_caveat": "The authors state that the evaluation does not measure answer correctness from retrieved passages, subsequent full-page fetches, or end-to-end model-in-the-loop latency; passage selection is lexical and search latency depends on external engines.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29160"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29160"},{"label":"arXiv PDF","url":"https://arxiv.org/pdf/2612.29160"}]
     },
     {
-      "id": "2612.28113",
-      "kind": "paper",
-      "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
-      "rank": 3,
-      "url": "https://arxiv.org/abs/2612.28113",
-      "arxiv_id": "2612.28113",
-      "arxiv_version": "1",
-      "published": "2026-12-17T07:47:07Z",
-      "categories": ["cs.LG", "cs.CR", "cs.DS", "math.OC"],
-      "authors": ["Hilal Asi", "Vitaly Feldman", "Satyen Kale", "Tomer Koren", "Mihir Singhal", "Kunal Talwar"],
-      "themes": ["Training & adaptation", "Safety & alignment"],
-      "abstract": "The paper gives an online expert-advice algorithm that achieves near-optimal regret with only polylogarithmically many expert subscriptions against oblivious adversaries, and derives related differential-privacy guarantees.",
-      "claimed_contribution": "The authors prove polylogarithmically many subscriptions suffice for near-optimal regret against oblivious adversaries, give a lower bound, and apply the result to private online prediction and fixed-dimensional online convex optimization.",
-      "unique_caveat": "The guarantees assume an oblivious adversary; the authors show adaptive adversaries can require linearly many subscriptions, and their convex-optimization reduction has a large polynomial dependence on dimension and running time.",
-      "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28113"},
-        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.28113"}
-      ]
+      "id": "2612.28817", "kind": "paper", "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments", "rank": 3, "url": "https://arxiv.org/abs/2612.28817",
+      "arxiv_id": "2612.28817", "arxiv_version": "1", "published": "2026-12-17T14:40:56Z", "categories": ["cs.RO", "cs.AI"],
+      "authors": ["Haoyuan Chen", "Shuo Liang", "Hexin Wang", "Yixing Ma", "Zhongjie Lao", "et al."], "themes": ["Evaluation & benchmarks", "Robotics & control"],
+      "abstract": "ARC-AGI-3D benchmarks abstract-goal task execution across 12 scenes and 48 tasks, reporting a top-agent solve rate of 45.8% versus 88.1% for human participants and only 4/240 emergency successes.",
+      "claimed_contribution": "The authors provide matched standard/abstract prompts and high-level/native control tracks to test rule discovery, planning, memory, transfer, and emergency response in simulated 3D environments.",
+      "unique_caveat": "The authors used one public seed for the costly High-Level evaluation; the Native track currently demonstrates privileged-state replay rather than autonomous observation-only visuomotor benchmarking.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.28817"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.28817"},{"label":"Benchmark","url":"https://www.cardinal-agi.com/benchmark/arc-agi-3d"},{"label":"arXiv PDF","url":"https://arxiv.org/pdf/2612.28817"}]
     },
     {
-      "id": "2612.28106",
-      "kind": "paper",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "rank": 4,
-      "url": "https://arxiv.org/abs/2612.28106",
-      "arxiv_id": "2612.28106",
-      "arxiv_version": "1",
-      "published": "2026-12-17T07:40:36Z",
-      "categories": ["cs.AI", "cs.CL", "cs.LG", "cs.SD"],
-      "authors": ["Harsh Pare", "Naman Jain", "Jayakrishna Sahit Patnala", "Sachin Kumar Singh", "Siddharth Batra"],
-      "themes": ["Multimodal & vision-language", "Evaluation & benchmarks", "Agents & reasoning"],
-      "abstract": "DECIDE uses 570 production AI-human call recordings to build 4,867 questions for audio-based decisions such as intent, routing, tool choice, turn-taking, and voice properties, then evaluates 25 audio and transcript models on accuracy, latency, and cost.",
-      "claimed_contribution": "The authors introduce an audio-decision benchmark and DECIDE Balance Score (DBS), combining accuracy, latency, and run cost for voice-agent decisions.",
-      "unique_caveat": "The full dataset and original recordings remain private under deployment agreements; reproducibility is limited to a public sample and hosted evaluation.",
-      "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28106"},
-        {"label": "arXiv HTML full text", "url": "https://arxiv.org/html/2612.28106"}
-      ]
+      "id": "2612.29132", "kind": "paper", "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops", "rank": 4, "url": "https://arxiv.org/abs/2612.29132",
+      "arxiv_id": "2612.29132", "arxiv_version": "1", "published": "2026-12-17T16:56:37Z", "categories": ["cs.CL"],
+      "authors": ["Yilong Xu", "Zilin Wang", "Hangyu Ran", "Shuangjie Fan", "Zhuang Yu", "et al."], "themes": ["Agents & reasoning", "Evaluation & benchmarks"],
+      "abstract": "Recurva formalizes recursive self-improvement as nested, auditable improvement loops with separated visible feedback and sealed evaluation, and its Harness² case study improves CyberGym reproduction from 28.47% to 42.87% but shows no significant gain on Harvey LAB.",
+      "claimed_contribution": "The authors contribute an algorithm-independent protocol with modular loop layers, held-out evaluation, hierarchical resource accounting, immutable snapshots, and persistent logs for testing whether an improver itself improves.",
+      "unique_caveat": "In the reported Harvey LAB case, objective online feedback is absent and baseline headroom is scarce; the authors also observe that inner-loop updates can overfit visible feedback without held-out generalization.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29132"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29132"}]
     },
     {
-      "id": "2612.28038",
-      "kind": "paper",
-      "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
-      "rank": 5,
-      "url": "https://arxiv.org/abs/2612.28038",
-      "arxiv_id": "2612.28038",
-      "arxiv_version": "1",
-      "published": "2026-12-17T06:49:19Z",
-      "categories": ["cs.CL", "cs.AI", "cs.DS", "cs.LG"],
-      "authors": ["Haoxuan Jia", "Yingguang Yang", "Yang Liu", "Shang Luo", "Chenhao Wu", "Yangming Li", "Yancheng Chen", "Kefu Xu", "Congjing Ran", "Hao Peng", "Philip S. Yu", "Bin Chong"],
-      "themes": ["Efficient inference & systems", "Agents & reasoning"],
-      "abstract": "The authors model context eviction as a cache-aware rent-or-buy problem and propose LazySweep, which stays within 6.8% of the hindsight-optimal schedule across 7,215 sessions and seven price ratios, with five preregistered live SWE-bench runs.",
-      "claimed_contribution": "The authors separate identifying dead context from deciding when to remove it, prove a competitive bound for LazySweep, and report near-optimal schedules across replayed sessions and a small live-agent evaluation.",
-      "unique_caveat": "The live-agent result comprises five preregistered runs; the reported performance evidence is bounded to the tested sessions, price ratios, and SWE-bench setup.",
-      "refs": [
-        {"label": "arXiv abstract", "url": "https://arxiv.org/abs/2612.28038"}
-      ]
+      "id": "2612.29072", "kind": "paper", "title": "PEAR-Go: Learning to Use Robots Efficiently", "rank": 5, "url": "https://arxiv.org/abs/2612.29072",
+      "arxiv_id": "2612.29072", "arxiv_version": "1", "published": "2026-12-17T16:26:37Z", "categories": ["cs.RO"],
+      "authors": ["Zigeng Chen", "Zhenxiong Tan", "Ruonan Yu", "Xinchao Wang"], "themes": ["Robotics & control", "Training & adaptation", "Efficient inference & systems"],
+      "abstract": "PEAR-Go trains robot-use agents with verifiable atomic tasks and a thinking-allowance reward, then drops completed subtask context; the authors report lower training and inference costs with higher LIBERO and zero-shot RoboLab success.",
+      "claimed_contribution": "The authors propose Atomic-Task Training, Thinking Allowance Reward, and Action-aware Context Dropping to reduce robot-agent training and inference costs.",
+      "unique_caveat": "The reported evidence is limited to LIBERO and zero-shot RoboLab; the abstract does not report deployment on physical robots, and the arXiv comment labels the work in progress.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29072"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29072"},{"label":"Code","url":"https://github.com/czg1225/PEAR-Go"}]
+    },
+    {
+      "id": "2612.27404", "kind": "paper", "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks", "rank": 6, "url": "https://arxiv.org/abs/2612.27404",
+      "arxiv_id": "2612.27404", "arxiv_version": "1", "published": "2026-12-16T19:04:53Z", "categories": ["cs.RO"],
+      "authors": ["Jin Hyeon Kim", "Seonghu Jeon", "Hyunkoo Lee", "Tongmin Kim", "Junsu Kim", "et al."], "themes": ["Robotics & control", "Evaluation & benchmarks"],
+      "abstract": "COOK-E evaluates long-horizon human–robot kitchen collaboration and reports that robot-human teams underperform humans working alone on average, with manipulation errors, planning gaps, and inference latency compounding.",
+      "claimed_contribution": "The authors introduce five collaborative kitchen tasks and an adaptive VLM-based partner, measuring completion, team efficiency, human burden, delayed time, robot contribution, and response.",
+      "unique_caveat": "The benchmark covers five kitchen tasks and uses an adaptive VLM/state-engine partner; the results do not establish performance across the broader range of human-robot collaboration settings.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.27404"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.27404"},{"label":"Project","url":"https://worv-ai.github.io/COOK-E/"}]
+    },
+    {
+      "id": "2612.29408", "kind": "paper", "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?", "rank": 7, "url": "https://arxiv.org/abs/2612.29408",
+      "arxiv_id": "2612.29408", "arxiv_version": "1", "published": "2026-12-17T18:54:49Z", "categories": ["cs.CV"],
+      "authors": ["Hanoona Rasheed", "Mohammed Irfan Kurpath", "Mohamed Atef Abouelhadid", "Ankan Deria", "Diaa Addeen Abuhani", "et al."], "themes": ["Agents & reasoning", "Evaluation & benchmarks", "Multimodal & vision-language"],
+      "abstract": "AutoCV-Bench tests whether frontier models can build deployable vision systems across 46 application problems; results reach human references on average but vary by agent setup, and hidden shifts, noisy labels, and multi-model pipelines remain difficult.",
+      "claimed_contribution": "The authors compare end-to-end Independent CV Agents with models guiding a fixed coding agent, using six domains, expert references, and compute budgets.",
+      "unique_caveat": "The authors report that performance depends on problem formulation, visual representation, spatial decomposition, and adaptation; the benchmark results do not imply reliable autonomous vision engineering under hidden shifts or noisy labels.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29408"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29408"}]
+    },
+    {
+      "id": "2612.29005", "kind": "paper", "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction", "rank": 8, "url": "https://arxiv.org/abs/2612.29005",
+      "arxiv_id": "2612.29005", "arxiv_version": "1", "published": "2026-12-17T15:58:28Z", "categories": ["cs.CL", "cs.CV"],
+      "authors": ["Junjie Chen", "Yanbin Hao", "Pengyu Liu", "Meng Wang"], "themes": ["Agents & reasoning", "Multimodal & vision-language", "Evaluation & benchmarks"],
+      "abstract": "Agentic Behavioral Perception frames dyadic nonverbal analysis as active investigation and reports that co-evolved concise guidelines and tools improve discovery and attribution on held-out dialogues, while broad shift discovery and tight-budget salience ranking remain unresolved.",
+      "claimed_contribution": "The authors release DyadKit and SubtleLens and study cross-family transfer of evolved multimodal extraction and query harnesses.",
+      "unique_caveat": "The authors explicitly leave broad shift discovery and salience ranking under tight budgets unresolved; their evidence is based on held-out dialogues and tested model families.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29005"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29005"},{"label":"Project","url":"https://junjie-chen.info/agentic-behavioral-perception"}]
+    },
+    {
+      "id": "2612.28743", "kind": "paper", "title": "What Should Students of Machine Learning Still Learn?", "rank": 9, "url": "https://arxiv.org/abs/2612.28743",
+      "arxiv_id": "2612.28743", "arxiv_version": "1", "published": "2026-12-17T14:12:56Z", "categories": ["cs.CY", "cs.LG"],
+      "authors": ["Jörg Frochte"], "themes": ["Evaluation & benchmarks", "Training & adaptation"],
+      "abstract": "The author argues that machine-learning education should shift emphasis from producing analyses toward judging them, drawing on a census of 224 introductory AI/ML modules at 134 German public institutions.",
+      "claimed_contribution": "The author documents how pre-agent course handbooks assess interpretation, baselines, and practical work, and proposes principles for practical assessment when students can use agents.",
+      "unique_caveat": "The census is a snapshot of publicly documented introductory modules at German public institutions before agents became available; it is not a representative survey of all countries, institutions, or current curricula.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.28743"},{"label":"Hacker News discussion","url":"https://news.ycombinator.com/item?id=50948271"}]
+    },
+    {
+      "id": "2612.29130", "kind": "paper", "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching", "rank": 10, "url": "https://arxiv.org/abs/2612.29130",
+      "arxiv_id": "2612.29130", "arxiv_version": "1", "published": "2026-12-17T16:53:57Z", "categories": ["cs.CV"],
+      "authors": ["Israel Ben David", "Noam Issachar", "Matan Levy", "Dani Lischinski"], "themes": ["Multimodal & vision-language", "Efficient inference & systems"],
+      "abstract": "StereoGraft converts frozen text-to-video generators into stereo video generators by depth-guided branching and periodic view alignment, reporting improved stereo quality on Wan 2.1 and faster generation than the closest training-free baseline.",
+      "claimed_contribution": "The authors introduce a donor-chain sampling mechanism for shared surfaces and disoccluded regions and also apply it to video-to-stereo conversion.",
+      "unique_caveat": "Evaluation spans two video backbones, Wan 2.1 and LTX-2.3; the abstract does not establish generality across a wider range of generators or stereo displays.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29130"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29130"},{"label":"Project","url":"https://www.ibendavid.com/stereograft/"}]
+    },
+    {
+      "id": "2612.29037", "kind": "paper", "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising", "rank": 11, "url": "https://arxiv.org/abs/2612.29037",
+      "arxiv_id": "2612.29037", "arxiv_version": "1", "published": "2026-12-17T16:11:43Z", "categories": ["cs.RO", "cs.LG"],
+      "authors": ["Yuanhao Guo", "Junhao Tan", "Hejun Zhang", "Boxuan Dong", "Bin Xiao", "et al."], "themes": ["Robotics & control", "Efficient inference & systems"],
+      "abstract": "DirectAct replaces iterative denoising with direct single-pass action-chunk prediction and reports near-baseline control success across two model settings, including four real-world Franka tasks, while accelerating the action expert 7.74–9.47×.",
+      "claimed_contribution": "The authors directly supervise full action chunks while preserving the conditioning backbone and action-expert architecture, avoiding noise sampling, velocity integration, and teacher distillation.",
+      "unique_caveat": "Results cover two model architectures and a bounded set of simulated benchmarks plus four Franka tasks; broader robot and task generality remains to be tested.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29037"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29037"},{"label":"Code","url":"https://github.com/iPPLab/DirectAct"}]
+    },
+    {
+      "id": "2612.29142", "kind": "paper", "title": "EMCoP: Efficient Multi-Task Cooperative Perception", "rank": 12, "url": "https://arxiv.org/abs/2612.29142",
+      "arxiv_id": "2612.29142", "arxiv_version": "1", "published": "2026-12-17T17:01:25Z", "categories": ["cs.CV", "cs.LG", "cs.RO"],
+      "authors": ["Advait Gupta", "Hasin Us Sami", "Basak Guler", "Hang Qiu", "Srikanth Krishnamurthy", "Amit Roy-Chowdhury"], "themes": ["Robotics & control", "Efficient inference & systems"],
+      "abstract": "EMCoP uses one reinforcement-learning policy to coordinate feature sharing across cooperative-perception tasks, reporting up to 73% less communication than full sharing in V2X-Sim cooperative driving.",
+      "claimed_contribution": "The authors optimize communication jointly across tasks according to downstream path errors and collisions, reusing recently received information when it remains sufficient.",
+      "unique_caveat": "The abstract reports cooperative-driving experiments on V2X-Sim; it does not establish performance in real-world deployments or other cooperative-perception domains.",
+      "refs": [{"label":"arXiv abstract","url":"https://arxiv.org/abs/2612.29142"},{"label":"Hugging Face Papers","url":"https://huggingface.co/papers/2612.29142"}]
     }
   ]
 }

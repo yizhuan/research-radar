@@ -1,0 +1,497 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-19",
+  "title": "GitHub Trending Summary - Daily - 2026-12-19",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-19.md",
+  "entry_count": 10,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-19T11:30:12Z",
+  "ranking_basis": "Matching GitHub Trending daily stars_gained, descending; source rank breaks ties. Snapshot star deltas are corroborative context only.",
+  "ranking_explanation": "Sorted all candidates by the daily Trending view stars_gained. Persistence-weighted scores do not affect rank. An independent fetch of the same Trending URL matched all 14 candidate names and gains.",
+  "global_caveat": "The signal was captured at 2026-12-19 11:30 UTC; live total-star counts may change. Direct Trending re-fetch verified membership and gains. REST API commit/README checks establish selected-repository freshness, not Trending rank. Comparison differences reflect adjacent snapshots of the rolling daily view, not guaranteed one-day star accrual.",
+  "themes": [
+    {
+      "id": "agent-workflows",
+      "title": "Agent workflows and reusable skills",
+      "content": "Agent-facing workflow software is the strongest cluster by top-end gains: Cinetic directs an agent through motion-design production, mattpocock/skills and Gemini API Skills package reusable guidance, and HexStrike exposes security tooling through MCP.",
+      "supporting_repository_ids": [
+        "Leonxlnx/cinetic",
+        "mattpocock/skills",
+        "0x4m4/hexstrike-ai",
+        "google-gemini/gemini-skills"
+      ]
+    },
+    {
+      "id": "local-first-software",
+      "title": "Local-first and self-hosted software",
+      "content": "Anarlog foregrounds local audio/transcription and SQLite for meeting notes; Immich represents mature self-hosted photo/video management. Both put user-controlled deployment and data handling in the product story.",
+      "supporting_repository_ids": [
+        "fastrepl/anarlog",
+        "immich-app/immich"
+      ]
+    },
+    {
+      "id": "embodied-science-ai",
+      "title": "AI for the physical world and scientific workloads",
+      "content": "openpilot applies software to automotive driver assistance; Google GNM publishes parametric human models and perception; NVIDIA PhysicsNeMo targets physics ML and scientific computing.",
+      "supporting_repository_ids": [
+        "commaai/openpilot",
+        "google/GNM",
+        "NVIDIA/physicsnemo"
+      ]
+    },
+    {
+      "id": "device-and-edge-projects",
+      "title": "Device-level and network-dependent projects",
+      "content": "OpenHaystack is a counterpoint to the AI-heavy entries: it explores user-built Bluetooth trackers that use Apple’s Find My network.",
+      "supporting_repository_ids": [
+        "seemoo-lab/openhaystack"
+      ]
+    }
+  ],
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-18.signals.json",
+    "previous_date": "2026-12-18",
+    "current_signal_date": "2026-12-19",
+    "elapsed_days": 1,
+    "repeated_count": 6,
+    "current_count": 14,
+    "previous_count": 13,
+    "new_repositories": [
+      "0x4m4/hexstrike-ai",
+      "antirez/ds4",
+      "google/GNM",
+      "HiveForensics-AI/knolo-core",
+      "HKUDS/Vibe-Trading",
+      "immich-app/immich",
+      "seemoo-lab/openhaystack",
+      "sickn33/agentic-awesome-skills"
+    ],
+    "dropped_repositories": [
+      "aquasecurity/trivy",
+      "obra/superpowers",
+      "openai/plugins",
+      "php/php-src",
+      "shanraisshan/claude-code-best-practice",
+      "unitycatalog/unitycatalog",
+      "vllm-project/vllm-ascend"
+    ],
+    "unchanged_rank_observations": 1,
+    "note": "Rank and stars_gained changes are differences between the two observations, not independently measured daily increments."
+  },
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://api.github.com/repos (selected repositories)",
+    "GitHub README pages for selected repositories"
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2026-12-19T11:30:12Z\nScope: Daily\nDate range: 2026-12-19 through 2026-12-19\nRanking basis: Trending star gains for the daily window, corroborated by snapshot deltas where available."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Cinetic (+1,319 stars today) and mattpocock/skills (+1,170) lead a field where agent skills and agent-directed workflows dominate the biggest gains. The independently refreshed daily Trending page matched all 14 signal repositories and their window-gain figures; the list also spans local-first apps, embodied AI, and scientific ML."
+    },
+    {
+      "id": "01-leonxlnx-cinetic",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic",
+      "rank": 1,
+      "source_rank": 2,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_gained": 1319,
+      "total_stars": 4579,
+      "default_branch_commit": "ba59853731b5c1a8053fcdc979120f62921ce040",
+      "why_notable": "Leads this snapshot by daily Trending gains; its current README describes an agent-directed motion-design workflow that creates both the film and editable code.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Cinetic",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "Leonxlnx/cinetic"
+      ],
+      "primary_readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+      "snapshot_delta_1d": 1302,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "02-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 2,
+      "source_rank": 5,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_gained": 1170,
+      "total_stars": 352542,
+      "default_branch_commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "why_notable": "Second by daily gains and still a substantial draw after appearing in the prior snapshot; README emphasizes small, composable engineering skills usable across models.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Matt Pocock Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "mattpocock/skills"
+      ],
+      "primary_readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "snapshot_delta_1d": 1109,
+      "snapshot_delta_7d": 7225,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "03-0x4m4-hexstrike-ai",
+      "kind": "repo",
+      "title": "0x4m4/hexstrike-ai",
+      "rank": 3,
+      "source_rank": 10,
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars_gained": 654,
+      "total_stars": 15378,
+      "default_branch_commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+      "why_notable": "Third by daily gains and a new entry in this comparison; the README frames it as an MCP bridge connecting agents to a large offensive-security toolset.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "HexStrike AI",
+      "unique_caveat": "Dual-use offensive-security automation; use only for authorized testing.",
+      "enrichment": null,
+      "refs": [
+        "0x4m4/hexstrike-ai"
+      ],
+      "primary_readme_url": "https://github.com/0x4m4/hexstrike-ai/blob/master/README.md",
+      "snapshot_delta_1d": null,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "04-fastrepl-anarlog",
+      "kind": "repo",
+      "title": "fastrepl/anarlog",
+      "rank": 4,
+      "source_rank": 7,
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_gained": 598,
+      "total_stars": 10809,
+      "default_branch_commit": "f5408b19530ed047e0cb7be3d3087fbc4ca3acb5",
+      "why_notable": "Fourth by daily gains; the prior observation also showed it, but its reported daily gain rose by 582 while rank moved up three places.",
+      "theme_ids": [
+        "local-first-software"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Anarlog",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "fastrepl/anarlog"
+      ],
+      "primary_readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+      "snapshot_delta_1d": 583,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "05-google-gemini-gemini-skills",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills",
+      "rank": 5,
+      "source_rank": 13,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars_gained": 464,
+      "total_stars": 6781,
+      "default_branch_commit": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "why_notable": "Fifth by daily gains; its window gain rose from the prior observation even as it fell eight source-rank places, reflecting a broader spread of rising projects.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Gemini API Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "google-gemini/gemini-skills"
+      ],
+      "primary_readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md",
+      "snapshot_delta_1d": 456,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "06-commaai-openpilot",
+      "kind": "repo",
+      "title": "commaai/openpilot",
+      "rank": 6,
+      "source_rank": 6,
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars_gained": 383,
+      "total_stars": 65989,
+      "default_branch_commit": "7b463c9ba4eef682ba179e5ac24da4110d65d573",
+      "why_notable": "A sustained entry with unchanged source rank and a higher reported daily gain; its README grounds the project in driver assistance across 325+ supported cars.",
+      "theme_ids": [
+        "embodied-science-ai"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "openpilot",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "commaai/openpilot"
+      ],
+      "primary_readme_url": "https://github.com/commaai/openpilot/blob/master/README.md",
+      "snapshot_delta_1d": 368,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "07-google-gnm",
+      "kind": "repo",
+      "title": "google/GNM",
+      "rank": 7,
+      "source_rank": 1,
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars_gained": 329,
+      "total_stars": 2297,
+      "default_branch_commit": "3bd4648d24dfc4a8ce4236d1b8ab3e7b50a91e84",
+      "why_notable": "Highest source rank on the refreshed Trending page and a first-time entry in this two-snapshot comparison; the README details parametric human models plus a perception/fitting stack.",
+      "theme_ids": [
+        "embodied-science-ai"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "GNM",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "google/GNM"
+      ],
+      "primary_readme_url": "https://github.com/google/GNM/blob/main/README.md",
+      "snapshot_delta_1d": null,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "08-nvidia-physicsnemo",
+      "kind": "repo",
+      "title": "NVIDIA/physicsnemo",
+      "rank": 8,
+      "source_rank": 8,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars_gained": 305,
+      "total_stars": 3938,
+      "default_branch_commit": "c34108443f3bb5f491d4e4d587606cfcb1ad3322",
+      "why_notable": "A returning scientific-ML project whose reported daily gain rose markedly and whose source rank improved five places; README highlights composable PyTorch components and recipes.",
+      "theme_ids": [
+        "embodied-science-ai"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "PhysicsNeMo",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "NVIDIA/physicsnemo"
+      ],
+      "primary_readme_url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md",
+      "snapshot_delta_1d": 301,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "09-seemoo-lab-openhaystack",
+      "kind": "repo",
+      "title": "seemoo-lab/openhaystack",
+      "rank": 9,
+      "source_rank": 11,
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "stars_gained": 245,
+      "total_stars": 14724,
+      "default_branch_commit": "ea05dadb9e6e71075ef08afb5c2087302fbb7210",
+      "why_notable": "A fresh comparison entrant representing a different trend: Bluetooth accessories using Apple’s Find My network rather than agent tooling or ML infrastructure.",
+      "theme_ids": [
+        "device-and-edge-projects"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "OpenHaystack",
+      "unique_caveat": "",
+      "enrichment": null,
+      "refs": [
+        "seemoo-lab/openhaystack"
+      ],
+      "primary_readme_url": "https://github.com/seemoo-lab/openhaystack/blob/main/README.md",
+      "snapshot_delta_1d": null,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "10-immich-app-immich",
+      "kind": "repo",
+      "title": "immich-app/immich",
+      "rank": 10,
+      "source_rank": 12,
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars_gained": 108,
+      "total_stars": 121940,
+      "default_branch_commit": "a6492334246c1b8fead110061d4bceb0ca3ad494",
+      "why_notable": "A fresh comparison entrant that rounds out the top ten with established self-hosted media software; its README links to the project’s deployment and feature documentation.",
+      "theme_ids": [
+        "local-first-software"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Immich",
+      "unique_caveat": "The project README explicitly warns that self-hosting does not replace a 3-2-1 backup strategy.",
+      "enrichment": null,
+      "refs": [
+        "immich-app/immich"
+      ],
+      "primary_readme_url": "https://github.com/immich-app/immich/blob/main/README.md",
+      "snapshot_delta_1d": null,
+      "snapshot_delta_7d": null,
+      "snapshot_delta_30d": null
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "Agent workflows and reusable skills: Agent-facing workflow software is the strongest cluster by top-end gains: Cinetic directs an agent through motion-design production, mattpocock/skills and Gemini API Skills package reusable guidance, and HexStrike exposes security tooling through MCP. (Repositories: Leonxlnx/cinetic, mattpocock/skills, 0x4m4/hexstrike-ai, google-gemini/gemini-skills)\nLocal-first and self-hosted software: Anarlog foregrounds local audio/transcription and SQLite for meeting notes; Immich represents mature self-hosted photo/video management. Both put user-controlled deployment and data handling in the product story. (Repositories: fastrepl/anarlog, immich-app/immich)\nAI for the physical world and scientific workloads: openpilot applies software to automotive driver assistance; Google GNM publishes parametric human models and perception; NVIDIA PhysicsNeMo targets physics ML and scientific computing. (Repositories: commaai/openpilot, google/GNM, NVIDIA/physicsnemo)\nDevice-level and network-dependent projects: OpenHaystack is a counterpoint to the AI-heavy entries: it explores user-built Bluetooth trackers that use Apple’s Find My network. (Repositories: seemoo-lab/openhaystack)\nLanguages in the top 10: Python 5, TypeScript 2, Rust 1, Shell 1, Swift 1.",
+      "themes": [
+        {
+          "id": "agent-workflows",
+          "title": "Agent workflows and reusable skills",
+          "content": "Agent-facing workflow software is the strongest cluster by top-end gains: Cinetic directs an agent through motion-design production, mattpocock/skills and Gemini API Skills package reusable guidance, and HexStrike exposes security tooling through MCP.",
+          "supporting_repository_ids": [
+            "Leonxlnx/cinetic",
+            "mattpocock/skills",
+            "0x4m4/hexstrike-ai",
+            "google-gemini/gemini-skills"
+          ]
+        },
+        {
+          "id": "local-first-software",
+          "title": "Local-first and self-hosted software",
+          "content": "Anarlog foregrounds local audio/transcription and SQLite for meeting notes; Immich represents mature self-hosted photo/video management. Both put user-controlled deployment and data handling in the product story.",
+          "supporting_repository_ids": [
+            "fastrepl/anarlog",
+            "immich-app/immich"
+          ]
+        },
+        {
+          "id": "embodied-science-ai",
+          "title": "AI for the physical world and scientific workloads",
+          "content": "openpilot applies software to automotive driver assistance; Google GNM publishes parametric human models and perception; NVIDIA PhysicsNeMo targets physics ML and scientific computing.",
+          "supporting_repository_ids": [
+            "commaai/openpilot",
+            "google/GNM",
+            "NVIDIA/physicsnemo"
+          ]
+        },
+        {
+          "id": "device-and-edge-projects",
+          "title": "Device-level and network-dependent projects",
+          "content": "OpenHaystack is a counterpoint to the AI-heavy entries: it explores user-built Bluetooth trackers that use Apple’s Find My network.",
+          "supporting_repository_ids": [
+            "seemoo-lab/openhaystack"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "extra",
+      "title": "Notable Shifts",
+      "content": "Six of today’s 14 candidates also appeared in the 2026-12-18 daily signal; eight are entrants to this two-snapshot comparison, while seven repositories from the prior 13 are absent. Entrants: 0x4m4/hexstrike-ai, antirez/ds4, google/GNM, HiveForensics-AI/knolo-core, HKUDS/Vibe-Trading, immich-app/immich, seemoo-lab/openhaystack, sickn33/agentic-awesome-skills. Exits: aquasecurity/trivy, obra/superpowers, openai/plugins, php/php-src, shanraisshan/claude-code-best-practice, unitycatalog/unitycatalog, vllm-project/vllm-ascend. Among the six returners, only Cinetic kept the same source rank (#2) while its reported daily gain moved 812→1,319 (+507). mattpocock/skills fell #1→#5 and 1,347→1,170 (-177); Anarlog rose #10→#7 and 16→598 (+582); Gemini Skills fell #5→#13 while 265→464 (+199); openpilot stayed #6 while 218→383 (+165); PhysicsNeMo rose #13→#8 while 37→305 (+268). These are changes between observations one day apart in a rolling daily Trending view, not standalone counts of stars earned during that elapsed day.",
+      "comparison_basis": {
+        "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-18.signals.json",
+        "previous_date": "2026-12-18",
+        "current_signal_date": "2026-12-19",
+        "elapsed_days": 1,
+        "repeated_count": 6,
+        "current_count": 14,
+        "previous_count": 13,
+        "new_repositories": [
+          "0x4m4/hexstrike-ai",
+          "antirez/ds4",
+          "google/GNM",
+          "HiveForensics-AI/knolo-core",
+          "HKUDS/Vibe-Trading",
+          "immich-app/immich",
+          "seemoo-lab/openhaystack",
+          "sickn33/agentic-awesome-skills"
+        ],
+        "dropped_repositories": [
+          "aquasecurity/trivy",
+          "obra/superpowers",
+          "openai/plugins",
+          "php/php-src",
+          "shanraisshan/claude-code-best-practice",
+          "unitycatalog/unitycatalog",
+          "vllm-project/vllm-ascend"
+        ],
+        "unchanged_rank_observations": 1,
+        "note": "Rank and stars_gained changes are differences between the two observations, not independently measured daily increments."
+      }
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The largest current signal is practical agent enablement, especially reusable skills and tools that turn prompts into workflows. The wider set shows meaningful breadth—private/local software and AI for physical or scientific domains—rather than a purely agent-centric day. The refreshed source confirms today’s ranking snapshot, but one day of comparison is not enough to infer durable momentum."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "method",
+      "title": "Sources and Method",
+      "content": "Primary: https://github.com/trending?since=daily. Fresh independent re-fetch matched all 14 repos and daily gains. GitHub REST API repo/README endpoints confirmed current selected repo identity/default branch/commit and README; existence and current commits do not corroborate ranking. Ranking uses matching-window Trending star gains. Snapshot deltas were available for some candidates; most 7d/30d values were null. Signal time 2026-12-19 11:30 UTC."
+    }
+  ]
+}

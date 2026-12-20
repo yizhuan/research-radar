@@ -1,0 +1,563 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-20",
+  "title": "GitHub Trending Summary - Daily - 2026-12-20",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-20.md",
+  "entry_count": 14,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-20T11:30:00Z",
+  "date_range": {
+    "start": "2026-12-20",
+    "end": "2026-12-20"
+  },
+  "ranking_basis": "GitHub Trending daily view stars_gained, descending; source rank breaks ties. Persistence-weighted score does not affect ordering.",
+  "ranking_explanation": "Ranked by the daily Trending view values, independently re-fetched at https://github.com/trending?since=daily. All 14 repo identities, displayed daily gains, and source ranks matched the supplied signal. Total stars are kept distinct from stars gained.",
+  "global_caveat": "The 2026-12-19 and 2026-12-20 signals have identical 14-repository membership and source ranks. The independently re-fetched daily page matched current membership/ranks/gains, establishing the current view but not a roster change. Differences in stars_gained are changes between observations, not separately measured one-day growth. Star counts are attention signals, not quality or safety evidence.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-19.signals.json",
+    "previous_date": "2026-12-19",
+    "previous_generated_at": "2026-12-19T11:30:12Z",
+    "current_generated_at": "2026-12-20T11:30:13Z",
+    "elapsed_days": 1,
+    "repeated_count": 14,
+    "current_count": 14,
+    "previous_count": 14,
+    "entrants": [],
+    "exits": [],
+    "same_roster_and_ranks": true,
+    "same_metrics": false,
+    "interpretation": "All ranks and membership repeat; daily-gain values changed."
+  },
+  "themes": [
+    {
+      "id": "agent-workflows",
+      "title": "Agent skills and agent-directed workflows",
+      "summary": "Agent-facing skill collections and agent execution in creative production, security, and trading.",
+      "supporting_repository_ids": [
+        "01-leonxlnx-cinetic",
+        "03-mattpocock-skills",
+        "05-hkuds-vibe-trading",
+        "06-0x4m4-hexstrike-ai",
+        "07-sickn33-agentic-awesome-skills",
+        "08-google-gemini-gemini-skills",
+        "12-hiveforensics-ai-knolo-core"
+      ]
+    },
+    {
+      "id": "creative-agent-tools",
+      "title": "Creative production tools for agents",
+      "summary": "Agent-directed motion design and launch-film generation.",
+      "supporting_repository_ids": [
+        "01-leonxlnx-cinetic"
+      ]
+    },
+    {
+      "id": "physical-ai",
+      "title": "3D, physical, and simulation-oriented AI",
+      "summary": "Parametric human modeling, physics-AI modeling, and driver assistance.",
+      "supporting_repository_ids": [
+        "02-google-gnm",
+        "11-commaai-openpilot",
+        "13-nvidia-physicsnemo"
+      ]
+    },
+    {
+      "id": "local-first",
+      "title": "Local-first and self-hosted software",
+      "summary": "Local notes, self-hosted media, local inference, and device tracking.",
+      "supporting_repository_ids": [
+        "04-immich-app-immich",
+        "09-fastrepl-anarlog",
+        "10-seemoo-lab-openhaystack",
+        "12-hiveforensics-ai-knolo-core",
+        "14-antirez-ds4"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "AI-enabled cybersecurity tooling",
+      "summary": "Agent orchestration of cybersecurity tools; dual-use and authorization-sensitive.",
+      "supporting_repository_ids": [
+        "06-0x4m4-hexstrike-ai"
+      ]
+    }
+  ],
+  "sources": {
+    "primary_trending_url": "https://github.com/trending?since=daily",
+    "corroboration": "Independent browser re-fetch matched all signal repo names, source ranks, daily gains, and displayed total stars. GitHub REST repo metadata and default-branch commit API endpoints were queried for each listed repository. README review performed for the five highest narration-priority candidates.",
+    "readme_reviewed_repository_ids": [
+      "01-leonxlnx-cinetic",
+      "02-google-gnm",
+      "03-mattpocock-skills",
+      "04-immich-app-immich",
+      "05-hkuds-vibe-trading"
+    ],
+    "deepwiki_used": false
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2026-12-20 11:30 UTC; scope: Daily; date range: 2026-12-20 through 2026-12-20; ranking basis: GitHub Trending daily star gains, independently re-fetched."
+    },
+    {
+      "id": "01-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Agent-facing software is the strongest cluster: Cinetic, Google GNM, agent skill collections, and an MCP security platform lead the daily gain chart. The independent Trending-page re-fetch matched all 14 repositories, their displayed daily gains, and their source ranks; against the 2026-12-19 signal, the whole roster and every rank repeat, while measured daily-window gains changed."
+    },
+    {
+      "id": "01-leonxlnx-cinetic",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic",
+      "rank": 1,
+      "source_rank": 2,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Motion-design skill and studio that lets coding agents script, animate, edit, and export launch films.",
+      "language": "TypeScript",
+      "stars_gained": 1368,
+      "total_stars": 5945,
+      "default_branch_commit": "3f7836b6b7b49f09c4b9768d8930b1ca8004164b",
+      "why_notable": "It leads by today’s gain and holds source rank 2; its displayed gain rose by 49 versus the prior signal.",
+      "theme_ids": [
+        "agent-workflows",
+        "creative-agent-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Cinetic",
+      "delta_1d": 1365,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 49
+      }
+    },
+    {
+      "id": "02-google-gnm",
+      "kind": "repo",
+      "title": "google/GNM",
+      "rank": 2,
+      "source_rank": 1,
+      "url": "https://github.com/google/GNM",
+      "description": "Open ecosystem of parametric 3D human models and perception tools, currently including GNM Head and GNM Prediction.",
+      "language": "Python",
+      "stars_gained": 1241,
+      "total_stars": 3515,
+      "default_branch_commit": "90ba15b0d4ab97c32414a363463f66e8e9215b18",
+      "why_notable": "It is source rank 1 and its daily gain figure rose by 912 versus the prior observation, the largest increase among these entries.",
+      "theme_ids": [
+        "physical-ai"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Google GNM",
+      "delta_1d": 1218,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 912
+      }
+    },
+    {
+      "id": "03-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 3,
+      "source_rank": 5,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Small, composable engineering skills for coding agents, designed to remain editable and model-agnostic.",
+      "language": "Shell",
+      "stars_gained": 937,
+      "total_stars": 353431,
+      "default_branch_commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "why_notable": "A sustained high-volume entry at source rank 5, though its daily gain figure fell by 233 from the prior observation.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Matt Pocock Skills",
+      "delta_1d": 889,
+      "delta_7d": 7440,
+      "delta_30d": null,
+      "days_trending_30d": 8,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": -233
+      }
+    },
+    {
+      "id": "04-immich-app-immich",
+      "kind": "repo",
+      "title": "immich-app/immich",
+      "rank": 4,
+      "source_rank": 12,
+      "url": "https://github.com/immich-app/immich",
+      "description": "Self-hosted photo and video management platform with mobile and web clients.",
+      "language": "TypeScript",
+      "stars_gained": 684,
+      "total_stars": 122593,
+      "default_branch_commit": "57b42822b1d63d013e46cf47fe9d1dcaf47e54af",
+      "why_notable": "It stays at source rank 12 while its daily gain figure increased by 576 versus the previous signal.",
+      "theme_ids": [
+        "local-first"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Immich",
+      "delta_1d": 653,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 576
+      }
+    },
+    {
+      "id": "05-hkuds-vibe-trading",
+      "kind": "repo",
+      "title": "HKUDS/Vibe-Trading",
+      "rank": 5,
+      "source_rank": 14,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "A personal trading-agent project.",
+      "language": "Python",
+      "stars_gained": 660,
+      "total_stars": 40949,
+      "default_branch_commit": "83294caed618e69d77523effaad5a29bfa47b288",
+      "why_notable": "Its gain figure increased by 598 at unchanged source rank 14; stars do not establish trading performance or safety.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Vibe-Trading",
+      "delta_1d": 640,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 598
+      },
+      "unique_caveat": "Popularity is not evidence of trading performance, profitability, or safety."
+    },
+    {
+      "id": "06-0x4m4-hexstrike-ai",
+      "kind": "repo",
+      "title": "0x4m4/hexstrike-ai",
+      "rank": 6,
+      "source_rank": 10,
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "MCP-connected cybersecurity platform coordinating AI agents with a collection of security tools.",
+      "language": "Python",
+      "stars_gained": 632,
+      "total_stars": 16011,
+      "default_branch_commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+      "why_notable": "It remains source rank 10 with a slightly lower daily gain figure (-22); penetration-testing capabilities are dual-use and require authorization.",
+      "theme_ids": [
+        "agent-workflows",
+        "security"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "basic",
+      "narration_priority": 6,
+      "spoken_name": "HexStrike AI",
+      "delta_1d": 633,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": -22
+      },
+      "unique_caveat": "Dual-use security testing; use only on systems with explicit authorization."
+    },
+    {
+      "id": "07-sickn33-agentic-awesome-skills",
+      "kind": "repo",
+      "title": "sickn33/agentic-awesome-skills",
+      "rank": 7,
+      "source_rank": 3,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "Catalog and tooling for reusable skills across several coding-agent ecosystems.",
+      "language": "Python",
+      "stars_gained": 613,
+      "total_stars": 52408,
+      "default_branch_commit": "72acc7330fc34dfbb871d0cce2c20f55ba12e00c",
+      "why_notable": "At source rank 3, its daily gain figure rose by 530 over the previous observation.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "basic",
+      "narration_priority": 7,
+      "spoken_name": "Agentic Awesome Skills",
+      "delta_1d": 609,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 530
+      }
+    },
+    {
+      "id": "08-google-gemini-gemini-skills",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills",
+      "rank": 8,
+      "source_rank": 13,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for Gemini API, SDK, model, and agent workflows.",
+      "language": "Python",
+      "stars_gained": 564,
+      "total_stars": 7328,
+      "default_branch_commit": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "why_notable": "It stays at source rank 13 and its daily gain figure increased by 100.",
+      "theme_ids": [
+        "agent-workflows"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 8,
+      "spoken_name": "Gemini Skills",
+      "delta_1d": 547,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 100
+      }
+    },
+    {
+      "id": "09-fastrepl-anarlog",
+      "kind": "repo",
+      "title": "fastrepl/anarlog",
+      "rank": 9,
+      "source_rank": 7,
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Local-first meeting notepad built around local storage and native Rust/GPUI.",
+      "language": "Rust",
+      "stars_gained": 532,
+      "total_stars": 11331,
+      "default_branch_commit": "ee93753e651cae354c01eb34bf508ef3d6804b8a",
+      "why_notable": "It holds source rank 7, while its daily gain figure eased by 66 compared with the previous signal.",
+      "theme_ids": [
+        "local-first"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 9,
+      "spoken_name": "Anarlog",
+      "delta_1d": 522,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": -66
+      }
+    },
+    {
+      "id": "10-seemoo-lab-openhaystack",
+      "kind": "repo",
+      "title": "seemoo-lab/openhaystack",
+      "rank": 10,
+      "source_rank": 11,
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Research framework for tracking personal Bluetooth devices through Apple’s Find My network.",
+      "language": "Swift",
+      "stars_gained": 445,
+      "total_stars": 15159,
+      "default_branch_commit": "ea05dadb9e6e71075ef08afb5c2087302fbb7210",
+      "why_notable": "It remains source rank 11 and its daily gain figure increased by 200.",
+      "theme_ids": [
+        "local-first"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 10,
+      "spoken_name": "OpenHaystack",
+      "delta_1d": 435,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 200
+      },
+      "unique_caveat": "Tracking through a third-party network depends on that network’s behavior and applicable terms; project description is not an endorsement of commercial Find My functionality."
+    },
+    {
+      "id": "11-commaai-openpilot",
+      "kind": "repo",
+      "title": "commaai/openpilot",
+      "rank": 11,
+      "source_rank": 6,
+      "url": "https://github.com/commaai/openpilot",
+      "description": "Open-source driver-assistance system for supported vehicles.",
+      "language": "Python",
+      "stars_gained": 340,
+      "total_stars": 66325,
+      "default_branch_commit": "1b90e806774cb4e1e00b6621da6e5e890a5c3748",
+      "why_notable": "It stays at source rank 6 despite a 43-point decline in the daily gain figure.",
+      "theme_ids": [
+        "physical-ai"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 11,
+      "spoken_name": "openpilot",
+      "delta_1d": 336,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": -43
+      }
+    },
+    {
+      "id": "12-hiveforensics-ai-knolo-core",
+      "kind": "repo",
+      "title": "HiveForensics-AI/knolo-core",
+      "rank": 12,
+      "source_rank": 4,
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "Local-first framework for packaging and mounting portable, verifiable knowledge for agents.",
+      "language": "JavaScript",
+      "stars_gained": 326,
+      "total_stars": 595,
+      "default_branch_commit": "3b617b9baeb0d59eea6879885832b1fdb7fb3e4e",
+      "why_notable": "It holds source rank 4 and its daily gain figure increased by 314 versus the prior observation.",
+      "theme_ids": [
+        "agent-workflows",
+        "local-first"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 12,
+      "spoken_name": "Knolo Core",
+      "delta_1d": 319,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 314
+      }
+    },
+    {
+      "id": "13-nvidia-physicsnemo",
+      "kind": "repo",
+      "title": "NVIDIA/physicsnemo",
+      "rank": 13,
+      "source_rank": 8,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "Open-source framework for researching, training, and deploying physics-informed AI models.",
+      "language": "Python",
+      "stars_gained": 326,
+      "total_stars": 4258,
+      "default_branch_commit": "c34108443f3bb5f491d4e4d587606cfcb1ad3322",
+      "why_notable": "It remains source rank 8 with a 21-point increase in the daily gain figure; its gain ties Knolo Core, and source rank breaks the tie.",
+      "theme_ids": [
+        "physical-ai"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 13,
+      "spoken_name": "PhysicsNeMo",
+      "delta_1d": 320,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 21
+      }
+    },
+    {
+      "id": "14-antirez-ds4",
+      "kind": "repo",
+      "title": "antirez/ds4",
+      "rank": 14,
+      "source_rank": 9,
+      "url": "https://github.com/antirez/ds4",
+      "description": "Local inference engine for DeepSeek 4 Flash and Pro targeting Metal, CUDA, and ROCm.",
+      "language": "C",
+      "stars_gained": 202,
+      "total_stars": 24941,
+      "default_branch_commit": "dd23541a2df726dae82fbba1cbb4fb233a6e5f02",
+      "why_notable": "It stays at source rank 9 and its daily gain figure rose by 127.",
+      "theme_ids": [
+        "local-first"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 14,
+      "spoken_name": "ds4",
+      "delta_1d": 194,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "change_vs_previous_signal": {
+        "elapsed_days": 1,
+        "source_rank_change": 0,
+        "stars_gained_change": 127
+      }
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "Agent skills and agent-directed workflows: Cinetic applies agents to motion-design production; mattpocock/skills, agentic-awesome-skills, and Gemini Skills package reusable workflows; HexStrike and Vibe-Trading apply agents to security and trading tasks.\n3D, physical, and simulation-oriented AI: Google GNM focuses on parametric human models and perception, NVIDIA PhysicsNeMo on Physics-AI, and openpilot applies machine learning to driver assistance.\nLocal control and self-hosting: Anarlog emphasizes local-first meeting notes, Immich self-hosts personal media, and ds4 runs inference on local hardware. OpenHaystack adds a device-tracking/privacy counterpoint.\nLanguages: Python appears in 7 of 14 entries; TypeScript in 2. Shell, JavaScript, Rust, Swift, and C each appear once."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "extra",
+      "title": "Notable Shifts",
+      "content": "Comparison basis: the prior daily signal, 2026-12-19, generated 2026-12-19 11:30:12 UTC; one day elapsed. All 14 repositories repeat and every source rank is unchanged, with no entrants or exits, so the roster is largely unchanged rather than a newly reshuffled trend. The daily-gain figures did move: GNM +912, Vibe-Trading +598, Immich +576, agentic-awesome-skills +530, and Cinetic +49; mattpocock/skills fell by 233, Anarlog by 66, openpilot by 43, and HexStrike by 22. These are differences between two observations of the Trending window figure, not independently measured one-day star growth."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today’s top line is consistent with demand for agent skills and agent-executed workflows, with distinct interest in generative 3D/human modeling and local-first applications. This is a stable ranking snapshot: the complete 14-repository roster and ranks match yesterday’s signal, although today’s displayed window gains differ. GitHub stars indicate attention, not product quality, model effectiveness, or operational safety."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary: https://github.com/trending?since=daily (independently fetched 2026-12-20, all 14 repos/ranks/gains matched). GitHub REST repository/default-branch commit lookups confirm repository metadata and freshness, not ranking. Matching Trending daily gains drive rank; available one-day snapshot deltas were corroborative only; most 7-day/30-day deltas unavailable. README files reviewed for five narration-priority repos; no DeepWiki enrichment used."
+    }
+  ]
+}

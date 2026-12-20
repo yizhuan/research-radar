@@ -19,7 +19,7 @@
     "cs.NE",
     "cs.MA"
   ],
-  "generated_at": "2026-12-19T03:05:01Z",
+  "generated_at": "2026-12-20T03:05:01Z",
   "sources": {
     "arxiv": {
       "status": "ok",
@@ -31,11 +31,11 @@
     },
     "hacker_news": {
       "status": "ok",
-      "count": 29
+      "count": 38
     },
     "arxiv_lookup": {
       "status": "ok",
-      "count": 129
+      "count": 138
     },
     "semantic_scholar": {
       "status": "error",
@@ -84,62 +84,19 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 56,
-          "comments": 1,
+          "upvotes": 58,
+          "comments": 3,
           "organization": "OpenEnvisionLab",
           "organization_fullname": "OpenEnvision",
-          "github_stars": 175,
+          "github_stars": 177,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29238"
         }
       },
-      "score": 14.714,
+      "score": 14.824,
       "score_components": {
-        "hf_upvotes": 12.129,
-        "code_stars": 2.585
-      }
-    },
-    {
-      "arxiv_id": "2612.29160",
-      "version": "1",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "authors": [
-        "Zhixuan Liu",
-        "Ziyue Xu",
-        "Yixing Zhang",
-        "Zhuoyu Wu",
-        "Yufan Deng",
-        "Ruiyang Si",
-        "Kewei Zhang",
-        "Zhen Dong",
-        "Yuqi Su",
-        "Daquan Zhou"
-      ],
-      "published": "2026-12-17T17:08:15Z",
-      "updated": "2026-12-17T17:08:15Z",
-      "primary_category": "cs.AI",
-      "categories": [
-        "cs.AI"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.29160",
-      "comment": "",
-      "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incrementa",
-      "signals": {
-        "cross_lists": 0,
-        "hf": {
-          "upvotes": 63,
-          "comments": 1,
-          "organization": "DAGroup-PKU",
-          "organization_fullname": "DAGroup-PKU",
-          "github_stars": 20,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29160"
-        }
-      },
-      "score": 13.999,
-      "score_components": {
-        "hf_upvotes": 12.477,
-        "code_stars": 1.522
+        "hf_upvotes": 12.233,
+        "code_stars": 2.591
       }
     },
     {
@@ -173,20 +130,63 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 71,
-          "comments": 1,
+          "upvotes": 83,
+          "comments": 3,
           "organization": "InfRec-Cardinal",
           "organization_fullname": "InfRec, Cardinal AI Lab",
-          "github_stars": 4,
+          "github_stars": 5,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.28817"
         }
       },
-      "score": 13.885,
+      "score": 14.438,
       "score_components": {
-        "hf_upvotes": 12.83,
-        "code_stars": 0.805,
+        "hf_upvotes": 13.292,
+        "code_stars": 0.896,
         "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29160",
+      "version": "1",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "authors": [
+        "Zhixuan Liu",
+        "Ziyue Xu",
+        "Yixing Zhang",
+        "Zhuoyu Wu",
+        "Yufan Deng",
+        "Ruiyang Si",
+        "Kewei Zhang",
+        "Zhen Dong",
+        "Yuqi Su",
+        "Daquan Zhou"
+      ],
+      "published": "2026-12-17T17:08:15Z",
+      "updated": "2026-12-17T17:08:15Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29160",
+      "comment": "",
+      "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incrementa",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 67,
+          "comments": 3,
+          "organization": "DAGroup-PKU",
+          "organization_fullname": "DAGroup-PKU",
+          "github_stars": 24,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.29160"
+        }
+      },
+      "score": 14.268,
+      "score_components": {
+        "hf_upvotes": 12.659,
+        "code_stars": 1.609
       }
     },
     {
@@ -219,19 +219,19 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 47,
-          "comments": 1,
+          "upvotes": 50,
+          "comments": 2,
           "organization": "LARK-Lab",
           "organization_fullname": "LARK Lab@HKUST (GZ)",
-          "github_stars": 32,
+          "github_stars": 43,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29132"
         }
       },
-      "score": 13.362,
+      "score": 13.687,
       "score_components": {
-        "hf_upvotes": 11.614,
-        "code_stars": 1.748
+        "hf_upvotes": 11.795,
+        "code_stars": 1.892
       }
     },
     {
@@ -256,64 +256,19 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 40,
-          "comments": 2,
+          "upvotes": 46,
+          "comments": 3,
           "organization": "NationalUniversityofSingapore",
           "organization_fullname": "National University of Singapore",
-          "github_stars": 50,
+          "github_stars": 58,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29072"
         }
       },
-      "score": 13.107,
+      "score": 13.589,
       "score_components": {
-        "hf_upvotes": 11.141,
-        "code_stars": 1.966
-      }
-    },
-    {
-      "arxiv_id": "2612.27404",
-      "version": "1",
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "authors": [
-        "Jin Hyeon Kim",
-        "Seonghu Jeon",
-        "Hyunkoo Lee",
-        "Tongmin Kim",
-        "Junsu Kim",
-        "MinSeo Kim",
-        "Jiwon Kang",
-        "Junhyeok Choi",
-        "Suhwan Choi",
-        "Jaeyoon Jung",
-        "Woojin Cheong",
-        "Jaeeun Lee"
-      ],
-      "published": "2026-12-16T19:04:53Z",
-      "updated": "2026-12-16T19:04:53Z",
-      "primary_category": "cs.RO",
-      "categories": [
-        "cs.RO"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.27404",
-      "comment": "34 pages, 21 figures. Project page: https://worv-ai.github.io/COOK-E/",
-      "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform w",
-      "signals": {
-        "cross_lists": 0,
-        "hf": {
-          "upvotes": 47,
-          "comments": 2,
-          "organization": "maum-ai",
-          "organization_fullname": "maum-ai",
-          "github_stars": 17,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.27404"
-        }
-      },
-      "score": 13.059,
-      "score_components": {
-        "hf_upvotes": 11.614,
-        "code_stars": 1.445
+        "hf_upvotes": 11.55,
+        "code_stars": 2.039
       }
     },
     {
@@ -346,19 +301,64 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 39,
-          "comments": 2,
+          "upvotes": 47,
+          "comments": 4,
           "organization": "MBZUAI",
           "organization_fullname": "Mohamed Bin Zayed University of Artificial Intelligence",
-          "github_stars": 32,
+          "github_stars": 42,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29408"
         }
       },
-      "score": 12.815,
+      "score": 13.495,
       "score_components": {
-        "hf_upvotes": 11.067,
-        "code_stars": 1.748
+        "hf_upvotes": 11.614,
+        "code_stars": 1.881
+      }
+    },
+    {
+      "arxiv_id": "2612.27404",
+      "version": "1",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "authors": [
+        "Jin Hyeon Kim",
+        "Seonghu Jeon",
+        "Hyunkoo Lee",
+        "Tongmin Kim",
+        "Junsu Kim",
+        "MinSeo Kim",
+        "Jiwon Kang",
+        "Junhyeok Choi",
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Woojin Cheong",
+        "Jaeeun Lee"
+      ],
+      "published": "2026-12-16T19:04:53Z",
+      "updated": "2026-12-16T19:04:53Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.27404",
+      "comment": "34 pages, 21 figures. Project page: https://worv-ai.github.io/COOK-E/",
+      "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform w",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 50,
+          "comments": 3,
+          "organization": "maum-ai",
+          "organization_fullname": "maum-ai",
+          "github_stars": 18,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.27404"
+        }
+      },
+      "score": 13.267,
+      "score_components": {
+        "hf_upvotes": 11.795,
+        "code_stars": 1.472
       }
     },
     {
@@ -384,52 +384,19 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 39,
-          "comments": 1,
+          "upvotes": 42,
+          "comments": 2,
           "organization": "agentic-behavioral-perception",
           "organization_fullname": "Agentic Behavioral Perception",
-          "github_stars": 5,
+          "github_stars": 11,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29005"
         }
       },
-      "score": 12.213,
+      "score": 12.776,
       "score_components": {
-        "hf_upvotes": 11.067,
-        "code_stars": 0.896,
-        "cross_lists": 0.25
-      }
-    },
-    {
-      "arxiv_id": "2612.28743",
-      "version": "1",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "authors": [
-        "Jörg Frochte"
-      ],
-      "published": "2026-12-17T14:12:56Z",
-      "updated": "2026-12-17T14:12:56Z",
-      "primary_category": "cs.CY",
-      "categories": [
-        "cs.CY",
-        "cs.LG"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.28743",
-      "comment": "9 pages, 2 figures, 1 table",
-      "abstract": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start from, we carried out a census of 224 introductory modules on machine learning and artificial intelligence at 134 public institutions in Germany, as an example of the European Higher Education Area, as their handbooks described them before agents became available. In 59% of the modules that state a product as an aim, no outcome asks for evaluating or interpreting a result. The comparison with a naive baseline is named as an outcome in no module, and deriving the goal of an analysis in 15% of the programmes. A quarter of the modules require no practical work that students have to pass. For practical work we derive five principles, among them that the university provides the same agent to all students and that passing depends on a discussion without it.",
-      "signals": {
-        "cross_lists": 1,
-        "hn": {
-          "points": 60,
-          "comments": 60,
-          "stories": 1,
-          "url": "https://news.ycombinator.com/item?id=50948271"
-        }
-      },
-      "score": 10.527,
-      "score_components": {
-        "hn_points": 6.166,
-        "hn_comments": 4.111,
+        "hf_upvotes": 11.284,
+        "code_stars": 1.242,
         "cross_lists": 0.25
       }
     },
@@ -455,19 +422,52 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 19,
-          "comments": 1,
+          "upvotes": 22,
+          "comments": 2,
           "organization": null,
           "organization_fullname": null,
-          "github_stars": 16,
+          "github_stars": 18,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29130"
         }
       },
-      "score": 10.404,
+      "score": 10.878,
       "score_components": {
-        "hf_upvotes": 8.987,
-        "code_stars": 1.417
+        "hf_upvotes": 9.406,
+        "code_stars": 1.472
+      }
+    },
+    {
+      "arxiv_id": "2612.28743",
+      "version": "1",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "authors": [
+        "Jörg Frochte"
+      ],
+      "published": "2026-12-17T14:12:56Z",
+      "updated": "2026-12-17T14:12:56Z",
+      "primary_category": "cs.CY",
+      "categories": [
+        "cs.CY",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28743",
+      "comment": "9 pages, 2 figures, 1 table",
+      "abstract": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start from, we carried out a census of 224 introductory modules on machine learning and artificial intelligence at 134 public institutions in Germany, as an example of the European Higher Education Area, as their handbooks described them before agents became available. In 59% of the modules that state a product as an aim, no outcome asks for evaluating or interpreting a result. The comparison with a naive baseline is named as an outcome in no module, and deriving the goal of an analysis in 15% of the programmes. A quarter of the modules require no practical work that students have to pass. For practical work we derive five principles, among them that the university provides the same agent to all students and that passing depends on a discussion without it.",
+      "signals": {
+        "cross_lists": 1,
+        "hn": {
+          "points": 65,
+          "comments": 62,
+          "stories": 1,
+          "url": "https://news.ycombinator.com/item?id=50948271"
+        }
+      },
+      "score": 10.677,
+      "score_components": {
+        "hn_points": 6.284,
+        "hn_comments": 4.143,
+        "cross_lists": 0.25
       }
     },
     {
@@ -497,19 +497,19 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 18,
-          "comments": 1,
+          "upvotes": 19,
+          "comments": 2,
           "organization": "ipplab",
           "organization_fullname": "intelligence++",
-          "github_stars": 12,
+          "github_stars": 13,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29037"
         }
       },
-      "score": 10.365,
+      "score": 10.557,
       "score_components": {
-        "hf_upvotes": 8.833,
-        "code_stars": 1.282,
+        "hf_upvotes": 8.987,
+        "code_stars": 1.32,
         "cross_lists": 0.25
       }
     },
@@ -539,20 +539,92 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 15,
-          "comments": 1,
+          "upvotes": 17,
+          "comments": 2,
           "organization": "UCR-VLG",
           "organization_fullname": "UCR Vision and Learning Group",
-          "github_stars": 8,
+          "github_stars": 9,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29142"
         }
       },
-      "score": 9.917,
+      "score": 10.322,
       "score_components": {
-        "hf_upvotes": 8.318,
-        "code_stars": 1.099,
+        "hf_upvotes": 8.671,
+        "code_stars": 1.151,
         "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.28290",
+      "version": "1",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "authors": [
+        "Siqi Miao",
+        "Xuehan Xiong",
+        "Youbao Tang",
+        "Bo Wu",
+        "Pan Li",
+        "Ting Yu"
+      ],
+      "published": "2026-12-17T09:52:55Z",
+      "updated": "2026-12-17T09:52:55Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28290",
+      "comment": "",
+      "abstract": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how full",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 12,
+          "comments": 3,
+          "organization": "google",
+          "organization_fullname": "Google",
+          "github_stars": 75,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.28290"
+        }
+      },
+      "score": 10.11,
+      "score_components": {
+        "hf_upvotes": 7.695,
+        "code_stars": 2.165,
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.28930",
+      "version": "1",
+      "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
+      "authors": [
+        "Antal van den Bosch"
+      ],
+      "published": "2026-12-17T15:31:15Z",
+      "updated": "2026-12-17T15:31:15Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28930",
+      "comment": "13 pages, 2 figures",
+      "abstract": "We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network. The first memory is a decision tree over the four preceding tokens. The second is a nearest-neighbour search over 83.7 million hidden states of a frozen 14-million-parameter transformer, each stored with the token that followed it. The transformer's output layer is applied only to the few dozen candidate tokens that the memories propose. Timed end to end on one core, the hybrid predicts the next token with an accuracy of 0.333 at 0.76 ms and 48 mJ per token. The same transformer run as a plain language model reaches 0.251 at 1.19 ms and 74 mJ; a model five times its size reaches 0.295 at 7.8 ms. Restricting that transformer's output layer with a trained screening model is faster still, 0.42 ms, but cannot be more accurate than the plain model (0.247). Dropping the millisecond bar, hybrids around larger encoders reach 0.351 at 1.6 ms and 0.366 at 4.5 ms, each more accurate, faster and cheaper in energy than its own encoder. Accuracy grows steadily with the amount of text in the memories whi",
+      "signals": {
+        "cross_lists": 0,
+        "hn": {
+          "points": 108,
+          "comments": 13,
+          "stories": 1,
+          "url": "https://news.ycombinator.com/item?id=50958326"
+        }
+      },
+      "score": 9.676,
+      "score_components": {
+        "hn_points": 7.037,
+        "hn_comments": 2.639
       }
     },
     {
@@ -585,8 +657,8 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 21,
-          "comments": 2,
+          "upvotes": 22,
+          "comments": 3,
           "organization": "RiemannDynamics",
           "organization_fullname": "Riemann Dynamics",
           "github_stars": 0,
@@ -594,9 +666,9 @@
           "url": "https://huggingface.co/papers/2612.28590"
         }
       },
-      "score": 9.273,
+      "score": 9.406,
       "score_components": {
-        "hf_upvotes": 9.273
+        "hf_upvotes": 9.406
       }
     },
     {
@@ -631,60 +703,19 @@
         "cross_lists": 2,
         "hf": {
           "upvotes": 7,
-          "comments": 2,
-          "organization": null,
-          "organization_fullname": null,
-          "github_stars": 86,
+          "comments": 5,
+          "organization": "ZJU-REAL",
+          "organization_fullname": "REAL Lab",
+          "github_stars": 87,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.28044"
         }
       },
-      "score": 8.971,
+      "score": 8.977,
       "score_components": {
         "hf_upvotes": 6.238,
-        "code_stars": 2.233,
+        "code_stars": 2.239,
         "cross_lists": 0.5
-      }
-    },
-    {
-      "arxiv_id": "2612.28290",
-      "version": "1",
-      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-      "authors": [
-        "Siqi Miao",
-        "Xuehan Xiong",
-        "Youbao Tang",
-        "Bo Wu",
-        "Pan Li",
-        "Ting Yu"
-      ],
-      "published": "2026-12-17T09:52:55Z",
-      "updated": "2026-12-17T09:52:55Z",
-      "primary_category": "cs.AI",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.28290",
-      "comment": "",
-      "abstract": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how full",
-      "signals": {
-        "cross_lists": 1,
-        "hf": {
-          "upvotes": 8,
-          "comments": 1,
-          "organization": "google",
-          "organization_fullname": "Google",
-          "github_stars": 55,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.28290"
-        }
-      },
-      "score": 8.855,
-      "score_components": {
-        "hf_upvotes": 6.592,
-        "code_stars": 2.013,
-        "cross_lists": 0.25
       }
     },
     {
@@ -718,8 +749,8 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 13,
-          "comments": 1,
+          "upvotes": 14,
+          "comments": 2,
           "organization": "X-Humanoid",
           "organization_fullname": "X-Humanoid",
           "github_stars": 1,
@@ -727,46 +758,9 @@
           "url": "https://huggingface.co/papers/2612.28983"
         }
       },
-      "score": 8.514,
+      "score": 8.721,
       "score_components": {
-        "hf_upvotes": 7.917,
-        "code_stars": 0.347,
-        "cross_lists": 0.25
-      }
-    },
-    {
-      "arxiv_id": "2612.29360",
-      "version": "1",
-      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-      "authors": [
-        "Geewook Kim",
-        "Sangdoo Yun"
-      ],
-      "published": "2026-12-17T18:41:32Z",
-      "updated": "2026-12-17T18:41:32Z",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.29360",
-      "comment": "ICLR 2027",
-      "abstract": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 million sets), so practice falls back on heuristics such as dropping a contiguous block of late layers. We instead find a better set with a few forward passes, drawing on the view that in-context learning is an implicit weight update. We therefore score a removal by how much it hurts the model's in-context learning ability. Over 1.6K prune-and-repair runs on five language models, we find that this probe helps predict post-repair quality better than present-damage scores alone, and more so with demonstrations than without, as our view expects. The same runs show why the choice matters. At a fixed budget, the set of removed layers changes post-repair quality far more than the choice among published criteria, and no single position is safe on every backbone. At 25% removal our method has the be",
-      "signals": {
-        "cross_lists": 1,
-        "hf": {
-          "upvotes": 12,
-          "comments": 1,
-          "organization": "naver-hyperclovax",
-          "organization_fullname": "HyperCLOVA X",
-          "github_stars": 1,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29360"
-        }
-      },
-      "score": 8.292,
-      "score_components": {
-        "hf_upvotes": 7.695,
+        "hf_upvotes": 8.124,
         "code_stars": 0.347,
         "cross_lists": 0.25
       }
@@ -801,8 +795,8 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 12,
-          "comments": 1,
+          "upvotes": 13,
+          "comments": 2,
           "organization": "nvidia",
           "organization_fullname": "NVIDIA",
           "github_stars": 0,
@@ -810,286 +804,46 @@
           "url": "https://huggingface.co/papers/2612.27713"
         }
       },
-      "score": 8.195,
+      "score": 8.417,
       "score_components": {
-        "hf_upvotes": 7.695,
+        "hf_upvotes": 7.917,
         "cross_lists": 0.5
       }
     },
     {
-      "arxiv_id": "2612.29253",
+      "arxiv_id": "2612.29360",
       "version": "1",
-      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
       "authors": [
-        "Zihan Ma",
-        "Taolin Zhang",
-        "Jiahao Wang",
-        "Shudong Liu",
-        "Jiashuai Liu",
-        "Yifei Li",
-        "Zhuoyi Lin",
-        "Minnan Luo"
+        "Geewook Kim",
+        "Sangdoo Yun"
       ],
-      "published": "2026-12-17T17:52:14Z",
-      "updated": "2026-12-17T17:52:14Z",
-      "primary_category": "cs.AI",
-      "categories": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.29253",
-      "comment": "",
-      "abstract": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting. At scale, short test prefixes leave candidates tied, deeper suites incur long latency tails, intermediate edits lack runnable entry points, and querying frontier models at every step is too costly. We turn this missing feedback into a reusable signal with CodeVerifier, a generative verifier that judges code states before final testing, outputting a rationale, repair-relevant line regions, and a verdict. Execution outcomes show whether a state succeeds, and successful repairs show where a failed state must change; a two-stage procedure projects this evidence into structured targets and optimizes verdicts and regions with separate field-wise signals. CodeVerifier beats size-matched prompting judges by 3.2 points, exceeds near-scale scalar reward models by over 12 points, and surpasses its 397B teacher at 9B. On LiveCodeBench residual errors, one 9B judgment match",
-      "signals": {
-        "cross_lists": 1,
-        "hf": {
-          "upvotes": 9,
-          "comments": 1,
-          "organization": null,
-          "organization_fullname": null,
-          "github_stars": 2,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29253"
-        }
-      },
-      "score": 7.707,
-      "score_components": {
-        "hf_upvotes": 6.908,
-        "code_stars": 0.549,
-        "cross_lists": 0.25
-      }
-    },
-    {
-      "arxiv_id": "2612.28028",
-      "version": "1",
-      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
-      "authors": [
-        "Sukmin Cho",
-        "Seungjae Lim",
-        "Sangjin Choi",
-        "Hyunsu Ye",
-        "Wooseok Gwak",
-        "Sumin Lee",
-        "Youngjin Kwon"
-      ],
-      "published": "2026-12-17T06:43:35Z",
-      "updated": "2026-12-17T06:43:35Z",
-      "primary_category": "cs.OS",
-      "categories": [
-        "cs.OS",
-        "cs.CL"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.28028",
-      "comment": "26 pages, including appendix",
-      "abstract": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search budget answers correctly more often but takes longer. Under a quality-aware SLO requiring correct answers by a deadline, no fixed budget fits every load. Larger budgets can improve accuracy at light load but miss deadlines at high load. Existing systems for test-time search set each search's budget without regard to the load. We present Weir, a practical serving layer that adapts every search's budget as the load changes, without changing the search program or the serving engine. As the load rises, Weir cuts each search by its program's own ranking of its units, without using judge scores as values or offline labeled calibration. It evaluates cuts by fidelity, the overlap between served answer distributions and those of the program running alone. A served answer can turn wrong only where it departs from the program's own; thus the SLO attainment that load can cost is at most the share of answers that change. Across four search programs and six policy--judge pairs, Weir attains up to twice",
-      "signals": {
-        "cross_lists": 1,
-        "hf": {
-          "upvotes": 10,
-          "comments": 1,
-          "organization": null,
-          "organization_fullname": null,
-          "github_stars": 0,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.28028"
-        }
-      },
-      "score": 7.444,
-      "score_components": {
-        "hf_upvotes": 7.194,
-        "cross_lists": 0.25
-      }
-    },
-    {
-      "arxiv_id": "2612.29445",
-      "version": "1",
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "authors": [
-        "Tahira Kazimi",
-        "Connor Dunlop",
-        "Shubhankar Borse",
-        "Munawar Hayat",
-        "Fatih Porikli",
-        "Pinar Yanardag"
-      ],
-      "published": "2026-12-17T18:59:57Z",
-      "updated": "2026-12-17T18:59:57Z",
-      "primary_category": "cs.CV",
-      "categories": [
-        "cs.CV"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.29445",
-      "comment": "Project Page: https://octophys.github.io/",
-      "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
-      "signals": {
-        "cross_lists": 0,
-        "hf": {
-          "upvotes": 10,
-          "comments": 1,
-          "organization": "VirginiaTech",
-          "organization_fullname": "Virginia Polytechnic Institute and State University",
-          "github_stars": 0,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29445"
-        }
-      },
-      "score": 7.194,
-      "score_components": {
-        "hf_upvotes": 7.194
-      }
-    },
-    {
-      "arxiv_id": "2612.29393",
-      "version": "1",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "authors": [
-        "Boyang Deng",
-        "Carl Vondrick",
-        "Raja Giryes",
-        "Santhosh Kumar Ramakrishnan",
-        "Kevin Chen",
-        "Gordon Wetzstein",
-        "Philipp Krähenbühl",
-        "Vladlen Koltun"
-      ],
-      "published": "2026-12-17T18:51:00Z",
-      "updated": "2026-12-17T18:51:00Z",
-      "primary_category": "cs.AI",
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.29393",
-      "comment": "Accepted to ICLR 2027. Project page: https://apple-aiml-research.github.io/ml-flint/",
-      "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
-      "signals": {
-        "cross_lists": 1,
-        "hf": {
-          "upvotes": 7,
-          "comments": 1,
-          "organization": "apple",
-          "organization_fullname": "Apple",
-          "github_stars": 0,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29393"
-        }
-      },
-      "score": 6.488,
-      "score_components": {
-        "hf_upvotes": 6.238,
-        "cross_lists": 0.25
-      }
-    },
-    {
-      "arxiv_id": "2612.28930",
-      "version": "1",
-      "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
-      "authors": [
-        "Antal van den Bosch"
-      ],
-      "published": "2026-12-17T15:31:15Z",
-      "updated": "2026-12-17T15:31:15Z",
-      "primary_category": "cs.CL",
-      "categories": [
-        "cs.CL"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.28930",
-      "comment": "13 pages, 2 figures",
-      "abstract": "We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network. The first memory is a decision tree over the four preceding tokens. The second is a nearest-neighbour search over 83.7 million hidden states of a frozen 14-million-parameter transformer, each stored with the token that followed it. The transformer's output layer is applied only to the few dozen candidate tokens that the memories propose. Timed end to end on one core, the hybrid predicts the next token with an accuracy of 0.333 at 0.76 ms and 48 mJ per token. The same transformer run as a plain language model reaches 0.251 at 1.19 ms and 74 mJ; a model five times its size reaches 0.295 at 7.8 ms. Restricting that transformer's output layer with a trained screening model is faster still, 0.42 ms, but cannot be more accurate than the plain model (0.247). Dropping the millisecond bar, hybrids around larger encoders reach 0.351 at 1.6 ms and 0.366 at 4.5 ms, each more accurate, faster and cheaper in energy than its own encoder. Accuracy grows steadily with the amount of text in the memories whi",
-      "signals": {
-        "cross_lists": 0,
-        "hn": {
-          "points": 45,
-          "comments": 1,
-          "stories": 1,
-          "url": "https://news.ycombinator.com/item?id=50958326"
-        }
-      },
-      "score": 6.436,
-      "score_components": {
-        "hn_points": 5.743,
-        "hn_comments": 0.693
-      }
-    },
-    {
-      "arxiv_id": "2612.29446",
-      "version": "1",
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "authors": [
-        "Ritesh Thawkar",
-        "Sara Ghaboura",
-        "Omkar Thawakar",
-        "Salman Khan",
-        "Fahad Shahbaz Khan",
-        "Jorma Laaksonen",
-        "Rao Muhammad Anwer"
-      ],
-      "published": "2026-12-17T18:59:57Z",
-      "updated": "2026-12-17T18:59:57Z",
-      "primary_category": "cs.CV",
-      "categories": [
-        "cs.CV"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.29446",
-      "comment": "Accepted at ICLR 2027. Project page: https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/",
-      "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on ",
-      "signals": {
-        "cross_lists": 0,
-        "hf": {
-          "upvotes": 5,
-          "comments": 1,
-          "organization": "MBZUAI",
-          "organization_fullname": "Mohamed Bin Zayed University of Artificial Intelligence",
-          "github_stars": 5,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29446"
-        }
-      },
-      "score": 6.271,
-      "score_components": {
-        "hf_upvotes": 5.375,
-        "code_stars": 0.896
-      }
-    },
-    {
-      "arxiv_id": "2612.29300",
-      "version": "1",
-      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-      "authors": [
-        "Adilet Metinov"
-      ],
-      "published": "2026-12-17T18:13:16Z",
-      "updated": "2026-12-17T18:13:16Z",
+      "published": "2026-12-17T18:41:32Z",
+      "updated": "2026-12-17T18:41:32Z",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
-        "cs.CR"
+        "cs.CL"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.29300",
-      "comment": "32 pages, 6 figures, 15 tables",
-      "abstract": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a high threshold does not mean a clean model. Counter-evidence suppresses the backdoor rather than removing it: reversed triggers still fire it, a few fresh poisons revive it, and a single extra token before the trigger reopens it, confirmed on a held-out 1B model. We also find an evaluation confound: when poisons are cut at a random character, as in common recipes, prompts that end mid-word fire suppressed backdoors far more often, and poisons that end on whole words mostly remove this gap. Spreading counter-evidence over document starts and boilerplate closes most hidden openings, at a cost to t",
+      "abs_url": "https://arxiv.org/abs/2612.29360",
+      "comment": "ICLR 2027",
+      "abstract": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 million sets), so practice falls back on heuristics such as dropping a contiguous block of late layers. We instead find a better set with a few forward passes, drawing on the view that in-context learning is an implicit weight update. We therefore score a removal by how much it hurts the model's in-context learning ability. Over 1.6K prune-and-repair runs on five language models, we find that this probe helps predict post-repair quality better than present-damage scores alone, and more so with demonstrations than without, as our view expects. The same runs show why the choice matters. At a fixed budget, the set of removed layers changes post-repair quality far more than the choice among published criteria, and no single position is safe on every backbone. At 25% removal our method has the be",
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 4,
-          "comments": 1,
-          "organization": "Isoexpi",
-          "organization_fullname": "Isomorphic Experience",
-          "github_stars": 0,
+          "upvotes": 12,
+          "comments": 2,
+          "organization": "naver-hyperclovax",
+          "organization_fullname": "HyperCLOVA X",
+          "github_stars": 1,
           "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29300"
-        },
-        "hn": {
-          "points": 1,
-          "comments": 0,
-          "stories": 1,
-          "url": "https://news.ycombinator.com/item?id=50950225"
+          "url": "https://huggingface.co/papers/2612.29360"
         }
       },
-      "score": 6.118,
+      "score": 8.292,
       "score_components": {
-        "hf_upvotes": 4.828,
-        "hn_points": 1.04,
+        "hf_upvotes": 7.695,
+        "code_stars": 0.347,
         "cross_lists": 0.25
       }
     },
@@ -1119,8 +873,8 @@
       "signals": {
         "cross_lists": 3,
         "hf": {
-          "upvotes": 1,
-          "comments": 1,
+          "upvotes": 3,
+          "comments": 2,
           "organization": "tazolabs",
           "organization_fullname": "Tazo Labs",
           "github_stars": 5,
@@ -1134,13 +888,218 @@
           "url": "https://news.ycombinator.com/item?id=50949823"
         }
       },
-      "score": 6.066,
+      "score": 8.146,
       "score_components": {
-        "hf_upvotes": 2.079,
+        "hf_upvotes": 4.159,
         "hn_points": 1.648,
         "hn_comments": 0.693,
         "code_stars": 0.896,
         "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.29253",
+      "version": "1",
+      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "authors": [
+        "Zihan Ma",
+        "Taolin Zhang",
+        "Jiahao Wang",
+        "Shudong Liu",
+        "Jiashuai Liu",
+        "Yifei Li",
+        "Zhuoyi Lin",
+        "Minnan Luo"
+      ],
+      "published": "2026-12-17T17:52:14Z",
+      "updated": "2026-12-17T17:52:14Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29253",
+      "comment": "",
+      "abstract": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting. At scale, short test prefixes leave candidates tied, deeper suites incur long latency tails, intermediate edits lack runnable entry points, and querying frontier models at every step is too costly. We turn this missing feedback into a reusable signal with CodeVerifier, a generative verifier that judges code states before final testing, outputting a rationale, repair-relevant line regions, and a verdict. Execution outcomes show whether a state succeeds, and successful repairs show where a failed state must change; a two-stage procedure projects this evidence into structured targets and optimizes verdicts and regions with separate field-wise signals. CodeVerifier beats size-matched prompting judges by 3.2 points, exceeds near-scale scalar reward models by over 12 points, and surpasses its 397B teacher at 9B. On LiveCodeBench residual errors, one 9B judgment match",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 10,
+          "comments": 2,
+          "organization": null,
+          "organization_fullname": null,
+          "github_stars": 2,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.29253"
+        }
+      },
+      "score": 7.993,
+      "score_components": {
+        "hf_upvotes": 7.194,
+        "code_stars": 0.549,
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29393",
+      "version": "1",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "authors": [
+        "Boyang Deng",
+        "Carl Vondrick",
+        "Raja Giryes",
+        "Santhosh Kumar Ramakrishnan",
+        "Kevin Chen",
+        "Gordon Wetzstein",
+        "Philipp Krähenbühl",
+        "Vladlen Koltun"
+      ],
+      "published": "2026-12-17T18:51:00Z",
+      "updated": "2026-12-17T18:51:00Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29393",
+      "comment": "Accepted to ICLR 2027. Project page: https://apple-aiml-research.github.io/ml-flint/",
+      "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 8,
+          "comments": 2,
+          "organization": "apple",
+          "organization_fullname": "Apple",
+          "github_stars": 3,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.29393"
+        }
+      },
+      "score": 7.535,
+      "score_components": {
+        "hf_upvotes": 6.592,
+        "code_stars": 0.693,
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29445",
+      "version": "1",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "authors": [
+        "Tahira Kazimi",
+        "Connor Dunlop",
+        "Shubhankar Borse",
+        "Munawar Hayat",
+        "Fatih Porikli",
+        "Pinar Yanardag"
+      ],
+      "published": "2026-12-17T18:59:57Z",
+      "updated": "2026-12-17T18:59:57Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29445",
+      "comment": "Project Page: https://octophys.github.io/",
+      "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 11,
+          "comments": 2,
+          "organization": "VirginiaTech",
+          "organization_fullname": "Virginia Polytechnic Institute and State University",
+          "github_stars": 0,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.29445"
+        }
+      },
+      "score": 7.455,
+      "score_components": {
+        "hf_upvotes": 7.455
+      }
+    },
+    {
+      "arxiv_id": "2612.28028",
+      "version": "1",
+      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+      "authors": [
+        "Sukmin Cho",
+        "Seungjae Lim",
+        "Sangjin Choi",
+        "Hyunsu Ye",
+        "Wooseok Gwak",
+        "Sumin Lee",
+        "Youngjin Kwon"
+      ],
+      "published": "2026-12-17T06:43:35Z",
+      "updated": "2026-12-17T06:43:35Z",
+      "primary_category": "cs.OS",
+      "categories": [
+        "cs.OS",
+        "cs.CL"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28028",
+      "comment": "26 pages, including appendix",
+      "abstract": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search budget answers correctly more often but takes longer. Under a quality-aware SLO requiring correct answers by a deadline, no fixed budget fits every load. Larger budgets can improve accuracy at light load but miss deadlines at high load. Existing systems for test-time search set each search's budget without regard to the load. We present Weir, a practical serving layer that adapts every search's budget as the load changes, without changing the search program or the serving engine. As the load rises, Weir cuts each search by its program's own ranking of its units, without using judge scores as values or offline labeled calibration. It evaluates cuts by fidelity, the overlap between served answer distributions and those of the program running alone. A served answer can turn wrong only where it departs from the program's own; thus the SLO attainment that load can cost is at most the share of answers that change. Across four search programs and six policy--judge pairs, Weir attains up to twice",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 10,
+          "comments": 2,
+          "organization": null,
+          "organization_fullname": null,
+          "github_stars": 0,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.28028"
+        }
+      },
+      "score": 7.444,
+      "score_components": {
+        "hf_upvotes": 7.194,
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29446",
+      "version": "1",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "authors": [
+        "Ritesh Thawkar",
+        "Sara Ghaboura",
+        "Omkar Thawakar",
+        "Salman Khan",
+        "Fahad Shahbaz Khan",
+        "Jorma Laaksonen",
+        "Rao Muhammad Anwer"
+      ],
+      "published": "2026-12-17T18:59:57Z",
+      "updated": "2026-12-17T18:59:57Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29446",
+      "comment": "Accepted at ICLR 2027. Project page: https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/",
+      "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on ",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 7,
+          "comments": 2,
+          "organization": "MBZUAI",
+          "organization_fullname": "Mohamed Bin Zayed University of Artificial Intelligence",
+          "github_stars": 7,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.29446"
+        }
+      },
+      "score": 7.278,
+      "score_components": {
+        "hf_upvotes": 6.238,
+        "code_stars": 1.04
       }
     },
     {
@@ -1165,19 +1124,19 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 4,
-          "comments": 1,
+          "upvotes": 5,
+          "comments": 2,
           "organization": null,
           "organization_fullname": null,
-          "github_stars": 3,
+          "github_stars": 5,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.29437"
         }
       },
-      "score": 6.021,
+      "score": 6.771,
       "score_components": {
-        "hf_upvotes": 4.828,
-        "code_stars": 0.693,
+        "hf_upvotes": 5.375,
+        "code_stars": 0.896,
         "cross_lists": 0.5
       }
     },
@@ -1209,8 +1168,8 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 4,
-          "comments": 1,
+          "upvotes": 7,
+          "comments": 2,
           "organization": null,
           "organization_fullname": null,
           "github_stars": 0,
@@ -1218,10 +1177,52 @@
           "url": "https://huggingface.co/papers/2612.28528"
         }
       },
-      "score": 5.328,
+      "score": 6.738,
+      "score_components": {
+        "hf_upvotes": 6.238,
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.29300",
+      "version": "1",
+      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+      "authors": [
+        "Adilet Metinov"
+      ],
+      "published": "2026-12-17T18:13:16Z",
+      "updated": "2026-12-17T18:13:16Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29300",
+      "comment": "32 pages, 6 figures, 15 tables",
+      "abstract": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a high threshold does not mean a clean model. Counter-evidence suppresses the backdoor rather than removing it: reversed triggers still fire it, a few fresh poisons revive it, and a single extra token before the trigger reopens it, confirmed on a held-out 1B model. We also find an evaluation confound: when poisons are cut at a random character, as in common recipes, prompts that end mid-word fire suppressed backdoors far more often, and poisons that end on whole words mostly remove this gap. Spreading counter-evidence over document starts and boilerplate closes most hidden openings, at a cost to t",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 4,
+          "comments": 2,
+          "organization": "Isoexpi",
+          "organization_fullname": "Isomorphic Experience",
+          "github_stars": 0,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.29300"
+        },
+        "hn": {
+          "points": 1,
+          "comments": 0,
+          "stories": 1,
+          "url": "https://news.ycombinator.com/item?id=50950225"
+        }
+      },
+      "score": 6.118,
       "score_components": {
         "hf_upvotes": 4.828,
-        "cross_lists": 0.5
+        "hn_points": 1.04,
+        "cross_lists": 0.25
       }
     },
     {
@@ -1251,18 +1252,59 @@
         "cross_lists": 0,
         "hf": {
           "upvotes": 4,
-          "comments": 1,
+          "comments": 2,
           "organization": "adobe-research",
           "organization_fullname": "Adobe Research",
-          "github_stars": 1,
+          "github_stars": 3,
           "featured_on": "2026-12-18",
           "url": "https://huggingface.co/papers/2612.27478"
         }
       },
-      "score": 5.175,
+      "score": 5.521,
       "score_components": {
         "hf_upvotes": 4.828,
-        "code_stars": 0.347
+        "code_stars": 0.693
+      }
+    },
+    {
+      "arxiv_id": "2612.28814",
+      "version": "1",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "authors": [
+        "Xiao Chen",
+        "Xiangmeng Wang",
+        "Haitao Li",
+        "Changyi Ma",
+        "Hongzhi Yin",
+        "Qing Li"
+      ],
+      "published": "2026-12-17T14:40:18Z",
+      "updated": "2026-12-17T14:40:18Z",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.28814",
+      "comment": "Accepted by KDD 2027 Dataset and Benchmark Track",
+      "abstract": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present \\textbf{FaithProfile-Bench}, an evidence-grounded benchmark for evaluating profile faithfulness. It includes 1,021 profiles generated by 10 LLMs across three public recommendation datasets, along with claim-level evidence annotations, binary profile-level labels, and a five-category taxonomy covering static errors and temporal distortions. Moreover, the benchmark distinguishes \\textit{static descriptive faithfulness} from \\textit{dynamic temporal faithfulness}, enabling fine-grained evaluation and diagnosis. Experiments show that representative faithfulness evaluators transfer poorly to this setting, particularly in detecting temporal errors. We therefore introduce \\textit{Counterfactual Temporal Faithfulness (CTF)}, a new diagnostic evaluator for temporal faithfulness. CTF compares profiles generated from an original user history and its temporal",
+      "signals": {
+        "cross_lists": 1,
+        "hf": {
+          "upvotes": 4,
+          "comments": 2,
+          "organization": "PolyUHK",
+          "organization_fullname": "The Hong Kong Polytechnic University",
+          "github_stars": 1,
+          "featured_on": "2026-12-18",
+          "url": "https://huggingface.co/papers/2612.28814"
+        }
+      },
+      "score": 5.425,
+      "score_components": {
+        "hf_upvotes": 4.828,
+        "code_stars": 0.347,
+        "cross_lists": 0.25
       }
     },
     {
@@ -1298,7 +1340,7 @@
         "cross_lists": 3,
         "hf": {
           "upvotes": 3,
-          "comments": 1,
+          "comments": 2,
           "organization": "nvidia",
           "organization_fullname": "NVIDIA",
           "github_stars": 0,
@@ -1337,7 +1379,7 @@
         "cross_lists": 0,
         "hf": {
           "upvotes": 4,
-          "comments": 2,
+          "comments": 3,
           "organization": "ModalityDance",
           "organization_fullname": "ModalityDance",
           "github_stars": 0,
@@ -1351,44 +1393,41 @@
       }
     },
     {
-      "arxiv_id": "2612.28814",
+      "arxiv_id": "2612.29449",
       "version": "1",
-      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
       "authors": [
-        "Xiao Chen",
-        "Xiangmeng Wang",
-        "Haitao Li",
-        "Changyi Ma",
-        "Hongzhi Yin",
-        "Qing Li"
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
       ],
-      "published": "2026-12-17T14:40:18Z",
-      "updated": "2026-12-17T14:40:18Z",
-      "primary_category": "cs.IR",
+      "published": "2026-12-17T18:59:59Z",
+      "updated": "2026-12-17T18:59:59Z",
+      "primary_category": "cs.CV",
       "categories": [
-        "cs.IR",
-        "cs.CL"
+        "cs.CV"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.28814",
-      "comment": "Accepted by KDD 2027 Dataset and Benchmark Track",
-      "abstract": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present \\textbf{FaithProfile-Bench}, an evidence-grounded benchmark for evaluating profile faithfulness. It includes 1,021 profiles generated by 10 LLMs across three public recommendation datasets, along with claim-level evidence annotations, binary profile-level labels, and a five-category taxonomy covering static errors and temporal distortions. Moreover, the benchmark distinguishes \\textit{static descriptive faithfulness} from \\textit{dynamic temporal faithfulness}, enabling fine-grained evaluation and diagnosis. Experiments show that representative faithfulness evaluators transfer poorly to this setting, particularly in detecting temporal errors. We therefore introduce \\textit{Counterfactual Temporal Faithfulness (CTF)}, a new diagnostic evaluator for temporal faithfulness. CTF compares profiles generated from an original user history and its temporal",
+      "abs_url": "https://arxiv.org/abs/2612.29449",
+      "comment": "Project page: https://yubel426.github.io/AMoMo",
+      "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
       "signals": {
-        "cross_lists": 1,
+        "cross_lists": 0,
         "hf": {
-          "upvotes": 3,
-          "comments": 1,
-          "organization": null,
-          "organization_fullname": null,
-          "github_stars": 1,
+          "upvotes": 2,
+          "comments": 2,
+          "organization": "Inception3D",
+          "organization_fullname": "Inception3D Lab",
+          "github_stars": 11,
           "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.28814"
+          "url": "https://huggingface.co/papers/2612.29449"
         }
       },
-      "score": 4.756,
+      "score": 4.538,
       "score_components": {
-        "hf_upvotes": 4.159,
-        "code_stars": 0.347,
-        "cross_lists": 0.25
+        "hf_upvotes": 3.296,
+        "code_stars": 1.242
       }
     },
     {
@@ -1414,7 +1453,7 @@
         "cross_lists": 0,
         "hf": {
           "upvotes": 3,
-          "comments": 1,
+          "comments": 2,
           "organization": "XingChen-AGI",
           "organization_fullname": "XingChen-AGI",
           "github_stars": 1,
@@ -1449,7 +1488,7 @@
         "cross_lists": 1,
         "hf": {
           "upvotes": 3,
-          "comments": 1,
+          "comments": 2,
           "organization": "liminalplanes",
           "organization_fullname": "Liminal Planes",
           "github_stars": 0,
@@ -1493,7 +1532,7 @@
         "cross_lists": 0,
         "hf": {
           "upvotes": 3,
-          "comments": 1,
+          "comments": 2,
           "organization": "MBZUAI",
           "organization_fullname": "Mohamed Bin Zayed University of Artificial Intelligence",
           "github_stars": 0,
@@ -1534,7 +1573,7 @@
         "cross_lists": 0,
         "hf": {
           "upvotes": 2,
-          "comments": 1,
+          "comments": 2,
           "organization": "stabilityai",
           "organization_fullname": "Stability AI",
           "github_stars": 1,
@@ -1546,44 +1585,6 @@
       "score_components": {
         "hf_upvotes": 3.296,
         "code_stars": 0.347
-      }
-    },
-    {
-      "arxiv_id": "2612.29449",
-      "version": "1",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "authors": [
-        "Xiaoqian Liang",
-        "Hongyuan Chen",
-        "Yongshan Zhu",
-        "Binbin Huang",
-        "Anpei Chen"
-      ],
-      "published": "2026-12-17T18:59:59Z",
-      "updated": "2026-12-17T18:59:59Z",
-      "primary_category": "cs.CV",
-      "categories": [
-        "cs.CV"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.29449",
-      "comment": "Project page: https://yubel426.github.io/AMoMo",
-      "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
-      "signals": {
-        "cross_lists": 0,
-        "hf": {
-          "upvotes": 1,
-          "comments": 1,
-          "organization": "Inception3D",
-          "organization_fullname": "Inception3D Lab",
-          "github_stars": 5,
-          "featured_on": "2026-12-18",
-          "url": "https://huggingface.co/papers/2612.29449"
-        }
-      },
-      "score": 2.975,
-      "score_components": {
-        "hf_upvotes": 2.079,
-        "code_stars": 0.896
       }
     },
     {
@@ -1609,7 +1610,7 @@
         "cross_lists": 1,
         "hf": {
           "upvotes": 1,
-          "comments": 1,
+          "comments": 2,
           "organization": null,
           "organization_fullname": null,
           "github_stars": 1,

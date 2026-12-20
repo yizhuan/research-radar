@@ -5,474 +5,138 @@
   "date": "2026-12-18",
   "title": "arXiv biology & biomedicine — 18 December 2026 announcement batch",
   "source_report": "/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-18.md",
-  "entry_count": 10,
+  "entry_count": 9,
   "entry_noun": "papers",
   "global_caveat": "arXiv has no official trending chart; this is an inferred relevance ranking because the supplied pool found no independent attention, and arXiv biomedical coverage is incomplete. Many clinical and experimental biology preprints appear on bioRxiv or medRxiv.",
-  "date_range": {
-    "start": "2026-12-16T19:00:00Z",
-    "end": "2026-12-17T19:00:00Z"
-  },
+  "date_range": {"start": "2026-12-16T19:00:00Z", "end": "2026-12-17T19:00:00Z"},
   "announcement_time_utc": "2026-12-18T01:00:00Z",
-  "snapshot_time_utc": "2026-12-19T03:15:38Z",
+  "announcement_batch_date": "2026-12-18",
+  "snapshot_time_utc": "2026-12-20T03:11:27Z",
   "uses_prior_announcement_batch": true,
   "signal_source": "/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-18.signals.json",
   "sections": [
     {
-      "id": "00-headline",
-      "kind": "headline",
-      "title": "Headline",
-      "rank": 0,
-      "url": null,
-      "summary": "This batch contributes 10 notable recent papers, led by computational molecular design and biological measurement/benchmarking. The agenda: antibody and complex biomolecule design, then methods for interpreting cellular images, drug-target predictions, microbiome networks, and biomedical data. This is a relevance-ranked list, not a popularity chart: arXiv has no official trending chart, the supplied candidate pool found no independent attention for any candidate, and arXiv omits much of the biomedical preprint literature.",
-      "refs": [
-        "/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-18.signals.json"
-      ]
+      "id": "00-headline", "kind": "headline", "title": "Headline", "rank": 0, "url": null,
+      "summary": "Nine notable recent papers, led by experimental antibody and biomolecular design, with a second thread on evaluation and reliability in computational biology. arXiv has no official trending chart; this relevance-ranked selection is inferred from sparse attention evidence and incomplete biomedical coverage.",
+      "refs": ["/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-18.signals.json"]
     },
     {
-      "id": "01-latent-x3-antibody-design-for-frontier-therapeutic-challenges",
-      "kind": "paper",
-      "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
-      "rank": 1,
-      "url": "https://arxiv.org/abs/2612.28900",
-      "arxiv_id": "2612.28900",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T15:17:04Z",
-      "categories": [
-        "q-bio.BM"
-      ],
-      "authors": [
-        "Latent Labs Team",
-        "Daniella Pretorius",
-        "Simon Mathis",
-        "Rebecca Bartke-Croughan",
-        "Amir Motmaen",
-        "Bridget Li",
-        "Rokas Elijošius",
-        "James Vuckovic",
-        "Jonathan Crabbé",
-        "Henry Kenlay",
-        "Prasanth Kumar",
-        "Akshay Subramanian",
-        "Alex Bridgland",
-        "David Li",
-        "Mária Vlachynská",
-        "Oliver Turnbull",
-        "Ward Haddadin",
-        "Sean Thompson",
-        "Jake Vikoren",
-        "Alexander W. R. Nelson",
-        "Aishaini Puvanendran",
-        "Amedra Basgaran",
-        "Paul F. Jaeger",
-        "Simon A. A. Kohl"
-      ],
-      "themes": [
-        "Biochemistry & proteins",
-        "Biomedical & translational medicine"
-      ],
-      "abstract": "The authors report that Latent-X3 designed antibodies with GPCR and ion-channel functions, selective recognition of a KRAS G12V peptide–MHC target, bispecific engagement, and structural matches to designed complexes.",
-      "claimed_contribution": "The authors report biochemical, structural, and cell-based tests including GPCR agonism/antagonism, ion-channel inhibition, and peptide-loaded-cell T-cell killing; these are preclinical results, not clinical evidence.",
-      "unique_caveat": "The authors state efficacy and safety in living systems are unestablished; the pMHC experiments used peptide-loaded cells, and in-vivo activity, pharmacokinetics, broader cross-reactivity, toxicity, and immunogenicity remain unresolved.",
-      "evidence_for_ranking": "Candidate-pool score 0.00 (0 cross-lists; no Hugging Face or Hacker News attention match); ranked for direct relevance to therapeutic antibody design. Semantic Scholar citation signals were unavailable for the pool.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0,
-      "signal_score_components": {},
-      "summary": "The authors report that Latent-X3 designed antibodies with GPCR and ion-channel functions, selective recognition of a KRAS G12V peptide–MHC target, bispecific engagement, and structural matches to designed complexes.",
-      "refs": [
-        "https://arxiv.org/html/2612.28900v1",
-        "https://arxiv.org/abs/2612.28900"
-      ]
+      "id": "01-latent-x3-antibody-design-for-frontier-therapeutic-challenges", "kind": "paper", "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges", "rank": 1, "url": "https://arxiv.org/abs/2612.28900",
+      "arxiv_id": "2612.28900", "arxiv_version": "v1", "published": "2026-12-17T15:17:04Z", "categories": ["q-bio.BM"],
+      "authors": ["Latent Labs Team", "Daniella Pretorius", "Simon Mathis", "Rebecca Bartke-Croughan", "Amir Motmaen", "Bridget Li", "Rokas Elijošius", "James Vuckovic", "Jonathan Crabbé", "Henry Kenlay", "Prasanth Kumar", "Akshay Subramanian", "Alex Bridgland", "David Li", "Mária Vlachynská", "Oliver Turnbull", "Ward Haddadin", "Sean Thompson", "Jake Vikoren", "Alexander W. R. Nelson", "Aishaini Puvanendran", "Amedra Basgaran", "Paul F. Jaeger", "Simon A. A. Kohl"],
+      "themes": ["Biochemistry & proteins", "Biomedical & translational medicine", "Molecular & cell biology"],
+      "abstract": "The authors report zero-shot-designed antibodies with GPCR and ion-channel activity, selective recognition of a KRAS G12V peptide–MHC target, and binding in bispecific formats, supported by biochemical, structural, and cell-based assays.",
+      "claimed_contribution": "The authors report functional designs against membrane targets and a KRAS G12V pMHC target, including mutant-selective T-cell killing in peptide-loaded cells; the full paper also reports three structures and a target-level hit on its 24-antigen benchmark.",
+      "unique_caveat": "These are preclinical biochemical and cellular results, not evidence of safety or efficacy in people. Endogenous-antigen tumor recognition, in-vivo activity, pharmacokinetics, broader cross-reactivity, toxicity, and immunogenicity remain to be assessed.",
+      "evidence_for_ranking": "Candidate signal score 0.00, no score components and no external attention match; ranked for direct molecular relevance and reported functional experiments. Zero score is not evidence of low importance.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0, "signal_score_components": {},
+      "refs": ["https://arxiv.org/abs/2612.28900", "https://arxiv.org/html/2612.28900"]
     },
     {
-      "id": "02-scalable-and-universal-biomolecular-inverse-folding-with-complexmpnn",
-      "kind": "paper",
-      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
-      "rank": 2,
-      "url": "https://arxiv.org/abs/2612.27676",
-      "arxiv_id": "2612.27676",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T00:18:21Z",
-      "categories": [
-        "q-bio.BM"
-      ],
-      "authors": [
-        "Yijie Zhang",
-        "Pengcheng Li",
-        "Yanyi Wang",
-        "Lingdong Shen",
-        "Tongyue Xu",
-        "Wenjie Yan",
-        "Qi Liu",
-        "Dongxu Zhang",
-        "Jue Wang",
-        "Tang Liu",
-        "Shaohua Ma",
-        "Asher Qin",
-        "Odin Zhang",
-        "Conghui He",
-        "Hongmei Wang",
-        "Jinren Ni",
-        "Mathieu Blanchette",
-        "Cheng Tan"
-      ],
-      "themes": [
-        "Biochemistry & proteins",
-        "DNA & genomics",
-        "RNA & transcriptomics"
-      ],
-      "abstract": "ComplexMPNN is presented as a joint protein, RNA, and DNA inverse-folding model that uses complex structure and chemical context, with benchmark gains and targeted experimental tests.",
-      "claimed_contribution": "The authors report improved sequence recovery/refolding on computational benchmarks; experiments found pigmentation in 5 of 20 tested rhodopsin designs and DNA binding for 2 of 4 tested zinc-finger designs.",
-      "unique_caveat": "The experimental demonstrations are limited to selected rhodopsin and zinc-finger systems; the authors call for quantitative activity, affinity, and specificity measurements, and do not demonstrate designed protein–RNA or protein–DNA recognition pairs as applications.",
-      "evidence_for_ranking": "Candidate-pool score 0.00 (0 cross-lists; no Hugging Face or Hacker News attention match); ranked for direct protein/nucleic-acid design relevance. Semantic Scholar citation signals were unavailable for the pool.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0,
-      "signal_score_components": {},
-      "summary": "ComplexMPNN is presented as a joint protein, RNA, and DNA inverse-folding model that uses complex structure and chemical context, with benchmark gains and targeted experimental tests.",
-      "refs": [
-        "https://arxiv.org/html/2612.27676v1",
-        "https://arxiv.org/abs/2612.27676"
-      ]
+      "id": "02-scalable-and-universal-biomolecular-inverse-folding-with-complexmpnn", "kind": "paper", "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN", "rank": 2, "url": "https://arxiv.org/abs/2612.27676",
+      "arxiv_id": "2612.27676", "arxiv_version": "v1", "published": "2026-12-17T00:18:21Z", "categories": ["q-bio.BM"],
+      "authors": ["Yijie Zhang", "Pengcheng Li", "Yanyi Wang", "Lingdong Shen", "Tongyue Xu", "Wenjie Yan", "Qi Liu", "Dongxu Zhang", "Jue Wang", "Tang Liu", "Shaohua Ma", "Asher Qin", "Odin Zhang", "Conghui He", "Hongmei Wang", "Jinren Ni", "Mathieu Blanchette", "Cheng Tan"],
+      "themes": ["Biochemistry & proteins", "DNA & genomics", "RNA & transcriptomics"],
+      "abstract": "ComplexMPNN jointly designs protein, RNA, and DNA sequences in structural complexes, with benchmark gains and experimental tests of rhodopsin expression and zinc-finger DNA binding.",
+      "claimed_contribution": "The authors report a unified model with benchmark comparisons; experiments found pigmentation in redesigned rhodopsins and DNA binding for two of four tested zinc-finger designs.",
+      "unique_caveat": "Selected assays establish expression and detectable binding, not quantitative affinity, specificity, or broad design success. The authors note that the method does not explicitly enforce Watson–Crick complementarity when designing both DNA strands.",
+      "evidence_for_ranking": "Candidate signal score 0.00, no score components and no external attention match; ranked for combined protein/nucleic-acid design and experimental tests. Zero score does not imply unimportance.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0, "signal_score_components": {},
+      "refs": ["https://arxiv.org/abs/2612.27676", "https://arxiv.org/html/2612.27676"]
     },
     {
-      "id": "03-mislocus-a-single-cell-imaging-benchmark-for-protein-mislocalization",
-      "kind": "paper",
-      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
-      "rank": 3,
-      "url": "https://arxiv.org/abs/2612.29218",
-      "arxiv_id": "2612.29218",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T17:33:38Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG",
-        "q-bio.QM",
-        "q-bio.SC"
-      ],
-      "authors": [
-        "Johan Fredin Haslum",
-        "Alán F. Muñoz",
-        "Cihan Ruan",
-        "Anne E. Carpenter",
-        "Shantanu Singh",
-        "Runxi Shen"
-      ],
-      "themes": [
-        "Omics & single-cell methods",
-        "Molecular & cell biology",
-        "Bioinformatics & sequence analysis"
-      ],
-      "abstract": "MisLocus benchmarks image representations for detecting variant-associated protein mislocalization using about 3.3 million single-cell images from 250 reference proteins and 1,291 variants.",
-      "claimed_contribution": "The authors compare 19 representations across detection, clinical-label agreement, and localization tasks; fine-tuned SubCell leads in embedding-space retrieval, while supervised classifiers perform similarly across representations.",
-      "unique_caveat": "The benchmark uses one cell line (U2OS), microscope setup, and overexpression assay; its annotations are imperfect proxies for biological ground truth, and cross-assay generalization remains to be tested.",
-      "evidence_for_ranking": "Candidate-pool score 1.00 (4 cross-lists; no Hugging Face or Hacker News attention match); strongest cross-list breadth in this pool. Ranked for the direct link between genetic variation, protein localization, and single-cell imaging.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 1.0,
-      "signal_score_components": {
-        "cross_lists": 1.0
-      },
-      "summary": "MisLocus benchmarks image representations for detecting variant-associated protein mislocalization using about 3.3 million single-cell images from 250 reference proteins and 1,291 variants.",
-      "refs": [
-        "https://arxiv.org/html/2612.29218v1",
-        "https://arxiv.org/abs/2612.29218"
-      ]
+      "id": "03-mislocus-a-single-cell-imaging-benchmark-for-protein-mislocalization", "kind": "paper", "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization", "rank": 3, "url": "https://arxiv.org/abs/2612.29218",
+      "arxiv_id": "2612.29218", "arxiv_version": "v1", "published": "2026-12-17T17:33:38Z", "categories": ["cs.CV", "cs.AI", "cs.LG", "q-bio.QM", "q-bio.SC"],
+      "authors": ["Johan Fredin Haslum", "Alán F. Muñoz", "Cihan Ruan", "Anne E. Carpenter", "Shantanu Singh", "Runxi Shen"],
+      "themes": ["Omics & single-cell methods", "Molecular & cell biology", "Bioinformatics & sequence analysis"],
+      "abstract": "MisLocus provides a replicate-aware benchmark of about 3.3 million single-cell images spanning 250 reference proteins and 1,291 variants to test image representations for variant-associated protein mislocalization.",
+      "claimed_contribution": "The authors compare 19 representations and report that fine-tuned SubCell performed best for direct embedding-space retrieval across the studied localization tasks, while supervised per-variant classifiers were more similar across representations.",
+      "unique_caveat": "The benchmark uses U2OS cells, one microscope configuration, and an overexpression assay; its clinical and visual labels are imperfect proxies, and cross-cell-line, cross-instrument, and cross-assay generalization remain to be tested.",
+      "evidence_for_ranking": "Candidate signal score 1.00, entirely from cross-list breadth (4 cross-lists; component 1.00); no external attention match. Cross-listing signals topical breadth, not readership.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 1.0, "signal_score_components": {"cross_lists": 1.0},
+      "refs": ["https://arxiv.org/abs/2612.29218", "https://arxiv.org/html/2612.29218"]
     },
     {
-      "id": "04-mechanism-or-memorisation-stress-testing-relational-generalisation-in-drug-target-interaction-prediction",
-      "kind": "paper",
-      "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
-      "rank": 4,
-      "url": "https://arxiv.org/abs/2612.28193",
-      "arxiv_id": "2612.28193",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T08:43:36Z",
-      "categories": [
-        "cs.LG",
-        "q-bio.QM"
-      ],
-      "authors": [
-        "Favour O. Igwezeke",
-        "Mary A. Adewunmi"
-      ],
-      "themes": [
-        "Bioinformatics & sequence analysis",
-        "Biomedical & translational medicine",
-        "Quantitative methods"
-      ],
-      "abstract": "This study tests whether drug-target interaction models generalize to relationships unsupported by analogous training examples, using a 1,584,215-positive-interaction BindingDB-derived set.",
-      "claimed_contribution": "Across three model families, the authors find higher matched average precision for high- versus low-relational-support pairs, with a small but structured high-confidence error tail.",
-      "unique_caveat": "This is an in-silico reanalysis of a database-derived holdout, not prospective wet-lab validation; the authors frame relational support as a way to identify predictions needing validation, not as proof of interaction.",
-      "evidence_for_ranking": "Candidate-pool score 0.25 (1 cross-list; no Hugging Face or Hacker News attention match); arXiv comments report acceptance at a NeurIPS 2026 workshop on failure modes of AI in biology. Ranked for drug-discovery relevance and methodological scrutiny.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0.25,
-      "signal_score_components": {
-        "cross_lists": 0.25
-      },
-      "summary": "This study tests whether drug-target interaction models generalize to relationships unsupported by analogous training examples, using a 1,584,215-positive-interaction BindingDB-derived set.",
-      "refs": [
-        "https://arxiv.org/abs/2612.28193"
-      ]
+      "id": "04-mechanism-or-memorisation-stress-testing-relational-generalisation-in-drug-target-interaction-prediction", "kind": "paper", "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction", "rank": 4, "url": "https://arxiv.org/abs/2612.28193",
+      "arxiv_id": "2612.28193", "arxiv_version": "v1", "published": "2026-12-17T08:43:36Z", "categories": ["cs.LG", "q-bio.QM"],
+      "authors": ["Favour O. Igwezeke", "Mary A. Adewunmi"],
+      "themes": ["Bioinformatics & sequence analysis", "Quantitative methods", "Biomedical & translational medicine"],
+      "abstract": "This study proposes training-relative relational-support measures and finds that DTI model ranking performance varies systematically with how well training data support held-out drug–target relationships.",
+      "claimed_contribution": "Using 1,584,215 positive BindingDB-derived interactions and an 80,094-pair warm/warm holdout, the authors report higher matched average precision for positives with high versus low relational support across three model families.",
+      "unique_caveat": "This is a retrospective benchmark analysis, not prospective experimental confirmation of predicted interactions; conclusions depend on the dataset, split design, and similarity-based support definitions.",
+      "evidence_for_ranking": "Candidate signal score 0.25, from one cross-list (component 0.25); no external attention match. The arXiv page notes acceptance at a NeurIPS 2026 workshop.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0.25, "signal_score_components": {"cross_lists": 0.25},
+      "refs": ["https://arxiv.org/abs/2612.28193"]
     },
     {
-      "id": "05-supervised-calibration-of-microbiome-network-scores-with-partial-experimental-measurements",
-      "kind": "paper",
-      "title": "Supervised Calibration of Microbiome Network Scores with Partial Experimental Measurements",
-      "rank": 5,
-      "url": "https://arxiv.org/abs/2612.27901",
-      "arxiv_id": "2612.27901",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T04:50:05Z",
-      "categories": [
-        "q-bio.QM"
-      ],
-      "authors": [
-        "Daniel Agyapong"
-      ],
-      "themes": [
-        "Omics & single-cell methods",
-        "Bioinformatics & sequence analysis",
-        "Quantitative methods"
-      ],
-      "abstract": "LENS combines existing microbial-network scores with a limited set of labeled organism interactions to improve interaction ranking in several real microbiome systems.",
-      "claimed_contribution": "In stratified five-fold evaluation, the authors report higher mean AUPRC and AUROC than an unsupervised consensus comparator with only 10 measured interaction labels in each of three tested systems.",
-      "unique_caveat": "Performance is evaluated on selected systems and labels; sparse interaction measurements and their representativeness constrain how far the reported ranking gains can be generalized.",
-      "evidence_for_ranking": "Candidate-pool score 0.00 (0 cross-lists; no Hugging Face or Hacker News attention match); ranked for direct microbiome-network relevance. Semantic Scholar citation signals were unavailable for the pool.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0,
-      "signal_score_components": {},
-      "summary": "LENS combines existing microbial-network scores with a limited set of labeled organism interactions to improve interaction ranking in several real microbiome systems.",
-      "refs": [
-        "https://arxiv.org/abs/2612.27901"
-      ]
+      "id": "05-supervised-calibration-of-microbiome-network-scores-with-partial-experimental-measurements", "kind": "paper", "title": "Supervised Calibration of Microbiome Network Scores with Partial Experimental Measurements", "rank": 5, "url": "https://arxiv.org/abs/2612.27901",
+      "arxiv_id": "2612.27901", "arxiv_version": "v1", "published": "2026-12-17T04:50:05Z", "categories": ["q-bio.QM"], "authors": ["Daniel Agyapong"],
+      "themes": ["Molecular & cell biology", "Bioinformatics & sequence analysis", "Quantitative methods"],
+      "abstract": "LENS combines existing microbial-network scores with a limited set of labeled organism interactions and, in three tested systems, improves interaction ranking over an unsupervised comparator.",
+      "claimed_contribution": "In stratified five-fold cross-validation, the authors report higher mean AUPRC and AUROC than OneNet with only 10 measured interaction labels in each of the butyrate assembly, Carlström, and Schäfer systems.",
+      "unique_caveat": "Results concern selected systems and labels; the quantity and representativeness of sparse interaction measurements constrain generalization to other communities.",
+      "evidence_for_ranking": "Candidate signal score 0.00, no score components and no external attention match; included for direct microbiome-network relevance. Zero score does not indicate low merit.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0, "signal_score_components": {},
+      "refs": ["https://arxiv.org/abs/2612.27901"]
     },
     {
-      "id": "06-detecting-microplate-batch-effects-during-closed-loop-experiments-in-ai-self-driving-laboratories",
-      "kind": "paper",
-      "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
-      "rank": 6,
-      "url": "https://arxiv.org/abs/2612.29045",
-      "arxiv_id": "2612.29045",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T16:14:58Z",
-      "categories": [
-        "q-bio.QM",
-        "cs.AI"
-      ],
-      "authors": [
-        "Maia S. Kapur",
-        "Bram Stone",
-        "Angela Cintolesi",
-        "Timothy Boe"
-      ],
-      "themes": [
-        "Quantitative methods",
-        "Molecular & cell biology"
-      ],
-      "abstract": "A simulator calibrated to published wet-lab data tests 37 diagnostics for batch effects and preprocessing trade-offs across 27,000 simulated autonomous-lab campaigns.",
-      "claimed_contribution": "The authors report that preprocessing can impair discovery performance as much as batch effects, and that diagnostic behavior depends on the learner and on whether raw or processed data are monitored.",
-      "unique_caveat": "The 27,000 campaigns are simulated; live wet-lab validation of the diagnostics and their trigger thresholds is still needed.",
-      "evidence_for_ranking": "Candidate-pool score 0.25 (1 cross-list; no Hugging Face or Hacker News attention match); ranked for relevance to experimental reproducibility and automated biological experimentation.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0.25,
-      "signal_score_components": {
-        "cross_lists": 0.25
-      },
-      "summary": "A simulator calibrated to published wet-lab data tests 37 diagnostics for batch effects and preprocessing trade-offs across 27,000 simulated autonomous-lab campaigns.",
-      "refs": [
-        "https://arxiv.org/abs/2612.29045"
-      ]
+      "id": "06-calibrated-bounds-for-virtual-population-predictions-in-model-informed-drug-development", "kind": "paper", "title": "Calibrated Bounds for Virtual Population Predictions in Model-Informed Drug Development", "rank": 6, "url": "https://arxiv.org/abs/2612.27632",
+      "arxiv_id": "2612.27632", "arxiv_version": "v1", "published": "2026-12-16T23:11:51Z", "categories": ["stat.ME", "q-bio.QM", "stat.AP"], "authors": ["Lin Wang", "Nan Miles Xi"],
+      "themes": ["Biomedical & translational medicine", "Quantitative methods"],
+      "abstract": "The authors construct calibrated bounds for predictions across reweighted mechanistic-model populations and illustrate them using held-out trial outcomes and a quantitative systems pharmacology model.",
+      "claimed_contribution": "The authors report calibrated bounds containing 11 of 12 held-out alirocumab-model outcomes from six trials and all seven outcomes from four trials not used by that model; their atopic-dermatitis illustration gives a 0–43.8% response range under a stated population-weight cap.",
+      "unique_caveat": "These are model-based case studies with calibration and exchangeability assumptions, not dosing guidance or patient-level treatment predictions. The atopic-dermatitis weight cap is not calibrated in the example.",
+      "evidence_for_ranking": "Candidate signal score 0.50, from two cross-lists (component 0.50); no external attention match. Cross-list breadth is not a popularity measure.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0.5, "signal_score_components": {"cross_lists": 0.5},
+      "refs": ["https://arxiv.org/abs/2612.27632"]
     },
     {
-      "id": "07-calibrated-bounds-for-virtual-population-predictions-in-model-informed-drug-development",
-      "kind": "paper",
-      "title": "Calibrated Bounds for Virtual Population Predictions in Model-Informed Drug Development",
-      "rank": 7,
-      "url": "https://arxiv.org/abs/2612.27632",
-      "arxiv_id": "2612.27632",
-      "arxiv_version": "v1",
-      "published": "2026-12-16T23:11:51Z",
-      "categories": [
-        "stat.ME",
-        "q-bio.QM",
-        "stat.AP"
-      ],
-      "authors": [
-        "Lin Wang",
-        "Nan Miles Xi"
-      ],
-      "themes": [
-        "Biomedical & translational medicine",
-        "Quantitative methods"
-      ],
-      "abstract": "The authors derive calibrated bounds for predictions across reweighted virtual populations and test them on pharmacology and quantitative systems pharmacology models.",
-      "claimed_contribution": "In an alirocumab model, calibrated bounds covered 11 of 12 held-out outcomes across six trials and all 7 outcomes across four trials unused in model development; a dermatitis example shows weak constraint on an untested combination response.",
-      "unique_caveat": "These are model-based predictions rather than trial evidence for the untested regimen; the authors show that some outputs remain weakly identified by calibration targets.",
-      "evidence_for_ranking": "Candidate-pool score 0.50 (2 cross-lists; no Hugging Face or Hacker News attention match); ranked for biomedical model calibration and translational relevance.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0.5,
-      "signal_score_components": {
-        "cross_lists": 0.5
-      },
-      "summary": "The authors derive calibrated bounds for predictions across reweighted virtual populations and test them on pharmacology and quantitative systems pharmacology models.",
-      "refs": [
-        "https://arxiv.org/abs/2612.27632"
-      ]
+      "id": "07-detecting-microplate-batch-effects-during-closed-loop-experiments-in-ai-self-driving-laboratories", "kind": "paper", "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories", "rank": 7, "url": "https://arxiv.org/abs/2612.29045",
+      "arxiv_id": "2612.29045", "arxiv_version": "v1", "published": "2026-12-17T16:14:58Z", "categories": ["q-bio.QM", "cs.AI"], "authors": ["Maia S. Kapur", "Bram Stone", "Angela Cintolesi", "Timothy Boe"],
+      "themes": ["Quantitative methods", "Molecular & cell biology"],
+      "abstract": "A closed-loop simulator calibrated to published wet-lab data compares 37 batch-effect diagnostics across 27,000 simulated campaigns and finds that preprocessing can itself impair discovery performance.",
+      "claimed_contribution": "The authors report in simulation that per-plate centering removed batch effects but reduced ART's discoveries by 19% even at zero batch effect, and diagnostic behavior depended on raw versus processed inputs.",
+      "unique_caveat": "The 27,000 campaigns are simulated, not prospective runs of a live laboratory; diagnostics and correction choices need validation in real experimental pipelines.",
+      "evidence_for_ranking": "Candidate signal score 0.25, from one cross-list (component 0.25); no external attention match. Included for relevance to experimental reproducibility and automated biological experimentation.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0.25, "signal_score_components": {"cross_lists": 0.25},
+      "refs": ["https://arxiv.org/abs/2612.29045"]
     },
     {
-      "id": "08-optimising-isotropic-and-polarisation-fourier-ptychography-microscopy-through-open-source-simulation-and-physics-informe",
-      "kind": "paper",
-      "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
-      "rank": 8,
-      "url": "https://arxiv.org/abs/2612.28415",
-      "arxiv_id": "2612.28415",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T11:11:28Z",
-      "categories": [
-        "physics.optics",
-        "physics.bio-ph",
-        "physics.comp-ph",
-        "q-bio.QM"
-      ],
-      "authors": [
-        "Fraser Eadie",
-        "Lewis D. Walker",
-        "Dylan Fowler",
-        "Matthew P. Gibbins",
-        "Carsten Schulte",
-        "Gail McConnell",
-        "Giuseppe Di Caprio",
-        "Akhil Kallepalli"
-      ],
-      "themes": [
-        "Medical physics & imaging",
-        "Biomedical & translational medicine",
-        "Quantitative methods"
-      ],
-      "abstract": "The authors present open-source isotropic and polarization-sensitive Fourier ptychography reconstructions, experimentally testing retardance measurement and hemozoin detection in infected red blood cells.",
-      "claimed_contribution": "The paper reports experimentally validated software combining calibration, vectorial reconstruction, and an untrained physics-informed network; its demonstrations include gelatin fibres and hemozoin in P. falciparum-infected red cells.",
-      "unique_caveat": "The abstract reports specimen-level demonstrations, not clinical diagnostic validation or clinical performance estimates.",
-      "evidence_for_ranking": "Candidate-pool score 0.75 (3 cross-lists; no Hugging Face or Hacker News attention match); ranked for direct biomedical imaging-method relevance.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0.75,
-      "signal_score_components": {
-        "cross_lists": 0.75
-      },
-      "summary": "The authors present open-source isotropic and polarization-sensitive Fourier ptychography reconstructions, experimentally testing retardance measurement and hemozoin detection in infected red blood cells.",
-      "refs": [
-        "https://arxiv.org/abs/2612.28415"
-      ]
+      "id": "08-more-molecules-less-information", "kind": "paper", "title": "More molecules, less information?", "rank": 8, "url": "https://arxiv.org/abs/2612.28643",
+      "arxiv_id": "2612.28643", "arxiv_version": "v1", "published": "2026-12-17T13:22:15Z", "categories": ["q-bio.MN", "physics.bio-ph"], "authors": ["William Bialek", "Thomas Gregor"],
+      "themes": ["Molecular & cell biology", "Quantitative methods"],
+      "abstract": "A simple theoretical model suggests that adding input molecules can slightly reduce information transmission in a biochemical network already matched to its natural input distribution.",
+      "claimed_contribution": "The authors derive a counterintuitive prediction for a simple model of biochemical/genetic information flow and state that the effect may be small but observable.",
+      "unique_caveat": "This is a theoretical result in a simple model; no experimental test is reported in the abstract, and biological generality is unresolved.",
+      "evidence_for_ranking": "Candidate signal score 0.25, from one cross-list (component 0.25); no external attention match. Included for its directly biochemical question about information flow.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0.25, "signal_score_components": {"cross_lists": 0.25},
+      "refs": ["https://arxiv.org/abs/2612.28643"]
     },
     {
-      "id": "09-more-molecules-less-information",
-      "kind": "paper",
-      "title": "More molecules, less information?",
-      "rank": 9,
-      "url": "https://arxiv.org/abs/2612.28643",
-      "arxiv_id": "2612.28643",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T13:22:15Z",
-      "categories": [
-        "q-bio.MN",
-        "physics.bio-ph"
-      ],
-      "authors": [
-        "William Bialek",
-        "Thomas Gregor"
-      ],
-      "themes": [
-        "Biochemistry & proteins",
-        "Quantitative methods"
-      ],
-      "abstract": "A simple model suggests that increasing molecular input abundance can slightly reduce information transmission when a biochemical or genetic network is already matched to its natural input distribution.",
-      "claimed_contribution": "The authors derive the counterintuitive effect in a simple model and estimate it to be small but potentially observable.",
-      "unique_caveat": "This is a theoretical model result; it does not establish that cells exhibit the effect in an experimental system.",
-      "evidence_for_ranking": "Candidate-pool score 0.25 (1 cross-list; no Hugging Face or Hacker News attention match); ranked for a directly biochemical question about information flow in molecular networks.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0.25,
-      "signal_score_components": {
-        "cross_lists": 0.25
-      },
-      "summary": "A simple model suggests that increasing molecular input abundance can slightly reduce information transmission when a biochemical or genetic network is already matched to its natural input distribution.",
-      "refs": [
-        "https://arxiv.org/abs/2612.28643"
-      ]
+      "id": "09-optimising-isotropic-and-polarisation-fourier-ptychography-microscopy-through-open-source-simulation-and-physics-informed-deep-learning", "kind": "paper", "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning", "rank": 9, "url": "https://arxiv.org/abs/2612.28415",
+      "arxiv_id": "2612.28415", "arxiv_version": "v1", "published": "2026-12-17T11:11:28Z", "categories": ["physics.optics", "physics.bio-ph", "physics.comp-ph", "q-bio.QM"],
+      "authors": ["Fraser Eadie", "Lewis D. Walker", "Dylan Fowler", "Matthew P. Gibbins", "Carsten Schulte", "Gail McConnell", "Giuseppe Di Caprio", "Akhil Kallepalli"],
+      "themes": ["Medical physics & imaging", "Molecular & cell biology", "Quantitative methods"],
+      "abstract": "The authors present experimentally tested open-source Fourier ptychography methods and report imaging gelatin-fibre anisotropy and hemozoin in malaria-infected red blood cells.",
+      "claimed_contribution": "The authors report software validated on measured specimens, including retardance/slow-axis measurements on gelatin fibres and anisotropy-based detection of hemozoin in infected red cells.",
+      "unique_caveat": "These are optical-method demonstrations, not a clinical malaria diagnostic evaluation; no patient cohort or diagnostic-accuracy study is reported in the abstract.",
+      "evidence_for_ranking": "Candidate signal score 0.75, from three cross-lists (component 0.75); no external attention match. Cross-list breadth is not reader attention.",
+      "announcement_type": "new submission", "announcement_batch_date": "2026-12-18", "signal_score": 0.75, "signal_score_components": {"cross_lists": 0.75},
+      "refs": ["https://arxiv.org/abs/2612.28415"]
     },
     {
-      "id": "10-comparing-approaches-to-screening-for-cognitive-impairment-during-sleep-studies-in-the-george-b-moody-physionet-challeng",
-      "kind": "paper",
-      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-      "rank": 10,
-      "url": "https://arxiv.org/abs/2612.29308",
-      "arxiv_id": "2612.29308",
-      "arxiv_version": "v1",
-      "published": "2026-12-17T18:15:51Z",
-      "categories": [
-        "q-bio.QM",
-        "cs.LG",
-        "eess.SP"
-      ],
-      "authors": [
-        "Xavier A Velez",
-        "Audrey Weigle",
-        "Qichen Li",
-        "Zuzana Koscova",
-        "Haoqi Sun",
-        "Shenghan Wen",
-        "Umakanth Katwa",
-        "Robert Thomas",
-        "Dennis Hwang",
-        "Lynn M Trotti",
-        "Emmanuel Mignot",
-        "Reza Sameni",
-        "Samaneh Nasiri",
-        "M Brandon Westover",
-        "Yashar Kiarashi",
-        "Matthew A Reyna",
-        "Gari D Clifford"
-      ],
-      "themes": [
-        "Biomedical & translational medicine",
-        "Quantitative methods"
-      ],
-      "abstract": "An analysis of 41 challenge submissions compares modeling strategies for predicting later cognitive impairment from clinical polysomnography evaluated at a held-out institution.",
-      "claimed_contribution": "The authors report that classical machine learning combined with custom neural networks had the highest mean age-conditioned AUROC (0.70) among the compared strategy groups; the best submissions remained below 0.75.",
-      "unique_caveat": "Challenge-model comparisons do not establish prospective screening benefit; the best score below 0.75 and single-night PSG setting limit claims of reliable screening.",
-      "evidence_for_ranking": "Candidate-pool score 0.50 (2 cross-lists; no Hugging Face or Hacker News attention match); ranked for biomedical method relevance. The reported held-out-institution evaluation is a study-design signal, not evidence of clinical utility.",
-      "announcement_type": "new submission, 2026-12-18 batch",
-      "signal_score": 0.5,
-      "signal_score_components": {
-        "cross_lists": 0.5
-      },
-      "summary": "An analysis of 41 challenge submissions compares modeling strategies for predicting later cognitive impairment from clinical polysomnography evaluated at a held-out institution.",
-      "refs": [
-        "https://arxiv.org/abs/2612.29308"
-      ]
+      "id": "80-trending-research-themes", "kind": "themes", "title": "Trending Research Themes", "rank": 80, "url": null,
+      "summary": "Structure-guided biomolecular design with experimental follow-up (Latent-X3; ComplexMPNN); evaluation design and confound control in single-cell imaging, DTI prediction, microbiome networks, virtual populations, and simulated labs (MisLocus; DTI; LENS; Calibrated Bounds; microplate diagnostics); and distinct biological measurement methods in Fourier ptychography and microscopy benchmark work. These are patterns in this selected batch, not field-wide trend claims.",
+      "refs": ["https://arxiv.org/abs/2612.28900", "https://arxiv.org/abs/2612.27676", "https://arxiv.org/abs/2612.29218", "https://arxiv.org/abs/2612.28193", "https://arxiv.org/abs/2612.27901", "https://arxiv.org/abs/2612.27632", "https://arxiv.org/abs/2612.29045", "https://arxiv.org/abs/2612.28415"]
     },
     {
-      "id": "80-trending-research-themes",
-      "kind": "themes",
-      "title": "Trending Research Themes",
-      "rank": 80,
-      "url": null,
-      "summary": "- **Computational design across biomolecules:** Latent-X3 reports preclinical functional antibody design, while ComplexMPNN combines protein, RNA, and DNA sequence design conditioned on molecular-complex context. Both have experimental tests, but only for selected systems; neither paper establishes clinical readiness or broad design generality.\n- **Benchmarks and evaluation beyond headline accuracy:** MisLocus compares representation behavior across single-cell imaging tasks; the drug-target study shows warm-start performance can conceal weak relational support; the sleep-challenge analysis links model choices to held-out-institution performance. These are distinct evaluation settings, not independent validation of one another.\n- **Measurement and model reliability in biological workflows:** The self-driving-lab simulator studies batch-effect monitoring and preprocessing; LENS adds sparse experimental labels to microbiome network inference; calibrated virtual populations make uncertainty from reweighting explicit. The evidence ranges from simulation and statistical modeling to retrospective/benchmark evaluation.\n- **Biomedical imaging methods:** Fourier ptychography reports specimen-level experimental demonstrations, whereas MisLocus focuses on microscopy-derived cellular phenotypes. The commonality is measurement methodology, not a shared clinical endpoint.",
-      "refs": []
+      "id": "81-open-problems-and-research-directions", "kind": "opportunities", "title": "Open Problems and Research Directions", "rank": 81, "url": null,
+      "summary": "Follow-up directions grounded in the selected papers: test Latent-X3 against endogenous antigen and in appropriate staged in-vivo pharmacology/safety studies; quantify ComplexMPNN activity, affinity, specificity, and complementarity; evaluate MisLocus across cell lines, instruments, and assays; and test DTI, virtual-population, and self-driving-lab methods beyond constructed settings with prospective validation.",
+      "refs": ["https://arxiv.org/abs/2612.28900", "https://arxiv.org/abs/2612.27676", "https://arxiv.org/abs/2612.29218", "https://arxiv.org/abs/2612.28193", "https://arxiv.org/abs/2612.27632", "https://arxiv.org/abs/2612.29045"]
     },
     {
-      "id": "81-open-problems-and-research-directions",
-      "kind": "opportunities",
-      "title": "Open Problems and Research Directions",
-      "rank": 81,
-      "url": null,
-      "summary": "- **Translation of designed antibodies (Latent-X3):** The authors state that in-vivo efficacy, safety, pharmacokinetics, endogenous-antigen recognition, and immunogenicity remain unresolved. Follow-up work could test endogenous target presentation and dose-response in appropriate cell systems, then proceed through staged in-vivo pharmacology and safety studies; these are research directions, not evidence of therapeutic benefit.\n- **Generalizing cell-imaging phenotypes (MisLocus):** The authors identify the single-cell-line, microscope, and overexpression scope and imperfect labels. A concrete next step is blinded replication across independent cell lines, instruments, and endogenous-expression assays, with orthogonal localization measurements and variant sets withheld by gene and laboratory.\n- **Measuring designed complex function (ComplexMPNN):** The paper reports pigmentation and DNA-binding screens but calls for quantitative activity, affinity, and specificity measurements. Follow-up could measure dose-response and off-target DNA recognition for zinc fingers, and test designed protein–RNA or protein–DNA pairs against matched negative controls.\n- **Validating computational interaction and network predictions (DTI relational-support study; LENS):** Both papers rely on database-derived or limited-label evaluation. Prospective interaction assays on pairs selected from low-support regions, plus independently curated microbiome interaction labels across additional communities, would test whether ranking improvements transfer to experiments.\n- **Moving closed-loop controls from simulation to wet labs (microplate batch-effect study):** Run preregistered multi-plate campaigns with known positive/negative controls to estimate false alarms, missed batch shifts, and discovery regret for the proposed diagnostics and preprocessing policies.",
-      "refs": []
-    },
-    {
-      "id": "90-takeaway",
-      "kind": "takeaway",
-      "title": "Takeaway",
-      "rank": 90,
-      "url": null,
-      "summary": "The batch is notable for pushing computational design and evaluation closer to molecular evidence, while also exposing the gap between benchmark or in-vitro success and generalizable biological or clinical performance. Attention signals were absent, so this is a relevance-ranked snapshot, not a measured popularity ranking.",
+      "id": "90-takeaway", "kind": "takeaway", "title": "Takeaway", "rank": 90, "url": null,
+      "summary": "The most biologically direct work pairs computational molecular design with biochemical or cell-based testing; other papers focus on benchmarks, uncertainty, and measurement reliability rather than new mechanisms. These results do not establish clinical readiness, and attention data are too sparse to support measured-popularity claims.",
       "refs": []
     }
   ]

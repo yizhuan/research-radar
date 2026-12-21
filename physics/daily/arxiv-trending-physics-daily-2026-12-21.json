@@ -1,0 +1,150 @@
+{
+  "schema": "arxiv-trending-physics/v1",
+  "category": "physics",
+  "window": "daily",
+  "date": "2026-12-21",
+  "title": "arXiv Physics Daily — 21 December 2026",
+  "source_report": "/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-21.md",
+  "entry_count": 5,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv supplies no official trending chart. The supplied signal file had pool_size 0, with_attention 0, and no candidates, so no paper-level attention scores were available. This is an editorial selection of notable recent papers, not a popularity ranking; limited recent citation evidence does not imply unimportance.",
+  "window_details": {
+    "start_utc": "2026-12-17T19:00:00Z",
+    "end_utc": "2026-12-18T19:00:00Z",
+    "announcement_utc": "2026-12-21T01:00:00Z",
+    "snapshot_utc": "2026-12-21T03:24:04Z",
+    "is_prior_announcement_batch": false
+  },
+  "ranking_context": {
+    "signal_file": "/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-21.signals.json",
+    "pool_size": 0,
+    "with_attention": 0,
+    "candidate_scores_available": false,
+    "huggingface_source_count": 104,
+    "hacker_news_source_count": 31,
+    "semantic_scholar_record_count": 0,
+    "ordering": "Editorial selection based on verified results, cross-field relevance, and corroborated journal status where available; not a measured popularity ordering."
+  },
+  "sections": [
+    {
+      "id": "p1",
+      "kind": "paper",
+      "title": "Measurement of the all-particle energy spectrum of cosmic rays with the ALPAQUITA air shower observatory",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.29903",
+      "arxiv_id": "2612.29903",
+      "arxiv_version": "v1",
+      "published": "2026-12-18T02:30:17Z",
+      "categories": ["astro-ph.HE"],
+      "authors": ["ALPACA Collaboration: M. Anzorena", "H. Asuke", "E. de la Fuente", "K. Fujita", "R. Garcia", "et al."],
+      "themes": ["Astrophysics", "Instrumentation & detectors"],
+      "abstract": "From 240 days of ALPAQUITA data, the collaboration reports a cosmic-ray spectrum from 10–300 TeV with a robust softening near 30 TeV and a second, more model-dependent feature near 90 TeV.",
+      "claimed_result": "The authors find clear spectral softening near 30 TeV and favor a second break near 90 TeV; the latter's significance depends on assumed primary-component spectra.",
+      "evidence_type": "Observational; ALPAQUITA surface air-shower array data with Monte Carlo-based reconstruction and unfolding.",
+      "unique_caveat": "The second feature is sensitive to primary-flux assumptions; the authors also discuss air-shower/hadronic-interaction modelling and absolute energy calibration as limitations.",
+      "ranking_evidence": "The APS Physical Review D accepted-paper record corroborates the work as accepted on 17 November 2026 (DOI 10.1103/sbyp-9h8v), and the paper reports a direct 240-day measurement. No candidate-level attention score was present in the supplied file.",
+      "announcement_type": "new submission",
+      "attention_score": null,
+      "refs": [
+        {"kind": "arxiv_abstract", "url": "https://arxiv.org/abs/2612.29903"},
+        {"kind": "arxiv_full_text", "url": "https://arxiv.org/html/2612.29903"},
+        {"kind": "journal_accepted_record", "url": "https://journals.aps.org/prd/accepted/10.1103/sbyp-9h8v"},
+        {"kind": "doi", "url": "https://doi.org/10.1103/sbyp-9h8v"}
+      ]
+    },
+    {
+      "id": "p2",
+      "kind": "paper",
+      "title": "Observation of Critical Entanglement in Non-Hermitian Topological Phases",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.29945",
+      "arxiv_id": "2612.29945",
+      "arxiv_version": "v1",
+      "published": "2026-12-18T03:11:46Z",
+      "categories": ["cond-mat.mes-hall", "quant-ph"],
+      "authors": ["Jia-Hui Zhang", "Jianning Han"],
+      "themes": ["Condensed matter & materials", "Quantum information"],
+      "abstract": "In topolectrical circuits implementing a nonreciprocal Su–Schrieffer–Heeger lattice, the authors observe logarithmic entanglement scaling in two non-Hermitian point-gap phases, while only one exhibits midgap entanglement modes.",
+      "claimed_result": "The authors report logarithmic biorthogonal entanglement scaling for point-gap winding numbers 1/2 and 3/2, versus area-law behavior for line-gap phases; only the 3/2 phase has the reported pair of midgap entanglement modes.",
+      "evidence_type": "Experimental; topolectrical-circuit realization with complex spectra and biorthogonal entanglement reconstructed from voltage dynamics.",
+      "unique_caveat": "This is a circuit implementation of an effective lattice model; it does not by itself establish the same behavior in an interacting quantum material. The abstract does not quantify finite-size or reconstruction uncertainties.",
+      "ranking_evidence": "Cross-listed between condensed-matter physics and quantum physics and reports a circuit experiment using measured voltage dynamics. No paper-level Hugging Face, Hacker News, or citation score was present in the supplied file.",
+      "announcement_type": "new submission",
+      "attention_score": null,
+      "refs": [
+        {"kind": "arxiv_abstract", "url": "https://arxiv.org/abs/2612.29945"},
+        {"kind": "arxiv_full_text", "url": "https://arxiv.org/html/2612.29945"}
+      ]
+    },
+    {
+      "id": "p3",
+      "kind": "paper",
+      "title": "Gaia DR4: Asteroseismically calibrated age, stellar evolutionary states, alpha bimodality, kinematics, extreme mass loss and solar twins among 4 million giants",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.30408",
+      "arxiv_id": "2612.30408",
+      "arxiv_version": "v1",
+      "published": "2026-12-18T09:49:53Z",
+      "categories": ["astro-ph.SR", "astro-ph.GA"],
+      "authors": ["Dennis Stello", "Marc Hon", "Daniel Hey", "Alejandra Recio-Blanco", "Pedro A. Palicio", "et al."],
+      "themes": ["Astrophysics"],
+      "abstract": "Using Gaia DR4 spectroscopy and asteroseismic calibration for millions of red giants, the authors infer stellar ages and evolutionary states, identify population differences and candidate extreme mass-loss stars, and report 129 solar siblings and 100 evolved solar twins.",
+      "claimed_result": "The authors report an older, more alpha-enhanced cool giant population with distinct Galactic kinematics, evidence for metallicity- and alpha-dependent mass loss, and candidate stripped stars.",
+      "evidence_type": "Observational; Gaia DR4 GSP-Spec data, APOGEE-scale abundance calibration, BaSTI tracks, and seismic benchmarks used for classification and age inference.",
+      "unique_caveat": "Ages and evolutionary classifications depend on calibration and stellar models; the authors discuss residual mass systematics and acknowledge imperfect evolutionary-state tags.",
+      "ranking_evidence": "The paper combines a 4-million-star red-giant sample with a higher-quality 0.5-million-star golden sample and cross-lists stellar astrophysics with galaxy astrophysics. These are scope/relevance signals, not popularity measures; no candidate-level score was available.",
+      "announcement_type": "new submission",
+      "attention_score": null,
+      "refs": [
+        {"kind": "arxiv_abstract", "url": "https://arxiv.org/abs/2612.30408"},
+        {"kind": "arxiv_full_text", "url": "https://arxiv.org/html/2612.30408"}
+      ]
+    },
+    {
+      "id": "p4",
+      "kind": "paper",
+      "title": "Information-weighted dissipation and the thermal noise of precision measurements",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.29833",
+      "arxiv_id": "2612.29833",
+      "arxiv_version": "v1",
+      "published": "2026-12-18T00:54:04Z",
+      "categories": ["physics.ins-det", "cond-mat.stat-mech", "gr-qc"],
+      "authors": ["Yutaro Enomoto"],
+      "themes": ["Instrumentation & detectors", "Computational & data methods"],
+      "abstract": "For linear Gaussian systems, the authors derive how conditioning on records of dissipation channels reduces their thermal-noise contributions according to mutual information between each force and its record, and bound the reduction for general signal-independent records.",
+      "claimed_result": "The author derives an exponential reduction factor set by mutual information per unit bandwidth and shows offline estimation from electrode voltage can reach the bound for an electrostatic damper while damping remains active.",
+      "evidence_type": "Theoretical; analytical treatment of linear Gaussian systems, illustrated with a viscously damped oscillator and electrostatic-damper example.",
+      "unique_caveat": "The channel-by-channel result assumes linear Gaussian dynamics and independent channels/records; more general correlated-channel cases require a broader treatment.",
+      "ranking_evidence": "Cross-listed across instrumentation, statistical mechanics, and gravitation, with a concrete information-theoretic bound for precision-measurement noise. No paper-level attention or citation score was available.",
+      "announcement_type": "new submission",
+      "attention_score": null,
+      "refs": [
+        {"kind": "arxiv_abstract", "url": "https://arxiv.org/abs/2612.29833"}
+      ]
+    },
+    {
+      "id": "p5",
+      "kind": "paper",
+      "title": "Nonvolatile Ferroelectric Switching of the Anomalous Spin Hall Effect in MnBi$_2$Te$_4$/In$_2$Se$_3$ Heterostructures",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.30205",
+      "arxiv_id": "2612.30205",
+      "arxiv_version": "v1",
+      "published": "2026-12-18T07:23:16Z",
+      "categories": ["cond-mat.mtrl-sci", "cond-mat.mes-hall"],
+      "authors": ["X. Zhang", "K. Rao", "Zhi-Xin Guo"],
+      "themes": ["Condensed matter & materials"],
+      "abstract": "First-principles calculations predict that reversing the polarization of an In$_2$Se$_3$ substrate can switch the anomalous spin Hall response of a MnBi$_2$Te$_4$ monolayer, with a proposed nonvolatile gate-controlled spin source.",
+      "claimed_result": "The authors attribute the predicted response change to polarization-controlled band alignment and interfacial hybridized states with large spin Berry curvature, and propose a pulse-switched device.",
+      "evidence_type": "Theoretical/computational; first-principles calculations and proposed device concept.",
+      "unique_caveat": "The switching factors and device operation are predictions from calculations; experimental fabrication, stability, and transport validation remain outstanding.",
+      "ranking_evidence": "The authors report a calculated 11–14-fold contrast between polarization states at moderate hole doping, and the paper bridges materials science and mesoscale physics. This is a scientific result, not an attention signal; no candidate-level score was available.",
+      "announcement_type": "new submission",
+      "attention_score": null,
+      "refs": [
+        {"kind": "arxiv_abstract", "url": "https://arxiv.org/abs/2612.30205"}
+      ]
+    }
+  ]
+}

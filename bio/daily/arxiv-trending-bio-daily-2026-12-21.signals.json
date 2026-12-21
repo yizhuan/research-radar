@@ -1,0 +1,258 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-17T19:00:00Z",
+    "end": "2026-12-18T19:00:00Z",
+    "announced": "2026-12-21T01:00:00Z",
+    "announcement_date": "2026-12-21"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-21T03:09:35Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 7
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 104
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 31
+    },
+    "arxiv_lookup": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Unknown Error"
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: "
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 7,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.30026",
+      "version": "1",
+      "title": "pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis",
+      "authors": [
+        "Teng Zhang",
+        "Boxiao Yu",
+        "Wei Shao",
+        "Yi Su",
+        "Kuang Gong",
+        "for the Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "published": "2026-12-18T04:31:40Z",
+      "updated": "2026-12-18T04:31:40Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.30026",
+      "comment": "17 pages, 5 figures",
+      "abstract": "Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheimer's disease. However, repeated PET scans are costly and expose participants to additional ionizing radiation. In this work, we investigated whether baseline tau PET images and longitudinal measures of plasma phosphorylated tau at threonine 217 (p-tau217) could be used to synthesize follow-up cortical tau PET maps. We developed a plasma-guided vertex-level diffusion Transformer (pvDiT) that operates directly on cortical surface vertices. The model is conditioned on the baseline tau PET surface, plasma p-tau217 concentrations at baseline and follow-up, and the time interval between PET scans. A self-attention mechanism is employed to capture long-range spatial dependencies across cortical regions. The study included 210 longitudinal tau PET scan pairs from 113 participants in the Alzheimer's Disease Neuroimaging Initiative (ADNI). For the whole-cortex mean standardized uptake value ratio (SUVR), pvDiT achieved a normalized root-mean-square error (NRMSE) of 0.118 on the test set, compared with 0.138 for Transformer-based regression and 0.124 for linear regression. It",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.30162",
+      "version": "1",
+      "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+      "authors": [
+        "Junbo Wang",
+        "Jiaxin Hu",
+        "Wei Chu",
+        "Kuanye Li"
+      ],
+      "published": "2026-12-18T06:50:51Z",
+      "updated": "2026-12-18T06:50:51Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.30162",
+      "comment": "14 pages, 6 figures, 1 table. Data: https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench",
+      "abstract": "Predicting how cells respond to genetic perturbations can guide experimental design and help prioritize interventions, a central goal of recent virtual-cell initiatives. Existing biological agent benchmarks either test wet-lab knowledge through text-based formats (multiple choice, gene lists, or free text) or grant full computational freedom on dry-lab workflows such as sequencing analysis, but none asks an agent with unrestricted code execution to predict quantitative wet-lab outcomes. We introduce BioVirtualCellBench, a benchmark of 100 single-gene and two-gene perturbation tasks drawn from 15 public single-cell datasets across 9 studies, spanning CRISPR interference, CRISPR activation, open reading frame overexpression, and Cas13 RNA knockdown. In each task, an agent works offline inside a Docker container with only unperturbed control cells and a target gene specification, writes its own code, and submits a predicted single-cell expression matrix to an isolated scoring container. Across 11 frontier models evaluated over three runs per task, the top performers (GPT-6 Astra, GPT-6.1 Sol, and HY4) were statistically indistinguishable, reaching a Pearson delta near 0.2, roughly 50%",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29993",
+      "version": "1",
+      "title": "Multiple-Hypothesis Tracking for Three-Dimensional Ultrasound Localization Microscopy at Reduced Volume Rates",
+      "authors": [
+        "Wenxuan Wang",
+        "Ou Hou",
+        "Rujie Xing",
+        "Qiaohui Yu",
+        "Siyu Li",
+        "Shiyuan Sun",
+        "Zijie Sun",
+        "Zeng Zhang"
+      ],
+      "published": "2026-12-18T03:57:10Z",
+      "updated": "2026-12-18T03:57:10Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29993",
+      "comment": "10 pages, 8 figures, 2 tables",
+      "abstract": "In three-dimensional (3D) ultrasound localization microscopy (ULM), hardware and data throughput often force reduced volume rates, and the resulting larger inter-volume displacement makes microbubble tracking ambiguous. Pairwise trackers decide each link from two consecutive volumes and cannot correct it later. We present 3D-MHT, a ULM-specific multiple-hypothesis tracker that compares competing trajectories over four consecutive volumes and uses global optimization to resolve association ambiguities at reduced volume rates. We evaluated 3D-MHT on eight simulated vascular trees at bubble concentrations from 25 to 100 bubbles/cm$^3$ and volume rates from 250 to 62.5 Hz. Its advantage increased at lower volume rates and higher concentrations, with higher track purity and lower velocity errors than Kalman-filtered Hungarian and Hungarian tracking in all tested conditions ($P \\le 0.013$). On public awake mouse-brain data, 3D-MHT retained greater consistency in vascular reconstructions and microbubble associations after a fourfold reduction from 250 to 62.5 Hz. Its mean speed differed from its 250-Hz reference by 9%, compared with 35% and 47% for the two compared methods. Batched locali",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29947",
+      "version": "1",
+      "title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
+      "authors": [
+        "Borui Tang",
+        "Yue Yang",
+        "Ting Li",
+        "Zehui Sun",
+        "Tengfei Li",
+        "Hongtu Zhu"
+      ],
+      "published": "2026-12-18T03:12:51Z",
+      "updated": "2026-12-18T03:12:51Z",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29947",
+      "comment": "",
+      "abstract": "Alzheimer's disease (AD) lacks curative treatments, making it essential to identify biomarkers that explain both AD risk and variation in cognitive performance. Plasma proteins, brain imaging and cardiac imaging have each been linked to AD and cognitive decline, but biobank studies often measure them on different subsets of participants, resulting in block-wise missingness. Complete-case analysis discards most of the sample, and imputing whole modalities can introduce bias. We propose a double machine learning framework for block-wise missing data (DML-BM), built from a Neyman-orthogonal score that uses every subject with at least one observed modality. Applied to 97,070 UK Biobank participants, it relates 402 biomarker features to an AD-proxy score and 11 cognitive traits. Plasma GFAP, NEFL and SYT1 show the most significant positive associations with the AD-proxy and plasma VGF the most significant negative one. Visual-network connectivity is the imaging signal most widely shared across the cognitive traits. The complete cases alone yield two AD-proxy discoveries, while DML-BM yields six. Moreover, we investigate the variance in outcomes explained by each modality. Plasma proteom",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.29944",
+      "version": "1",
+      "title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
+      "authors": [
+        "Yuming Zeng",
+        "Wei Xie",
+        "Xiaojun Lian"
+      ],
+      "published": "2026-12-18T03:11:39Z",
+      "updated": "2026-12-18T03:11:39Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29944",
+      "comment": "39 pages, 2 figures",
+      "abstract": "Forecasting single-cell populations beyond the observed time horizon is challenging because cellular states and regulatory programs can transition into unseen regimes, particularly during iPSC differentiation, while observations are limited to heterogeneous, unpaired population snapshots. We identify a fundamental conditioning bottleneck: although modern generative models can represent complex transcriptional distributions, they require reliable future biological conditions for accurate long-horizon forecasting. To address this challenge, we introduce MeCoGen (Mechanistically Conditioned Generation), a mechanistic-data-driven hybrid framework for single-cell forecasting. MeCoGen uses a stochastic mechanistic model informed by core regulatory genes and interactions to predict a biologically structured future state capturing regulatory dynamics and developmental progression. This state conditions a generative model that synthesizes future high-dimensional transcriptomic profiles. To capture the sparse and stochastic nature of single-cell expression, the generator separately learns gene occurrence and expression magnitude using discrete diffusion and conditional flow matching, respect",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.29824",
+      "version": "1",
+      "title": "Medical Physics Labs: seven interactive browser-based laboratories from first principles to imaging, radiation protection and radiotherapy",
+      "authors": [
+        "Hussein Harb"
+      ],
+      "published": "2026-12-18T00:37:22Z",
+      "updated": "2026-12-18T00:37:22Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29824",
+      "comment": "",
+      "abstract": "Medical Physics Labs is a free, bilingual collection of seven interactive laboratories for teaching medical physics. It includes 150 stations in English and French, covering first principles, PET and SPECT, CT, MRI, ultrasound, occupational dose in interventional radiology, and radiotherapy. Students can vary a parameter and observe its effect through animations, numerical readouts, and graphs. Six laboratories also include interactive three-dimensional views of the equipment, patient, and room. Each laboratory is a standalone HTML file that runs in a browser and works offline. We describe the physical models and their numerical verification. All 149 built-in checks passed in the released version. The checks compare selected results with reference data, analytical solutions, or separate calculations. The X-ray tube model, which includes the anode heel effect, was also compared with SpekPy 2.5.4. Across 136 positions in eight beam geometries excluded from tuning, the normalized air-kerma profiles had a root-mean-square difference of 1.92 percentage points and a maximum absolute difference of 6.18 percentage points. Across 15 additional filtration cases, the maximum absolute relative",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.29662",
+      "version": "1",
+      "title": "Data assimilation and model validation for collective behavior",
+      "authors": [
+        "Jasper Weinburd",
+        "John Maclean",
+        "W. Christopher Strickland",
+        "Rebecca A. Everett",
+        "Maryann E. Hohn",
+        "J. Edward F. Green",
+        "Andrew J. Bernoff"
+      ],
+      "published": "2026-12-17T20:58:11Z",
+      "updated": "2026-12-17T20:58:11Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.29662",
+      "comment": "19 pages, 6 figures, 3 tables. Keywords: Collective behavior, Data assimilation, Model validation, Agent-based models, Bayesian particle filter, Locust hopper bands",
+      "abstract": "Numerous biological systems exhibit self-organized collective migration, consisting of aligned groups of individuals with no leader. Many models have been proposed for the interaction of agents in these groups, leading to a multitude of mechanisms that plausibly could produce the observed aligned motion. Even with plentiful and detailed field observations, distinguishing between these models and tuning the parameters within them is challenging at best, particularly when the data includes a large proportion of noise. In this paper we describe an algorithm for validating proposed models. Initially, we apply a Bayesian particle filter to tune the parameters in a candidate model by examining field data on the microscale using the instantaneous positions and orientations of the agents. We also estimate the amplitude of an additive Brownian noise. If a candidate mechanism produces a plausible navigation model, we then simulate the corresponding agent-based model and look at macroscale observables, such as polarization (which measures alignment). Finally, we compare the macroscale observables of the simulated data to those of field data and test for a match. We prototype this method on tr",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

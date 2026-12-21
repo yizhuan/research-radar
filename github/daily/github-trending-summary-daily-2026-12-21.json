@@ -1,0 +1,111 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-21",
+  "title": "GitHub Trending Summary - Daily - 2026-12-21",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-21.md",
+  "entry_count": 12,
+  "entry_noun": "repositories",
+  "ranking_basis": "GitHub Trending daily-view stars_gained; ordered by gain, with source rank breaking ties.",
+  "ranking_explanation": "Repository entries are ordered by the matching daily Trending view's reported stars gained, not by the persistence-weighted score. The daily Trending page was independently fetched and reproduced the signal's repository membership and gains. Source rank is kept separately as rank. Current default-branch commits were checked through the GitHub REST API; that check establishes repository freshness, not Trending rank or gains.",
+  "global_caveat": "The current daily Trending page matched the collected signal for membership and gains. Total-star values in this report are from the 11:30 UTC signal snapshot and can differ slightly from later API/page reads. Snapshot deltas are internal observations, not the source's daily gain figure; null deltas are unavailable, not zero. Six of 16 current entries repeat the previous daily list; ten are new and eight prior entries exited.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-20.signals.json",
+    "previous_date": "2026-12-20",
+    "previous_generated_at": "2026-12-20T11:30:13Z",
+    "current_generated_at": "2026-12-21T11:30:17Z",
+    "elapsed_days": 1,
+    "current_count": 16,
+    "previous_count": 14,
+    "repeated_count": 6,
+    "new_repositories": ["1jehuang/jcode", "affaan-m/ECC", "debpalash/VoiceStudio", "deepseek-ai/3FS", "HuskerMinion/techo5", "MengTo/Skills", "NVIDIA/garak", "openhackai/OpenHack", "scenario-labs/skills", "ZhuLinsen/daily_stock_analysis"],
+    "dropped_repositories": ["0x4m4/hexstrike-ai", "antirez/ds4", "commaai/openpilot", "google-gemini/gemini-skills", "immich-app/immich", "mattpocock/skills", "NVIDIA/physicsnemo", "seemoo-lab/openhaystack"],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "repeat_changes": [
+      {"repo": "Leonxlnx/cinetic", "previous_rank": 2, "current_rank": 2, "rank_change": 0, "stars_gained_previous": 1368, "stars_gained_current": 1919, "stars_gained_change": 551},
+      {"repo": "google/GNM", "previous_rank": 1, "current_rank": 3, "rank_change": -2, "stars_gained_previous": 1241, "stars_gained_current": 1826, "stars_gained_change": 585},
+      {"repo": "fastrepl/anarlog", "previous_rank": 7, "current_rank": 6, "rank_change": 1, "stars_gained_previous": 532, "stars_gained_current": 791, "stars_gained_change": 259},
+      {"repo": "sickn33/agentic-awesome-skills", "previous_rank": 3, "current_rank": 1, "rank_change": 2, "stars_gained_previous": 613, "stars_gained_current": 752, "stars_gained_change": 139},
+      {"repo": "HiveForensics-AI/knolo-core", "previous_rank": 4, "current_rank": 13, "rank_change": -9, "stars_gained_previous": 326, "stars_gained_current": 471, "stars_gained_change": 145},
+      {"repo": "HKUDS/Vibe-Trading", "previous_rank": 14, "current_rank": 7, "rank_change": 7, "stars_gained_previous": 660, "stars_gained_current": 302, "stars_gained_change": -358}
+    ]
+  },
+  "themes": [
+    {"id": "agent-skill-harness", "title": "Agent skills and harnesses", "summary": "Reusable agent task catalogs and coding-agent workflow/runtime infrastructure are prominent across the gain-ranked entries.", "repository_ids": ["04-sickn33-agentic-awesome-skills", "07-affaan-m-ecc", "10-mengto-skills", "12-1jehuang-jcode"]},
+    {"id": "agentic-creative-media", "title": "Agentic and local media tools", "summary": "Projects apply agent workflows to motion design and offer device-oriented voice creation/transcription.", "repository_ids": ["01-leonxlnx-cinetic", "05-debpalash-voicestudio"]},
+    {"id": "local-first-ai", "title": "Local-first AI applications and knowledge", "summary": "Meeting capture and portable, verifiable agent knowledge emphasize local storage or local-first sharing.", "repository_ids": ["03-fastrepl-anarlog", "09-hiveforensics-ai-knolo-core"]},
+    {"id": "security-testing", "title": "AI and application security testing", "summary": "LLM vulnerability scanning and a pentesting harness are both represented among the gain leaders.", "repository_ids": ["06-nvidia-garak", "08-openhackai-openhack"]},
+    {"id": "3d-human-vision", "title": "3D human modeling and perception", "summary": "A parametric human-model ecosystem pairs geometry with monocular inference and fitting.", "repository_ids": ["02-google-gnm"]},
+    {"id": "domain-agent-apps", "title": "Agent applications beyond developer tools", "summary": "A personal trading-agent project represents application-specific agent workflows.", "repository_ids": ["11-hkuds-vibe-trading"]}
+  ],
+  "sections": [
+    {"id": "00-snapshot", "kind": "snapshot", "title": "Snapshot", "content": "Snapshot time: 2026-12-21 11:30 UTC. Scope: daily. Date range: 2026-12-21 through 2026-12-21. Ranking basis: matching daily Trending star gains, ordered by gains; source rank breaks ties."},
+    {"id": "00-headline", "kind": "headline", "title": "Headline", "content": "Today's strongest signal is an agent-centered mix: coding agents are being equipped with creative production, skill catalogs, and work harnesses, while local-first AI applications and model/security tooling remain visible. The daily list is not static: six repositories repeat from yesterday, but ten enter and eight leave."},
+    {
+      "id": "01-leonxlnx-cinetic", "kind": "repo", "title": "Leonxlnx/cinetic", "rank": 2, "gain_rank": 1,
+      "url": "https://github.com/Leonxlnx/cinetic", "description": "Motion-design tooling that lets coding agents create launch films and product explainers.", "language": "TypeScript", "stars_gained": 1919, "total_stars": 7865, "default_branch": "main", "default_branch_commit": "3f7836b6b7b49f09c4b9768d8930b1ca8004164b",
+      "why_notable": "Highest reported daily gain. Its README describes an agent-directed workflow that outputs both a rendered film and editable source.", "theme_ids": ["agentic-creative-media"], "signal_strength": "lead", "evidence_density": "rich", "narration_priority": 1, "spoken_name": "Cinetic", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API", "README.md"]
+    },
+    {
+      "id": "02-google-gnm", "kind": "repo", "title": "google/GNM", "rank": 3, "gain_rank": 2,
+      "url": "https://github.com/google/GNM", "description": "An open ecosystem of parametric 3D human models and perception tools.", "language": "Python", "stars_gained": 1826, "total_stars": 5371, "default_branch": "main", "default_branch_commit": "90ba15b0d4ab97c32414a363463f66e8e9215b18",
+      "why_notable": "Second-highest daily gain; the README details GNM Head plus inference and fitting that turns monocular images or video into expressive 3D head meshes.", "theme_ids": ["3d-human-vision"], "signal_strength": "lead", "evidence_density": "rich", "narration_priority": 2, "spoken_name": "G-N-M", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API", "README.md"]
+    },
+    {
+      "id": "03-fastrepl-anarlog", "kind": "repo", "title": "fastrepl/anarlog", "rank": 6, "gain_rank": 3,
+      "url": "https://github.com/fastrepl/anarlog", "description": "A local-first AI meeting notepad with on-device audio capture and local notes.", "language": "Rust", "stars_gained": 791, "total_stars": 12124, "default_branch": "main", "default_branch_commit": "e566749a74627094a8098c228c100bfd7b46e758",
+      "why_notable": "Third by daily gain and up one source position; the README emphasizes bot-free capture, local SQLite storage, optional local transcription, and bring-your-own AI.", "theme_ids": ["local-first-ai"], "signal_strength": "lead", "evidence_density": "rich", "narration_priority": 3, "spoken_name": "Anarlog", "unique_caveat": "Built-in live transcription is hardware-gated; Windows and Linux builds are labeled beta in the README.", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API", "README.md"]
+    },
+    {
+      "id": "04-sickn33-agentic-awesome-skills", "kind": "repo", "title": "sickn33/agentic-awesome-skills", "rank": 1, "gain_rank": 4,
+      "url": "https://github.com/sickn33/agentic-awesome-skills", "description": "A large installable catalog of reusable skills for coding agents.", "language": "Python", "stars_gained": 752, "total_stars": 53157, "default_branch": "main", "default_branch_commit": "6f6997045ee17f2f4c03ce4888c8f8426e45423b",
+      "why_notable": "Highest source-ranked entry and fourth by reported gain; README describes 3,882+ skills and AAS Core discovery and selection.", "theme_ids": ["agent-skill-harness"], "signal_strength": "lead", "evidence_density": "rich", "narration_priority": 4, "spoken_name": "Agentic Awesome Skills", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API", "README.md"]
+    },
+    {
+      "id": "05-debpalash-voicestudio", "kind": "repo", "title": "debpalash/VoiceStudio", "rank": 5, "gain_rank": 5,
+      "url": "https://github.com/debpalash/VoiceStudio", "description": "A device-oriented AI voice studio for cloning, dubbing, dictation, transcription, and narration.", "language": "Python", "stars_gained": 659, "total_stars": 132336, "default_branch": "main", "default_branch_commit": "9a4bdeb85c02bdc60c7f1378c03da728a2177d3e",
+      "why_notable": "A top-five gain and a multimodal counterpoint to the agent-tooling cluster; its README presents an on-device product but distinguishes cloud/pro features.", "theme_ids": ["agentic-creative-media"], "signal_strength": "lead", "evidence_density": "rich", "narration_priority": 5, "spoken_name": "VoiceStudio", "unique_caveat": "The README distinguishes on-device capabilities from cloud/pro features; do not assume every feature runs offline on every device.", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API", "README.md"]
+    },
+    {
+      "id": "06-nvidia-garak", "kind": "repo", "title": "NVIDIA/garak", "rank": 8, "gain_rank": 6,
+      "url": "https://github.com/NVIDIA/garak", "description": "A vulnerability scanner for probing large language models.", "language": "Python", "stars_gained": 647, "total_stars": 11218, "default_branch": "main", "default_branch_commit": "2f6ce45b6f0a375a0274581ac44b8e018703ec5f",
+      "why_notable": "Newly observed and one of the day's strongest gains, broadening the snapshot beyond agent productivity into LLM security testing.", "theme_ids": ["security-testing"], "signal_strength": "standard", "evidence_density": "standard", "narration_priority": 6, "spoken_name": "Garak", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API"]
+    },
+    {
+      "id": "07-affaan-m-ecc", "kind": "repo", "title": "affaan-m/ECC", "rank": 10, "gain_rank": 7,
+      "url": "https://github.com/affaan-m/ECC", "description": "An agent harness toolkit focused on performance, skills, memory, and security.", "language": "JavaScript", "stars_gained": 630, "total_stars": 325979, "default_branch": "main", "default_branch_commit": "6dbeeef5bfb97ecfca22fd1b4f3653cf6945af12",
+      "why_notable": "A newly observed, high-gain addition to the agent-harness theme, positioned across several coding-agent environments.", "theme_ids": ["agent-skill-harness"], "signal_strength": "standard", "evidence_density": "standard", "narration_priority": 7, "spoken_name": "Everything Claude Code", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API"]
+    },
+    {
+      "id": "08-openhackai-openhack", "kind": "repo", "title": "openhackai/OpenHack", "rank": 4, "gain_rank": 8,
+      "url": "https://github.com/openhackai/OpenHack", "description": "An open-source penetration-testing harness.", "language": "TypeScript", "stars_gained": 511, "total_stars": 3496, "default_branch": "main", "default_branch_commit": "2789eadd8e41e8c15444a835f25f46a30a4cefe0",
+      "why_notable": "New to the daily comparison and a second security-related project among the gain leaders.", "theme_ids": ["security-testing"], "signal_strength": "standard", "evidence_density": "standard", "narration_priority": 8, "spoken_name": "OpenHack", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API"]
+    },
+    {
+      "id": "09-hiveforensics-ai-knolo-core", "kind": "repo", "title": "HiveForensics-AI/knolo-core", "rank": 13, "gain_rank": 9,
+      "url": "https://github.com/HiveForensics-AI/knolo-core", "description": "A framework for packaging and sharing verifiable knowledge between AI agents.", "language": "JavaScript", "stars_gained": 471, "total_stars": 1056, "default_branch": "main", "default_branch_commit": "386962ea771253944ed2f33ac99b098270770d76",
+      "why_notable": "A repeat entry with a higher gain figure (+145) but a sharp source-rank fall from #4 to #13; its local-first, digest-pinned knowledge-image approach differs from skill catalogs.", "theme_ids": ["local-first-ai"], "signal_strength": "standard", "evidence_density": "standard", "narration_priority": 9, "spoken_name": "Knolo Core", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API"]
+    },
+    {
+      "id": "10-mengto-skills", "kind": "repo", "title": "MengTo/Skills", "rank": 16, "gain_rank": 10,
+      "url": "https://github.com/MengTo/Skills", "description": "Agent skills aimed at designers and builders using coding agents.", "language": "HTML", "stars_gained": 462, "total_stars": 11942, "default_branch": "main", "default_branch_commit": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+      "why_notable": "Sustained recent trend with five observed trending days in 30 days; the current gain is separate from its available seven-day snapshot delta.", "theme_ids": ["agent-skill-harness"], "signal_strength": "standard", "evidence_density": "standard", "narration_priority": 10, "spoken_name": "Meng To Skills", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API"]
+    },
+    {
+      "id": "11-hkuds-vibe-trading", "kind": "repo", "title": "HKUDS/Vibe-Trading", "rank": 7, "gain_rank": 11,
+      "url": "https://github.com/HKUDS/Vibe-Trading", "description": "A personal trading-agent project.", "language": "Python", "stars_gained": 302, "total_stars": 41250, "default_branch": "main", "default_branch_commit": "098840e07d2c12b58cf4632ab35b615fcca5025a",
+      "why_notable": "A repeat entry that climbed seven source positions to #7 even as its reported gain figure fell by 358 versus the previous observation.", "theme_ids": ["domain-agent-apps"], "signal_strength": "standard", "evidence_density": "standard", "narration_priority": 11, "spoken_name": "Vibe Trading", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API"]
+    },
+    {
+      "id": "12-1jehuang-jcode", "kind": "repo", "title": "1jehuang/jcode", "rank": 11, "gain_rank": 12,
+      "url": "https://github.com/1jehuang/jcode", "description": "A Rust coding-agent harness designed for high-performance multi-agent development workflows.", "language": "Rust", "stars_gained": 180, "total_stars": 23280, "default_branch": "master", "default_branch_commit": "ed8bca2241412213d646b2c57fd19be781b13801",
+      "why_notable": "A new entry and a lower-gain counterpoint to the larger agent-harness projects, bringing Rust into the coding-agent tooling strand.", "theme_ids": ["agent-skill-harness"], "signal_strength": "brief", "evidence_density": "standard", "narration_priority": 12, "spoken_name": "Jcode", "enrichment": null, "refs": ["GitHub Trending daily page", "GitHub repository API"]
+    },
+    {"id": "80-trending-technologies-and-themes", "kind": "themes", "title": "Trending Technologies and Themes", "content": "Agent extensions and workflow infrastructure: sickn33/agentic-awesome-skills, MengTo/Skills, affaan-m/ECC, and 1jehuang/jcode. Agentic and local media: Leonxlnx/cinetic and debpalash/VoiceStudio. Local-first AI applications and knowledge: fastrepl/anarlog and HiveForensics-AI/knolo-core. Security testing: NVIDIA/garak and openhackai/OpenHack. Other domains include google/GNM's 3D human models/perception and HKUDS/Vibe-Trading. Languages across 12 selected repositories: Python 5; TypeScript 2; Rust 2; JavaScript 2; HTML 1."},
+    {"id": "85-notable-shifts", "kind": "notable-shifts", "title": "Notable Shifts", "content": "Against the 2026-12-20 daily signal, six of 16 entries repeat, ten repositories enter and eight exit. Among the six repeaters, cinetic holds rank #2 and its gain figure rises by 551; GNM slips #1 to #3 while its gain figure rises by 585; anarlog moves #7 to #6 (+259); agentic-awesome-skills moves #3 to #1 (+139); knolo-core falls #4 to #13 (+145); Vibe-Trading rises #14 to #7 while its gain figure falls by 358. Changes compare two observations and are not independently measured daily growth."},
+    {"id": "90-takeaway", "kind": "takeaway", "title": "Takeaway", "content": "The daily momentum points to agent tooling as the broad organizing theme, spanning creative production, reusable skills, and harnesses. Local-first meeting/knowledge tools and security probes are adjacent clusters, while GNM and VoiceStudio show that attention is not limited to coding infrastructure. The independently fetched daily Trending page reproduced the collected membership and gain figures."},
+    {"id": "99-sources-and-method", "kind": "sources", "title": "Sources and Method", "content": "Primary source: https://github.com/trending?since=daily, independently fetched 2026-12-21. GitHub REST repository and default-branch commit endpoints checked identity/freshness for all 12 listed repositories; README files reviewed for cinetic, GNM, anarlog, agentic-awesome-skills, and VoiceStudio. Repository/commit checks do not establish Trending rank or gains. Gains and source ranks come from the matching daily Trending view; the selection is ordered by gains. Snapshot delta_1d was available for eight listed repositories; delta_7d was available for VoiceStudio (+4901) and MengTo/Skills (+1401); no listed delta_30d was available. Persistence-weighted score was not used."}
+  ]
+}

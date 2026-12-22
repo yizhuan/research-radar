@@ -1,0 +1,591 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-22",
+  "title": "GitHub Trending Summary - Daily - 2026-12-22",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-22.md",
+  "entry_count": 15,
+  "entry_noun": "repositories",
+  "ranking_basis": "GitHub Trending daily stars_gained, descending; source rank breaks ties. Persistence-weighted scores do not affect the ordering.",
+  "ranking_explanation": "Top 15 of 21 candidates sorted by the matching daily Trending view’s stars_gained; gain values and source ordering independently matched the live daily page. Total-star counts are the signal’s point-in-time values.",
+  "global_caveat": "Trending/star counts are point-in-time attention signals, not software quality, safety or outcome measures. Snapshot-to-snapshot changes are not independently measured daily growth. 30-day local snapshot deltas are unavailable for all selected entries.",
+  "themes": [
+    {
+      "id": "agentic-development-tools",
+      "title": "Agentic development workflows",
+      "repo_ids": [
+        "repo-nvidia-noca",
+        "repo-leonxlnx-cinetic",
+        "repo-openhackai-openhack",
+        "repo-kalil0321-reverse-api-engineer",
+        "repo-1jehuang-jcode"
+      ],
+      "content": "NOCA, Cinetic, OpenHack, reverse-api-engineer and jcode connect agents with desktop control, motion design, security testing, API client generation or multi-agent coding; this cluster spans several distinct workflows."
+    },
+    {
+      "id": "agent-skills-and-design",
+      "title": "Agent skills meet design workflows",
+      "repo_ids": [
+        "repo-mengto-skills",
+        "repo-sickn33-agentic-awesome-skills",
+        "repo-nextlevelbuilder-ui-ux-pro-max-skill"
+      ],
+      "content": "MengTo/Skills and agentic-awesome-skills are broad skill collections; ui-ux-pro-max-skill focuses that pattern on UI/UX design."
+    },
+    {
+      "id": "ai-security",
+      "title": "AI and application security",
+      "repo_ids": [
+        "repo-openhackai-openhack",
+        "repo-nvidia-garak"
+      ],
+      "content": "OpenHack and garak are the clearest security signals in the top 15: source-code/web-app testing and LLM red-teaming, respectively."
+    },
+    {
+      "id": "ai-infrastructure-and-models",
+      "title": "AI infrastructure and human modeling",
+      "repo_ids": [
+        "repo-google-gnm",
+        "repo-deepseek-ai-3fs"
+      ],
+      "content": "Google GNM’s parametric human-model/perception ecosystem and DeepSeek 3FS’s AI workload filesystem are distinct model and infrastructure signals."
+    },
+    {
+      "id": "applied-ai-and-media",
+      "title": "Applied AI: trading, meetings and synthetic media",
+      "repo_ids": [
+        "repo-hkuds-vibe-trading",
+        "repo-fastrepl-anarlog",
+        "repo-hacksider-deep-live-cam"
+      ],
+      "content": "The top 15 also includes a trading-agent project, a local-first meeting notepad and face/video synthesis; these are narrower application signals, not evidence of validated outcomes."
+    }
+  ],
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-21.signals.json",
+    "previous_date": "2026-12-21",
+    "previous_generated_at": "2026-12-21T11:30:17Z",
+    "elapsed_days": 1,
+    "repeated_count": 10,
+    "current_count": 21,
+    "previous_count": 16,
+    "entrants": [
+      "alibaba/open-code-review",
+      "earendil-works/pi",
+      "google-research/harness2",
+      "google/skills",
+      "hacksider/Deep-Live-Cam",
+      "Jakubantalik/transitions.dev",
+      "kalil0321/reverse-api-engineer",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "NVIDIA/NOCA",
+      "twbs/bootstrap",
+      "vitejs/vite"
+    ],
+    "exits": [
+      "affaan-m/ECC",
+      "debpalash/VoiceStudio",
+      "HiveForensics-AI/knolo-core",
+      "HuskerMinion/techo5",
+      "scenario-labs/skills",
+      "ZhuLinsen/daily_stock_analysis"
+    ],
+    "observed_changes": [
+      {
+        "repo": "google/GNM",
+        "previous_rank": 3,
+        "current_rank": 2,
+        "rank_change": 1,
+        "previous_stars_gained": 1826,
+        "current_stars_gained": 2300,
+        "stars_gained_change": 474
+      },
+      {
+        "repo": "Leonxlnx/cinetic",
+        "previous_rank": 2,
+        "current_rank": 20,
+        "rank_change": -18,
+        "previous_stars_gained": 1919,
+        "current_stars_gained": 1932,
+        "stars_gained_change": 13
+      },
+      {
+        "repo": "openhackai/OpenHack",
+        "previous_rank": 4,
+        "current_rank": 11,
+        "rank_change": -7,
+        "previous_stars_gained": 511,
+        "current_stars_gained": 1088,
+        "stars_gained_change": 577
+      },
+      {
+        "repo": "NVIDIA/garak",
+        "previous_rank": 8,
+        "current_rank": 8,
+        "rank_change": 0,
+        "previous_stars_gained": 647,
+        "current_stars_gained": 1024,
+        "stars_gained_change": 377
+      },
+      {
+        "repo": "MengTo/Skills",
+        "previous_rank": 16,
+        "current_rank": 12,
+        "rank_change": 4,
+        "previous_stars_gained": 462,
+        "current_stars_gained": 918,
+        "stars_gained_change": 456
+      },
+      {
+        "repo": "HKUDS/Vibe-Trading",
+        "previous_rank": 7,
+        "current_rank": 7,
+        "rank_change": 0,
+        "previous_stars_gained": 302,
+        "current_stars_gained": 829,
+        "stars_gained_change": 527
+      },
+      {
+        "repo": "sickn33/agentic-awesome-skills",
+        "previous_rank": 1,
+        "current_rank": 6,
+        "rank_change": -5,
+        "previous_stars_gained": 752,
+        "current_stars_gained": 826,
+        "stars_gained_change": 74
+      },
+      {
+        "repo": "fastrepl/anarlog",
+        "previous_rank": 6,
+        "current_rank": 16,
+        "rank_change": -10,
+        "previous_stars_gained": 791,
+        "current_stars_gained": 803,
+        "stars_gained_change": 12
+      },
+      {
+        "repo": "deepseek-ai/3FS",
+        "previous_rank": 14,
+        "current_rank": 3,
+        "rank_change": 11,
+        "previous_stars_gained": 86,
+        "current_stars_gained": 568,
+        "stars_gained_change": 482
+      },
+      {
+        "repo": "1jehuang/jcode",
+        "previous_rank": 11,
+        "current_rank": 13,
+        "rank_change": -2,
+        "previous_stars_gained": 180,
+        "current_stars_gained": 336,
+        "stars_gained_change": 156
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2026-12-22 11:30 UTC. Scope: Daily. Date range: 2026-12-22 through 2026-12-22. Ranking basis: matching daily Trending star gains; snapshot deltas only where available."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "NVIDIA/NOCA tops today’s verified daily Trending view with 3,282 stars gained, followed by Google GNM (2,300) and Cinetic (1,932). Agent-oriented workflows span computer use, coding, design skills and security, while the day-over-day list also has substantial turnover."
+    },
+    {
+      "id": "01-top-repositories",
+      "kind": "summary",
+      "title": "Top Repositories",
+      "content": "15 repositories ranked by stars gained in the matching daily Trending view."
+    },
+    {
+      "id": "repo-nvidia-noca",
+      "kind": "repo",
+      "title": "NVIDIA/NOCA",
+      "rank": 1,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars_gained": 3282,
+      "total_stars": 7112,
+      "default_branch_commit": "72b437056c411ef82189919955a30ce6ed541798",
+      "why_notable": "Led the daily Trending view by a wide margin (+3,282); its README describes isolated multi-desktop, browser and terminal agent workflows with approval and activity inspection.",
+      "theme_ids": [
+        "agentic-development-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "NVIDIA NOCA",
+      "refs": [
+        "NVIDIA/NOCA"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-google-gnm",
+      "kind": "repo",
+      "title": "google/GNM",
+      "rank": 2,
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars_gained": 2300,
+      "total_stars": 7631,
+      "default_branch_commit": "69a73d4e70c0daacdb2af9e71cc8e52260868781",
+      "why_notable": "Second by daily gains (+2,300), up one source rank and +474 in the displayed gain versus yesterday; Google’s README highlights a newly released body-model preview and head prediction stack.",
+      "theme_ids": [
+        "ai-infrastructure-and-models"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Google GNM",
+      "refs": [
+        "google/GNM"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-leonxlnx-cinetic",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic",
+      "rank": 3,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_gained": 1932,
+      "total_stars": 9781,
+      "default_branch_commit": "3f7836b6b7b49f09c4b9768d8930b1ca8004164b",
+      "why_notable": "Third by gains (+1,932), nearly flat versus yesterday (+13) despite falling from source rank 2 to 20; its README positions it as a motion-design skill and Studio workflow for coding agents.",
+      "theme_ids": [
+        "agentic-development-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Cinetic",
+      "refs": [
+        "Leonxlnx/cinetic"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-openhackai-openhack",
+      "kind": "repo",
+      "title": "openhackai/OpenHack",
+      "rank": 4,
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars_gained": 1088,
+      "total_stars": 4572,
+      "default_branch_commit": "2789eadd8e41e8c15444a835f25f46a30a4cefe0",
+      "why_notable": "Fourth by gains (+1,088); its displayed gain rose +577 despite a seven-place source-rank fall. README describes local AI-assisted source review and sandboxed web-app pentesting.",
+      "theme_ids": [
+        "agentic-development-tools",
+        "ai-security"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "OpenHack",
+      "refs": [
+        "openhackai/OpenHack"
+      ],
+      "enrichment": null,
+      "unique_caveat": "Use only against code and web applications you own or are authorized to test."
+    },
+    {
+      "id": "repo-nvidia-garak",
+      "kind": "repo",
+      "title": "NVIDIA/garak",
+      "rank": 5,
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars_gained": 1024,
+      "total_stars": 12230,
+      "default_branch_commit": "a1288e247786058124b0b4a555b11ecbe92897ba",
+      "why_notable": "Fifth by gains (+1,024), up +377 in the displayed figure while holding source rank 8; its README describes an LLM red-teaming scanner with more than 190 probes.",
+      "theme_ids": [
+        "ai-security"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "garak",
+      "refs": [
+        "NVIDIA/garak"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-google-research-harness2",
+      "kind": "repo",
+      "title": "google-research/harness2",
+      "rank": 6,
+      "url": "https://github.com/google-research/harness2",
+      "description": "N/A - not available from GitHub",
+      "language": "Python",
+      "stars_gained": 941,
+      "total_stars": 31950,
+      "default_branch_commit": "6868817518876de8fd170c6a8354daca273b6191",
+      "why_notable": "New to this daily candidate set at +941; the signal has no description, so its name and ranking are not enough to assert a more specific purpose.",
+      "theme_ids": [],
+      "signal_strength": "standard",
+      "evidence_density": "basic",
+      "narration_priority": 6,
+      "spoken_name": "Harness 2",
+      "refs": [
+        "google-research/harness2"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-mengto-skills",
+      "kind": "repo",
+      "title": "MengTo/Skills",
+      "rank": 7,
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars_gained": 918,
+      "total_stars": 12840,
+      "default_branch_commit": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+      "why_notable": "+918 daily gains, a +456 displayed-gain change and a four-place rise in source rank; its listing describes skills for design and app-building workflows across coding agents.",
+      "theme_ids": [
+        "agent-skills-and-design"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "basic",
+      "narration_priority": 7,
+      "spoken_name": "MengTo Skills",
+      "refs": [
+        "MengTo/Skills"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-hkuds-vibe-trading",
+      "kind": "repo",
+      "title": "HKUDS/Vibe-Trading",
+      "rank": 8,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars_gained": 829,
+      "total_stars": 42071,
+      "default_branch_commit": "5dc5c03acc4b36211cf2fcf1e65fe936c71a6ade",
+      "why_notable": "+829 daily gains, up +527 in the displayed figure with source rank unchanged; the repo describes a personal trading agent, placing it in the applied-agent cluster.",
+      "theme_ids": [
+        "applied-ai-and-media"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "basic",
+      "narration_priority": 8,
+      "spoken_name": "Vibe-Trading",
+      "refs": [
+        "HKUDS/Vibe-Trading"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-sickn33-agentic-awesome-skills",
+      "kind": "repo",
+      "title": "sickn33/agentic-awesome-skills",
+      "rank": 9,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars_gained": 826,
+      "total_stars": 53959,
+      "default_branch_commit": "c6b2f14dfa6c6d1a89a156f407a9e1695bb56884",
+      "why_notable": "+826 daily gains; it remains a substantial skills-catalog signal, though its source rank slipped five places and displayed gain rose only +74.",
+      "theme_ids": [
+        "agent-skills-and-design"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "basic",
+      "narration_priority": 9,
+      "spoken_name": "Agentic Awesome Skills",
+      "refs": [
+        "sickn33/agentic-awesome-skills"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-fastrepl-anarlog",
+      "kind": "repo",
+      "title": "fastrepl/anarlog",
+      "rank": 10,
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_gained": 803,
+      "total_stars": 12906,
+      "default_branch_commit": "2cfb48179f403ec9c38783ab9047200c2f7ae597",
+      "why_notable": "+803 daily gains; its displayed figure was nearly flat (+12) and source rank fell ten places, while the listing emphasizes local-first meeting notes and Rust/GPUI.",
+      "theme_ids": [
+        "applied-ai-and-media"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "basic",
+      "narration_priority": 10,
+      "spoken_name": "Anarlog",
+      "refs": [
+        "fastrepl/anarlog"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-deepseek-ai-3fs",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS",
+      "rank": 11,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars_gained": 568,
+      "total_stars": 11889,
+      "default_branch_commit": "a17ef08a098acd5427c9179dbed7c3d82335e3f7",
+      "why_notable": "+568 daily gains and the largest upward source-rank move among repeat entries (14 to 3; +11); it is a distributed filesystem for AI training and inference.",
+      "theme_ids": [
+        "ai-infrastructure-and-models"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 11,
+      "spoken_name": "DeepSeek 3FS",
+      "refs": [
+        "deepseek-ai/3FS"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-nextlevelbuilder-ui-ux-pro-max-skill",
+      "kind": "repo",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 12,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_gained": 415,
+      "total_stars": 166686,
+      "default_branch_commit": "08bf7cb659675b8a5a7957904bc36315f0f798fe",
+      "why_notable": "New to this daily candidate set at +415; it extends the agent-skill pattern into UI/UX design guidance.",
+      "theme_ids": [
+        "agent-skills-and-design"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 12,
+      "spoken_name": "UI UX Pro Max Skill",
+      "refs": [
+        "nextlevelbuilder/ui-ux-pro-max-skill"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-hacksider-deep-live-cam",
+      "kind": "repo",
+      "title": "hacksider/Deep-Live-Cam",
+      "rank": 13,
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars_gained": 412,
+      "total_stars": 100299,
+      "default_branch_commit": "b8ecb07079e4659ba186cd1a1b47b483b2081b94",
+      "why_notable": "New to this daily candidate set at +412; the project description identifies real-time face swapping and one-image video synthesis.",
+      "theme_ids": [
+        "applied-ai-and-media"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 13,
+      "spoken_name": "Deep Live Cam",
+      "refs": [
+        "hacksider/Deep-Live-Cam"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-kalil0321-reverse-api-engineer",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer",
+      "rank": 14,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_gained": 341,
+      "total_stars": 6921,
+      "default_branch_commit": "328823bebceb6a199b29fe28f2536619d6706b47",
+      "why_notable": "New to this daily candidate set at +341; its description focuses on turning websites into typed API clients for coding-agent workflows.",
+      "theme_ids": [
+        "agentic-development-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 14,
+      "spoken_name": "Reverse API Engineer",
+      "refs": [
+        "kalil0321/reverse-api-engineer"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "repo-1jehuang-jcode",
+      "kind": "repo",
+      "title": "1jehuang/jcode",
+      "rank": 15,
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars_gained": 336,
+      "total_stars": 23604,
+      "default_branch_commit": "ef86205d9bd879d3df669ea2abbe6dcd9287d0c1",
+      "why_notable": "+336 daily gains; its displayed figure rose +156 even as source rank fell two places. The listing describes a Rust coding-agent harness for multi-agent development.",
+      "theme_ids": [
+        "agentic-development-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "basic",
+      "narration_priority": 15,
+      "spoken_name": "jcode",
+      "refs": [
+        "1jehuang/jcode"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agentic development workflows:** NOCA, Cinetic, OpenHack, reverse-api-engineer and jcode connect agents with desktop control, motion design, security testing, API client generation or multi-agent coding; this cluster spans several distinct workflows.\n- **Agent skills meet design workflows:** MengTo/Skills and agentic-awesome-skills are broad skill collections; ui-ux-pro-max-skill focuses that pattern on UI/UX design.\n- **AI and application security:** OpenHack and garak are the clearest security signals in the top 15: source-code/web-app testing and LLM red-teaming, respectively.\n- **AI infrastructure and human modeling:** Google GNM’s parametric human-model/perception ecosystem and DeepSeek 3FS’s AI workload filesystem are distinct model and infrastructure signals.\n- **Applied AI: trading, meetings and synthetic media:** The top 15 also includes a trading-agent project, a local-first meeting notepad and face/video synthesis; these are narrower application signals, not evidence of validated outcomes.\n- **Languages:** Python dominates the top 15 (9 repositories), followed by TypeScript (3), Rust (2) and C++ (1). This is a repo-count tally, not a star-weighted measure."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "extra",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-21 daily signal, 10 of 16 repositories repeat; 11 enter and 6 leave. NOCA and harness2 are entrants at ranks 1 and 6 by today’s gain ordering. Among repeats, GNM moves source rank 3→2 and its displayed window-gain figure 1,826→2,300 (+474); DeepSeek 3FS rises 14→3 (+11) while its figure moves 86→568 (+482). OpenHack’s displayed figure moves 511→1,088 (+577) despite source rank 4→11. Cinetic’s figure changes only +13 (1,919→1,932) while its source rank falls 2→20; Anarlog also changes little (+12). These are differences between daily observations, not independently measured per-day star growth. Source rank and this report’s gain ranking are distinct."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today’s strongest attention is concentrated in tools that give agents richer computer, code, design and security workflows, led decisively by NOCA. The roster is not simply unchanged: 11 entrants and 6 exits mark turnover, but several returning projects remain visible and their observed momentum differs sharply. Treat the gain changes as snapshot-to-snapshot comparisons, not forecasts or evidence of product quality."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary: GitHub Trending daily page, independently fetched at 2026-12-22 11:30:03 UTC; all 21 memberships, ranks and gains matched. GitHub REST repository metadata/default-branch commits checked for the 15 reported repositories. README pages read for the five highest-gain projects. See Markdown for full method and caveat."
+    }
+  ]
+}

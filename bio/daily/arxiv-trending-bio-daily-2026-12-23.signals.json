@@ -1,0 +1,325 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-21T19:00:00Z",
+    "end": "2026-12-22T19:00:00Z",
+    "announced": "2026-12-23T01:00:00Z",
+    "announcement_date": "2026-12-23"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-23T03:08:13Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 9
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 97
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 14
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 111
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: "
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 9,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.36282",
+      "version": "1",
+      "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
+      "authors": [
+        "Pedram Hosseini",
+        "Alexander J. Kral",
+        "Poorya Hosseini"
+      ],
+      "published": "2026-12-22T05:01:23Z",
+      "updated": "2026-12-22T05:01:23Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36282",
+      "comment": "",
+      "abstract": "Machine learning approaches to oligonucleotide design typically predict activity from predefined molecular representations, leaving much of the biological context of the RNA target outside the representation-learning problem. We introduce OligoBench, a framework for benchmarking whether general-purpose foundation models can autonomously discover biologically informative features for oligonucleotide design. Rather than predicting activity directly, models receive an oligonucleotide and its complete target transcript, without the binding site or activity label, and return executable feature functions evaluated through fixed downstream predictors. Across four activity datasets spanning antisense oligonucleotides (ASOs) and siRNAs, foundation models from multiple model families consistently improve over oligonucleotide-only baselines. The models recover relevant target context, construct distinct representations, and produce clear differences in predictive gains across model families and datasets. OligoBench provides a reusable benchmarking framework for comparing biological feature-discovery capabilities across foundation models and for extending evaluation to new model generations, R",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.36164",
+      "version": "1",
+      "title": "Analytical Modeling of Effective Aperture in Implanted Antennas for Wireless Powering Assessment",
+      "authors": [
+        "Mingxiang Gao",
+        "Zvonimir Sipus",
+        "Cindy Karina",
+        "Jiajun Li",
+        "Myles Capstick",
+        "Niels Kuster",
+        "Anja K. Skrivervik"
+      ],
+      "published": "2026-12-22T02:56:51Z",
+      "updated": "2026-12-22T02:56:51Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "physics.app-ph",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36164",
+      "comment": "6 pages, 9 figures",
+      "abstract": "This paper presents an analytical model for the effective aperture of implanted antennas and an efficient assessment method for RF wireless powering. By accounting for implantation depth and antenna excitation modes, the obtained analytical approximation accurately captures the effective aperture degradation caused by reactive near-field coupling with surrounding biological tissues. On this basis, the assessment method enables fast and accurate estimation of the implant received power directly from the incident power density in a Tx-only setup. The proposed approximation and the assessment method are validated across three practical implantable wireless power transfer systems, where the estimated results show close agreement with rigorous Tx-Rx baselines in numerical simulations and measurements.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.36239",
+      "version": "1",
+      "title": "Sparse Triangular Solves on the Genotype Representation Graph at Wafer Scale",
+      "authors": [
+        "Arman Margarian",
+        "Jefferson Zhou",
+        "Zenchang Sun",
+        "Yifan Li",
+        "Qingyao Sun",
+        "Luk Burchard",
+        "Max Xiaohang Zhao",
+        "Giulia Guidi"
+      ],
+      "published": "2026-12-22T04:02:43Z",
+      "updated": "2026-12-22T04:02:43Z",
+      "primary_category": "cs.DC",
+      "categories": [
+        "cs.DC",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36239",
+      "comment": "",
+      "abstract": "Biobank analyses, such as PCA, repeatedly multiply a genotype matrix by a vector. The genotype representation graph compresses this matrix losslessly, and recent work expresses these products as sparse triangular solves and level-set sparse matrix-vector multiplies. Even with compression, these traversals dominate the runtime of PCA on GPUs. In this work, we introduce Kakuro, a wafer-scale design for genotype representation graph traversal that stores the compressed graph in the distributed SRAM of a Cerebras WSE-3 and solves it with a static, barrier-free schedule of row reductions and column broadcasts, executing the transposed solve by reversing the dataflow. The host-side graph reduction and latency-aware placement accelerate the solve by up to 3.3x. Because host transfers dominate individual solves on the CS-3, we co-design the graph traversals and the Lanczos eigensolver for PCA. Both traversals are fused over a single copy of the graph, and the Lanczos basis and vector updates remain on the wafer. On three simulated genotype graphs with up to one million haplotypes and Chromosome 1 of the public 1000 Genomes panel, Kakuro computes 30 principal components 11.5 to 18.3x faster",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.36086",
+      "version": "1",
+      "title": "MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI",
+      "authors": [
+        "Jialan Zheng",
+        "Zihan Li",
+        "Xun Yuan",
+        "Mingxuan Liu",
+        "Ziang Wang",
+        "Kasidit Annmahapong",
+        "Hongjia Yang",
+        "Yifei Chen",
+        "Rui Li",
+        "Yi Liao",
+        "Haibo Qu",
+        "Ziyu Li"
+      ],
+      "published": "2026-12-22T01:18:18Z",
+      "updated": "2026-12-22T01:18:18Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36086",
+      "comment": "Code: https://github.com/zjl21/MicroAgent",
+      "abstract": "Self-supervised learning can improve microstructure quantification from sparsely sampled diffusion MRI (dMRI), but its performance depends on data-specific choices of input representation, network architecture, and training strategy. We present MicroAgent, a physics-informed agentic framework that learns to design self-supervised quantification algorithms conditioned on data characteristics and the target diffusion model. Using in-context reinforcement learning (ICRL), MicroAgent iteratively refines candidate configurations from multidimensional reward feedback and consolidates search experience into transferable skills that guide configuration for unseen data. Across four heterogeneous, highly accelerated acquisition settings, MicroAgent achieved lower diffusion tensor imaging (DTI) metric errors than conventional fitting and self-supervised methods. On the highly accelerated CHCP dataset, it also reduced errors for all evaluated neurite orientation dispersion and density imaging (NODDI) parameters. A qualitative tumor-data experiment showed improved recovery of peritumoral white-matter trajectories from fivefold accelerated data. ICRL achieved the highest search efficiency on a r",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.36029",
+      "version": "1",
+      "title": "Motivated Emotional Mind: Selective Reactivation of Sensory Maps",
+      "authors": [
+        "Vladimir Veselov",
+        "Wieslaw L. Galus"
+      ],
+      "published": "2026-12-21T23:53:49Z",
+      "updated": "2026-12-21T23:53:49Z",
+      "primary_category": "q-bio.NC",
+      "categories": [
+        "q-bio.NC",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36029",
+      "comment": "",
+      "abstract": "Within the Motivated Emotional Mind (MEM) model, we investigate a circuit inspired by the organisation of the visual cortex. It connects a lower-level sensory map, as in primary visual cortex, to a higher-level population that integrates object features. The feedforward pathway conveys sensory signals, and descending projections can reactivate a pattern corresponding to a learned feature. We derive a two-level feedback model with delay from the MEM equations and identify the threshold at which the resting state loses stability. In a spiking simulation incorporating local excitation and inhibition, we measure higher-level activity and the identity of the feature decoded from the lower-level map separately after cue offset. Across 384 trials in 16 networks, the mean firing rate of the higher-level population exceeded threshold in the 65 up to125 ms window in 90.4 percent of trials in the intact circuit and 90.1 percent after the targets of descending connections were swapped. After this swap, the opposite feature was decoded in 319 trials. Shifting the window 5 ms earlier yielded 322 decodes of the cue-consistent feature. After a coordinated swap in both pathways, the opposite featur",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.35988",
+      "version": "1",
+      "title": "Are hornet-killing bee balls thermostats? A solvable heat-balance model fitted to field records",
+      "authors": [
+        "Gabriel Vian",
+        "Tobias Heimfarth"
+      ],
+      "published": "2026-12-21T23:07:06Z",
+      "updated": "2026-12-21T23:07:06Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "nlin.AO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35988",
+      "comment": "",
+      "abstract": "Asian and European honeybees kill predatory hornets by engulfing them in a ball of workers and heating it to about 45 degrees C. Whether this plateau is a set point or the bees' maximal output is unknown. We model the ball as a heat-generating sphere losing heat to the air, solve it in closed form for a proportional thermostat with a drifting set point, and fit its single-temperature form to two digitised ball records, one per bee species. In the model, the heating phase implies 50-64 mW per bee, comparable to flight; kept constant, this power would carry the ball 138-210 K above the air, which suggests that the bees reduce their output after the peak. This thermostat reproduces the records (RMSE 0.39-0.63 K), including a slow decline that a published numerical model missed. With one sensor per ball, the records cannot show where heat is produced, how cool the surface is, or how much the output falls. In published data the maxima vary little with ball size but differ between bee species, consistent with a set point. The hornet's thorax becomes hotter than its measured surroundings, which shows that the hornet produces heat.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.36520",
+      "version": "1",
+      "title": "Investigation on the radiobiological effects of BNCT for the construction of an accelerator-based BNCT facility",
+      "authors": [
+        "Laura Bagnale",
+        "Ian Postuma",
+        "Silva Bortolussi",
+        "Francesca Fede",
+        "Lorenzo Manti",
+        "Valerio Vercesi",
+        "Dimitris Visvikis",
+        "Serena Fattori",
+        "Konstantinos P. Chatzipapas"
+      ],
+      "published": "2026-12-22T08:15:20Z",
+      "updated": "2026-12-22T08:15:20Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36520",
+      "comment": "22 pages, 4 figures, 6 tables",
+      "abstract": "Boron Neutron Capture Therapy (BNCT) is distinguished from other radiotherapy modalities by its selectivity, which is based on biochemical targeting rather than geometric beam modulation. One of the most widely used carrier drugs in BNCT to transport boron into cells is BPA, an amino acid compound capable of delivering one B-10 atom across the tumour cell membrane. The purpose of this work is to use Geant4-DNA for modeling and quantifying radiobiological damage at the DNA level induced by BNCT-relevant radiation. The goal is to provide a quantitative estimation of DNA damage in terms of the number of double-strand breaks (DSBs), their spatial distribution and the degree of lesion complexity. BNCT irradiation results in a mixed radiation field, with individual components that vary in LET and biological effectiveness. To decouple these effects, simulations were performed for each radiation component treated as isolated primary sources. Individual simulations were conducted with the particle sources positioned in distinct cellular regions. This simulation approach aimed to reconstruct a realistic BNCT scenario, in which the heterogeneous boron distribution affects the particles' gener",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.36212",
+      "version": "1",
+      "title": "Anatomical--Functional Perforator Correspondence Measurement by Multimodal DIRT--CTA Fusion in DIEP Flap Planning",
+      "authors": [
+        "Warre Clarys",
+        "Jeroen Elegeert",
+        "Roanne Van Steen",
+        "Simon Verspeek",
+        "Filip Thiessen",
+        "Gunther Steenackers"
+      ],
+      "published": "2026-12-22T03:35:17Z",
+      "updated": "2026-12-22T03:35:17Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36212",
+      "comment": "14 pages, 5 figures. Accepted for publication in IEEE Transactions on Instrumentation and Measurement on 14 December 2026. Extended version of arXiv:2611.20545",
+      "abstract": "Preoperative perforator assessment for deep inferior epigastric artery perforator (DIEP) flap reconstruction requires anatomical information on candidate vessels and functional information on superficial perfusion. Computed tomography angiography (CTA) provides anatomical perforator references, whereas dynamic infrared thermography (DIRT) captures superficial rewarming after controlled cooling. Objective DIRT--CTA evaluation is challenging because thermographic hotspots and CTA perforator coordinates are related but non-identical measurands. We present a multimodal DIRT--CTA measurement framework defining anatomical--functional correspondence between superficial DIRT rewarming centroids and CTA-derived perforator references. Both modalities were mapped into a shared umbilicus-centered metric coordinate system using time-of-flight (ToF)-assisted image scaling and evaluated with a predefined anatomical correspondence tolerance. In a prospective cohort of 20 patients, 83 CTA-derived perforators were included. At a 30 mm tolerance, accumulated delta-thresholding (ADT) achieved a mean patient-level sensitivity of 65.2% (95% CI, 53.8--76.8%) and a mean CTA-supported hotspot fraction of 3",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.35868",
+      "version": "1",
+      "title": "Exploring multicellular regulatory networks with a multi-agent AI system",
+      "authors": [
+        "Xiao Xiao",
+        "Jiashu He",
+        "Sizhuang He",
+        "Shiyang Zhang"
+      ],
+      "published": "2026-12-21T21:18:32Z",
+      "updated": "2026-12-21T21:18:32Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35868",
+      "comment": "",
+      "abstract": "Identifying ligand--receptor interactions that drive pathogenic cell states can reveal targets for therapeutic intervention. Yet linking intercellular signals to downstream transcriptional programs remains challenging: it requires both single-cell spatial resolution and transcriptome-wide coverage from scRNA-seq and imaging-based spatial transcriptomics but imputation results varies across methods, statistical models with different inductive bias and assumpations often disagree, and running multiple pipelines and evaluating their predictions against existing database and literature remain labor-intensive. Here we present MCRN-agent, a multi-agent framework for exploring multicellular regulatory networks through a graphical interface and natural-language queries. Given paired imaging-based spatial transcriptomics and single-cell RNA sequencing data, MCRN-agent prioritizes LR interactions by consensus across imputation methods and spatial signaling models, then integrates evidence from 12 curated resources and the literature through large language model reasoning. In breast cancer and Alzheimer's disease, MCRN-agent identified LR interactions significantly associated with \\textit{MRC",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-22T19:00:00Z",
+    "end": "2026-12-23T19:00:00Z",
+    "announced": "2026-12-24T01:00:00Z",
+    "announcement_date": "2026-12-24"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-24T03:08:11Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 12
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 115
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 17
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 130
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: "
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 12,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.38860",
+      "version": "1",
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "authors": [
+        "Alejandro Flores Sepúlveda",
+        "Jean-Louis Reymond"
+      ],
+      "published": "2026-12-23T11:18:34Z",
+      "updated": "2026-12-23T11:18:34Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38860",
+      "comment": "14 pages, 5 figures",
+      "abstract": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databases and custom repair loops. Under the Bitter Lesson, general setups overtake specialized algorithms as models scale, yet it remains open whether this holds in retrosynthesis, a domain with no cheap local execution oracle. We compare Freehand, a minimal coding-agent shell with only Python, RDKit, stock lookup and no chemistry prompt or templates, and Freehand+MLP, which adds one single-step multilayer perceptron reaction predictor, against zero-tool prompting, classical search and two published LLM harnesses, AND-OR Tree Search (AOT*) and template-guided route repair (RetroGraft). We evaluate every planner on URSA-expert-2026, a benchmark of 100 previously unsynthesized drug-like molecules, and on an additional held-out set of 100 clinical candidates and agrochemicals. All planners run in network-isolated environments without evaluator access; routes are scored after planning finishes and cross-checked with two independent forward predictors. On strong models, Freehand beats AOT* by 16 ",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.38818",
+      "version": "1",
+      "title": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
+      "authors": [
+        "Sibo Wang-Chen",
+        "Pavan Ramdya"
+      ],
+      "published": "2026-12-23T10:50:20Z",
+      "updated": "2026-12-23T10:50:20Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38818",
+      "comment": "11 pages, 3 figures, technical report",
+      "abstract": "We present FlexIK, an inverse kinematics library that solves for joint states across the whole body to best match observed keypoint positions. FlexIK provides practical features such as favoring more natural poses and smooth movements, allowing variable weights for different keypoints, tolerating partial observations, and accepting projected 2D keypoint positions when 3D keypoint positions are unavailable. FlexIK has low latency and high throughput, making it suitable for both real-time applications and post hoc data analysis pipelines. FlexIK is differentiable near the solution, allowing it to be used in pose estimation pipelines to introduce a loss term that encourages biomechanically plausible pose predictions. FlexIK is implemented in Rust and comes with Python and C++ bindings; the Python binding also provides a PyTorch module for differentiable inverse kinematics.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.38638",
+      "version": "1",
+      "title": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
+      "authors": [
+        "Saurav Dosi",
+        "Wanbin Tan",
+        "Hassan Rivaz",
+        "Gloria Chiang",
+        "Amir H. Goldan"
+      ],
+      "published": "2026-12-23T09:06:13Z",
+      "updated": "2026-12-23T09:06:13Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38638",
+      "comment": "35 pages, including supplementary material",
+      "abstract": "Most positron emission tomography (PET) studies of Alzheimer's disease report amyloid positivity, whereas Tau-PET Braak staging shows how far neurofibrillary tangles have spread. Automated Braak staging needs a structural MRI, a second scan that adds cost and is often unavailable, or replaces the subject's anatomy with a population template. We hypothesize that Tau-PET alone suffices and present Tau2Braak, which stages a single [18F]MK-6240 Tau-PET scan from Braak 0 to VI, with three novel contributions: (1) MRI-Free Braak Staging, (2) Generative Anatomy with Rule Rollouts and (3) Labeled Synthetic Tau-PET Generation (SynTauGen). Discrete flow matching samples plausible Braak anatomies from PET alone, and one ordinal network averages its prediction over them. Reading the expert rule on every sample certifies the stage when these rule rollouts agree and flags the rest for MRI, and synthetic scans balance and expand the training set. Against expert labels for 167 scans from two sites, in 5-fold cross-validation, Tau2Braak reaches 84.9% 7-stage and 89.6% 4-class accuracy in seconds per scan, on par with the MRI approach. Without retraining, it reaches 77.1% and 80.5% on ADNI4 and 69.8",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.38435",
+      "version": "1",
+      "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "authors": [
+        "Jonathan R. Ouyang"
+      ],
+      "published": "2026-12-23T06:46:41Z",
+      "updated": "2026-12-23T06:46:41Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38435",
+      "comment": "",
+      "abstract": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ensemble model which detects AI-generated proteins from sequence alone. ALIBI exhibits cross-model generalization. Trained against a set of ProteinMPNN, ESM-IF, ProtGPT2 and EvoDiff sequences, it flags 98.8% and 97.5% of held-out ProteinMPNN and ESM-IF designs respectively at a 1% False Positive Rate (FPR), and 90.5% and 76.0% at a 0.1% FPR. We achieve AUROC > 0.998 across all model families except EvoDiff (0.959 and 0.968). ALIBI then generalizes without further training to other MPNN-family models (100% of SolubleMPNN designs, 100% of LigandMPNN designs), de novo backbone generation (100% of Pro",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.38216",
+      "version": "1",
+      "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
+      "authors": [
+        "Sucheendra K. Palaniappan",
+        "Ayako Yachie",
+        "Yukiko Matsuoka",
+        "Samik Ghosh",
+        "Hiroaki Kitano"
+      ],
+      "published": "2026-12-23T03:01:50Z",
+      "updated": "2026-12-23T03:01:50Z",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38216",
+      "comment": "25 pages, 4 figures, 5 tables, including supplementary material. Simulator, data and all results at https://reef.sbx.technology",
+      "abstract": "An AI system that carries out a full cycle of scientific discovery must configure its laboratory as well as choose its experiments. Successive experiments often need different equipment, so the system must decide which instruments are installed, how samples and materials move between them and in what order operations run, and revise these decisions as the discovery proceeds. We present REEF (Reconfigurable Experimental Execution Framework), which treats the laboratory configuration as a variable of the discovery process. REEF simulates the equipment, material flows and schedules available at each step and compares policies for changing them. We replayed experiment-by-experiment reconstructions of the discoveries of induced pluripotent stem (iPS) cells and CRISPR-Cas9 on present-day equipment. The best policy depended on the path and on how predictable it was. Over 30 paired simulations per path, a laboratory with a fixed core and mobile modules finished a median of 70 and 96 days earlier than one that installed equipment as each experiment required, assuming two-hour moves. At 48 hours per move, mobility lost 29 days on iPS but saved 25 on CRISPR. Installing every instrument in adv",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.38195",
+      "version": "1",
+      "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+      "authors": [
+        "An Wang",
+        "David Richmond",
+        "Meena Subramanian",
+        "Alexander P. Wu"
+      ],
+      "published": "2026-12-23T02:38:59Z",
+      "updated": "2026-12-23T02:38:59Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38195",
+      "comment": "",
+      "abstract": "In target and drug discovery, the vast combinatorial space of genetic and compound perturbations makes exhaustive screening intractable, positioning candidate retrieval -- the in silico prioritization of promising conditions for physical validation -- as a central practical application. Yet current models frequently fail to rank candidates reliably across unseen cellular contexts, suffering from mode collapse, a behavior encouraged by pointwise reconstruction losses that lack geometric constraints to separate distinct perturbation signatures. We present CREST (Contrastive Retrieval of Expression State Transitions), a metric learning framework that co-embeds context-conditioned perturbation queries and measured transcriptional responses via contrastive alignment, learning a shared geometry that separates distinct conditions for similarity-based candidate ranking. On LINCS L1000 profiles, CREST substantially outperforms all evaluated baselines on candidate retrieval under cell line holdout, and as context diversity scales to 92 cell line-modality pairs, CREST exhibits near-linear gains in retrieval, while capacity-matched pointwise models remain nearly flat. Beyond candidate ranking,",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.38182",
+      "version": "1",
+      "title": "Proofs and refutations: Notes on the selectional Price equation",
+      "authors": [
+        "Pradeep Pillai"
+      ],
+      "published": "2026-12-23T02:29:51Z",
+      "updated": "2026-12-23T02:29:51Z",
+      "primary_category": "q-bio.PE",
+      "categories": [
+        "q-bio.PE",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38182",
+      "comment": "",
+      "abstract": "The Price equation has been used for over half a century as an identity to partition and classify evolutionary and ecological changes into broad descriptive categories. At the most fundamental level is the variational form of the Price equation, which partitions total property change, $Δφ$, into variational change, $V$ (change due to the variable growth of different parts of the system) and transformational change, $T$ (direct changes in the properties themselves): $Δφ=V+T$. The original classic or selectional form of the Price equation partitions changes in the average property or trait value due to evolution, $P$, into selection, $S$ (covariance of the per capita property and fitness of the different elements), and the average transformation effect, $\\overline{T}$: $P=S+\\overline{T}$. It was previously demonstrated (Pillai, 2026) that all the partitioned changes represented by $V$, $S$, and $T$ are non-identifiable and thus non-measurable without knowing the full path of change for every entity in the system. Here we prove that for the selectional Price equation the total evolutionary change $P$ is also non-identifiable, which means that all the terms on both sides of the express",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.38052",
+      "version": "1",
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "authors": [
+        "Amlan Audri",
+        "Sakib Abrar Hossain",
+        "Md. Shaheenur Islam Sumon",
+        "Maqsud Hossain",
+        "Susu M. Zughaier",
+        "Muhammad E. H. Chowdhury"
+      ],
+      "published": "2026-12-22T23:27:03Z",
+      "updated": "2026-12-22T23:27:03Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38052",
+      "comment": "This manuscript has been submitted to Bioinformatics (Oxford University Press) for consideration for publication",
+      "abstract": "Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to undertake this, but most LLM-based agents generate analysis code dynamically, so identical requests can produce different computations. This motivated us to develop BG-AGT (Bacterial Genomics Agent), a system operated through natural language for the downstream processing of bacterial genomics data. It stems from the design philosophy of fixed computation, but flexible invocation. BG-AGT derives the intent of user messages and selects among preset pipelines for assembly (SPAdes), annotation (Prokka), and comparative genomics, including pan-genome analysis (Roary) and variant calling (Snippy); the current release (v1.0.0) adds quality control, typing, AMR detection, and phylogenetics. Commands and parameters are fixed, and invalid requests are rejected. Results are downloadable, and the pipelines can also be run manually. We tested the four-tool release (v0.1.0) with 15 LLMs over 50 cases, three trials each. In 631 of 750 case-model combi",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.37993",
+      "version": "1",
+      "title": "StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics",
+      "authors": [
+        "Sepehr Salem Ghahfarokhi",
+        "Mohammed Nayeem Uddin",
+        "M. Moein Esfahani",
+        "Amir Sabbaghziarani",
+        "Armin Mikler",
+        "Raj Sunderraman",
+        "Murray Patterson",
+        "Mohammed Alser"
+      ],
+      "published": "2026-12-22T22:16:31Z",
+      "updated": "2026-12-22T22:16:31Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37993",
+      "comment": "23 pages, 4 figures",
+      "abstract": "Attribution-based explanation methods are widely used to identify relevant sequence features in genomic deep learning models. However, accurate motif localization does not necessarily reflect a model's ability to learn relationships between genomic features. In this work, we present StrandXAI, a systematic empirical investigation of motif localization, spacing generalization, and reverse-complement robustness in genomic models. Across 12 matched experimental configurations, increasing the convolutional receptive field from 25 to 71 bp through dilation improves incorrect-spacing rejection from 19.0% to 89.0% under identical training budgets. Despite this substantial difference, in silico mutagenesis identifies both motifs in 85.1% of positive-example evaluations of the smaller-field model, while uniform-baseline Integrated Gradients favors this model in 11 of 12 localization comparisons. Experiments with pretrained DNA encoders further reveal that accurate motif localization can coexist with spacing-related prediction errors. In a complementary clinical evaluation involving 7,949 country-held-out rifampicin-resistance isolates, reverse-complement augmentation improves prediction agr",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.37989",
+      "version": "1",
+      "title": "Higher-order Lie group solvers for protein backbone generative models",
+      "authors": [
+        "Barbora Barancikova",
+        "Cristopher Salvi"
+      ],
+      "published": "2026-12-22T22:11:58Z",
+      "updated": "2026-12-22T22:11:58Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37989",
+      "comment": "",
+      "abstract": "Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean diffusion and flow matching models, higher-order solvers are widely used to reduce the number of network evaluations. Motivated by this, we study higher-order Lie group solvers for pretrained backbone models, namely Runge-Kutta-Munthe-Kaas methods, two new exponential versions of them, and Lie group Adams-Bashforth methods. We measure the per-sample convergence of these solvers on five pretrained models. A higher-order solver is however only useful in practice if it also reaches the distribution of converged samples with fewer function evaluations, which we measure with FrameSig-MMD. We study each solver on the ODE as trained and under inference annealing of the rotations, the inference-time modification which these models currently need to reach a competitive designability, at the cost of skewing the sampled distribution towards fewer and more regular backbone shapes. On the ODE as trained, the best of the Adams-Bashforth and exponential methods match converged samples in distribution with typically several times few",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.37945",
+      "version": "1",
+      "title": "GenZ: Universal Compression of FASTA, FASTQ, and FASTR representations",
+      "authors": [
+        "Anushka Ravishankar Venkatdas",
+        "Adrian Tkachenko",
+        "Allison Kim",
+        "Aman Syed",
+        "Farah Silk",
+        "Jood Jumah",
+        "Isaiah Bryant",
+        "Mohammed Alser"
+      ],
+      "published": "2026-12-22T21:24:38Z",
+      "updated": "2026-12-22T21:24:38Z",
+      "primary_category": "cs.DC",
+      "categories": [
+        "cs.DC",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37945",
+      "comment": "",
+      "abstract": "Many modern genomic compressors, including recent tools, restrict their alphabet to ACGT or ACGTN, silently discarding the full IUPAC nucleotide code and risking data loss across genomic pipelines. We present GenZ, a universal preprocessing and compression framework that solves this problem without modifying any existing tool, operating in two complementary modes. In encoding mode, GenZ rewrites FASTA or FASTQ files into a standard ACGTN only representation by extracting non ACGTN bases and quality scores into a compact, reversible tag in the header, producing fully valid output that any existing compressor can process directly. GenZ then restores the original file exactly after decompression, including every IUPAC code, soft masked region, and line layout. In compression mode, GenZ is a standalone lossless compressor that packs ACGT bases at two bits per base while independently encoding case, IUPAC exceptions, and line structure, processing blocks in parallel through a reader, worker, and writer pipeline with deterministic output regardless of thread count. Evaluated on 3 reference genomes and 6 FASTQ datasets at five IUPAC rates (0 to 20%), across five FASTA compressors (pigz, N",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.38740",
+      "version": "1",
+      "title": "Surface geometry and mechanochemical feedback in models of gastrulation",
+      "authors": [
+        "Alexander V. Spirov"
+      ],
+      "published": "2026-12-23T09:54:29Z",
+      "updated": "2026-12-23T09:54:29Z",
+      "primary_category": "q-bio.TO",
+      "categories": [
+        "q-bio.TO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38740",
+      "comment": "25 pages, 10 main figures, 1 table and 3 supplementary figures. Supplementary Methods S1-S3 are included in the PDF. Simulation code and numerical results are provided as ancillary files",
+      "abstract": "How can a folding epithelium alter a pattern that in turn drives further folding? In a reaction-diffusion model, equal-area spheroids selected different dipole orientations. On an amphioxus-inspired surface, changing the distribution of growth switched the lobe in which the pattern developed, even at matched final area and neck radius. We then modeled myosin II recruitment during posterior endoderm invagination in Drosophila. Replaying identical epithelial motion while increasing the gap to the vitelline membrane by 0.50 micrometers reduced the peak excess myosin signal ahead of the fold by 95 percent. In a model calibrated to the reference wave, increasing Fog supply or decreasing receptor uptake accelerated the fold. Experiments show a broader myosin profile and slower invagination under these perturbations. We therefore introduced an attachment fraction that increases both mechanical resistance and myosin recruitment. In a longitudinal section, a parameter set selected using these experimental trends increased the fitted decay length from 3.21 to 5.40 micrometers and reduced the speed of the leading contour from 2.20 to approximately 1.76 micrometers per minute under either pert",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "daily",
+  "date": "2026-12-24",
+  "title": "arXiv Giant Watch - Daily - 2026-12-24",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/daily/arxiv-giant-watch-summary-daily-2026-12-24.md",
+  "entry_count": 1,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "A single paper qualifies for this daily window: Imagining, a text-only training method that converts a turn-based omni-modal model into a streaming interaction model."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "arxiv_id": "2612.38500",
+      "authors": [
+        "Haolin He",
+        "Zheqi Dai",
+        "Yuan Feng",
+        "Kexin Huang",
+        "Yudi Shi",
+        "Qi Chen",
+        "Dongchao Yang",
+        "Ziyue Jiang",
+        "Qize Yang",
+        "Hangrui Hu",
+        "Yunfei Chu",
+        "Qiuqiang Kong"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "probable",
+      "attribution_evidence": [
+        "https://huggingface.co/Qwen"
+      ],
+      "problem": "Streaming omni interaction models must process audio, video, audio-visual, or text input chunk by chunk and decide after each chunk whether to reply or stay silent, but learning long silences and proactive multi-response behavior requires diverse, precisely annotated streaming data that is hard to collect as video and audio-visual recordings.",
+      "method": "Imagining is a text-only training method in which the model is instructed to imagine a multimodal stream from successive chunks of text descriptions, each paired with a target reply or a silence marker; the instruction is removed at inference so real video and audio are processed by the original encoders. The authors fine-tune the language component of turn-based Qwen3-Omni on 36,000 text-only dialogues to produce a streaming omni interaction model.",
+      "key_result": "The resulting model is reported to outperform four open-source streaming omni interaction models on five of six benchmarks.",
+      "caveat": "The abstract reports comparisons only against four open-source SOIMs on six benchmarks without naming them or giving margins; the Qwen organization link is a probable, best-effort match rather than a confirmed affiliation, and no author affiliations are supplied.",
+      "why_it_matters": "It offers a way to train streaming, silence-aware omni-modal interaction without collecting hard-to-obtain video and audio-visual interaction recordings, by supervising the language component on text-described streams instead.",
+      "refs": [
+        "2612.38500"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Text-only supervision for streaming omni-modal interaction",
+        "Silence and proactive-response behavior in chunk-by-chunk models"
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Only one paper in this window met the verified-or-probable organization bar, so the portfolio is a single entry. Imagining is notable for replacing scarce audio-visual interaction recordings with text-described stream chunks during training, while keeping the original encoders at inference. Its reported benchmark advantage over four open-source SOIMs is unquantified in the supplied metadata, and its Qwen attribution remains probable rather than confirmed."
+    }
+  ]
+}

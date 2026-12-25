@@ -1,0 +1,472 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "github",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:30:15Z",
+  "sources": {
+    "trending_daily": {
+      "status": "ok",
+      "count": 15
+    },
+    "trending_weekly": {
+      "status": "ok",
+      "count": 15
+    },
+    "trending_monthly": {
+      "status": "ok",
+      "count": 20
+    },
+    "star_snapshots": {
+      "status": "ok",
+      "count": 189
+    }
+  },
+  "weights": {
+    "period_gain": 1.0,
+    "snapshot_gain": 1.0,
+    "days_trending_30d": 0.5
+  },
+  "tracked_repositories": 189,
+  "candidates": [
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "rank": 2,
+      "stars_gained": 2386,
+      "stars_total": 76409,
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars_now": 76409,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-25",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "score": 8.278,
+      "score_components": {
+        "period_gain": 7.778,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 6,
+      "stars_gained": 1963,
+      "stars_total": 171039,
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_now": 171039,
+      "delta_1d": 1917,
+      "delta_7d": 5854,
+      "delta_30d": null,
+      "days_trending_30d": 5,
+      "first_seen_trending": "2026-12-07",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 17.642,
+      "score_components": {
+        "period_gain": 7.583,
+        "snapshot_gain": 7.559,
+        "days_trending_30d": 2.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -5,
+        "stars_gained_change": 714,
+        "stars_total_change": 1917
+      }
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "rank": 7,
+      "stars_gained": 1522,
+      "stars_total": 10751,
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_now": 10751,
+      "delta_1d": 1505,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "first_seen_trending": "2026-12-22",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "score": 16.145,
+      "score_components": {
+        "period_gain": 7.328,
+        "snapshot_gain": 7.317,
+        "days_trending_30d": 1.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": 671,
+        "stars_total_change": 1505
+      }
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "rank": 15,
+      "stars_gained": 1283,
+      "stars_total": 111567,
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars_now": 111567,
+      "delta_1d": 1248,
+      "delta_7d": 7152,
+      "delta_30d": null,
+      "days_trending_30d": 31,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 29.788,
+      "score_components": {
+        "period_gain": 7.158,
+        "snapshot_gain": 7.13,
+        "days_trending_30d": 15.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 233,
+        "stars_total_change": 1248
+      }
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "rank": 3,
+      "stars_gained": 882,
+      "stars_total": 9780,
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars_now": 9780,
+      "delta_1d": 865,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-24",
+      "url": "https://github.com/google-gemini/demolab",
+      "score": 14.547,
+      "score_components": {
+        "period_gain": 6.783,
+        "snapshot_gain": 6.764,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 332,
+        "stars_total_change": 865
+      }
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "rank": 4,
+      "stars_gained": 455,
+      "stars_total": 61068,
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "stars_now": 61068,
+      "delta_1d": 441,
+      "delta_7d": 1454,
+      "delta_30d": null,
+      "days_trending_30d": 14,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/alibaba/open-code-review",
+      "score": 19.213,
+      "score_components": {
+        "period_gain": 6.122,
+        "snapshot_gain": 6.091,
+        "days_trending_30d": 7.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 6,
+        "stars_gained_change": 41,
+        "stars_total_change": 441
+      }
+    },
+    {
+      "repo": "armanlife/arman-vpn-client",
+      "rank": 11,
+      "stars_gained": 396,
+      "stars_total": 2156,
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "stars_now": 2156,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-25",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "score": 6.484,
+      "score_components": {
+        "period_gain": 5.984,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "rank": 1,
+      "stars_gained": 361,
+      "stars_total": 17467,
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_now": 17467,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-25",
+      "url": "https://github.com/Thysrael/Horizon",
+      "score": 6.392,
+      "score_components": {
+        "period_gain": 5.892,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "rank": 8,
+      "stars_gained": 308,
+      "stars_total": 3510,
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars_now": 3510,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-25",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "score": 6.233,
+      "score_components": {
+        "period_gain": 5.733,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "thesysdev/openui",
+      "rank": 12,
+      "stars_gained": 301,
+      "stars_total": 25474,
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_now": 25474,
+      "delta_1d": 328,
+      "delta_7d": 1085,
+      "delta_30d": null,
+      "days_trending_30d": 13,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/thesysdev/openui",
+      "score": 18.006,
+      "score_components": {
+        "period_gain": 5.71,
+        "snapshot_gain": 5.796,
+        "days_trending_30d": 6.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "pydantic/monty",
+      "rank": 10,
+      "stars_gained": 281,
+      "stars_total": 10013,
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars_now": 10013,
+      "delta_1d": 282,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-24",
+      "url": "https://github.com/pydantic/monty",
+      "score": 12.287,
+      "score_components": {
+        "period_gain": 5.642,
+        "snapshot_gain": 5.645,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 6,
+        "stars_gained_change": 157,
+        "stars_total_change": 282
+      }
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "rank": 13,
+      "stars_gained": 267,
+      "stars_total": 65918,
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars_now": 65918,
+      "delta_1d": 259,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-24",
+      "url": "https://github.com/BerriAI/litellm",
+      "score": 12.152,
+      "score_components": {
+        "period_gain": 5.591,
+        "snapshot_gain": 5.561,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -2,
+        "stars_gained_change": 187,
+        "stars_total_change": 259
+      }
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "rank": 14,
+      "stars_gained": 127,
+      "stars_total": 7165,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_now": 7166,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-25",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "score": 5.352,
+      "score_components": {
+        "period_gain": 4.852,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "rank": 5,
+      "stars_gained": 95,
+      "stars_total": 30103,
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars_now": 30103,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-25",
+      "url": "https://github.com/mlflow/mlflow",
+      "score": 5.064,
+      "score_components": {
+        "period_gain": 4.564,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "rank": 9,
+      "stars_gained": 55,
+      "stars_total": 9492,
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "language": "TypeScript",
+      "stars_now": 9492,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2026-12-25",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "score": 4.525,
+      "score_components": {
+        "period_gain": 4.025,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    }
+  ],
+  "requested_date": null,
+  "notes": [
+    "stars_gained is GitHub Trending's own figure for the today view.",
+    "Candidates are ordered by window star gains, then source rank. The persistence-aware score is secondary context, not the ranking basis or evidence of fresh momentum.",
+    "delta_Nd values come from this project's daily snapshots and are null until a snapshot from about N days earlier exists."
+  ],
+  "comparison": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-24.signals.json",
+    "previous_date": "2026-12-24",
+    "previous_generated_at": "2026-12-24T11:30:13Z",
+    "elapsed_days": 1,
+    "current_count": 15,
+    "previous_count": 17,
+    "repeated_count": 7,
+    "new_repositories": [
+      "0x0funky/agent-sprite-forge",
+      "armanlife/arman-vpn-client",
+      "ccch1mneyyy/dsh-Go",
+      "ccch1mneyyy/dsh-TUI",
+      "Gamer92000/echo-dot-assist",
+      "mlflow/mlflow",
+      "thesysdev/openui",
+      "Thysrael/Horizon"
+    ],
+    "dropped_repositories": [
+      "anthropics/sandbox-runtime",
+      "anthropics/skills",
+      "earendil-works/pi",
+      "f/prompts.chat",
+      "fastrepl/anarlog",
+      "google/skills",
+      "hacksider/Deep-Live-Cam",
+      "NVIDIA/NOCA",
+      "stablyai/orca",
+      "x119/OpenIHU"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "unchanged_rank_observations": 1
+  }
+}

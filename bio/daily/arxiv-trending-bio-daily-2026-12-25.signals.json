@@ -1,0 +1,305 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-23T19:00:00Z",
+    "end": "2026-12-24T19:00:00Z",
+    "announced": "2026-12-25T01:00:00Z",
+    "announcement_date": "2026-12-25"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-25T03:09:20Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 9
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 104
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 13
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 115
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: "
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 9,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.39970",
+      "version": "1",
+      "title": "Dynamic catalysis is the opposite of kinetic proofreading",
+      "authors": [
+        "James B Wang",
+        "Akshit Goyal",
+        "Avi I. Flamholz"
+      ],
+      "published": "2026-12-23T21:05:15Z",
+      "updated": "2026-12-23T21:05:15Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "physics.chem-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39970",
+      "comment": "23 pages, 6 figures",
+      "abstract": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release. In chemical engineering, the Sabatier principle describes limits to reaction rates that arise because of tradeoffs between accumulating bound intermediates and releasing bound products. Recent research showed that driving catalysts out of steady-state, e.g., via an oscillating voltage at a reactive surface, can greatly increase turnover, but models of this 'dynamic catalysis'' typically describe bulk chemical reactors. Drawing inspiration from stochastic models of kinetic proofreading by enzymes, we show that microscopic catalysts can also perform dynamic catalysis. We develop a model of a stochastic catalyst that achieves turnover enhancement without external oscillatory drive. Turnover enhancement is instead linked to random, uncoordinated conformational transitions of the catalyst. Such catalysts can expend biochemical energy, e.g., as ATP, to improve turnover well above steady-state limits. We further observe a speed-energy tradeoff whereby dynamic operation increases turnover, but at the inevitable cost of increased dissipation via ''futile ",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.40632",
+      "version": "1",
+      "title": "Towards Image-Oriented Supervision via Gene Expression Deconvolution",
+      "authors": [
+        "Emanuele Carelli",
+        "Kazuya Nishimura",
+        "Hajime Nagahara"
+      ],
+      "published": "2026-12-24T09:07:21Z",
+      "updated": "2026-12-24T09:07:21Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "q-bio.GN",
+        "q-bio.TO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40632",
+      "comment": "5 pages, 2 figures. Preprint, under review at IEEE ISBI 2027",
+      "abstract": "Analyzing cellular composition in H&E-stained whole-slide images typically requires laborious cell-level annotations. To achieve annotation-free estimation, we use spatial transcriptomics with single cell RNA sequencing deconvolution as weak supervision to predict cell-type proportions directly from H\\&E patches. However, the discrepancy between molecular identity and visual appearance introduces substantial label noise. We address this with two key components: 1) a gene-to-image category mapping that aggregates morphologically indistinguishable types into visually coherent categories, and 2) a robust training scheme featuring a consistency regularizer and a proportion-aware ensemble. Experiments on three public datasets show that our method outperforms adapted state-of-the-art baselines, and ablations measure the contribution of both components under weak, continuous, and imbalanced supervision.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.40511",
+      "version": "1",
+      "title": "NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction",
+      "authors": [
+        "Hao Wang",
+        "Song Hou",
+        "Zhaoying Bian",
+        "Jianhua Ma",
+        "Dong Zeng"
+      ],
+      "published": "2026-12-24T07:45:15Z",
+      "updated": "2026-12-24T07:45:15Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40511",
+      "comment": "14 pages, 3 figures, 2 tables",
+      "abstract": "A central challenge in sparse-view computed tomography (CT) reconstruction is combining learned artifact reduction with the geometric adaptability of analytic filtered backprojection across diverse angular sampling rates, detector arrays, fields of view, and image matrix sizes. Existing dual-domain networks and neural operators typically collapse multichannel sinogram representations into a single-channel sinogram prior to a fixed analytic backprojection step, creating an information bottleneck between the projection and image domains. We propose NeuRadon, a three-stage neural operator for two-dimensional parallel-beam CT that extends operator learning directly to the backprojection step. Conditioned on a shared continuous representation of the scanning geometry, the projection-domain operator integrates adaptive ramp filtering, Fourier spectral mixing along the detector array, and local angular integration weighted by periodic quadrature to produce both filtered projections and multichannel sinogram features. At the core of NeuRadon, a geometry-conditioned backprojection operator combines analytic scalar backprojection with continuous multichannel feature aggregation over a local ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.40309",
+      "version": "1",
+      "title": "Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery",
+      "authors": [
+        "Guanjin Qu",
+        "Tao Han",
+        "Huaming Wu"
+      ],
+      "published": "2026-12-24T04:46:54Z",
+      "updated": "2026-12-24T04:46:54Z",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40309",
+      "comment": "",
+      "abstract": "DNA offers high information density and stability, but synthesis length limits require dividing files into short strands. Therefore, recovering block positions from unordered reads commonly requires indices whose length increases with storage scale, reducing space for data. Here we present Beezy, a hybrid DNA storage architecture that uses payload sequence features and short headers to recover strand order, while storing the complete position mapping digitally so that headers need not grow with storage scale. In simulations without error correction or sequence errors, Beezy correctly positions all remaining strands after 80\\% strand loss. With error correction, it completely recovers an image file at $11\\times$ depth under 10\\% total insertion, deletion and substitution errors in simulations and at $7\\times$ sequencing depth in vitro. Calculations show that, for a 48~nt strand budget, storing 1~PB requires 45.45\\% fewer nucleotides than explicit indexing, excluding primers and error correction redundancy.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.39806",
+      "version": "1",
+      "title": "CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data",
+      "authors": [
+        "Yuyang Sun",
+        "Tianjie Ju",
+        "Xiaotian Wang",
+        "Hao Fei"
+      ],
+      "published": "2026-12-23T19:00:11Z",
+      "updated": "2026-12-23T19:00:11Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN",
+        "cs.MA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39806",
+      "comment": "Project page: https://cellscientist.github.io/ | Code: https://github.com/CellScientist/CellScientist | Software: https://huggingface.co/CellScientist",
+      "abstract": "In single-cell and spatial omics, changes in cell composition can obscure shifts in gene expression within cell types. Distinguishing these effects requires comparisons that the available data and sampling design can support. We introduce CellScientist, an autonomous research agent that combines two mechanisms. Scientific Semantic Alignment checks whether the data, unit of inference, statistical estimand, and analysis plan match the research question. Comprehensive Biological Prior Injection draws on ontologies, established workflows, retrieved literature, and tool constraints to guide hypothesis generation and study design. Given a topic brief and a dataset, CellScientist formulates hypotheses, runs analyses with resampling and sensitivity checks, and links manuscript claims to recorded results. A single automated reviewer blinded to system identity rated 300 manuscripts across 20 topics on seven dimensions. For manuscripts generated with the same GPT backbone, CellScientist had a higher mean composite score than OpenScientist on 19 of 20 topics. The mean difference across topics was 0.81 points on a 1-10 scale. The largest differences favored CellScientist in data-conclusion trac",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.40173",
+      "version": "1",
+      "title": "Endogenous negative controls resolve missing-control bias in human atlases",
+      "authors": [
+        "Kai Guo"
+      ],
+      "published": "2026-12-24T02:02:41Z",
+      "updated": "2026-12-24T02:02:41Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40173",
+      "comment": "",
+      "abstract": "Translating human single-cell atlases into clinical medicine faces a pervasive paradox: most patient biopsies lack matched local healthy controls. Ethical barriers to biopsy, post-mortem biobank divergence and field cancerization in tumour-adjacent normal tissue force reliance on external atlases or foundation models that confound disease biology with cohort and processing shifts. Across six organs (>2,000 donors), external referencing produces up to 64.6% biological-null false discoveries, reverses up to 39.1% of microglial disease directions across reference swaps and leaves 100-million-cell foundation models 1.92-2.46-fold more sensitive to cohort shifts than to Alzheimer's biology. Here we introduce Evidence-Constrained Neural Reference Learning (ENRL), using co-sampled non-target cell types per biopsy as internal negative controls to remove cohort shifts under four operating rules with calibrated 95% confidence bounds. Across five organs, ENRL cuts null false positives 3.8-4.4-fold and narrows confidence bounds 43.7%, reduces spurious cross-disorder convergence across 1,228 brain donors with proteomic confirmation (odds ratio 3.01), flags cross-organ single-cell versus single-",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.40081",
+      "version": "1",
+      "title": "Task-dependent costs of eye-hand coordination after stroke: temporal variability and reaching accuracy",
+      "authors": [
+        "Todd E. Hudson",
+        "Mahya Beheshti",
+        "Raivardhan Gadde",
+        "Bethany Lum",
+        "John-Ross Rizzo"
+      ],
+      "published": "2026-12-23T23:36:23Z",
+      "updated": "2026-12-23T23:36:23Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40081",
+      "comment": "29 pages, 7 Figures, 4 Tables",
+      "abstract": "Coordinated eye and hand movements require the temporal organization of distinct but interacting sensorimotor processes. We examined how stroke alters the costs and benefits of coordinating these effectors in eight controls and ten individuals with middle cerebral artery stroke performing isolated saccades, reaches under instructed fixation, and concurrent and sequential eye-hand movements. Stroke participants completed supported or unsupported reaching configurations; configuration-matched controls were available for the supported cohort. During concurrent execution, relative timing was more variable in both stroke cohorts (median interval MAD: 108 and 92 ms versus 58 ms in controls), without a clear shift in the typical interval. Sequential execution imposed a substantial saccadic initiation cost in the supported cohort (median paired increase of 282 ms versus 12 ms in controls) and increased reaching error in all five supported participants. Unsupported participants exhibited heterogeneous spatial response profiles: two improved numerically during both sequential and instructed-fixation reaching, with one showing approximately 51% lower error in both. Across stroke participants,",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.40047",
+      "version": "1",
+      "title": "Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data",
+      "authors": [
+        "Xianghuan He",
+        "Changyu Sun",
+        "Yao Hao",
+        "Robert P. Thomen",
+        "Andy N. Wiles",
+        "Gregory B. Biedermann",
+        "Brian W. Pogue",
+        "Rongxiao Zhang"
+      ],
+      "published": "2026-12-23T22:35:28Z",
+      "updated": "2026-12-23T22:35:28Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40047",
+      "comment": "28 pages, 9 figures, 5 tables, 4 appendix tables",
+      "abstract": "We developed and evaluated a patient CT-based Monte Carlo (MC) method to determine where local Cherenkov photon creation follows absorbed dose in heterogeneous anatomy under clinical treatment plans. Geant4 simulations combined CT-derived density and material composition with a water-like refractive index for all tissues and a refractive index of 1 for air. For two flattening-filter-free stereotactic arc plans (10 MV prostate and 6 MV lung), we scored dose and photon counts from the same particle histories on the treatment planning system (TPS) dose grid. We compared independently normalized distributions using profiles, regional volume histograms, and 3D gamma analysis (global 3%/3 mm with a 10% threshold). Full-volume gamma passing rates for TPS versus MC dose were 97.39% for prostate and 87.02% for lung. Corresponding rates for MC dose versus local Cherenkov counts were 99.87% and 63.47%. In the lung case, the dose-Cherenkov passing rate was 96.36% in the body excluding the lungs, 32.14% in the lungs, and 40.40% in the planning target volume (PTV). Above the 10% dose threshold, 50% of lung voxels and 24% of PTV voxels recorded no photons. Scoring cells classified entirely as air",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.39977",
+      "version": "1",
+      "title": "Transverse polarization in neuromodulation",
+      "authors": [
+        "Santiago Osorio Jurado",
+        "Boshuo Wang",
+        "Marom Bikson"
+      ],
+      "published": "2026-12-23T21:11:41Z",
+      "updated": "2026-12-23T21:11:41Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39977",
+      "comment": "39 pages, 6 figures",
+      "abstract": "Transverse polarization (TP) and the cable equation (CE) are treated as orthogonal theoretical frameworks, both developed as tractable solutions to the full three-dimensional boundary-value problem of membrane polarization by electrical stimulation. TP formalism assumes electrotonically compact passive geometric cells or neurite cross-sections and locally uniform electric fields (E-fields). Polarization varies with angle around the membrane, with peaks at the poles proportional to E-field strength and pole-to-pole distance. CE formalism represents neurons of arbitrary morphology and biophysics as a one-dimensional network of compartments; a single compartment membrane potential excludes TP around neurite cross-sections. The versatility of CE has led to its dominance in neuromodulation modeling. We explain the basis of TP and divergence of CE. For passive membranes, we establish the biophysical and geometric conditions under which TP and CE converge for both peak polarization and time constants. The polarization dynamics predicted by TP, CE, and full three-dimensional solutions reflect a common interplay between two time constants: the membrane time constant and a dimension-dependen",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

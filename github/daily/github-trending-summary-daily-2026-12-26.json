@@ -1,0 +1,515 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-26",
+  "title": "GitHub Trending Summary - Daily - 2026-12-26",
+  "source_report": "~/.research/github/daily/github-trending-summary-daily-2026-12-26.md",
+  "entry_count": 10,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily stars_gained, descending; snapshot deltas are corroborating context where available.",
+  "ranking_explanation": "The ten entries are the highest daily Trending star-gain candidates in the 2026-12-26 signal. The signal's persistence-weighted score did not determine inclusion or order. source_rank records the rank on GitHub Trending itself; rank is this report's gain-ranked position.",
+  "global_caveat": "An independent same-day refresh of GitHub Trending matched all 14 candidates, their source ranks, and their daily gain figures. GitHub REST repository and commit metadata confirmed current repositories and HEAD SHAs, not Trending rank. Live total-star counts shifted slightly after the 11:30 UTC signal; this report uses the signal's totals. Snapshot deltas are separate observations and should not be mistaken for the Trending window gain. No DeepWiki enrichment was used because current READMEs were sufficiently informative.",
+  "snapshot": {
+    "time_utc": "2026-12-26T11:30:16Z",
+    "scope": "daily",
+    "date_range": {
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    },
+    "trending_url": "https://github.com/trending?since=daily",
+    "corroborated_candidate_count": 14
+  },
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-25.signals.json",
+    "previous_date": "2026-12-25",
+    "elapsed_days": 1,
+    "current_count": 14,
+    "previous_count": 15,
+    "repeated_count": 7,
+    "new_repositories": [
+      "anthropics/claude-code-action",
+      "future-agi/future-agi",
+      "google/or-tools",
+      "meta/astryx",
+      "opendatalab/MinerU",
+      "RxinnotRstar/Rxinns-video-museum",
+      "sergebulaev/linkedin-skills"
+    ],
+    "dropped_repositories": [
+      "armanlife/arman-vpn-client",
+      "BerriAI/litellm",
+      "ccch1mneyyy/dsh-Go",
+      "ccch1mneyyy/dsh-TUI",
+      "Gamer92000/echo-dot-assist",
+      "mlflow/mlflow",
+      "pingdotgg/t3code",
+      "pydantic/monty"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "note": "Repository membership and ranks compare the two daily Trending observations; per-repository gain and total changes are observation-to-observation differences, not independently measured daily growth."
+  },
+  "themes": [
+    {
+      "id": "agentic-developer-workflows",
+      "title": "Agentic developer workflows",
+      "summary": "Projects bring AI skills and agents into design work, browser-based API discovery, model-demo creation, code review, and GitHub issue/PR automation.",
+      "supporting_repository_ids": [
+        "01-nextlevelbuilder-ui-ux-pro-max-skill",
+        "03-kalil0321-reverse-api-engineer",
+        "06-google-gemini-demolab",
+        "07-alibaba-open-code-review",
+        "10-anthropics-claude-code-action"
+      ]
+    },
+    {
+      "id": "agent-evaluation-reliability",
+      "title": "Agent evaluation and reliability",
+      "summary": "Tracing, evaluation, simulation, deterministic checks, and review are being treated as infrastructure around AI agents.",
+      "supporting_repository_ids": [
+        "04-future-agi-future-agi",
+        "07-alibaba-open-code-review"
+      ]
+    },
+    {
+      "id": "generative-ui-and-design-systems",
+      "title": "Generative UI and agent-ready design systems",
+      "summary": "The list includes a compact streaming UI-generation framework, a customizable component system, and reusable design intelligence for coding agents.",
+      "supporting_repository_ids": [
+        "01-nextlevelbuilder-ui-ux-pro-max-skill",
+        "08-thesysdev-openui",
+        "09-meta-astryx"
+      ]
+    },
+    {
+      "id": "digital-culture-archiving",
+      "title": "Digital-culture archiving outlier",
+      "summary": "A browsable archive of hard-to-find internet videos is one of the largest gainers despite sitting outside the dominant AI and developer-tool clusters.",
+      "supporting_repository_ids": [
+        "02-rxinnotrstar-rxinns-video-museum"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Daily GitHub Trending snapshot for 2026-12-26, collected at 2026-12-26 11:30 UTC. Date range: 2026-12-26 through 2026-12-26. Ranked by matching Trending-view star gains; independent same-day refresh matched the 14-candidate list, ranks, and gains."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "UI/UX Pro Max led the gain-ranked list with 1,962 stars, while the newcomers Rxinns Video Museum and reverse-api-engineer each cleared 1,500. The wider pattern is still agent-centered—design, API capture, agent evaluation, and code review—but an archival-video project is a notable non-AI outlier."
+    },
+    {
+      "id": "01-nextlevelbuilder-ui-ux-pro-max-skill",
+      "kind": "repo",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 1,
+      "source_rank": 3,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for professional UI/UX across platforms and frameworks.",
+      "content": "An AI skill that provides design intelligence for professional UI/UX across platforms and frameworks. It leads this gain-ranked snapshot; it repeated from yesterday, with its window-gain figure nearly flat (-1) while its Trending source rank improved from 6 to 3.",
+      "language": "Python",
+      "stars_gained": 1962,
+      "total_stars": 172290,
+      "delta_1d": 1251,
+      "delta_7d": 6782,
+      "delta_30d": null,
+      "days_trending_30d": 6,
+      "default_branch": "main",
+      "default_branch_commit": "05005b894a4aea3a95158811623df70d3e7ce00d",
+      "why_notable": "It leads this gain-ranked snapshot; it repeated from yesterday, with its window-gain figure nearly flat (-1) while its Trending source rank improved from 6 to 3.",
+      "theme_ids": [
+        "agentic-developer-workflows",
+        "generative-ui-and-design-systems"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "UI UX Pro Max",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": true,
+        "source_rank_change": 3,
+        "stars_gained_change": -1,
+        "total_stars_change": 1251
+      },
+      "refs": [
+        "nextlevelbuilder/ui-ux-pro-max-skill"
+      ]
+    },
+    {
+      "id": "02-rxinnotrstar-rxinns-video-museum",
+      "kind": "repo",
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "rank": 2,
+      "source_rank": 13,
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "A Chinese-language archive of hard-to-find internet videos and memes, presented through a browsable web catalog.",
+      "content": "A Chinese-language archive of hard-to-find internet videos and memes, presented through a browsable web catalog. It is a new entry in this day's view and the second-largest gainer, providing a non-AI counterpoint to agent and developer-tool projects.",
+      "language": "JavaScript",
+      "stars_gained": 1526,
+      "total_stars": 5946,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "default_branch": "main",
+      "default_branch_commit": "4d094f8504fe800d8bde184338d5abd1c3b939df",
+      "why_notable": "A new entry in this day's view and the second-largest gain; it is a sharp non-AI counterpoint to the surrounding agent and developer-tool projects.",
+      "theme_ids": [
+        "digital-culture-archiving"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Rxinns Video Museum",
+      "unique_caveat": "The README warns that some videos may be unsuitable for people with photosensitive epilepsy or heart conditions; the archived media itself was not audited.",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": false,
+        "source_rank_change": null,
+        "stars_gained_change": null,
+        "total_stars_change": null
+      },
+      "refs": [
+        "RxinnotRstar/Rxinns-video-museum"
+      ]
+    },
+    {
+      "id": "03-kalil0321-reverse-api-engineer",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer",
+      "rank": 3,
+      "source_rank": 5,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Turns browser-observed website traffic into typed API clients for multiple languages.",
+      "content": "Turns browser-observed website traffic into typed API clients for multiple languages. It remains near the top on its fifth day trending; versus yesterday its window-gain figure eased by 18 and its source rank rose from 7 to 5.",
+      "language": "Python",
+      "stars_gained": 1504,
+      "total_stars": 12115,
+      "delta_1d": 1364,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "default_branch": "main",
+      "default_branch_commit": "3a4443a404ac90fe197e6cfadc04840a462d7c4c",
+      "why_notable": "It remains near the top on its fifth day trending; versus yesterday its window-gain figure eased by 18 and its source rank rose from 7 to 5.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Reverse API Engineer",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": true,
+        "source_rank_change": 2,
+        "stars_gained_change": -18,
+        "total_stars_change": 1364
+      },
+      "refs": [
+        "kalil0321/reverse-api-engineer"
+      ]
+    },
+    {
+      "id": "04-future-agi-future-agi",
+      "kind": "repo",
+      "title": "future-agi/future-agi",
+      "rank": 4,
+      "source_rank": 10,
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "A self-hostable platform for tracing, evaluating, simulating, and improving LLM and agent applications.",
+      "content": "A self-hostable platform for tracing, evaluating, simulating, and improving LLM and agent applications. A first-time entrant to this daily list that places fourth by window gains, representing the evaluation-and-observability layer around agents.",
+      "language": "Python",
+      "stars_gained": 1180,
+      "total_stars": 6107,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "default_branch": "main",
+      "default_branch_commit": "25d536f1cbdffec86c213887eab3d59cf124d08a",
+      "why_notable": "A first-time entrant to this daily list that places fourth by window gains, representing the growing evaluation-and-observability layer around agents.",
+      "theme_ids": [
+        "agent-evaluation-reliability"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Future AGI",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": false,
+        "source_rank_change": null,
+        "stars_gained_change": null,
+        "total_stars_change": null
+      },
+      "refs": [
+        "future-agi/future-agi"
+      ]
+    },
+    {
+      "id": "05-thysrael-horizon",
+      "kind": "repo",
+      "title": "Thysrael/Horizon",
+      "rank": 5,
+      "source_rank": 1,
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "An AI-powered news radar that produces daily briefings in English and Chinese.",
+      "content": "An AI-powered news radar that produces daily briefings in English and Chinese. It held source rank 1; its window-gain figure rose by 589 from yesterday's observation, the clearest acceleration among the returning leaders.",
+      "language": "Python",
+      "stars_gained": 950,
+      "total_stars": 18727,
+      "delta_1d": 1261,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "default_branch": "main",
+      "default_branch_commit": "77af304fd3e4a2c5f8dbe06e88e22ff71318e834",
+      "why_notable": "It held source rank 1; its window-gain figure rose by 589 from yesterday's observation, the clearest acceleration among the returning leaders.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Horizon",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": true,
+        "source_rank_change": 0,
+        "stars_gained_change": 589,
+        "total_stars_change": 1260
+      },
+      "refs": [
+        "Thysrael/Horizon"
+      ]
+    },
+    {
+      "id": "06-google-gemini-demolab",
+      "kind": "repo",
+      "title": "google-gemini/demolab",
+      "rank": 6,
+      "source_rank": 9,
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Gemini team's collection of reusable skills, prompts, and scripts for building and reproducing model demos.",
+      "content": "Gemini team's collection of reusable skills, prompts, and scripts for building and reproducing model demos. It returned to the list, though its source rank moved from 3 to 9 and its window-gain figure dipped by 12 between observations.",
+      "language": "JavaScript",
+      "stars_gained": 870,
+      "total_stars": 10506,
+      "delta_1d": 726,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "default_branch": "main",
+      "default_branch_commit": "19edd061dae1c4d792928177b7b8a16f0de8e7b6",
+      "why_notable": "A returning skills-focused project, though its source rank moved from 3 to 9 and its window-gain figure dipped by 12 between observations.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "Gemini DemoLab",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": true,
+        "source_rank_change": -6,
+        "stars_gained_change": -12,
+        "total_stars_change": 726
+      },
+      "refs": [
+        "google-gemini/demolab"
+      ]
+    },
+    {
+      "id": "07-alibaba-open-code-review",
+      "kind": "repo",
+      "title": "alibaba/open-code-review",
+      "rank": 7,
+      "source_rank": 8,
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "An AI code-review CLI combining deterministic checks with an LLM agent and line-level findings.",
+      "content": "An AI code-review CLI combining deterministic checks with an LLM agent and line-level findings. Its 14 trending days in the last 30 indicate sustained visibility; its gain figure increased by 14 versus yesterday even as source rank moved from 4 to 8.",
+      "language": "Go",
+      "stars_gained": 469,
+      "total_stars": 61486,
+      "delta_1d": 418,
+      "delta_7d": 1831,
+      "delta_30d": null,
+      "days_trending_30d": 14,
+      "default_branch": "main",
+      "default_branch_commit": "428089487c36fb6a6212076958ef53b389d25ff9",
+      "why_notable": "Its 14 trending days in the last 30 indicate sustained visibility; its gain figure increased by 14 versus yesterday even as source rank moved from 4 to 8.",
+      "theme_ids": [
+        "agentic-developer-workflows",
+        "agent-evaluation-reliability"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "Open Code Review",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": true,
+        "source_rank_change": -4,
+        "stars_gained_change": 14,
+        "total_stars_change": 418
+      },
+      "refs": [
+        "alibaba/open-code-review"
+      ]
+    },
+    {
+      "id": "08-thesysdev-openui",
+      "kind": "repo",
+      "title": "thesysdev/openui",
+      "rank": 8,
+      "source_rank": 7,
+      "url": "https://github.com/thesysdev/openui",
+      "description": "A framework-agnostic generative-UI system built around a compact, streaming-first language and renderers.",
+      "content": "A framework-agnostic generative-UI system built around a compact, streaming-first language and renderers. It remained a durable generative-UI representative (14 trending days in 30); its window-gain figure rose by 53 and source rank improved from 12 to 7.",
+      "language": "TypeScript",
+      "stars_gained": 354,
+      "total_stars": 26384,
+      "delta_1d": 910,
+      "delta_7d": 1883,
+      "delta_30d": null,
+      "days_trending_30d": 14,
+      "default_branch": "main",
+      "default_branch_commit": "10e7c709c56425341a3282514c44bc8997c6b161",
+      "why_notable": "A durable generative-UI representative (14 trending days in 30); its window-gain figure rose by 53 and source rank improved from 12 to 7.",
+      "theme_ids": [
+        "generative-ui-and-design-systems"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "OpenUI",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": true,
+        "source_rank_change": 5,
+        "stars_gained_change": 53,
+        "total_stars_change": 910
+      },
+      "refs": [
+        "thesysdev/openui"
+      ]
+    },
+    {
+      "id": "09-meta-astryx",
+      "kind": "repo",
+      "title": "meta/astryx",
+      "rank": 9,
+      "source_rank": 12,
+      "url": "https://github.com/meta/astryx",
+      "description": "Meta's customizable, agent-ready React design system with accessible components and a setup CLI.",
+      "content": "Meta's customizable, agent-ready React design system with accessible components and a setup CLI. It has 12 trending days in the last 30; the README labels the project beta.",
+      "language": "TypeScript",
+      "stars_gained": 271,
+      "total_stars": 37612,
+      "delta_1d": 183,
+      "delta_7d": 916,
+      "delta_30d": null,
+      "days_trending_30d": 12,
+      "default_branch": "main",
+      "default_branch_commit": "678d2cbd43db182d9f7c16eee408276dbf70b493",
+      "why_notable": "It has 12 trending days in the last 30; the README labels the project beta.",
+      "theme_ids": [
+        "generative-ui-and-design-systems"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "Astryx",
+      "unique_caveat": "The README describes Astryx as currently in beta.",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": false,
+        "source_rank_change": null,
+        "stars_gained_change": null,
+        "total_stars_change": null
+      },
+      "refs": [
+        "meta/astryx"
+      ]
+    },
+    {
+      "id": "10-anthropics-claude-code-action",
+      "kind": "repo",
+      "title": "anthropics/claude-code-action",
+      "rank": 10,
+      "source_rank": 6,
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "A GitHub Action that brings Claude Code to pull requests and issues for Q&A, review, and implementation.",
+      "content": "A GitHub Action that brings Claude Code to pull requests and issues for Q&A, review, and implementation. It is a new daily-list entry that extends agent workflows directly into GitHub automation; the README documents several supported model-service providers.",
+      "language": "TypeScript",
+      "stars_gained": 251,
+      "total_stars": 10842,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "default_branch": "main",
+      "default_branch_commit": "a1c1ca95b1c7d4bc259239f197fef687e3c00ebf",
+      "why_notable": "A new daily-list entry that extends agent workflows directly into GitHub automation; the project README documents several supported model-service providers.",
+      "theme_ids": [
+        "agentic-developer-workflows"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "Claude Code Action",
+      "unique_caveat": "",
+      "enrichment": null,
+      "comparison": {
+        "seen_in_previous": false,
+        "source_rank_change": null,
+        "stars_gained_change": null,
+        "total_stars_change": null
+      },
+      "refs": [
+        "anthropics/claude-code-action"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "Agent-oriented developer workflows are prominent across UI/UX Pro Max, reverse-api-engineer, Gemini DemoLab, Open Code Review, and Claude Code Action. Future AGI and Open Code Review represent agent evaluation and reliability infrastructure. OpenUI and Meta Astryx, alongside UI/UX Pro Max, signal interest in generative UI and design systems made accessible to agents. Rxinns Video Museum is a clear non-AI cultural-archiving outlier. Languages among the selected ten: Python 4, TypeScript 3, JavaScript 2, Go 1."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Relative to the 2026-12-25 observation, 7 of today's 14 repositories repeat, 7 entered, and 8 exited. Returning gain observations changed by: UI/UX Pro Max -1; reverse-api-engineer -18; Horizon +589; Gemini DemoLab -12; Open Code Review +14; OpenUI +53. Their source-rank movements were +3, +2, 0, -6, -4, and +5 (positive means up). These are differences between observations, not independent daily growth rates. Agent Sprite Forge separately moved source rank 14 to 2 while its gain figure moved 127 to 142; it falls outside this report's top 10 because ordering is by gains, not source rank.",
+      "comparison_basis": "2026-12-25 daily signal; one day elapsed."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Interest remains concentrated around practical agent infrastructure and interfaces: helping agents design, inspect APIs, evaluate behavior, and act inside repositories. Half of today's Trending list is new relative to yesterday, and the video-archive entrant shows that the daily leaderboard also captures shareable projects outside the AI tooling cycle. Treat the changes as a one-day comparison of observations, not as a forecast of sustained momentum."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary: https://github.com/trending?since=daily. An independent same-day refresh matched all 14 candidates, source ranks, and gains. GitHub REST repository/default-branch commit endpoints confirmed the listed repositories, current HEAD SHAs, and README details, not Trending rank. Window gain and totals come from the 11:30 UTC signal, ranked by stars_gained. Snapshot delta_1d is available for 7/10 listed repos, delta_7d for 4/10, and delta_30d for none. Live totals shifted slightly since the signal; report retains the signal totals."
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "weekly",
+  "date": "2026-12-26",
+  "title": "GitHub Trending Summary - Weekly - 2026-12-26",
+  "source_report": "~/.research/github/weekly/github-trending-summary-weekly-2026-12-26.md",
+  "entry_count": 15,
+  "entry_noun": "repositories",
+  "snapshot_time_utc": "2026-12-26T02:23:43Z",
+  "date_range": {
+    "start": "2026-12-19",
+    "end": "2026-12-26"
+  },
+  "ranking_basis": "Matching GitHub Trending weekly stars_gained, corroborated by the independently re-fetched weekly Trending page; descending stars_gained, source rank breaks ties.",
+  "ranking_explanation": "All 15 repositories and weekly gains in the saved weekly signal were confirmed on https://github.com/trending?since=weekly. The persistence-weighted score did not determine ranking. Current total stars are from the independently fetched Trending page.",
+  "global_caveat": "GitHub Trending is a time-relative snapshot, not proof of product quality or retention. Live total-star counters can move between reads. The supplied daily rollup covers Dec 20–25 (six editions) and does not include Dec 26. No DeepWiki enrichment was used; eight priority repositories were enriched from their current README/first-party docs.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-19.signals.json",
+    "previous_date": "2026-12-19",
+    "elapsed_days": 7,
+    "repeated_count": 3,
+    "current_count": 15,
+    "previous_count": 16,
+    "new_repositories": [
+      "0x4m4/hexstrike-ai",
+      "1jehuang/jcode",
+      "anomalyco/rune",
+      "deepseek-ai/3FS",
+      "fastrepl/anarlog",
+      "google-gemini/gemini-skills",
+      "HKUDS/Vibe-Trading",
+      "immich-app/immich",
+      "Jakubantalik/transitions.dev",
+      "kalil0321/reverse-api-engineer",
+      "NVIDIA/garak",
+      "sickn33/agentic-awesome-skills"
+    ],
+    "dropped_repositories": [
+      "BitterSecurity/Decepticon",
+      "jesdga95/basalt",
+      "koala73/worldmonitor",
+      "langbot-app/LangBot",
+      "magnitudedev/magnitude",
+      "mksglu/context-mode",
+      "NousResearch/hermes-agent",
+      "openai/plugins",
+      "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "shiyu-coder/Kronos",
+      "stablyai/orca",
+      "twobirdsfly/Hentai-Park",
+      "zed-industries/gpui"
+    ],
+    "rank_and_gain_changes": {
+      "Ray-lea/Argus": {
+        "source_rank_change": -3,
+        "stars_gained_change": -4,
+        "prior_rank": 6,
+        "current_rank": 9,
+        "prior_stars_gained": 11510,
+        "current_stars_gained": 11506
+      },
+      "Leonxlnx/cinetic": {
+        "source_rank_change": 12,
+        "stars_gained_change": 7707,
+        "prior_rank": 13,
+        "current_rank": 1,
+        "prior_stars_gained": 1599,
+        "current_stars_gained": 9306
+      },
+      "shanraisshan/claude-code-best-practice": {
+        "source_rank_change": 3,
+        "stars_gained_change": -572,
+        "prior_rank": 8,
+        "current_rank": 5,
+        "prior_stars_gained": 3360,
+        "current_stars_gained": 2788
+      }
+    },
+    "daily_rollup": {
+      "path": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-26.rollup.json",
+      "covered_dates": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "daily_report_count": 6,
+      "note": "The provided rollup contains editions for Dec 20–25 only; Dec 26 is not represented."
+    }
+  },
+  "themes": [
+    {
+      "id": "agentic-creative-tools",
+      "name": "Agent-directed creative tooling",
+      "summary": "Cinetic and transitions.dev apply agents to motion/design production; both turn creative intent into reusable or editable output.",
+      "supporting_repository_ids": [
+        "02-leonxlnx-cinetic",
+        "15-jakubantalik-transitions-dev"
+      ]
+    },
+    {
+      "id": "coding-agent-infrastructure",
+      "name": "Coding-agent interfaces and execution",
+      "summary": "reverse-api-engineer, jcode, and agentic skills expose capabilities and workflows to coding agents.",
+      "supporting_repository_ids": [
+        "03-kalil0321-reverse-api-engineer",
+        "14-1jehuang-jcode",
+        "06-sickn33-agentic-awesome-skills"
+      ]
+    },
+    {
+      "id": "agentic-workflow-catalogs",
+      "name": "Agent skill catalogs and practice",
+      "summary": "agentic-awesome-skills, Gemini Skills, and Claude Code best-practice material package agent workflows and capabilities.",
+      "supporting_repository_ids": [
+        "06-sickn33-agentic-awesome-skills",
+        "12-google-gemini-gemini-skills",
+        "08-shanraisshan-claude-code-best-practice"
+      ]
+    },
+    {
+      "id": "desktop-local-apps",
+      "name": "Local/native desktop applications",
+      "summary": "Argus, anarlog, and Immich represent native or self-hosted user-facing software rather than agent infrastructure alone.",
+      "supporting_repository_ids": [
+        "01-ray-lea-argus",
+        "04-fastrepl-anarlog",
+        "10-immich-app-immich"
+      ]
+    },
+    {
+      "id": "rust-native-tools",
+      "name": "Rust and native tooling",
+      "summary": "Argus, anarlog, Rune, and jcode are Rust projects spanning desktop applications, UI framework, and agent harness.",
+      "supporting_repository_ids": [
+        "01-ray-lea-argus",
+        "04-fastrepl-anarlog",
+        "07-anomalyco-rune",
+        "14-1jehuang-jcode"
+      ]
+    },
+    {
+      "id": "ai-infrastructure-storage",
+      "name": "AI storage infrastructure",
+      "summary": "3FS targets distributed storage for training and inference workloads.",
+      "supporting_repository_ids": [
+        "11-deepseek-ai-3fs"
+      ]
+    },
+    {
+      "id": "ai-security-evaluation",
+      "name": "AI security and evaluation",
+      "summary": "garak tests LLM vulnerabilities; HexStrike connects agents to broader cybersecurity tools.",
+      "supporting_repository_ids": [
+        "09-nvidia-garak",
+        "13-0x4m4-hexstrike-ai"
+      ]
+    },
+    {
+      "id": "finance-research-agents",
+      "name": "Finance research agents",
+      "summary": "Vibe-Trading combines an agent with research, backtest, and paper/shadow workflows.",
+      "supporting_repository_ids": [
+        "05-hkuds-vibe-trading"
+      ]
+    },
+    {
+      "id": "self-hosted-personal-data",
+      "name": "Self-hosted personal data",
+      "summary": "Immich is a self-hosted photo/video management counterpoint.",
+      "supporting_repository_ids": [
+        "10-immich-app-immich"
+      ]
+    }
+  ],
+  "sources": {
+    "trending": "https://github.com/trending?since=weekly",
+    "signal_file": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-26.signals.json",
+    "comparison_signal": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-19.signals.json",
+    "daily_rollup": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-26.rollup.json",
+    "corroboration": "GitHub REST API repo metadata and default-branch commit endpoints for all 15 listed repositories; current README for eight priority repositories."
+  },
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "The weekly view is split between a Rust desktop utility with the largest window gain (Argus, +11,506) and Cinetic, whose coding-agent-driven motion-design workflow took the page’s #1 source rank and rose sharply versus the prior weekly observation. Agent tooling dominates the rest, with local-first apps, AI storage, and security testing as meaningful counterweights."
+    },
+    {
+      "id": "01-ray-lea-argus",
+      "kind": "repo",
+      "title": "Ray-lea/Argus",
+      "rank": 1,
+      "source_rank": 9,
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "A modern Windows task manager built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars_gained": 11506,
+      "total_stars": 37432,
+      "default_branch": "main",
+      "default_branch_commit": "d1a51772eccf8ddac732c35ab2008f27df204ae7",
+      "why_notable": "It led this weekly list by window gains (+11,506) despite appearing at source rank 9; it also repeated from the prior weekly snapshot, with nearly unchanged gain (+11,510 to +11,506) but a three-place rank decline.",
+      "theme_ids": [
+        "desktop-local-apps",
+        "rust-native-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Argus",
+      "refs": [
+        "https://github.com/Ray-lea/Argus/blob/main/readme/README.en.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "Queries Windows native APIs directly in Rust and presents results through GPUI Kit native components and charts.",
+        "core_components": [
+          "process and process-tree views",
+          "per-core performance charts",
+          "history and file-lock inspection",
+          "network connections and ports",
+          "optional MCP access for AI clients"
+        ],
+        "workflow": "Users inspect processes, hardware, history, or connections in the desktop UI; optional AI clients can call Argus tools over MCP.",
+        "design_pattern": "Local-first native Windows utility: direct OS APIs, optional elevated service, and no usage telemetry or automatic crash reporting per the README.",
+        "source_refs": [
+          "https://github.com/Ray-lea/Argus/blob/main/readme/README.en.md",
+          "https://github.com/Ray-lea/Argus/tree/main/docs-en/architecture"
+        ]
+      }
+    },
+    {
+      "id": "02-leonxlnx-cinetic",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic",
+      "rank": 2,
+      "source_rank": 1,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by a coding agent.",
+      "language": "TypeScript",
+      "stars_gained": 9306,
+      "total_stars": 12995,
+      "default_branch": "main",
+      "default_branch_commit": "3f7836b6b7b49f09c4b9768d8930b1ca8004164b",
+      "why_notable": "It ranked first on GitHub’s weekly Trending page and gained 9,306 stars; this is a sharp step up from 1,599 in the prior weekly observation (+7,707), and it was also in 4 of 6 daily editions (best daily rank 1).",
+      "theme_ids": [
+        "agentic-creative-tools"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Cinetic",
+      "refs": [
+        "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "A motion-design skill and studio workflow for coding agents; the output includes both a rendered film and editable code.",
+        "core_components": [
+          "agent-directed brief and script",
+          "animated artwork",
+          "music editing",
+          "export checks",
+          "Cinetic Studio"
+        ],
+        "workflow": "Give an agent a brief for a launch, feature demo, update, or explainer; the workflow writes a script, animates artwork, cuts to music, and checks the export.",
+        "design_pattern": "Treats creative production as an agent-directed, code-backed pipeline rather than a black-box video export.",
+        "source_refs": [
+          "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+        ]
+      },
+      "daily_rollup": {
+        "appearances": 4,
+        "edition_count": 6,
+        "best_rank": 1,
+        "dates": [
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      }
+    },
+    {
+      "id": "03-kalil0321-reverse-api-engineer",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer",
+      "rank": 3,
+      "source_rank": 3,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse-engineers a website into a typed API client and supports major coding agents.",
+      "language": "Python",
+      "stars_gained": 4978,
+      "total_stars": 11631,
+      "default_branch": "main",
+      "default_branch_commit": "3a4443a404ac90fe197e6cfadc04840a462d7c4c",
+      "why_notable": "Third by this week’s star gains (+4,978) and source rank 3; it recurred in 3 of 6 daily editions (best rank 3), showing continued rather than one-day interest.",
+      "theme_ids": [
+        "coding-agent-infrastructure"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Reverse API Engineer",
+      "refs": [
+        "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "A Python tool that turns a website’s observed network/API behavior into a typed client, with an agent mode for delegating browser exploration.",
+        "core_components": [
+          "browser-driven inspection",
+          "endpoint and schema extraction",
+          "typed client generation",
+          "coding-agent integrations"
+        ],
+        "workflow": "Browse a site manually or let an agent browse, then generate a clean typed client for endpoints the site actually uses.",
+        "design_pattern": "Reconstructs an API from observed first-party web traffic instead of relying on undocumented endpoint guesses.",
+        "source_refs": [
+          "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.md"
+        ]
+      },
+      "daily_rollup": {
+        "appearances": 3,
+        "edition_count": 6,
+        "best_rank": 3,
+        "dates": [
+          "2026-12-22",
+          "2026-12-24",
+          "2026-12-25"
+        ]
+      }
+    },
+    {
+      "id": "04-fastrepl-anarlog",
+      "kind": "repo",
+      "title": "fastrepl/anarlog",
+      "rank": 4,
+      "source_rank": 4,
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "A local-first AI notepad for private meetings, with local SQLite storage and BYOK.",
+      "language": "Rust",
+      "stars_gained": 4169,
+      "total_stars": 14478,
+      "default_branch": "main",
+      "default_branch_commit": "5754262fcf45f9b4ec3c7982dbffd81d53a55dc4",
+      "why_notable": "Fourth by window gains (+4,169), and the most persistent daily-report entry in the provided rollup: 5 appearances across 6 editions (best rank 6). It did not appear in the prior weekly top list, so weekly entry is new despite recurring daily coverage.",
+      "theme_ids": [
+        "local-private-ai-apps"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Anarlog",
+      "refs": [
+        "https://github.com/fastrepl/anarlog/blob/main/README.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "A native Rust/GPUI meeting notepad that emphasizes local-first storage and private, user-configured model access.",
+        "core_components": [
+          "desktop meeting-notes app",
+          "local SQLite storage",
+          "BYOK model integration",
+          "transcription and note workflows"
+        ],
+        "workflow": "Capture or review meeting material in the desktop app, keep the local data store on-device, and use a user-provided model key for AI features.",
+        "design_pattern": "Bot-free/local-first alternative: keep meeting data in the user’s app and local database rather than sending a meeting bot into the call.",
+        "source_refs": [
+          "https://github.com/fastrepl/anarlog/blob/main/README.md",
+          "https://docs.anarlog.so"
+        ]
+      },
+      "daily_rollup": {
+        "appearances": 5,
+        "edition_count": 6,
+        "best_rank": 6,
+        "dates": [
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
+        ]
+      }
+    },
+    {
+      "id": "05-hkuds-vibe-trading",
+      "kind": "repo",
+      "title": "HKUDS/Vibe-Trading",
+      "rank": 5,
+      "source_rank": 7,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "A personal trading and research agent with web UI, CLI, API/MCP, and paper/shadow workflows.",
+      "language": "Python",
+      "stars_gained": 3482,
+      "total_stars": 43744,
+      "default_branch": "main",
+      "default_branch_commit": "47e1b89f3c5428e65f332a5e3d38603f652bc783",
+      "why_notable": "Gained 3,482 stars this week (source rank 7) and appeared in 4 of 6 daily editions (best rank 5), consistent with sustained interest in agent-mediated market research and strategy tooling.",
+      "theme_ids": [
+        "finance-research-agents"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Vibe Trading",
+      "refs": [
+        "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "A trading/research agent exposed through desktop/web interfaces, CLI, API and MCP, with distinct research, backtest, paper-trading and shadow-account workflows.",
+        "core_components": [
+          "research workspace and chat",
+          "market/news and filing views",
+          "backtesting and strategy comparison",
+          "paper and shadow accounts",
+          "CLI/API/MCP interfaces"
+        ],
+        "workflow": "Configure models and data sources, ask research questions, review backtests or paper/shadow results, and use explicit safeguards around trading actions; README documents approval and halt behavior.",
+        "design_pattern": "Combines agent research with reproducible financial workflows and separate paper/shadow accounts rather than treating a model answer as an executed trade.",
+        "source_refs": [
+          "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+          "https://github.com/HKUDS/Vibe-Trading/tree/main/guides"
+        ]
+      },
+      "daily_rollup": {
+        "appearances": 4,
+        "edition_count": 6,
+        "best_rank": 5,
+        "dates": [
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      }
+    },
+    {
+      "id": "06-sickn33-agentic-awesome-skills",
+      "kind": "repo",
+      "title": "sickn33/agentic-awesome-skills",
+      "rank": 6,
+      "source_rank": 8,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "A large catalog of reusable agent skills, with local discovery, selection, CLI, MCP, and plugins.",
+      "language": "Python",
+      "stars_gained": 3351,
+      "total_stars": 55070,
+      "default_branch": "main",
+      "default_branch_commit": "52ba43324506791ece6c93a3dbe6d335635eecb6",
+      "why_notable": "Gained 3,351 stars (source rank 8) and recurred in 4 of 6 daily editions (best daily rank 1); evidence points to continued demand for portable, installable agent capabilities.",
+      "theme_ids": [
+        "agentic-workflow-catalogs"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "Agentic Awesome Skills",
+      "refs": [
+        "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "A catalog of thousands of agent skills with an AAS Core layer for local discovery, agent-owned selection, and plan preview.",
+        "core_components": [
+          "skill catalog",
+          "local catalog discovery",
+          "selection and plan preview",
+          "CLI",
+          "MCP and plugins"
+        ],
+        "workflow": "Discover skills locally, let the agent select and preview a plan, then use the catalog through supported agent integrations.",
+        "design_pattern": "Moves beyond a static list toward a locally searchable, agent-consumable registry while retaining multiple integration surfaces.",
+        "source_refs": [
+          "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md"
+        ]
+      },
+      "daily_rollup": {
+        "appearances": 4,
+        "edition_count": 6,
+        "best_rank": 1,
+        "dates": [
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      }
+    },
+    {
+      "id": "07-anomalyco-rune",
+      "kind": "repo",
+      "title": "anomalyco/rune",
+      "rank": 7,
+      "source_rank": 11,
+      "url": "https://github.com/anomalyco/rune",
+      "description": "A native UI framework.",
+      "language": "Rust",
+      "stars_gained": 2885,
+      "total_stars": 14693,
+      "default_branch": "dev",
+      "default_branch_commit": "fe9b5cfd5409a32d66958d3ecad4645197ae2c75",
+      "why_notable": "Gained 2,885 stars this week (source rank 11); it is a weekly-list entrant and an example of Rust/native UI interest alongside Argus and jcode.",
+      "theme_ids": [
+        "rust-native-tools"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 9,
+      "spoken_name": "Rune",
+      "refs": [
+        "https://github.com/anomalyco/rune"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "08-shanraisshan-claude-code-best-practice",
+      "kind": "repo",
+      "title": "shanraisshan/claude-code-best-practice",
+      "rank": 8,
+      "source_rank": 5,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "A guide to moving from vibe coding toward disciplined agentic engineering with Claude Code.",
+      "language": "HTML",
+      "stars_gained": 2788,
+      "total_stars": 75920,
+      "default_branch": "main",
+      "default_branch_commit": "82e4896eadffe4c72841c68def3e1b72cd68f3e3",
+      "why_notable": "Gained 2,788 stars this week (source rank 5), up three source ranks from the prior weekly view even as its weekly gain fell by 572; it also held 11 trending days in the prior 30-day tracking window.",
+      "theme_ids": [
+        "agentic-workflow-catalogs"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 10,
+      "spoken_name": "Claude Code Best Practice",
+      "refs": [
+        "https://github.com/shanraisshan/claude-code-best-practice"
+      ],
+      "enrichment": null
+    },
+    {
+      "id": "09-nvidia-garak",
+      "kind": "repo",
+      "title": "NVIDIA/garak",
+      "rank": 9,
+      "source_rank": 6,
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "An LLM vulnerability scanner and generative-AI red-teaming toolkit.",
+      "language": "Python",
+      "stars_gained": 2675,
+      "total_stars": 13253,
+      "default_branch": "main",
+      "default_branch_commit": "c4f36935c6420af192cd3668bb9b785e8284653d",
+      "why_notable": "Gained 2,675 stars (source rank 6) and appeared in 3 of 6 daily editions (best rank 5), making security testing a recurring counterpoint to the agent-building projects.",
+      "theme_ids": [
+        "ai-security-evaluation"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "Garak",
+      "refs": [
+        "https://github.com/NVIDIA/garak/blob/main/README.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "A scanner that probes LLM-backed models and applications using a growing collection of static, dynamic, and adaptive tests.",
+        "core_components": [
+          "190+ probes",
+          "model/application targets",
+          "red-team assessment runs",
+          "result reporting"
+        ],
+        "workflow": "Select a model or LLM-backed application, run probes covering failure modes such as prompt injection or data leakage, then assess the findings.",
+        "design_pattern": "Probe-based, repeatable red-team assessment spanning both bare models and applications with tools or guardrails.",
+        "source_refs": [
+          "https://github.com/NVIDIA/garak/blob/main/README.md"
+        ]
+      },
+      "daily_rollup": {
+        "appearances": 3,
+        "edition_count": 6,
+        "best_rank": 5,
+        "dates": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      }
+    },
+    {
+      "id": "10-immich-app-immich",
+      "kind": "repo",
+      "title": "immich-app/immich",
+      "rank": 10,
+      "source_rank": 10,
+      "url": "https://github.com/immich-app/immich",
+      "description": "A high-performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars_gained": 2295,
+      "total_stars": 124124,
+      "default_branch": "main",
+      "default_branch_commit": "85f70ad871b60e01142c2cb24b626e4c8292b557",
+      "why_notable": "Gained 2,295 stars (source rank 10), an infrastructure/productivity counterpoint to the AI-heavy majority; it also appeared in 1 daily edition (best rank 4).",
+      "theme_ids": [
+        "self-hosted-personal-data"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 11,
+      "spoken_name": "Immich",
+      "refs": [
+        "https://github.com/immich-app/immich"
+      ],
+      "enrichment": null,
+      "daily_rollup": {
+        "appearances": 1,
+        "edition_count": 6,
+        "best_rank": 4,
+        "dates": [
+          "2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "11-deepseek-ai-3fs",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS",
+      "rank": 11,
+      "source_rank": 2,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A distributed file system designed for AI training and inference workloads.",
+      "language": "C++",
+      "stars_gained": 2137,
+      "total_stars": 12813,
+      "default_branch": "vnext",
+      "default_branch_commit": "20e7166e210ee281e4a9994f148545c1e6a21006",
+      "why_notable": "Gained 2,137 stars this week despite source rank 2; daily reports included it twice (best rank 11). The README describes disaggregated SSD/RDMA storage and CRAQ strong consistency, a lower-level infrastructure theme than the agent apps.",
+      "theme_ids": [
+        "ai-infrastructure-storage"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "Three F S",
+      "refs": [
+        "https://github.com/deepseek-ai/3FS/blob/vnext/README.md"
+      ],
+      "enrichment": {
+        "architecture_summary": "A disaggregated distributed file system that combines SSD capacity and RDMA networking for training/inference workloads, with strong consistency via CRAQ.",
+        "core_components": [
+          "storage nodes and SSDs",
+          "stateless metadata services",
+          "CRAQ consistency",
+          "file/FUSE interfaces",
+          "optional KV-cache client on vnext"
+        ],
+        "workflow": "Build and deploy the C++/Rust components as a shared storage service; applications access the shared filesystem without locality-aware placement.",
+        "design_pattern": "Disaggregated, locality-oblivious shared storage with strong consistency; the current vnext README notes erasure coding and a dedicated KV-cache client.",
+        "source_refs": [
+          "https://github.com/deepseek-ai/3FS/blob/vnext/README.md",
+          "https://github.com/deepseek-ai/3FS/tree/vnext/docs"
+        ]
+      },
+      "daily_rollup": {
+        "appearances": 2,
+        "edition_count": 6,
+        "best_rank": 11,
+        "dates": [
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      }
+    },
+    {
+      "id": "12-google-gemini-gemini-skills",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills",
+      "rank": 12,
+      "source_rank": 12,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK, and model/agent interactions.",
+      "language": "Python",
+      "stars_gained": 1810,
+      "total_stars": 8219,
+      "default_branch": "main",
+      "default_branch_commit": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "why_notable": "Gained 1,810 stars (source rank 12); broadens the skill-packaging pattern from coding agents into the Gemini ecosystem. It appeared in 1 daily edition (best rank 8).",
+      "theme_ids": [
+        "agentic-workflow-catalogs"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 12,
+      "spoken_name": "Gemini Skills",
+      "refs": [
+        "https://github.com/google-gemini/gemini-skills"
+      ],
+      "enrichment": null,
+      "daily_rollup": {
+        "appearances": 1,
+        "edition_count": 6,
+        "best_rank": 8,
+        "dates": [
+          "2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "13-0x4m4-hexstrike-ai",
+      "kind": "repo",
+      "title": "0x4m4/hexstrike-ai",
+      "rank": 13,
+      "source_rank": 14,
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "An MCP server connecting AI agents to a broad set of cybersecurity testing tools.",
+      "language": "Python",
+      "stars_gained": 1690,
+      "total_stars": 16877,
+      "default_branch": "master",
+      "default_branch_commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+      "why_notable": "Gained 1,690 stars (source rank 14); it extends agent tooling into security operations, but is distinct from garak’s model-focused vulnerability probing.",
+      "theme_ids": [
+        "ai-security-evaluation"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 13,
+      "spoken_name": "HexStrike AI",
+      "refs": [
+        "https://github.com/0x4m4/hexstrike-ai"
+      ],
+      "enrichment": null,
+      "unique_caveat": "Use only against systems you own or are explicitly authorized to test.",
+      "daily_rollup": {
+        "appearances": 1,
+        "edition_count": 6,
+        "best_rank": 6,
+        "dates": [
+          "2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "14-1jehuang-jcode",
+      "kind": "repo",
+      "title": "1jehuang/jcode",
+      "rank": 14,
+      "source_rank": 13,
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "A high-performance Rust coding-agent harness designed for multi-agent development workflows.",
+      "language": "Rust",
+      "stars_gained": 1435,
+      "total_stars": 24104,
+      "default_branch": "master",
+      "default_branch_commit": "1616756c733edea0019ef7c5194677f93b2039d5",
+      "why_notable": "Gained 1,435 stars (source rank 13) and appeared in 2 daily editions (best rank 11); it represents lower-level agent execution infrastructure.",
+      "theme_ids": [
+        "coding-agent-infrastructure",
+        "rust-native-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 14,
+      "spoken_name": "jcode",
+      "refs": [
+        "https://github.com/1jehuang/jcode"
+      ],
+      "enrichment": null,
+      "daily_rollup": {
+        "appearances": 2,
+        "edition_count": 6,
+        "best_rank": 11,
+        "dates": [
+          "2026-12-21",
+          "2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "15-jakubantalik-transitions-dev",
+      "kind": "repo",
+      "title": "Jakubantalik/transitions.dev",
+      "rank": 15,
+      "source_rank": 15,
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description": "A UI motion agent with a library of crafted transitions and workflow skills.",
+      "language": "HTML",
+      "stars_gained": 1047,
+      "total_stars": 8060,
+      "default_branch": "main",
+      "default_branch_commit": "fbd2aee22cc504cd8e33a604e1d05efa34719b1b",
+      "why_notable": "Gained 1,047 stars (source rank 15); a smaller creative-tool signal at the intersection of UI design and agent skills. It appeared in 1 daily edition (best rank 14).",
+      "theme_ids": [
+        "agentic-creative-tools"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 15,
+      "spoken_name": "Transitions dot dev",
+      "refs": [
+        "https://github.com/Jakubantalik/transitions.dev"
+      ],
+      "enrichment": null,
+      "daily_rollup": {
+        "appearances": 1,
+        "edition_count": 6,
+        "best_rank": 14,
+        "dates": [
+          "2026-12-23"
+        ]
+      }
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agent-directed tools and reusable skills:** Cinetic, reverse-api-engineer, agentic-awesome-skills, claude-code-best-practice, gemini-skills, jcode, and transitions.dev show several surfaces for agents: creative production, API reconstruction, catalogs, workflow guidance, and execution harnesses.\n- **Local/native software:** Argus, anarlog, and Immich contrast native or self-hosted applications with cloud-first AI workflows; Argus and anarlog are Rust projects, and anarlog emphasizes local SQLite/BYOK.\n- **AI infrastructure and evaluation:** 3FS targets shared storage for AI training/inference; garak probes LLM vulnerabilities; HexStrike connects agents to cybersecurity tools. These are infrastructure and assurance layers, not just agent front ends.\n- **Domain agents:** Vibe-Trading applies an agent workflow to financial research, backtesting, and paper/shadow accounts.\n- **Languages:** Python appears in 6 of 15 listed repositories; Rust in 4; TypeScript in 2; HTML in 2; C++ in 1. This is a repository-count tally from this snapshot, not a measure of code volume."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the prior weekly signal (2026-12-19; 7 days elapsed), only 3 of 15 current repositories repeat from the prior 16: Argus, Cinetic, and claude-code-best-practice. Argus moved from source rank 6 to 9 and its weekly gain changed by -4 (11,510 to 11,506); Cinetic moved 13 to 1 and its gain rose by 7,707 (1,599 to 9,306); claude-code-best-practice moved 8 to 5 while its gain fell by 572 (3,360 to 2,788). The 12 entrants are: 0x4m4/hexstrike-ai, 1jehuang/jcode, anomalyco/rune, deepseek-ai/3FS, fastrepl/anarlog, google-gemini/gemini-skills, HKUDS/Vibe-Trading, immich-app/immich, Jakubantalik/transitions.dev, kalil0321/reverse-api-engineer, NVIDIA/garak, and sickn33/agentic-awesome-skills. The 13 exits are: BitterSecurity/Decepticon, jesdga95/basalt, koala73/worldmonitor, langbot-app/LangBot, magnitudedev/magnitude, mksglu/context-mode, NousResearch/hermes-agent, openai/plugins, PathOfBuildingCommunity/PathOfBuilding-PoE2, shiyu-coder/Kronos, stablyai/orca, twobirdsfly/Hentai-Park, and zed-industries/gpui.\n\nContinuity from the supplied daily rollup (six editions, Dec 20–25; no Dec 26 edition in the rollup): anarlog appeared 5 times (best rank 6); Cinetic, agentic-awesome-skills, and Vibe-Trading 4 times each (best ranks 1, 1, and 5); reverse-api-engineer and garak 3 times each (best ranks 3 and 5); 3FS and jcode twice each (best ranks 11 and 11); Gemini Skills once (best rank 8). Daily rollup coverage beyond those repeaters: Immich, HexStrike AI, and transitions.dev appeared once each (best ranks 4, 6, and 14); Argus, Rune, and claude-code-best-practice are in this weekly list but not the supplied Dec 20–25 daily rollup. These appearances show prior daily coverage, while only the entries noted above recurred on multiple days; the daily recurrence does not change the weekly gain ranking."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "This week’s leaders show that developers are rewarding both tangible native software and tools that make coding agents produce, inspect, or operate software. Cinetic’s sharp week-over-week gain change stands out, but most names in the weekly roster are new relative to the prior week; the daily rollup adds a different continuity signal, especially for anarlog, Cinetic, reusable skills, and Vibe-Trading. The strongest cross-cutting pattern is agent integration paired with more concrete workflows—local data, editable outputs, backtests, storage, or security probes."
+    }
+  ]
+}

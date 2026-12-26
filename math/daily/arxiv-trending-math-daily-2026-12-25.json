@@ -3,241 +3,503 @@
   "category": "math",
   "window": "daily",
   "date": "2026-12-25",
-  "title": "arXiv Mathematics — 25 December 2026",
+  "title": "arXiv Trending Math — Daily — 2026-12-25",
   "source_report": "/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2026-12-25.md",
-  "entry_count": 10,
+  "entry_count": 11,
   "entry_noun": "papers",
-  "global_caveat": "arXiv publishes no official trending chart. The ordering is inferred from cross-listing signals and stated mathematical results; the collector found no external-attention signals in this candidate pool, and citation evidence is limited or unavailable for these recent submissions. A zero attention score does not imply unimportance.",
+  "global_caveat": "arXiv supplies no official trending chart; this ordering is inferred from transparent, corroborated signals. Citation evidence is limited for these very recent papers, and zero measured attention does not imply a paper is unimportant. The report covers the supplied 2026-12-25 announcement batch, not the newer 2026-12-25 submissions visible at the 2026-12-26 snapshot.",
   "sections": [
     {
       "id": "paper-01",
       "kind": "paper",
-      "title": "Positive polynomials on the sphere: average-case degree bounds for sum-of-squares representations",
+      "title": "Invariant Cone Field for Sturmian Trace Maps",
       "rank": 1,
-      "url": "https://arxiv.org/abs/2612.39852",
-      "arxiv_id": "2612.39852",
+      "url": "https://arxiv.org/abs/2612.41141",
+      "arxiv_id": "2612.41141",
       "arxiv_version": "1",
-      "published": "2026-12-23T19:13:58Z",
-      "updated": "2026-12-23T19:13:58Z",
-      "categories": ["stat.ML", "cs.LG", "math.AG", "math.OC", "math.PR"],
-      "authors": ["Lorenzo Baldi", "Khazhgali Kozhasov", "Lucas Slot"],
-      "themes": ["Algebra & number theory", "Optimization & control"],
-      "abstract": "For positive homogeneous polynomials on a sphere drawn from a fixed-dimensional centered non-degenerate Gaussian model, the authors derive polynomial upper and lower bounds on the expected error of the SOS hierarchy, interpolating between known worst-case and generic behavior.",
-      "claimed_result": "The authors prove expected SOS-hierarchy error is at most O(k^-α) for every α<14/3 and at least Ω(k^-284), so average-case convergence is polynomial but not superpolynomial.",
-      "assumptions_and_setting": "Fixed dimension and degree; positive homogeneous forms on the sphere with a centered, non-degenerate Gaussian distribution. The stated main theorem assumes n≥4 and d≥2.",
-      "unique_caveat": "The upper/lower exponents leave a wide quantitative gap; the paper says its estimates are deliberately suboptimal, and the result is distribution-dependent.",
-      "ranking_evidence": "Collector score 1.00 from four cross-lists (score component 1.00); mathematical significance is supported by the explicit average-case bounds and connection to polynomial optimization. No external-attention signal was recorded.",
-      "signals": {"collector_score": 1.0, "cross_lists": 4, "score_components": {"cross_lists": 1.0}},
+      "published": "2026-12-24T15:39:27Z",
+      "updated": "2026-12-24T15:39:27Z",
+      "categories": [
+        "math.DS",
+        "math-ph",
+        "math.SP"
+      ],
+      "primary_category": "math.DS",
+      "authors": [
+        "Anton Gorodetski",
+        "Seung uk Jang",
+        "Victor Kleptsyn"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Mathematical physics"
+      ],
+      "abstract": "The authors construct an explicit stable cone field for Sturmian trace maps, motivated by discrete Schrödinger spectral questions and self-similarity of the Kohmoto butterfly.",
+      "claimed_result": "The authors give an explicit cone field invariant under the Sturmian trace maps on the relevant invariant surfaces; the introduction frames this as a step toward understanding their dynamics.",
+      "assumptions_and_setting": "Polynomial maps preserving level surfaces of the Fricke–Vogt invariant, in the Sturmian trace-map setting.",
+      "unique_caveat": "The abstract motivates spectral and Kohmoto-butterfly questions but does not claim a new spectral theorem or settle butterfly self-similarity.",
+      "ranking_evidence": "Supplied signal score 2.697 (citation component 2.197; two cross-lists contribute 0.500). The file records 2 current Semantic Scholar citations, not citations gained in this window. No candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 2.697,
+        "score_components": {
+          "citations": 2.197,
+          "cross_lists": 0.5
+        },
+        "current_semantic_scholar_citations": 2,
+        "current_influential_citations": 0,
+        "cross_lists": 2
+      },
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.39852"]
+      "refs": [
+        "https://arxiv.org/abs/2612.41141"
+      ]
     },
     {
       "id": "paper-02",
       "kind": "paper",
-      "title": "Critical exponents and equidistribution of geodesic submanifolds in infinite volume",
+      "title": "A Dichotomy Theorem for CSP-Based Ideal Membership",
       "rank": 2,
-      "url": "https://arxiv.org/abs/2612.40056",
-      "arxiv_id": "2612.40056",
+      "url": "https://arxiv.org/abs/2612.40016",
+      "arxiv_id": "2612.40016",
       "arxiv_version": "1",
-      "published": "2026-12-23T22:51:38Z",
-      "updated": "2026-12-23T22:51:38Z",
-      "categories": ["math.DS", "math.DG", "math.GT", "math.SP"],
-      "authors": ["Hee Oh"],
-      "themes": ["Geometry & topology"],
-      "abstract": "For convex cocompact hyperbolic manifolds, the author proves equidistribution of measures on sequences of maximal closed totally geodesic submanifolds and convergence of their critical exponents to the typical Hausdorff dimension of limit-set slices, under dimension-dependent hypotheses.",
-      "claimed_result": "The author establishes an infinite-volume analogue of measure equidistribution for distinct maximal closed geodesic submanifolds; in dimension three, critical exponents converge to δ−1 when δ>3/2+θ.",
-      "assumptions_and_setting": "Convex cocompact infinite-volume hyperbolic manifolds with nonempty convex-core interior and totally geodesic boundary; in dimensions 2 and 3, additional lower bounds on limit-set dimension involving a GL₂ Ramanujan exponent are required.",
-      "unique_caveat": "The low-dimensional result is conditional on those spectral/dimension bounds; the introduction leaves open whether the expected limit holds for certain smaller-δ three-dimensional examples.",
-      "ranking_evidence": "Collector score 0.75 from three cross-lists; the paper connects hyperbolic dynamics, geometry, and spectral estimates and states explicit equidistribution and critical-exponent conclusions. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.75, "cross_lists": 3, "score_components": {"cross_lists": 0.75}},
+      "published": "2026-12-23T21:45:43Z",
+      "updated": "2026-12-23T21:45:43Z",
+      "categories": [
+        "cs.CC",
+        "cs.DS",
+        "math.AG"
+      ],
+      "primary_category": "cs.CC",
+      "authors": [
+        "Akbar Rafiey",
+        "Ashkan Soleymani",
+        "Patrick Jaillet"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "For fixed finite rational domains, constraint languages, and degree bounds, the authors classify CSP-based ideal membership as polynomial-time solvable or coNP-complete using an algebraic tractability criterion.",
+      "claimed_result": "The authors state a complete polynomial-time versus coNP-complete dichotomy and an explicit algebraic criterion identifying the degree threshold where hardness begins, or showing tractability at every fixed degree; tractable cases have polynomial-binary-time basis algorithms.",
+      "assumptions_and_setting": "A fixed finite rational domain, fixed finite constraint language, and fixed degree bound; input size is the binary representation of the instance and query polynomial.",
+      "unique_caveat": "The result is a preprint claim; the authors note that the two complexity labels are distinct only assuming P ≠ NP.",
+      "ranking_evidence": "Supplied signal score 2.579 (citations 1.386, influential citations 0.693, cross-lists 0.500). The file records 1 current Semantic Scholar citation and 1 influential citation (Semantic Scholar's metric), plus two cross-lists. Counts are current totals, not period gains; no candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 2.579,
+        "score_components": {
+          "citations": 1.386,
+          "influential_citations": 0.693,
+          "cross_lists": 0.5
+        },
+        "current_semantic_scholar_citations": 1,
+        "current_influential_citations": 1,
+        "cross_lists": 2
+      },
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40056"]
+      "refs": [
+        "https://arxiv.org/abs/2612.40016"
+      ]
     },
     {
       "id": "paper-03",
       "kind": "paper",
-      "title": "Higher rank triangle parts in bow varieties",
+      "title": "Skeleton Evolution Equations in Critical Spaces",
       "rank": 3,
-      "url": "https://arxiv.org/abs/2612.40060",
-      "arxiv_id": "2612.40060",
+      "url": "https://arxiv.org/abs/2612.41147",
+      "arxiv_id": "2612.41147",
       "arxiv_version": "1",
-      "published": "2026-12-23T23:00:49Z",
-      "updated": "2026-12-23T23:00:49Z",
-      "categories": ["math.AG", "hep-th", "math.QA", "math.RT"],
-      "authors": ["Hiraku Nakajima"],
-      "themes": ["Algebra & number theory", "Geometry & topology", "Mathematical physics"],
-      "abstract": "The author adds higher-rank triangle pieces to bow varieties and applies them to nonabelian symmetries, symplectic leaves of based-map spaces, equivariant slices, and type-D examples identified with Coulomb branches of certain sigma-quiver gauge theories.",
-      "claimed_result": "The author constructs higher-rank triangle building blocks and uses them to describe symplectic leaves of specified based-map spaces, generalize Hanany–Witten transitions equivariantly, realize slices to classical nilpotent orbits, and identify certain type-D bow varieties with Coulomb branches.",
-      "assumptions_and_setting": "Holomorphic symplectic bow varieties built from higher-rank triangle parts; the based-map application concerns maps from P¹ to partial flag varieties, while the orthosymplectic applications use involution/fixed-point settings.",
-      "unique_caveat": "The author notes that this paper's definition of type-D bow varieties differs from earlier definitions and that isomorphism with those earlier examples is not clear.",
-      "ranking_evidence": "Collector score 0.75 from three cross-lists; the abstract reports concrete links across algebraic geometry, representation theory, and mathematical physics. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.75, "cross_lists": 3, "score_components": {"cross_lists": 0.75}},
+      "published": "2026-12-24T15:44:15Z",
+      "updated": "2026-12-24T15:44:15Z",
+      "categories": [
+        "math.AP",
+        "math.FA",
+        "math.PR"
+      ],
+      "primary_category": "math.AP",
+      "authors": [
+        "Esmée Theewis",
+        "Mark Veraar"
+      ],
+      "themes": [
+        "Analysis & PDE",
+        "Probability & statistics"
+      ],
+      "abstract": "In a maximal-Lp framework, the authors prove local well-posedness and develop maximal-solution, blow-up, and temporal-regularization results for nonlinear parabolic equations with time-singular lower-order terms under critical conditions.",
+      "claimed_result": "The authors establish local existence, uniqueness, and regularity, then construct maximal solutions and derive blow-up criteria and temporal regularization; the introduction presents a simplified semilinear statement under maximal-Lp and coefficient-integrability assumptions.",
+      "assumptions_and_setting": "Nonlinear parabolic evolution equations in an Lp/maximal-regularity setting; lower-order terms may be singular in time but satisfy critical time-integrability and structural hypotheses.",
+      "unique_caveat": "Applications to large deviations are deferred to a companion paper; this article supplies the deterministic skeleton-equation analysis rather than that application.",
+      "ranking_evidence": "Supplied signal score 1.886 (citations 1.386; two cross-lists contribute 0.500). The file records 1 current Semantic Scholar citation, not a gain during this window; no candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 1.886,
+        "score_components": {
+          "citations": 1.386,
+          "cross_lists": 0.5
+        },
+        "current_semantic_scholar_citations": 1,
+        "current_influential_citations": 0,
+        "cross_lists": 2
+      },
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40060"]
+      "refs": [
+        "https://arxiv.org/abs/2612.41147"
+      ]
     },
     {
       "id": "paper-04",
       "kind": "paper",
-      "title": "Seiberg-Witten simple type and the geography of spin four-manifolds",
+      "title": "Heights and energies of nef line bundles. I. Arithmetic measures and Monge-Ampère equations",
       "rank": 4,
-      "url": "https://arxiv.org/abs/2612.40427",
-      "arxiv_id": "2612.40427",
+      "url": "https://arxiv.org/abs/2612.39903",
+      "arxiv_id": "2612.39903",
       "arxiv_version": "1",
-      "published": "2026-12-24T06:44:22Z",
-      "updated": "2026-12-24T06:44:22Z",
-      "categories": ["math.GT", "math.AT", "math.DG"],
-      "authors": ["Tianyue Liu", "Yingdi Qin"],
-      "themes": ["Geometry & topology"],
-      "abstract": "For a specified family of closed smooth spin four-manifolds, the authors obtain a nonzero Seiberg–Witten invariant that improves a lower bound on the hyperbolic summand and proves a restricted case of the 11/8 conjecture.",
-      "claimed_result": "The authors prove the spin-induced Spin^c Seiberg–Witten invariant is nonzero when k≡4 (mod 8) and l=2k+3; combined with a simple-type theorem this yields l≥2k+4 and the 11/8 conjecture for |σ(X)|≤64.",
-      "assumptions_and_setting": "X is closed, connected, smooth and spin, with b₁(X)=0 and intersection form 2k(−E₈)⊕lH; the bound is stated for k≡4 (mod 8).",
-      "unique_caveat": "The claimed 11/8 result covers only the stated signature range and hypotheses, not the full conjecture.",
-      "ranking_evidence": "Collector score 0.50 from two cross-lists; its claimed strengthened four-manifold bound and finite-signature case of a major conjecture place it high among tied-score entries. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.5, "cross_lists": 2, "score_components": {"cross_lists": 0.5}},
+      "published": "2026-12-23T19:52:29Z",
+      "updated": "2026-12-23T19:52:29Z",
+      "categories": [
+        "math.AG",
+        "math.DG",
+        "math.NT"
+      ],
+      "primary_category": "math.AG",
+      "authors": [
+        "Shou-Wu Zhang"
+      ],
+      "themes": [
+        "Algebra & number theory",
+        "Analysis & PDE"
+      ],
+      "abstract": "The paper relates heights of sections to arithmetic measures and proves existence criteria for finite-energy solutions of Monge–Ampère equations associated with nef line bundles.",
+      "claimed_result": "The author characterizes arithmetic measures via section heights, proves a lower bound for the height functional at almost every embedding in an arithmetic family, and gives a finite-energy equivalence under local hypotheses.",
+      "assumptions_and_setting": "For the finite-energy equivalence, the line bundle is nef and big with a continuous semipositive metric, and the stated local hypotheses on the equation are required; the polarization-independence claim is for ample bundles.",
+      "unique_caveat": "The abstract's finite-energy criterion is conditional on local hypotheses and does not claim an unrestricted solution theorem for arbitrary measures or metrics.",
+      "ranking_evidence": "Supplied signal score 1.886 (citations 1.386; two cross-lists contribute 0.500). The file records 1 current Semantic Scholar citation, not a gain during this window; no candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 1.886,
+        "score_components": {
+          "citations": 1.386,
+          "cross_lists": 0.5
+        },
+        "current_semantic_scholar_citations": 1,
+        "current_influential_citations": 0,
+        "cross_lists": 2
+      },
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40427"]
+      "refs": [
+        "https://arxiv.org/abs/2612.39903"
+      ]
     },
     {
       "id": "paper-05",
       "kind": "paper",
-      "title": "Random-order entropy bounds for permanents and two conjectures of Gurvits and Samorodnitsky",
+      "title": "Rotation numbers of Siegel disks and the growth of entire functions",
       "rank": 5,
-      "url": "https://arxiv.org/abs/2612.40351",
-      "arxiv_id": "2612.40351",
+      "url": "https://arxiv.org/abs/2612.41412",
+      "arxiv_id": "2612.41412",
       "arxiv_version": "1",
-      "published": "2026-12-24T05:26:49Z",
-      "updated": "2026-12-24T05:26:49Z",
-      "categories": ["math.CO", "cs.IT", "math.PR"],
-      "authors": ["The Nguyen"],
-      "themes": ["Combinatorics & discrete mathematics"],
-      "abstract": "The author shows that a random-order entropy factor yields a permanent bound dominating two conjectured row-factor bounds, determines equality cases, and sharpens the factor when matrix entries are bounded.",
-      "claimed_result": "The author proves a permanent inequality for every row-stochastic matrix that implies bounds conjectured for doubly stochastic matrices, gives equality cases, and obtains a sharp improved constant when each entry is at most 1/k.",
-      "assumptions_and_setting": "Nonnegative row-stochastic matrices; the strengthened constant requires the additional entrywise upper bound 1/k.",
-      "unique_caveat": "The main inequality is stated for row-stochastic matrices, while the cited conjectures were originally posed for doubly stochastic matrices; the entrywise improvement applies only under its extra cap.",
-      "ranking_evidence": "Collector score 0.50 from two cross-lists; the abstract reports proofs of two named conjectured bounds and sharp constants in a restricted regime. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.5, "cross_lists": 2, "score_components": {"cross_lists": 0.5}},
+      "published": "2026-12-24T18:46:00Z",
+      "updated": "2026-12-24T18:46:00Z",
+      "categories": [
+        "math.DS",
+        "math.CV"
+      ],
+      "primary_category": "math.DS",
+      "authors": [
+        "Lukas Geyer"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Analysis & PDE"
+      ],
+      "abstract": "The author constructs transcendental entire functions whose Siegel disks realize every irrational rotation number, with infinity accessible and no critical points, and studies how growth constrains such rotation numbers.",
+      "claimed_result": "The author says this answers a question of Bergweiler and shows the Brjuno condition is not necessary for general transcendental entire functions; constructions use quasiconformal surgery, with additional growth-controlled examples.",
+      "assumptions_and_setting": "The realization uses general transcendental entire functions; the comparison in the abstract is with nonlinear polynomials and entire functions having finitely many singular values.",
+      "unique_caveat": "This is marked as a first version with editing ongoing; it does not remove the Brjuno necessity in the more restricted classes named in the abstract.",
+      "ranking_evidence": "Supplied signal score 1.636 (citations 1.386; one cross-list contributes 0.250). The file records 1 current Semantic Scholar citation, not a gain during this window; no candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 1.636,
+        "score_components": {
+          "citations": 1.386,
+          "cross_lists": 0.25
+        },
+        "current_semantic_scholar_citations": 1,
+        "current_influential_citations": 0,
+        "cross_lists": 1
+      },
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40351"]
+      "refs": [
+        "https://arxiv.org/abs/2612.41412"
+      ]
     },
     {
       "id": "paper-06",
       "kind": "paper",
-      "title": "A proof of the density Hales-Jewett theorem",
+      "title": "Sharp tail bounds for the extreme singular values of sub-Gaussian matrices",
       "rank": 6,
+      "url": "https://arxiv.org/abs/2612.40048",
+      "arxiv_id": "2612.40048",
+      "arxiv_version": "1",
+      "published": "2026-12-23T22:35:47Z",
+      "updated": "2026-12-23T22:35:47Z",
+      "categories": [
+        "math.PR",
+        "math.SP"
+      ],
+      "primary_category": "math.PR",
+      "authors": [
+        "Marcus Webb",
+        "Morgan Lynch-Davies"
+      ],
+      "themes": [
+        "Probability & statistics"
+      ],
+      "abstract": "For matrices with independent centered isotropic sub-Gaussian rows, the authors give explicit upper- and lower-tail bounds for extreme singular values and a condition ensuring eventual boundedness of condition numbers.",
+      "claimed_result": "The authors report leading thresholds √m ± K√n, specified logarithmic corrections and sub-Gaussian fluctuations, with each tail probability at most exp(−t²/2); they also provide a Lean formalization of a computer-assisted proof.",
+      "assumptions_and_setting": "An m×n matrix has independent (not necessarily identically distributed), centered, isotropic rows with sub-Gaussian norm at most K; the eventual condition-number conclusion assumes fixed K and liminf(m/n) > K².",
+      "unique_caveat": "The bounded-condition-number conclusion is not asserted below that aspect-ratio condition; the sharp tail estimates and formalization are preprint claims, not independently proof-checked here.",
+      "ranking_evidence": "Supplied signal score 1.636 (citations 1.386; one cross-list contributes 0.250). The file records 1 current Semantic Scholar citation, not a gain during this window; no candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 1.636,
+        "score_components": {
+          "citations": 1.386,
+          "cross_lists": 0.25
+        },
+        "current_semantic_scholar_citations": 1,
+        "current_influential_citations": 0,
+        "cross_lists": 1
+      },
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.40048"
+      ]
+    },
+    {
+      "id": "paper-07",
+      "kind": "paper",
+      "title": "Parseval-Rayleigh theory and Lefschetz properties of F-pure rings",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.41352",
+      "arxiv_id": "2612.41352",
+      "arxiv_version": "1",
+      "published": "2026-12-24T18:05:34Z",
+      "updated": "2026-12-24T18:05:34Z",
+      "categories": [
+        "math.AC"
+      ],
+      "primary_category": "math.AC",
+      "authors": [
+        "Karim Alexander Adiprasito",
+        "Eric Katz",
+        "Ryoshun Oba",
+        "Stavros Argyrios Papadakis",
+        "Vasiliki Petrotou"
+      ],
+      "themes": [
+        "Algebra & number theory"
+      ],
+      "abstract": "The authors prove a Strong Lefschetz result in characteristic 2 under F-purity, introduce the weaker F-wideness condition, and construct positive-characteristic complete intersections whose generic reductions fail the Weak Lefschetz Property.",
+      "claimed_result": "The authors characterize F-wideness through p-anisotropy and give applications to generic Pfaffian, determinantal, and section rings, alongside a counterexample to a folklore Weak Lefschetz expectation.",
+      "assumptions_and_setting": "The Strong Lefschetz assertion is for generic Artinian reductions of positive-dimensional standard-graded Gorenstein F-pure algebras in characteristic 2; counterexamples are standard-graded complete-intersection domains over fields of positive characteristic.",
+      "unique_caveat": "The positive theorem is explicitly stated in characteristic 2, not all positive characteristics; the failure examples have a separate, broader characteristic scope.",
+      "ranking_evidence": "Supplied signal score 1.386, entirely from the citations component. The file records 1 current Semantic Scholar citation and no cross-list contribution; the citation is a current total, not a window gain. No candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 1.386,
+        "score_components": {
+          "citations": 1.386
+        },
+        "current_semantic_scholar_citations": 1,
+        "current_influential_citations": 0,
+        "cross_lists": 0
+      },
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.41352"
+      ]
+    },
+    {
+      "id": "paper-08",
+      "kind": "paper",
+      "title": "Conformal bootstrap for Conformal Loop Ensembles",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.41188",
+      "arxiv_id": "2612.41188",
+      "arxiv_version": "1",
+      "published": "2026-12-24T16:06:21Z",
+      "updated": "2026-12-24T16:06:21Z",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech",
+        "hep-th",
+        "math-ph"
+      ],
+      "primary_category": "math.PR",
+      "authors": [
+        "Gefei Cai",
+        "Shengzhi Jin",
+        "Xin Sun",
+        "Baojun Wu",
+        "Zijie Zhuang"
+      ],
+      "themes": [
+        "Mathematical physics",
+        "Probability & statistics"
+      ],
+      "abstract": "The authors establish conformal-bootstrap formulas for a large class of four-point correlation functions of CLE on the sphere and identify CLE realizations of Virasoro minimal models and c≤1 Liouville theory.",
+      "claimed_result": "The authors decompose four-point functions by separating-loop homotopy classes and combine SLE loop CFT, BPZ-satisfying CLE observables, and the RSOS height-model connection to obtain bootstrap formulas and model realizations.",
+      "assumptions_and_setting": "The paper focuses, for technical simplicity, on κ∈(8/3,4) and diagonal operators for four-point functions on the sphere.",
+      "unique_caveat": "The authors describe the manuscript as preliminary; the stated results do not yet cover the full κ∈(8/3,8) range, non-diagonal operators, or higher-genus CLE.",
+      "ranking_evidence": "Supplied signal score 0.750, from three cross-lists (0.750); the file records zero current Semantic Scholar citations. Cross-field listing is the recorded signal here; zero citation count is not evidence of low importance. No candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 0.75,
+        "score_components": {
+          "cross_lists": 0.75
+        },
+        "current_semantic_scholar_citations": 0,
+        "current_influential_citations": 0,
+        "cross_lists": 3
+      },
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.41188"
+      ]
+    },
+    {
+      "id": "paper-09",
+      "kind": "paper",
+      "title": "Breaking the Gaussian barrier for subset sums",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.41269",
+      "arxiv_id": "2612.41269",
+      "arxiv_version": "1",
+      "published": "2026-12-24T17:08:02Z",
+      "updated": "2026-12-24T17:08:02Z",
+      "categories": [
+        "math.CO",
+        "math.NT",
+        "math.PR"
+      ],
+      "primary_category": "math.CO",
+      "authors": [
+        "Suman Chakraborty"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics",
+        "Probability & statistics"
+      ],
+      "abstract": "For sufficiently large n, the author improves by a fixed positive proportion two Gaussian-approximation lower bounds concerning distinct subset sums, using a theorem on overlaps of unit intervals centered at subset sums.",
+      "claimed_result": "The author claims a fixed-proportion asymptotic improvement in both lower bounds and an explicit improvement in the leading constant for the three-term Erdős–Sárközy problem.",
+      "assumptions_and_setting": "The fixed-proportion improvements hold for all sufficiently large n; the problems concern distinct sums of n integers taken ⌊n/2⌋ at a time and positive integers with distinct subset sums.",
+      "unique_caveat": "The abstract gives no explicit threshold for “sufficiently large”; it does not state the numerical size of the fixed improvement.",
+      "ranking_evidence": "Supplied signal score 0.500, from two cross-lists (0.500); the file records zero current Semantic Scholar citations. Cross-listing and the stated quantitative result support its placement among tied low-signal candidates; zero citations is not evidence of low importance. No candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "current_semantic_scholar_citations": 0,
+        "current_influential_citations": 0,
+        "cross_lists": 2
+      },
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.41269"
+      ]
+    },
+    {
+      "id": "paper-10",
+      "kind": "paper",
+      "title": "The topology of dual structures on Artin groups",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.40815",
+      "arxiv_id": "2612.40815",
+      "arxiv_version": "1",
+      "published": "2026-12-24T11:31:35Z",
+      "updated": "2026-12-24T11:31:35Z",
+      "categories": [
+        "math.GR",
+        "math.AT",
+        "math.CO"
+      ],
+      "primary_category": "math.GR",
+      "authors": [
+        "Emanuele Delucchi",
+        "Giovanni Paolini",
+        "Mario Salvetti"
+      ],
+      "themes": [
+        "Geometry & topology",
+        "Combinatorics & discrete mathematics"
+      ],
+      "abstract": "The authors construct a homotopy equivalence between an interval complex and an orbit configuration space for arbitrary Coxeter groups, deriving an isomorphism between standard and dual Artin groups.",
+      "claimed_result": "The authors say the homotopy equivalence yields the standard/dual Artin-group isomorphism in complete generality, resolving problems they describe as major open problems in Coxeter and Artin group theory.",
+      "assumptions_and_setting": "An arbitrary Coxeter group with a fixed Coxeter element, using its noncrossing-partition poset and corresponding orbit configuration space.",
+      "unique_caveat": "This is an author-attributed preprint claim; the proof and its full technical details have not been independently assessed here.",
+      "ranking_evidence": "Supplied signal score 0.500, from two cross-lists (0.500); the file records zero current Semantic Scholar citations. The cross-field listing and the authors' stated resolution of major problems inform its placement among tied low-signal candidates; zero citations is not evidence of low importance. No candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "current_semantic_scholar_citations": 0,
+        "current_influential_citations": 0,
+        "cross_lists": 2
+      },
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.40815"
+      ]
+    },
+    {
+      "id": "paper-11",
+      "kind": "paper",
+      "title": "A proof of the density Hales-Jewett theorem",
+      "rank": 11,
       "url": "https://arxiv.org/abs/2612.40705",
       "arxiv_id": "2612.40705",
       "arxiv_version": "1",
       "published": "2026-12-24T10:04:15Z",
       "updated": "2026-12-24T10:04:15Z",
-      "categories": ["math.CO", "cs.DM", "math.LO"],
-      "authors": ["Jan Hubička", "Matěj Konečný", "Stevo Todorčević"],
-      "themes": ["Combinatorics & discrete mathematics", "Logic & foundations"],
-      "abstract": "The authors give a self-contained proof of the density Hales–Jewett theorem by induction on alphabet size, packing subspaces within sections of insensitive sets and double-counting substitutions.",
-      "claimed_result": "The authors provide the stated self-contained inductive proof; the arXiv comment says it is fully formalized in Lean 4 and links the formalization repository.",
-      "assumptions_and_setting": "The finite-alphabet density Hales–Jewett theorem; the abstract describes induction on alphabet size and a section/subspace counting argument.",
-      "unique_caveat": "The abstract gives no quantitative improvement to the theorem, and the linked Lean development was not independently built or inspected.",
-      "ranking_evidence": "Collector score 0.50 from two cross-lists; the arXiv comment links a Lean 4 formalization, adding a checkable proof-artifact signal to a major combinatorial theorem. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.5, "cross_lists": 2, "score_components": {"cross_lists": 0.5}},
+      "categories": [
+        "math.CO",
+        "cs.DM",
+        "math.LO"
+      ],
+      "primary_category": "math.CO",
+      "authors": [
+        "Jan Hubička",
+        "Matěj Konečný",
+        "Stevo Todorčević"
+      ],
+      "themes": [
+        "Combinatorics & discrete mathematics",
+        "Logic & foundations"
+      ],
+      "abstract": "The authors give a self-contained combinatorial proof of the density Hales–Jewett theorem by induction on alphabet size and report a Lean 4 formalization.",
+      "claimed_result": "The authors present an inductive proof packing subspaces in sections of insensitive sets and using double counting of substitutions; arXiv lists Lean 4 source and verification artifacts.",
+      "assumptions_and_setting": "A finite-alphabet density Hales–Jewett theorem, with induction on alphabet size; the supplied arXiv record says the proof is fully formalized in Lean 4.",
+      "unique_caveat": "The abstract does not expose the detailed formalization or proof dependencies; neither the proof nor Lean artifacts were independently checked for this report.",
+      "ranking_evidence": "Supplied signal score 0.500, from two cross-lists (0.500); the file records zero current Semantic Scholar citations. The cross-listing and formalized proof are the recorded corroborating signals used among tied candidates; zero citations is not evidence of low importance. No candidate-level Hugging Face or Hacker News count is recorded.",
+      "signals": {
+        "collector_score": 0.5,
+        "score_components": {
+          "cross_lists": 0.5
+        },
+        "current_semantic_scholar_citations": 0,
+        "current_influential_citations": 0,
+        "cross_lists": 2
+      },
       "announcement_type": "new submission",
       "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40705", "https://github.com/janhubicka/lean-density-hales-jewett"]
-    },
-    {
-      "id": "paper-07",
-      "kind": "paper",
-      "title": "Uniform bounds for Wigner integrals over planar convex sets",
-      "rank": 7,
-      "url": "https://arxiv.org/abs/2612.40076",
-      "arxiv_id": "2612.40076",
-      "arxiv_version": "1",
-      "published": "2026-12-23T23:23:14Z",
-      "updated": "2026-12-23T23:23:14Z",
-      "categories": ["math.CA", "math-ph", "math.FA"],
-      "authors": ["S. Ivan Trapasso"],
-      "themes": ["Analysis & PDE", "Mathematical physics"],
-      "abstract": "The author proves a uniform two-sided operator-norm bound for Weyl quantization of indicators of convex subsets of the phase plane, resolving the weak Flandrin-type bound in this setting.",
-      "claimed_result": "The author proves that the Weyl quantization of the indicator of any convex subset of R² has L²(R) operator norm bounded by an absolute constant, in a stronger two-sided form than the weak formulation.",
-      "assumptions_and_setting": "Convex sets in the two-dimensional phase plane and the Weyl quantization of their indicator functions.",
-      "unique_caveat": "The result is specifically planar; the abstract does not claim the same bound in higher-dimensional phase space.",
-      "ranking_evidence": "Collector score 0.50 from two cross-lists; the paper states a uniform operator bound tied to a named conjectural question. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.5, "cross_lists": 2, "score_components": {"cross_lists": 0.5}},
-      "announcement_type": "new submission",
-      "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40076"]
-    },
-    {
-      "id": "paper-08",
-      "kind": "paper",
-      "title": "Transport by Rough Ornstein-Uhlenbeck Flows: Well-Posedness and Turbulent Properties",
-      "rank": 8,
-      "url": "https://arxiv.org/abs/2612.40727",
-      "arxiv_id": "2612.40727",
-      "arxiv_version": "1",
-      "published": "2026-12-24T10:23:13Z",
-      "updated": "2026-12-24T10:23:13Z",
-      "categories": ["math.AP", "math-ph", "math.PR"],
-      "authors": ["Eliseo Luongo", "Umberto Pappalettera"],
-      "themes": ["Analysis & PDE", "Probability & statistics"],
-      "abstract": "For transport equations driven by rough Gaussian velocity fields with Ornstein–Uhlenbeck Fourier modes, the authors establish pathwise well-posedness under explicit decorrelation conditions and derive anomalous regularization, dissipation, and particle-separation properties.",
-      "claimed_result": "Under explicit Fourier-mode decorrelation assumptions, the authors prove strong existence and pathwise uniqueness for adapted weak solutions, anomalous Sobolev regularization, anomalous dissipation, and almost-sure path-by-path non-uniqueness.",
-      "assumptions_and_setting": "Transport on the torus with stationary, spatially homogeneous, incompressible Gaussian velocities whose Fourier modes evolve as Ornstein–Uhlenbeck processes; spatial regularity may be Hölder or distribution-valued.",
-      "unique_caveat": "The conclusions depend on the stated decorrelation-rate conditions and this particular Gaussian velocity model.",
-      "ranking_evidence": "Collector score 0.50 from two cross-lists; the abstract connects stochastic PDE well-posedness with anomalous turbulent behavior. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.5, "cross_lists": 2, "score_components": {"cross_lists": 0.5}},
-      "announcement_type": "new submission",
-      "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40727"]
-    },
-    {
-      "id": "paper-09",
-      "kind": "paper",
-      "title": "Besov regularity of sub-Riemannian geodesics",
-      "rank": 9,
-      "url": "https://arxiv.org/abs/2612.40026",
-      "arxiv_id": "2612.40026",
-      "arxiv_version": "1",
-      "published": "2026-12-23T21:57:47Z",
-      "updated": "2026-12-23T21:57:47Z",
-      "categories": ["math.DG", "math.MG", "math.OC"],
-      "authors": ["Enrico Le Donne", "Lev Lokutsievskiy"],
-      "themes": ["Geometry & topology", "Analysis & PDE"],
-      "abstract": "The authors associate an abnormality degree to each sub-Riemannian geodesic and derive Besov regularity from it, including a sharp threshold for Hölder derivatives and regularity bounds for manifolds of step at most five.",
-      "claimed_result": "The authors prove Besov regularity controlled by abnormality degree, show the threshold for Hölder derivatives is sharp, and deduce every geodesic on a step-at-most-five sub-Riemannian manifold is C^{1,1/8}.",
-      "assumptions_and_setting": "Geodesics of sub-Riemannian manifolds, with regularity depending on an integer-valued abnormality degree; the uniform corollary assumes step at most five.",
-      "unique_caveat": "The stated Hölder conclusion is not uniform for arbitrary step or abnormality degree; the paper instead gives a degree-dependent Besov exponent.",
-      "ranking_evidence": "Collector score 0.50 from two cross-lists; the abstract supplies a sharp regularity threshold and a quantitative geometric consequence. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.5, "cross_lists": 2, "score_components": {"cross_lists": 0.5}},
-      "announcement_type": "new submission",
-      "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40026"]
-    },
-    {
-      "id": "paper-10",
-      "kind": "paper",
-      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
-      "rank": 10,
-      "url": "https://arxiv.org/abs/2612.40768",
-      "arxiv_id": "2612.40768",
-      "arxiv_version": "1",
-      "published": "2026-12-24T11:02:11Z",
-      "updated": "2026-12-24T11:02:11Z",
-      "categories": ["math.OC", "cs.LG", "math.AG"],
-      "authors": ["Ioannis Kordonis", "Petros Maragos"],
-      "themes": ["Optimization & control", "Algebra & number theory"],
-      "abstract": "The authors formulate tropical approximation problems through a tropical inversion problem, establish exact-solvability conditions and NP-hardness, and give approximate algorithms with numerical illustrations and applications.",
-      "claimed_result": "The authors reduce Bellman equations, tropical matrix factorization, and convex piecewise-linear fitting to the Tropical Inversion Problem, prove exact inversion is NP-hard, and develop approximate inversion algorithms.",
-      "assumptions_and_setting": "Data are represented by tropical mappings, viewed as vectors of tropical polynomials; applications include noisy shortest-path observations and recommendation systems.",
-      "unique_caveat": "The abstract reports approximate algorithms and numerical examples but no general approximation guarantee; exact inversion remains NP-hard.",
-      "ranking_evidence": "Collector score 0.50 from two cross-lists; its mathematical-optimization contribution links tropical algebraic structure with dynamic programming and piecewise-linear fitting. No external-attention signal was recorded.",
-      "signals": {"collector_score": 0.5, "cross_lists": 2, "score_components": {"cross_lists": 0.5}},
-      "announcement_type": "new submission",
-      "announcement_batch_date": "2026-12-25",
-      "refs": ["https://arxiv.org/abs/2612.40768"]
+      "refs": [
+        "https://arxiv.org/abs/2612.40705"
+      ]
     }
   ]
 }

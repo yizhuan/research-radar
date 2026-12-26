@@ -20,27 +20,27 @@
     "cs.BI",
     "physics.med-ph"
   ],
-  "generated_at": "2026-12-25T03:09:20Z",
+  "generated_at": "2026-12-26T03:07:43Z",
   "sources": {
     "arxiv": {
       "status": "ok",
-      "count": 9
+      "count": 14
     },
     "huggingface": {
       "status": "ok",
-      "count": 104
+      "count": 140
     },
     "hacker_news": {
       "status": "ok",
-      "count": 13
+      "count": 18
     },
     "arxiv_lookup": {
       "status": "ok",
-      "count": 115
+      "count": 155
     },
     "semantic_scholar": {
-      "status": "error",
-      "error": "HTTPError: HTTP Error 429: "
+      "status": "ok",
+      "count": 14
     }
   },
   "weights": {
@@ -52,7 +52,7 @@
     "code_stars": 0.5,
     "cross_lists": 0.25
   },
-  "pool_size": 9,
+  "pool_size": 14,
   "with_attention": 0,
   "candidates": [
     {
@@ -77,7 +77,11 @@
       "comment": "23 pages, 6 figures",
       "abstract": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release. In chemical engineering, the Sabatier principle describes limits to reaction rates that arise because of tradeoffs between accumulating bound intermediates and releasing bound products. Recent research showed that driving catalysts out of steady-state, e.g., via an oscillating voltage at a reactive surface, can greatly increase turnover, but models of this 'dynamic catalysis'' typically describe bulk chemical reactors. Drawing inspiration from stochastic models of kinetic proofreading by enzymes, we show that microscopic catalysts can also perform dynamic catalysis. We develop a model of a stochastic catalyst that achieves turnover enhancement without external oscillatory drive. Turnover enhancement is instead linked to random, uncoordinated conformational transitions of the catalyst. Such catalysts can expend biochemical energy, e.g., as ATP, to improve turnover well above steady-state limits. We further observe a speed-energy tradeoff whereby dynamic operation increases turnover, but at the inevitable cost of increased dissipation via ''futile ",
       "signals": {
-        "cross_lists": 3
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.75,
       "score_components": {
@@ -105,11 +109,114 @@
       "comment": "5 pages, 2 figures. Preprint, under review at IEEE ISBI 2027",
       "abstract": "Analyzing cellular composition in H&E-stained whole-slide images typically requires laborious cell-level annotations. To achieve annotation-free estimation, we use spatial transcriptomics with single cell RNA sequencing deconvolution as weak supervision to predict cell-type proportions directly from H\\&E patches. However, the discrepancy between molecular identity and visual appearance introduces substantial label noise. We address this with two key components: 1) a gene-to-image category mapping that aggregates morphologically indistinguishable types into visually coherent categories, and 2) a robust training scheme featuring a consistency regularizer and a proportion-aware ensemble. Experiments on three public datasets show that our method outperforms adapted state-of-the-art baselines, and ablations measure the contribution of both components under weak, continuous, and imbalanced supervision.",
       "signals": {
-        "cross_lists": 2
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.5,
       "score_components": {
         "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.41316",
+      "version": "1",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "authors": [
+        "Hossein Sholehrasa",
+        "Xuan Xu",
+        "Shahzad Raza",
+        "Doina Caragea",
+        "Muhammad Talha Shaukat",
+        "Faiz Anwer",
+        "Majid Jaberi-Douraki"
+      ],
+      "published": "2026-12-24T17:42:26Z",
+      "updated": "2026-12-24T17:42:26Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41316",
+      "comment": "Accepted at the 2026 IEEE International Conference on Big Data (IEEE BigData 2026)",
+      "abstract": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-4",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.41242",
+      "version": "1",
+      "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
+      "authors": [
+        "Ritesh Yadav",
+        "Nayeem Uddin Mohammed",
+        "David Koslicki",
+        "Serghei Mangul",
+        "Alex Zelikovsky",
+        "Mohammed Alser"
+      ],
+      "published": "2026-12-24T16:46:26Z",
+      "updated": "2026-12-24T16:46:26Z",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41242",
+      "comment": "",
+      "abstract": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample takes more than an hour. Much of that time goes to stages that run on one core while the rest of the node waits, and the pipeline writes large temporary files on the assumption of a fast local filesystem. We present Metalign-on-Steroids, which parallelizes the two slowest parts of Metalign, building the database and profiling, and leaves the code that computes the result unchanged. The Bloom prefilter is built in shards and merged with a bitwise OR, which gives the same filter, bit for bit, as the serial builder. The taxonomy harvest and the per sample reference build run in parallel. A dispatcher splits the minimap2 output by read across several copies of the unmodified alignment consumer, which removes the single core bottleneck in profiling. A memory aware runtime sets its concurrency from the scheduler's memory budget and keeps scratch files in RAM. On a 64 core node with 256~GB of RAM, building the 199,807 genome database takes 6 hours 48 minutes instead of 12 h",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.40985",
+      "version": "1",
+      "title": "What Single-Deletion Metabolomics Can and Cannot Validate in a Growth-Coupling Gene-Deletion Database",
+      "authors": [
+        "Y-h. Taguchi",
+        "Takeyuki Tamura"
+      ],
+      "published": "2026-12-24T13:45:32Z",
+      "updated": "2026-12-24T13:45:32Z",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40985",
+      "comment": "12 pages, 4 figures. Submitted to IEEE Transactions on Computational Biology and Bioinformatics (TCBB-2026-12-1270). Supplementary material (10 pages) included as an ancillary file. Code and data: https://github.com/tagtag/TDbasedUFE_MetNetComp . Prepared with AI assistance (Anthropic Claude Opus 5: drafting, revision, scripts); all checked by the authors, who are responsible for the content",
+      "abstract": "Growth coupling makes production of a target metabolite a necessary consequence of maximal growth, and databases such as MetNetComp enumerate tens of thousands of gene-deletion strategies. Validation has not followed: confirming a strategy needs the multiple-gene-deletion strain, which no measurement covers at that scale. Single-gene-deletion data gives the additive part of the response, and deletions that moved the metabolome in canceling directions would weaken the combined effect. Two demands follow. The strong demand, that the additive part reproduce the predicted accumulation of the target, is not met: no target among 166 survives correction for multiple testing. The weak demand, that the deletions move the metabolome in non-canceling directions, is met. Raw intensities of 3,784 strains were arranged as a third-order tensor retaining replicates and decomposed by higher-order singular value decomposition. The 945 deletion gene sets reach a median coherence percentile of 0.965 against size-matched random sets. Pool membership, network adjacency, effect magnitude and isozyme redundancy account for little of the elevation, while gene sets sharing an annotated subsystem reproduce 6",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
       }
     },
     {
@@ -134,7 +241,11 @@
       "comment": "14 pages, 3 figures, 2 tables",
       "abstract": "A central challenge in sparse-view computed tomography (CT) reconstruction is combining learned artifact reduction with the geometric adaptability of analytic filtered backprojection across diverse angular sampling rates, detector arrays, fields of view, and image matrix sizes. Existing dual-domain networks and neural operators typically collapse multichannel sinogram representations into a single-channel sinogram prior to a fixed analytic backprojection step, creating an information bottleneck between the projection and image domains. We propose NeuRadon, a three-stage neural operator for two-dimensional parallel-beam CT that extends operator learning directly to the backprojection step. Conditioned on a shared continuous representation of the scanning geometry, the projection-domain operator integrates adaptive ramp filtering, Fourier spectral mixing along the detector array, and local angular integration weighted by periodic quadrature to produce both filtered projections and multichannel sinogram features. At the core of NeuRadon, a geometry-conditioned backprojection operator combines analytic scalar backprojection with continuous multichannel feature aggregation over a local ",
       "signals": {
-        "cross_lists": 1
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.25,
       "score_components": {
@@ -161,7 +272,11 @@
       "comment": "",
       "abstract": "DNA offers high information density and stability, but synthesis length limits require dividing files into short strands. Therefore, recovering block positions from unordered reads commonly requires indices whose length increases with storage scale, reducing space for data. Here we present Beezy, a hybrid DNA storage architecture that uses payload sequence features and short headers to recover strand order, while storing the complete position mapping digitally so that headers need not grow with storage scale. In simulations without error correction or sequence errors, Beezy correctly positions all remaining strands after 80\\% strand loss. With error correction, it completely recovers an image file at $11\\times$ depth under 10\\% total insertion, deletion and substitution errors in simulations and at $7\\times$ sequencing depth in vitro. Calculations show that, for a 48~nt strand budget, storing 1~PB requires 45.45\\% fewer nucleotides than explicit indexing, excluding primers and error correction redundancy.",
       "signals": {
-        "cross_lists": 1
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.25,
       "score_components": {
@@ -189,12 +304,78 @@
       "comment": "Project page: https://cellscientist.github.io/ | Code: https://github.com/CellScientist/CellScientist | Software: https://huggingface.co/CellScientist",
       "abstract": "In single-cell and spatial omics, changes in cell composition can obscure shifts in gene expression within cell types. Distinguishing these effects requires comparisons that the available data and sampling design can support. We introduce CellScientist, an autonomous research agent that combines two mechanisms. Scientific Semantic Alignment checks whether the data, unit of inference, statistical estimand, and analysis plan match the research question. Comprehensive Biological Prior Injection draws on ontologies, established workflows, retrieved literature, and tool constraints to guide hypothesis generation and study design. Given a topic brief and a dataset, CellScientist formulates hypotheses, runs analyses with resampling and sensitivity checks, and links manuscript claims to recorded results. A single automated reviewer blinded to system identity rated 300 manuscripts across 20 topics on seven dimensions. For manuscripts generated with the same GPT backbone, CellScientist had a higher mean composite score than OpenScientist on 19 of 20 topics. The mean difference across topics was 0.81 points on a 1-10 scale. The largest differences favored CellScientist in data-conclusion trac",
       "signals": {
-        "cross_lists": 1
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.25,
       "score_components": {
         "cross_lists": 0.25
       }
+    },
+    {
+      "arxiv_id": "2612.41023",
+      "version": "1",
+      "title": "Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks",
+      "authors": [
+        "Deza Amistas",
+        "Irma Lozada-Chávez",
+        "Richard Golnik",
+        "Christoph Flamm",
+        "Bashar Ibrahim",
+        "Peter Dittrich"
+      ],
+      "published": "2026-12-24T14:09:53Z",
+      "updated": "2026-12-24T14:09:53Z",
+      "primary_category": "q-bio.MN",
+      "categories": [
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41023",
+      "comment": "Research article; 36 pages, 1 table and 11 figures in Main article text; 18 pages and 3 tables in Supplementary Material",
+      "abstract": "Chemical organization theory refers to sets of species that warrant their own maintenance. Here, it is employed to characterize the behavioural complexity of chemical reaction networks (CRN) through persistent subspaces (PS). We developed a framework and a tool to quantify the CRN's complexity as the maximum number of PSs over all possible inflow species under flow conditions. We show that PSs defined by at least one non-trivial organization are always stoichiometrically autocatalytic. Abstract and known CRNs analyzed with this approach showed a PS-complexity bounded to the total number of autocatalytic cores (AC) inside a network, regardless of their size. Simple weakly-reversible and self-replicators CRNs reach the expected lowest and highest PS-complexities, respectively. Instead, a CRN involving mutual catalysis reduces its PS-complexity by enabling higher-order organizations through ACs interactions. This is shown in the prebiotic Oro's adenine synthesis, where HCN and formamidine generate at most second-order PSs through three ACs activated by NH3.",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.40823",
+      "version": "1",
+      "title": "Stochastic analysis of spatio-temporal proximity in particle beams at ultra-high dose rate irradiation and interplay with radiation chemistry scales",
+      "authors": [
+        "Lorenzo Castelli",
+        "Daniele Micheletti",
+        "Igor Bodrenko",
+        "Daria Boscolo",
+        "Emanuele Scifoni",
+        "Valentina Tozzini"
+      ],
+      "published": "2026-12-24T11:35:14Z",
+      "updated": "2026-12-24T11:35:14Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40823",
+      "comment": "31 pages (main text: 20 pages, 4 figures; appendix: 11 pages, 6 figures)",
+      "abstract": "Several hypotheses for the effects of ultra-high dose rate (UHDR) irradiation require multiple particle tracks to contribute to the same region within the lifetime of the relevant chemical species, yet models assume this proximity rather than evaluate it. We quantify track proximity as a function of beam time structure and radiation quality. We represent track arrivals using a Poisson random measure whose intensity reflects the full delivery sequence, including its macro- and micro-pulse structure. Using a spatio-temporal kernel to define proximity, we derive closed-form expressions for the average number of neighbours and the probability of isolation for representative UHDR deliveries. We then combine these statistics with chemical tracks of electrons, protons, helium and carbon ions in a cell-like medium, simulated with the TRAX-CHEM Monte Carlo code and its ordinary differential equation extension. In the heterogeneous chemical stage, overlap is limited to low linear energy transfer (LET) pulses that deliver roughly one gray within the lifetime of primary radicals, and only electron pulses bring neighbouring tracks into the dense core. In the subsequent stage, every UHDR deliver",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
     },
     {
       "arxiv_id": "2612.40173",
@@ -213,7 +394,11 @@
       "comment": "",
       "abstract": "Translating human single-cell atlases into clinical medicine faces a pervasive paradox: most patient biopsies lack matched local healthy controls. Ethical barriers to biopsy, post-mortem biobank divergence and field cancerization in tumour-adjacent normal tissue force reliance on external atlases or foundation models that confound disease biology with cohort and processing shifts. Across six organs (>2,000 donors), external referencing produces up to 64.6% biological-null false discoveries, reverses up to 39.1% of microglial disease directions across reference swaps and leaves 100-million-cell foundation models 1.92-2.46-fold more sensitive to cohort shifts than to Alzheimer's biology. Here we introduce Evidence-Constrained Neural Reference Learning (ENRL), using co-sampled non-target cell types per biopsy as internal negative controls to remove cohort shifts under four operating rules with calibrated 95% confidence bounds. Across five organs, ENRL cuts null false positives 3.8-4.4-fold and narrows confidence bounds 43.7%, reduces spurious cross-disorder convergence across 1,228 brain donors with proteomic confirmation (odds ratio 3.01), flags cross-organ single-cell versus single-",
       "signals": {
-        "cross_lists": 0
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0,
       "score_components": {}
@@ -239,7 +424,11 @@
       "comment": "29 pages, 7 Figures, 4 Tables",
       "abstract": "Coordinated eye and hand movements require the temporal organization of distinct but interacting sensorimotor processes. We examined how stroke alters the costs and benefits of coordinating these effectors in eight controls and ten individuals with middle cerebral artery stroke performing isolated saccades, reaches under instructed fixation, and concurrent and sequential eye-hand movements. Stroke participants completed supported or unsupported reaching configurations; configuration-matched controls were available for the supported cohort. During concurrent execution, relative timing was more variable in both stroke cohorts (median interval MAD: 108 and 92 ms versus 58 ms in controls), without a clear shift in the typical interval. Sequential execution imposed a substantial saccadic initiation cost in the supported cohort (median paired increase of 282 ms versus 12 ms in controls) and increased reaching error in all five supported participants. Unsupported participants exhibited heterogeneous spatial response profiles: two improved numerically during both sequential and instructed-fixation reaching, with one showing approximately 51% lower error in both. Across stroke participants,",
       "signals": {
-        "cross_lists": 0
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0,
       "score_components": {}
@@ -268,7 +457,11 @@
       "comment": "28 pages, 9 figures, 5 tables, 4 appendix tables",
       "abstract": "We developed and evaluated a patient CT-based Monte Carlo (MC) method to determine where local Cherenkov photon creation follows absorbed dose in heterogeneous anatomy under clinical treatment plans. Geant4 simulations combined CT-derived density and material composition with a water-like refractive index for all tissues and a refractive index of 1 for air. For two flattening-filter-free stereotactic arc plans (10 MV prostate and 6 MV lung), we scored dose and photon counts from the same particle histories on the treatment planning system (TPS) dose grid. We compared independently normalized distributions using profiles, regional volume histograms, and 3D gamma analysis (global 3%/3 mm with a 10% threshold). Full-volume gamma passing rates for TPS versus MC dose were 97.39% for prostate and 87.02% for lung. Corresponding rates for MC dose versus local Cherenkov counts were 99.87% and 63.47%. In the lung case, the dose-Cherenkov passing rate was 96.36% in the body excluding the lungs, 32.14% in the lungs, and 40.40% in the planning target volume (PTV). Above the 10% dose threshold, 50% of lung voxels and 24% of PTV voxels recorded no photons. Scoring cells classified entirely as air",
       "signals": {
-        "cross_lists": 0
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0,
       "score_components": {}
@@ -292,7 +485,11 @@
       "comment": "39 pages, 6 figures",
       "abstract": "Transverse polarization (TP) and the cable equation (CE) are treated as orthogonal theoretical frameworks, both developed as tractable solutions to the full three-dimensional boundary-value problem of membrane polarization by electrical stimulation. TP formalism assumes electrotonically compact passive geometric cells or neurite cross-sections and locally uniform electric fields (E-fields). Polarization varies with angle around the membrane, with peaks at the poles proportional to E-field strength and pole-to-pole distance. CE formalism represents neurons of arbitrary morphology and biophysics as a one-dimensional network of compartments; a single compartment membrane potential excludes TP around neurite cross-sections. The versatility of CE has led to its dominance in neuromodulation modeling. We explain the basis of TP and divergence of CE. For passive membranes, we establish the biophysical and geometric conditions under which TP and CE converge for both peak polarization and time constants. The polarization dynamics predicted by TP, CE, and full three-dimensional solutions reflect a common interplay between two time constants: the membrane time constant and a dimension-dependen",
       "signals": {
-        "cross_lists": 0
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0,
       "score_components": {}

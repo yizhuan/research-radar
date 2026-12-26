@@ -3,17 +3,17 @@
   "category": "bio",
   "window": "daily",
   "date": "2026-12-25",
-  "date_range": {
-    "start": "2026-12-23T19:00:00Z",
-    "end": "2026-12-24T19:00:00Z"
-  },
-  "announcement_batch_utc": "2026-12-25T01:00:00Z",
-  "snapshot_utc": "2026-12-25T03:10:54Z",
-  "title": "Daily biology & biomedicine — 25 Dec 2026 announcement batch",
+  "date_range_start": "2026-12-23T19:00:00Z",
+  "date_range_end": "2026-12-24T19:00:00Z",
+  "announcement_batch_date": "2026-12-25",
+  "announcement_time_utc": "2026-12-25T01:00:00Z",
+  "uses_prior_announcement_batch": true,
+  "snapshot_utc": "2026-12-26T03:09:52Z",
+  "title": "arXiv Trending Biology and Biomedicine — Daily, 2026-12-25",
   "source_report": "/home/yizhuan/.research/bio/daily/arxiv-trending-bio-daily-2026-12-25.md",
-  "entry_count": 9,
+  "entry_count": 10,
   "entry_noun": "papers",
-  "global_caveat": "arXiv has no official trending chart. The supplied signal pool recorded no candidate HF, HN, or citation components, so this is an inferred, relevance-ranked selection rather than a popularity ranking. Biomedical coverage on arXiv is incomplete; clinical and experimental preprints also appear on bioRxiv and medRxiv, and these preprints are not practice-changing clinical evidence.",
+  "global_caveat": "arXiv has no official trending chart, and this is an inferred relevance ranking from an incomplete biomedical preprint index; it does not cover bioRxiv, medRxiv, or biomedical literature as a whole.",
   "sections": [
     {
       "id": "00-headline",
@@ -21,10 +21,13 @@
       "title": "Headline",
       "rank": null,
       "url": "",
-      "content": "Nine notable recent papers in the 25 December 2026 biology and biomedicine announcement batch. The pool spans single-cell atlas inference, computational pathology and research agents, alongside molecular catalysis, DNA storage and medical-physics methods. The agenda is to distinguish algorithmic or theoretical claims from experimental and clinical evidence. arXiv has no official trending chart, and its biomedical coverage is incomplete; this is an inferred, relevance-ranked summary."
+      "content": "Biology and biomedicine, arXiv announcement batch 2026-12-25: 10 recent papers, led by methods for robust human single-cell inference and metabolomics-aware limits on metabolic-engineering validation. This briefing covers atlas controls, image–omics supervision, metagenomic scaling, AI-assisted analysis, molecular models, and medical physics. The daily window is 2026-12-23T19:00:00Z to 2026-12-24T19:00:00Z; because 2026-12-26 has no batch in the supplied signals, this uses the prior batch. Agenda: what the papers claim, what evidence they report, and where validation is missing. arXiv has no official trending chart, and this is an inferred relevance ranking from an incomplete biomedical preprint index; it does not cover bioRxiv, medRxiv, or biomedical literature as a whole.",
+      "source_markdown": "Biology and biomedicine, arXiv announcement batch 2026-12-25: 10 recent papers, led by methods for robust human single-cell inference and metabolomics-aware limits on metabolic-engineering validation. This briefing covers atlas controls, image–omics supervision, metagenomic scaling, AI-assisted analysis, molecular models, and medical physics. The daily window is 2026-12-23T19:00:00Z to 2026-12-24T19:00:00Z; because 2026-12-26 has no batch in the supplied signals, this uses the prior batch. Agenda: what the papers claim, what evidence they report, and where validation is missing. arXiv has no official trending chart, and this is an inferred relevance ranking from an incomplete biomedical preprint index; it does not cover bioRxiv, medRxiv, or biomedical literature as a whole.",
+      "global_caveat": "arXiv has no official trending chart, and this is an inferred relevance ranking from an incomplete biomedical preprint index; it does not cover bioRxiv, medRxiv, or biomedical literature as a whole.",
+      "refs": []
     },
     {
-      "id": "01-endogenous-negative-controls-resolve-missing-control-bias-in-human-atlases",
+      "id": "01-endogenous-negative-controls-human-atlases",
       "kind": "paper",
       "title": "Endogenous negative controls resolve missing-control bias in human atlases",
       "rank": 1,
@@ -32,149 +35,349 @@
       "arxiv_id": "2612.40173",
       "arxiv_version": "v1",
       "published": "2026-12-24T02:02:41Z",
-      "categories": ["q-bio.QM"],
-      "authors": ["Kai Guo"],
-      "themes": ["Omics & single-cell methods", "Quantitative methods", "Biomedical & translational medicine"],
-      "abstract": "Evidence-Constrained Neural Reference Learning uses co-sampled non-target cell types as internal negative controls to reduce cohort and processing confounding in human single-cell atlas comparisons.",
-      "claimed_contribution": "The preprint reports analyses spanning six organs and over 2,000 donors; across five organs ENRL reduced null false positives 3.8–4.4-fold, with additional analyses in 1,228 brain donors.",
-      "unique_caveat": "These are retrospective atlas analyses and method-specific results, not prospective clinical validation; Semantic Scholar citation evidence was unavailable.",
-      "refs": ["https://arxiv.org/abs/2612.40173"]
+      "categories": [
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Kai Guo"
+      ],
+      "themes": [
+        "Omics & single-cell methods",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "The paper proposes Evidence-Constrained Neural Reference Learning (ENRL), which uses co-sampled non-target cell types as internal negative controls to estimate disease-associated expression changes in human single-cell atlases.",
+      "claimed_contribution": "The author reports that, across more than 2,000 donors in six organs, external-reference analyses generated substantial null discoveries and direction reversals; ENRL reduced null false positives across five organs and was applied to multi-organ and brain-donor cohorts. These are retrospective analyses of existing human datasets, not prospective clinical validation.",
+      "unique_caveat": "The paper reports residual false-discovery rates of 24–62% in active-disease analyses and states that transfer depends on assumptions such as at least three suitable bystander cell types and compatible capture protocols. Its analyses use secondary open cohorts; prospective validation is still needed.",
+      "evidence_for_ranking": "Collector score 0.00; no score components or HF/HN/citation signals were recorded for this candidate. It is highly relevant to human atlas inference, but the zero score is not evidence of unimportance.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Endogenous negative controls resolve missing-control bias in human atlases. The paper proposes Evidence-Constrained Neural Reference Learning (ENRL), which uses co-sampled non-target cell types as internal negative controls to estimate disease-associated expression changes in human single-cell atlases. The author reports that, across more than 2,000 donors in six organs, external-reference analyses generated substantial null discoveries and direction reversals; ENRL reduced null false positives across five organs and was applied to multi-organ and brain-donor cohorts. These are retrospective analyses of existing human datasets, not prospective clinical validation. Caveat: The paper reports residual false-discovery rates of 24–62% in active-disease analyses and states that transfer depends on assumptions such as at least three suitable bystander cell types and compatible capture protocols. Its analyses use secondary open cohorts; prospective validation is still needed. Evidence: Collector score 0.00; no score components or HF/HN/citation signals were recorded for this candidate. It is highly relevant to human atlas inference, but the zero score is not evidence of unimportance.",
+      "source_markdown": "Endogenous negative controls resolve missing-control bias in human atlases. The paper proposes Evidence-Constrained Neural Reference Learning (ENRL), which uses co-sampled non-target cell types as internal negative controls to estimate disease-associated expression changes in human single-cell atlases. The author reports that, across more than 2,000 donors in six organs, external-reference analyses generated substantial null discoveries and direction reversals; ENRL reduced null false positives across five organs and was applied to multi-organ and brain-donor cohorts. These are retrospective analyses of existing human datasets, not prospective clinical validation. Caveat: The paper reports residual false-discovery rates of 24–62% in active-disease analyses and states that transfer depends on assumptions such as at least three suitable bystander cell types and compatible capture protocols. Its analyses use secondary open cohorts; prospective validation is still needed. Evidence: Collector score 0.00; no score components or HF/HN/citation signals were recorded for this candidate. It is highly relevant to human atlas inference, but the zero score is not evidence of unimportance.",
+      "refs": [
+        "2612.40173"
+      ]
     },
     {
-      "id": "02-towards-image-oriented-supervision-via-gene-expression-deconvolution",
+      "id": "02-single-deletion-metabolomics-validation",
+      "kind": "paper",
+      "title": "What Single-Deletion Metabolomics Can and Cannot Validate in a Growth-Coupling Gene-Deletion Database",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.40985",
+      "arxiv_id": "2612.40985",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T13:45:32Z",
+      "categories": [
+        "stat.AP",
+        "q-bio.GN"
+      ],
+      "authors": [
+        "Y-h. Taguchi",
+        "Takeyuki Tamura"
+      ],
+      "themes": [
+        "Molecular & cell biology",
+        "Quantitative methods"
+      ],
+      "abstract": "Using metabolomics from single-gene-deletion strains, the authors test which limited properties of predicted growth-coupling multi-gene deletion strategies can be assessed without measuring the multi-deletion strains themselves.",
+      "claimed_contribution": "The authors analyze 3,784 strains and 945 predicted deletion gene sets: their stronger additive-prediction test fails for all 166 tested targets after multiple-testing correction, while a weaker non-cancellation/coherence criterion is elevated relative to size-matched random sets (median percentile 0.965). They explicitly do not claim validation of production predictions.",
+      "unique_caveat": "No multi-gene-deletion strain measurements are available at this scale, so the metabolomics can test only the additive component, not actual production. Isomer resolution and the choice of negative comparison sets also constrain interpretation.",
+      "evidence_for_ranking": "Collector score 0.25, entirely from one cross-list (q-bio.GN); no HF/HN/citation score component was recorded. The score reflects cross-list breadth, not measured attention.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "What Single-Deletion Metabolomics Can and Cannot Validate in a Growth-Coupling Gene-Deletion Database. Using metabolomics from single-gene-deletion strains, the authors test which limited properties of predicted growth-coupling multi-gene deletion strategies can be assessed without measuring the multi-deletion strains themselves. The authors analyze 3,784 strains and 945 predicted deletion gene sets: their stronger additive-prediction test fails for all 166 tested targets after multiple-testing correction, while a weaker non-cancellation/coherence criterion is elevated relative to size-matched random sets (median percentile 0.965). They explicitly do not claim validation of production predictions. Caveat: No multi-gene-deletion strain measurements are available at this scale, so the metabolomics can test only the additive component, not actual production. Isomer resolution and the choice of negative comparison sets also constrain interpretation. Evidence: Collector score 0.25, entirely from one cross-list (q-bio.GN); no HF/HN/citation score component was recorded. The score reflects cross-list breadth, not measured attention.",
+      "source_markdown": "What Single-Deletion Metabolomics Can and Cannot Validate in a Growth-Coupling Gene-Deletion Database. Using metabolomics from single-gene-deletion strains, the authors test which limited properties of predicted growth-coupling multi-gene deletion strategies can be assessed without measuring the multi-deletion strains themselves. The authors analyze 3,784 strains and 945 predicted deletion gene sets: their stronger additive-prediction test fails for all 166 tested targets after multiple-testing correction, while a weaker non-cancellation/coherence criterion is elevated relative to size-matched random sets (median percentile 0.965). They explicitly do not claim validation of production predictions. Caveat: No multi-gene-deletion strain measurements are available at this scale, so the metabolomics can test only the additive component, not actual production. Isomer resolution and the choice of negative comparison sets also constrain interpretation. Evidence: Collector score 0.25, entirely from one cross-list (q-bio.GN); no HF/HN/citation score component was recorded. The score reflects cross-list breadth, not measured attention.",
+      "refs": [
+        "2612.40985"
+      ]
+    },
+    {
+      "id": "03-image-oriented-gene-expression-deconvolution",
       "kind": "paper",
       "title": "Towards Image-Oriented Supervision via Gene Expression Deconvolution",
-      "rank": 2,
+      "rank": 3,
       "url": "https://arxiv.org/abs/2612.40632",
       "arxiv_id": "2612.40632",
       "arxiv_version": "v1",
       "published": "2026-12-24T09:07:21Z",
-      "categories": ["cs.CV", "q-bio.GN", "q-bio.TO"],
-      "authors": ["Emanuele Carelli", "Kazuya Nishimura", "Hajime Nagahara"],
-      "themes": ["Omics & single-cell methods", "Biomedical & translational medicine", "Bioinformatics & sequence analysis"],
-      "abstract": "The method maps deconvolved spatial-transcriptomic cell proportions to visually coherent cell categories, then uses them as weak supervision to predict proportions from H&E image patches.",
-      "claimed_contribution": "The preprint reports better proportion-estimation and classification metrics than adapted baselines on three public datasets, with ablations of the taxonomy mapping and robust-training components.",
-      "unique_caveat": "Both training and evaluation rely on deconvolution-derived targets; the authors identify expert cell-level annotations as a needed validation source. The arXiv comment says the preprint is under review at IEEE ISBI 2027, not accepted.",
-      "refs": ["https://arxiv.org/abs/2612.40632", "https://arxiv.org/html/2612.40632"]
+      "categories": [
+        "cs.CV",
+        "q-bio.GN",
+        "q-bio.TO"
+      ],
+      "authors": [
+        "Emanuele Carelli",
+        "Kazuya Nishimura",
+        "Hajime Nagahara"
+      ],
+      "themes": [
+        "Omics & single-cell methods",
+        "Bioinformatics & sequence analysis",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "This method uses spatial-transcriptomics and single-cell RNA-sequencing deconvolution as weak supervision to estimate morphology-oriented cell-type proportions from H&E whole-slide image patches.",
+      "claimed_contribution": "The authors report improved performance over adapted baselines on three public datasets, using a gene-to-image category mapping and a proportion-aware ensemble. Their full-text evaluation includes cutaneous squamous-cell carcinoma (12 samples from 4 patients), HER2ST (27 samples from 6 patients), and STNet (68 samples from 23 patients); the breast-cancer single-cell references were not patient-matched.",
+      "unique_caveat": "Both training targets and evaluation rely on deconvolution-derived proportions rather than independent expert cell-level annotations. The authors identify cell-level expert-annotated validation as future work, so the reported results do not establish clinical pathology performance.",
+      "evidence_for_ranking": "Collector score 0.50 from two cross-lists (q-bio.GN and q-bio.TO); no HF/HN/citation components were recorded. The two-category breadth supports relevance, not popularity.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Towards Image-Oriented Supervision via Gene Expression Deconvolution. This method uses spatial-transcriptomics and single-cell RNA-sequencing deconvolution as weak supervision to estimate morphology-oriented cell-type proportions from H&E whole-slide image patches. The authors report improved performance over adapted baselines on three public datasets, using a gene-to-image category mapping and a proportion-aware ensemble. Their full-text evaluation includes cutaneous squamous-cell carcinoma (12 samples from 4 patients), HER2ST (27 samples from 6 patients), and STNet (68 samples from 23 patients); the breast-cancer single-cell references were not patient-matched. Caveat: Both training targets and evaluation rely on deconvolution-derived proportions rather than independent expert cell-level annotations. The authors identify cell-level expert-annotated validation as future work, so the reported results do not establish clinical pathology performance. Evidence: Collector score 0.50 from two cross-lists (q-bio.GN and q-bio.TO); no HF/HN/citation components were recorded. The two-category breadth supports relevance, not popularity.",
+      "source_markdown": "Towards Image-Oriented Supervision via Gene Expression Deconvolution. This method uses spatial-transcriptomics and single-cell RNA-sequencing deconvolution as weak supervision to estimate morphology-oriented cell-type proportions from H&E whole-slide image patches. The authors report improved performance over adapted baselines on three public datasets, using a gene-to-image category mapping and a proportion-aware ensemble. Their full-text evaluation includes cutaneous squamous-cell carcinoma (12 samples from 4 patients), HER2ST (27 samples from 6 patients), and STNet (68 samples from 23 patients); the breast-cancer single-cell references were not patient-matched. Caveat: Both training targets and evaluation rely on deconvolution-derived proportions rather than independent expert cell-level annotations. The authors identify cell-level expert-annotated validation as future work, so the reported results do not establish clinical pathology performance. Evidence: Collector score 0.50 from two cross-lists (q-bio.GN and q-bio.TO); no HF/HN/citation components were recorded. The two-category breadth supports relevance, not popularity.",
+      "refs": [
+        "2612.40632"
+      ]
     },
     {
-      "id": "03-cellscientist-grounding-autonomous-scientific-discovery-in-biological-knowledge-and-data",
+      "id": "04-metalign-on-steroids",
+      "kind": "paper",
+      "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.41242",
+      "arxiv_id": "2612.41242",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T16:46:26Z",
+      "categories": [
+        "cs.GT",
+        "q-bio.GN"
+      ],
+      "authors": [
+        "Ritesh Yadav",
+        "Nayeem Uddin Mohammed",
+        "David Koslicki",
+        "Serghei Mangul",
+        "Alex Zelikovsky",
+        "Mohammed Alser"
+      ],
+      "themes": [
+        "Bioinformatics & sequence analysis",
+        "Omics & single-cell methods"
+      ],
+      "abstract": "The authors parallelize database construction and taxonomic profiling in Metalign, preserving its alignment consumer while reducing single-core bottlenecks and memory-heavy scratch-file use.",
+      "claimed_contribution": "On a 64-core, 256-GB node, the authors report building a 199,807-genome database in 6 hours 48 minutes rather than 12 hours 9 minutes, and profiling the CAMI high-complexity sample in 34.4 rather than 68.1 minutes. For that sample, OPAL reported the same true positives and fewer false positives (797 versus 833) than the baseline.",
+      "unique_caveat": "The reported performance comparison is tied to the specified hardware and benchmark sample; broader dataset and hardware testing is needed before assuming the speed or accuracy differences generalize.",
+      "evidence_for_ranking": "Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling. The authors parallelize database construction and taxonomic profiling in Metalign, preserving its alignment consumer while reducing single-core bottlenecks and memory-heavy scratch-file use. On a 64-core, 256-GB node, the authors report building a 199,807-genome database in 6 hours 48 minutes rather than 12 hours 9 minutes, and profiling the CAMI high-complexity sample in 34.4 rather than 68.1 minutes. For that sample, OPAL reported the same true positives and fewer false positives (797 versus 833) than the baseline. Caveat: The reported performance comparison is tied to the specified hardware and benchmark sample; broader dataset and hardware testing is needed before assuming the speed or accuracy differences generalize. Evidence: Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "source_markdown": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling. The authors parallelize database construction and taxonomic profiling in Metalign, preserving its alignment consumer while reducing single-core bottlenecks and memory-heavy scratch-file use. On a 64-core, 256-GB node, the authors report building a 199,807-genome database in 6 hours 48 minutes rather than 12 hours 9 minutes, and profiling the CAMI high-complexity sample in 34.4 rather than 68.1 minutes. For that sample, OPAL reported the same true positives and fewer false positives (797 versus 833) than the baseline. Caveat: The reported performance comparison is tied to the specified hardware and benchmark sample; broader dataset and hardware testing is needed before assuming the speed or accuracy differences generalize. Evidence: Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "refs": [
+        "2612.41242"
+      ]
+    },
+    {
+      "id": "05-cellscientist-biological-discovery",
       "kind": "paper",
       "title": "CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data",
-      "rank": 3,
+      "rank": 5,
       "url": "https://arxiv.org/abs/2612.39806",
       "arxiv_id": "2612.39806",
       "arxiv_version": "v1",
       "published": "2026-12-23T19:00:11Z",
-      "categories": ["q-bio.GN", "cs.MA"],
-      "authors": ["Yuyang Sun", "Tianjie Ju", "Xiaotian Wang", "Hao Fei"],
-      "themes": ["Omics & single-cell methods", "Bioinformatics & sequence analysis", "Quantitative methods"],
-      "abstract": "CellScientist couples checks on question–data–estimand alignment with retrieved biological priors to plan and execute computational analyses of single-cell and spatial-omics datasets.",
-      "claimed_contribution": "In the preprint's benchmark, one blinded automated reviewer rated 300 generated manuscripts; with the same GPT backbone, CellScientist scored higher than OpenScientist on 19 of 20 topics, with a mean composite difference of 0.81 on a 1–10 scale.",
-      "unique_caveat": "The comparison uses a single automated reviewer and generated manuscripts, not independent expert review or experimental validation of the generated findings; significance scores did not uniformly improve.",
-      "refs": ["https://arxiv.org/abs/2612.39806", "https://arxiv.org/html/2612.39806"]
+      "categories": [
+        "q-bio.GN",
+        "cs.MA"
+      ],
+      "authors": [
+        "Yuyang Sun",
+        "Tianjie Ju",
+        "Xiaotian Wang",
+        "Hao Fei"
+      ],
+      "themes": [
+        "Omics & single-cell methods",
+        "Bioinformatics & sequence analysis",
+        "Quantitative methods"
+      ],
+      "abstract": "CellScientist is an autonomous analysis agent for single-cell and spatial-omics data that aligns research questions with estimands and study designs, injects biological priors, and links manuscript claims to recorded analyses.",
+      "claimed_contribution": "The authors report that one blinded automated reviewer scored 300 generated manuscripts across 20 topics; against OpenScientist using the same GPT backbone, CellScientist had a higher composite score on 19 topics and a mean difference of 0.81 points on a 1–10 scale.",
+      "unique_caveat": "The evaluation relies on a single automated reviewer and manuscript-level ratings, not independent experimental replication or expert consensus. Higher rubric scores do not demonstrate that generated biological findings are correct.",
+      "evidence_for_ranking": "Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data. CellScientist is an autonomous analysis agent for single-cell and spatial-omics data that aligns research questions with estimands and study designs, injects biological priors, and links manuscript claims to recorded analyses. The authors report that one blinded automated reviewer scored 300 generated manuscripts across 20 topics; against OpenScientist using the same GPT backbone, CellScientist had a higher composite score on 19 topics and a mean difference of 0.81 points on a 1–10 scale. Caveat: The evaluation relies on a single automated reviewer and manuscript-level ratings, not independent experimental replication or expert consensus. Higher rubric scores do not demonstrate that generated biological findings are correct. Evidence: Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "source_markdown": "CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data. CellScientist is an autonomous analysis agent for single-cell and spatial-omics data that aligns research questions with estimands and study designs, injects biological priors, and links manuscript claims to recorded analyses. The authors report that one blinded automated reviewer scored 300 generated manuscripts across 20 topics; against OpenScientist using the same GPT backbone, CellScientist had a higher composite score on 19 topics and a mean difference of 0.81 points on a 1–10 scale. Caveat: The evaluation relies on a single automated reviewer and manuscript-level ratings, not independent experimental replication or expert consensus. Higher rubric scores do not demonstrate that generated biological findings are correct. Evidence: Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "refs": [
+        "2612.39806"
+      ]
     },
     {
-      "id": "04-dynamic-catalysis-is-the-opposite-of-kinetic-proofreading",
+      "id": "06-dynamic-catalysis-kinetic-proofreading",
       "kind": "paper",
       "title": "Dynamic catalysis is the opposite of kinetic proofreading",
-      "rank": 4,
+      "rank": 6,
       "url": "https://arxiv.org/abs/2612.39970",
       "arxiv_id": "2612.39970",
       "arxiv_version": "v1",
       "published": "2026-12-23T21:05:15Z",
-      "categories": ["q-bio.MN", "cond-mat.dis-nn", "cond-mat.stat-mech", "physics.chem-ph"],
-      "authors": ["James B Wang", "Akshit Goyal", "Avi I. Flamholz"],
-      "themes": ["Biochemistry & proteins", "Molecular & cell biology", "Quantitative methods"],
-      "abstract": "A stochastic model proposes that random catalyst conformational transitions can increase turnover without external periodic drive, at the cost of energy dissipation, but do not improve selectivity beyond equilibrium limits.",
-      "claimed_contribution": "The preprint's theoretical model links enhanced turnover to stochastic conformational cycling and increased dissipation, distinguishing this speed–energy trade-off from proofreading's energy-linked selectivity improvement.",
-      "unique_caveat": "The abstract describes a model, not biochemical experimental validation; the proposed connection to observed motor-protein behavior remains an explanatory possibility.",
-      "refs": ["https://arxiv.org/abs/2612.39970"]
+      "categories": [
+        "q-bio.MN",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "physics.chem-ph"
+      ],
+      "authors": [
+        "James B Wang",
+        "Akshit Goyal",
+        "Avi I. Flamholz"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Quantitative methods"
+      ],
+      "abstract": "A stochastic model proposes that random catalyst conformational transitions can enhance microscopic-catalyst turnover without external oscillatory drive, at the cost of greater energy dissipation, while not exceeding equilibrium selectivity limits.",
+      "claimed_contribution": "The authors derive a speed–energy trade-off for dynamic catalysis and contrast its predicted speed gain without selectivity gain with kinetic proofreading. The abstract connects this theoretical mechanism to possible biochemical energy use and motor-protein coupling, but does not report a new experimental assay.",
+      "unique_caveat": "This is a theoretical stochastic model; the proposed mechanism and speed–energy relationship require biochemical or single-molecule experimental tests before being treated as an observed property of catalysts.",
+      "evidence_for_ranking": "Collector score 0.75 from three cross-lists (cond-mat.dis-nn, cond-mat.stat-mech, physics.chem-ph); no HF/HN/citation components were recorded. Cross-list breadth alone is not attention.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Dynamic catalysis is the opposite of kinetic proofreading. A stochastic model proposes that random catalyst conformational transitions can enhance microscopic-catalyst turnover without external oscillatory drive, at the cost of greater energy dissipation, while not exceeding equilibrium selectivity limits. The authors derive a speed–energy trade-off for dynamic catalysis and contrast its predicted speed gain without selectivity gain with kinetic proofreading. The abstract connects this theoretical mechanism to possible biochemical energy use and motor-protein coupling, but does not report a new experimental assay. Caveat: This is a theoretical stochastic model; the proposed mechanism and speed–energy relationship require biochemical or single-molecule experimental tests before being treated as an observed property of catalysts. Evidence: Collector score 0.75 from three cross-lists (cond-mat.dis-nn, cond-mat.stat-mech, physics.chem-ph); no HF/HN/citation components were recorded. Cross-list breadth alone is not attention.",
+      "source_markdown": "Dynamic catalysis is the opposite of kinetic proofreading. A stochastic model proposes that random catalyst conformational transitions can enhance microscopic-catalyst turnover without external oscillatory drive, at the cost of greater energy dissipation, while not exceeding equilibrium selectivity limits. The authors derive a speed–energy trade-off for dynamic catalysis and contrast its predicted speed gain without selectivity gain with kinetic proofreading. The abstract connects this theoretical mechanism to possible biochemical energy use and motor-protein coupling, but does not report a new experimental assay. Caveat: This is a theoretical stochastic model; the proposed mechanism and speed–energy relationship require biochemical or single-molecule experimental tests before being treated as an observed property of catalysts. Evidence: Collector score 0.75 from three cross-lists (cond-mat.dis-nn, cond-mat.stat-mech, physics.chem-ph); no HF/HN/citation components were recorded. Cross-list breadth alone is not attention.",
+      "refs": [
+        "2612.39970"
+      ]
     },
     {
-      "id": "05-beezy-a-hybrid-dna-storage-architecture-for-strand-order-recovery",
+      "id": "07-faers-pharmacovigilance-agentic-investigation",
+      "kind": "paper",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.41316",
+      "arxiv_id": "2612.41316",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T17:42:26Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI"
+      ],
+      "authors": [
+        "Hossein Sholehrasa",
+        "Xuan Xu",
+        "Shahzad Raza",
+        "Doina Caragea",
+        "Muhammad Talha Shaukat",
+        "Faiz Anwer",
+        "Majid Jaberi-Douraki"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors combine deterministic disproportionality screening, multidimensional evidence profiling, and two LLM agents to investigate drug–event signals in the FDA Adverse Event Reporting System (FAERS).",
+      "claimed_contribution": "The paper reports processing about 20.7 million FAERS reports and investigating 5,223 candidate signals across myeloma, leukemia, and lymphoma; 5,220 passed automated validation, and external evidence supported 41.3–43.5% of core drug–event associations.",
+      "unique_caveat": "FAERS is a spontaneous-reporting system: associations do not establish causation, incidence, or comparative risk. Automated validation and external evidence integration do not substitute for clinical or epidemiologic confirmation.",
+      "evidence_for_ranking": "Collector score 0.25 from one cs.AI cross-list; no HF/HN/citation components were recorded.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers. The authors combine deterministic disproportionality screening, multidimensional evidence profiling, and two LLM agents to investigate drug–event signals in the FDA Adverse Event Reporting System (FAERS). The paper reports processing about 20.7 million FAERS reports and investigating 5,223 candidate signals across myeloma, leukemia, and lymphoma; 5,220 passed automated validation, and external evidence supported 41.3–43.5% of core drug–event associations. Caveat: FAERS is a spontaneous-reporting system: associations do not establish causation, incidence, or comparative risk. Automated validation and external evidence integration do not substitute for clinical or epidemiologic confirmation. Evidence: Collector score 0.25 from one cs.AI cross-list; no HF/HN/citation components were recorded.",
+      "source_markdown": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers. The authors combine deterministic disproportionality screening, multidimensional evidence profiling, and two LLM agents to investigate drug–event signals in the FDA Adverse Event Reporting System (FAERS). The paper reports processing about 20.7 million FAERS reports and investigating 5,223 candidate signals across myeloma, leukemia, and lymphoma; 5,220 passed automated validation, and external evidence supported 41.3–43.5% of core drug–event associations. Caveat: FAERS is a spontaneous-reporting system: associations do not establish causation, incidence, or comparative risk. Automated validation and external evidence integration do not substitute for clinical or epidemiologic confirmation. Evidence: Collector score 0.25 from one cs.AI cross-list; no HF/HN/citation components were recorded.",
+      "refs": [
+        "2612.41316"
+      ]
+    },
+    {
+      "id": "08-beezy-dna-storage-strand-order",
       "kind": "paper",
       "title": "Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery",
-      "rank": 5,
+      "rank": 8,
       "url": "https://arxiv.org/abs/2612.40309",
       "arxiv_id": "2612.40309",
       "arxiv_version": "v1",
       "published": "2026-12-24T04:46:54Z",
-      "categories": ["cs.IR", "q-bio.GN"],
-      "authors": ["Guanjin Qu", "Tao Han", "Huaming Wu"],
-      "themes": ["DNA & genomics", "Bioinformatics & sequence analysis", "Quantitative methods"],
-      "abstract": "Beezy uses sequence features and short headers to reconstruct the order of DNA-storage strands while keeping a full position map digitally, reducing the need for long per-strand indices.",
-      "claimed_contribution": "The preprint reports complete image-file recovery at 7× sequencing depth in vitro and at 11× depth under 10% insertion/deletion/substitution errors in simulation; its 1-PB nucleotide-saving estimate is a calculation under stated strand-budget assumptions.",
-      "unique_caveat": "The tested payload is an image file, and the storage-scale advantage is calculated rather than demonstrated at petabyte scale; the paper notes primers and error-correction redundancy are excluded from that estimate.",
-      "refs": ["https://arxiv.org/abs/2612.40309"]
+      "categories": [
+        "cs.IR",
+        "q-bio.GN"
+      ],
+      "authors": [
+        "Guanjin Qu",
+        "Tao Han",
+        "Huaming Wu"
+      ],
+      "themes": [
+        "DNA & genomics",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "Beezy combines payload-sequence features, short headers, and digital position mapping to recover the order of DNA-storage strands without headers that grow with archive scale.",
+      "claimed_contribution": "The authors report simulation recovery under strand loss and sequence errors, plus in-vitro recovery of an image file at 7× sequencing depth; they calculate 45.45% fewer nucleotides than explicit indexing for a 1-PB design under a 48-nt strand budget, excluding primers and error-correction redundancy.",
+      "unique_caveat": "The large-scale storage result is a calculation, while the in-vitro demonstration is a proof of concept on an image file. Generalization to diverse data, larger physical archives, and realistic synthesis/sequencing error profiles remains unestablished.",
+      "evidence_for_ranking": "Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery. Beezy combines payload-sequence features, short headers, and digital position mapping to recover the order of DNA-storage strands without headers that grow with archive scale. The authors report simulation recovery under strand loss and sequence errors, plus in-vitro recovery of an image file at 7× sequencing depth; they calculate 45.45% fewer nucleotides than explicit indexing for a 1-PB design under a 48-nt strand budget, excluding primers and error-correction redundancy. Caveat: The large-scale storage result is a calculation, while the in-vitro demonstration is a proof of concept on an image file. Generalization to diverse data, larger physical archives, and realistic synthesis/sequencing error profiles remains unestablished. Evidence: Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "source_markdown": "Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery. Beezy combines payload-sequence features, short headers, and digital position mapping to recover the order of DNA-storage strands without headers that grow with archive scale. The authors report simulation recovery under strand loss and sequence errors, plus in-vitro recovery of an image file at 7× sequencing depth; they calculate 45.45% fewer nucleotides than explicit indexing for a 1-PB design under a 48-nt strand budget, excluding primers and error-correction redundancy. Caveat: The large-scale storage result is a calculation, while the in-vitro demonstration is a proof of concept on an image file. Generalization to diverse data, larger physical archives, and realistic synthesis/sequencing error profiles remains unestablished. Evidence: Collector score 0.25 from one q-bio.GN cross-list; no HF/HN/citation components were recorded.",
+      "refs": [
+        "2612.40309"
+      ]
     },
     {
-      "id": "06-task-dependent-costs-of-eye-hand-coordination-after-stroke-temporal-variability-and-reaching-accuracy",
+      "id": "09-autocatalytic-persistent-subspaces",
       "kind": "paper",
-      "title": "Task-dependent costs of eye-hand coordination after stroke: temporal variability and reaching accuracy",
-      "rank": 6,
-      "url": "https://arxiv.org/abs/2612.40081",
-      "arxiv_id": "2612.40081",
-      "arxiv_version": "v1",
-      "published": "2026-12-23T23:36:23Z",
-      "categories": ["q-bio.QM"],
-      "authors": ["Todd E. Hudson", "Mahya Beheshti", "Raivardhan Gadde", "Bethany Lum", "John-Ross Rizzo"],
-      "themes": ["Biomedical & translational medicine", "Quantitative methods"],
-      "abstract": "A small study compares eye–hand coordination tasks in eight controls and ten people with middle cerebral artery stroke, reporting greater timing variability and task-dependent effects on reaching.",
-      "claimed_contribution": "The preprint reports more variable relative timing in both stroke cohorts and increased reaching error in all five supported-reach participants during sequential execution; the reported association between error and initiation costs is exploratory.",
-      "unique_caveat": "The sample is small (10 stroke participants, with only five in the supported configuration), effects varied across individuals, and the authors do not establish prediction or causality.",
-      "refs": ["https://arxiv.org/abs/2612.40081"]
-    },
-    {
-      "id": "07-patient-ct-based-monte-carlo-generation-and-evaluation-of-paired-dose-and-local-cherenkov-data",
-      "kind": "paper",
-      "title": "Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data",
-      "rank": 7,
-      "url": "https://arxiv.org/abs/2612.40047",
-      "arxiv_id": "2612.40047",
-      "arxiv_version": "v1",
-      "published": "2026-12-23T22:35:28Z",
-      "categories": ["physics.med-ph"],
-      "authors": ["Xianghuan He", "Changyu Sun", "Yao Hao", "Robert P. Thomen", "Andy N. Wiles", "Gregory B. Biedermann", "Brian W. Pogue", "Rongxiao Zhang"],
-      "themes": ["Medical physics & imaging", "Biomedical & translational medicine", "Quantitative methods"],
-      "abstract": "Geant4 simulations on two patient CT-based stereotactic radiotherapy plans compare absorbed-dose distributions with local Cherenkov photon generation in heterogeneous anatomy.",
-      "claimed_contribution": "In simulations of two plans (prostate and lung), local Cherenkov production tracked dose more closely in soft tissue and bone than in aerated lung; the preprint identifies CT-derived air distribution as important to interpreting lung data.",
-      "unique_caveat": "This is a two-plan Monte Carlo study under stated optical-property assumptions, not an in-vivo validation or demonstration of clinical dose measurement.",
-      "refs": ["https://arxiv.org/abs/2612.40047"]
-    },
-    {
-      "id": "08-neuradon-a-three-stage-neural-operator-for-multi-geometry-sparse-view-ct-reconstruction",
-      "kind": "paper",
-      "title": "NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction",
-      "rank": 8,
-      "url": "https://arxiv.org/abs/2612.40511",
-      "arxiv_id": "2612.40511",
-      "arxiv_version": "v1",
-      "published": "2026-12-24T07:45:15Z",
-      "categories": ["eess.IV", "physics.med-ph"],
-      "authors": ["Hao Wang", "Song Hou", "Zhaoying Bian", "Jianhua Ma", "Dong Zeng"],
-      "themes": ["Medical physics & imaging", "Quantitative methods"],
-      "abstract": "NeuRadon learns geometry-conditioned projection and backprojection operators for two-dimensional sparse-view CT reconstruction across scan geometries.",
-      "claimed_contribution": "The preprint reports training on LDCT, LoDoPaB-CT and Mayo, and direct evaluation on an unseen DeepLesion scanning geometry without fine-tuning, with PSNR rising from 38.82 to 44.05 dB against the stated comparator.",
-      "unique_caveat": "These are reconstruction benchmark results; the abstract does not establish prospective clinical performance or diagnostic benefit.",
-      "refs": ["https://arxiv.org/abs/2612.40511"]
-    },
-    {
-      "id": "09-transverse-polarization-in-neuromodulation",
-      "kind": "paper",
-      "title": "Transverse polarization in neuromodulation",
+      "title": "Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks",
       "rank": 9,
-      "url": "https://arxiv.org/abs/2612.39977",
-      "arxiv_id": "2612.39977",
+      "url": "https://arxiv.org/abs/2612.41023",
+      "arxiv_id": "2612.41023",
       "arxiv_version": "v1",
-      "published": "2026-12-23T21:11:41Z",
-      "categories": ["physics.med-ph"],
-      "authors": ["Santiago Osorio Jurado", "Boshuo Wang", "Marom Bikson"],
-      "themes": ["Medical physics & imaging", "Quantitative methods", "Molecular & cell biology"],
-      "abstract": "The paper compares transverse-polarization and cable-equation formalisms with full three-dimensional solutions to identify conditions under which their predictions for electrically stimulated membrane polarization converge or diverge.",
-      "claimed_contribution": "The preprint presents a theoretical comparison for passive membranes, relating agreement between the formalisms to cell geometry, morphology and stimulation conditions.",
-      "unique_caveat": "The reported conclusions are analytical/model-based; the abstract does not report experimental or clinical validation of neuromodulation outcomes.",
-      "refs": ["https://arxiv.org/abs/2612.39977"]
+      "published": "2026-12-24T14:09:53Z",
+      "categories": [
+        "q-bio.MN"
+      ],
+      "authors": [
+        "Deza Amistas",
+        "Irma Lozada-Chávez",
+        "Richard Golnik",
+        "Christoph Flamm",
+        "Bashar Ibrahim",
+        "Peter Dittrich"
+      ],
+      "themes": [
+        "Quantitative methods",
+        "Molecular & cell biology"
+      ],
+      "abstract": "The authors define a persistent-subspace measure for chemical reaction-network complexity and analyze its relationship to autocatalytic cores and organizations under flow conditions.",
+      "claimed_contribution": "The paper reports that non-trivial persistent subspaces are stoichiometrically autocatalytic and examines abstract and known networks, including a model of prebiotic adenine synthesis in which HCN and formamidine produce at most second-order persistent subspaces through three ammonia-activated autocatalytic cores.",
+      "unique_caveat": "The findings are mathematical analyses of reaction-network models, not experimental demonstrations of prebiotic synthesis or measured biochemical dynamics.",
+      "evidence_for_ranking": "Collector score 0.00 with no score components or external attention signals recorded. Included for direct molecular-network relevance, not because zero implies low importance.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks. The authors define a persistent-subspace measure for chemical reaction-network complexity and analyze its relationship to autocatalytic cores and organizations under flow conditions. The paper reports that non-trivial persistent subspaces are stoichiometrically autocatalytic and examines abstract and known networks, including a model of prebiotic adenine synthesis in which HCN and formamidine produce at most second-order persistent subspaces through three ammonia-activated autocatalytic cores. Caveat: The findings are mathematical analyses of reaction-network models, not experimental demonstrations of prebiotic synthesis or measured biochemical dynamics. Evidence: Collector score 0.00 with no score components or external attention signals recorded. Included for direct molecular-network relevance, not because zero implies low importance.",
+      "source_markdown": "Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks. The authors define a persistent-subspace measure for chemical reaction-network complexity and analyze its relationship to autocatalytic cores and organizations under flow conditions. The paper reports that non-trivial persistent subspaces are stoichiometrically autocatalytic and examines abstract and known networks, including a model of prebiotic adenine synthesis in which HCN and formamidine produce at most second-order persistent subspaces through three ammonia-activated autocatalytic cores. Caveat: The findings are mathematical analyses of reaction-network models, not experimental demonstrations of prebiotic synthesis or measured biochemical dynamics. Evidence: Collector score 0.00 with no score components or external attention signals recorded. Included for direct molecular-network relevance, not because zero implies low importance.",
+      "refs": [
+        "2612.41023"
+      ]
+    },
+    {
+      "id": "10-stochastic-radiation-track-proximity",
+      "kind": "paper",
+      "title": "Stochastic analysis of spatio-temporal proximity in particle beams at ultra-high dose rate irradiation and interplay with radiation chemistry scales",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.40823",
+      "arxiv_id": "2612.40823",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T11:35:14Z",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "authors": [
+        "Lorenzo Castelli",
+        "Daniele Micheletti",
+        "Igor Bodrenko",
+        "Daria Boscolo",
+        "Emanuele Scifoni",
+        "Valentina Tozzini"
+      ],
+      "themes": [
+        "Medical physics & imaging",
+        "Quantitative methods"
+      ],
+      "abstract": "The study models when particle tracks from ultra-high-dose-rate irradiation overlap in space and time, combining a stochastic delivery model with radiation-chemistry simulations in a cell-like medium.",
+      "claimed_contribution": "The authors derive track-neighbour and isolation statistics and report simulated chemical-stage overlap patterns across electrons, protons, helium, and carbon ions; they conclude that proximity is necessary but not sufficient for intertrack chemistry.",
+      "unique_caveat": "The work is model-based, and the authors state that the biological medium remains poorly characterized; it does not directly establish a biological FLASH effect or patient outcome.",
+      "evidence_for_ranking": "Collector score 0.00 with no score components or external attention signals recorded. Included for biomedical radiation-chemistry relevance, not as a popularity claim.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-25",
+      "content": "Stochastic analysis of spatio-temporal proximity in particle beams at ultra-high dose rate irradiation and interplay with radiation chemistry scales. The study models when particle tracks from ultra-high-dose-rate irradiation overlap in space and time, combining a stochastic delivery model with radiation-chemistry simulations in a cell-like medium. The authors derive track-neighbour and isolation statistics and report simulated chemical-stage overlap patterns across electrons, protons, helium, and carbon ions; they conclude that proximity is necessary but not sufficient for intertrack chemistry. Caveat: The work is model-based, and the authors state that the biological medium remains poorly characterized; it does not directly establish a biological FLASH effect or patient outcome. Evidence: Collector score 0.00 with no score components or external attention signals recorded. Included for biomedical radiation-chemistry relevance, not as a popularity claim.",
+      "source_markdown": "Stochastic analysis of spatio-temporal proximity in particle beams at ultra-high dose rate irradiation and interplay with radiation chemistry scales. The study models when particle tracks from ultra-high-dose-rate irradiation overlap in space and time, combining a stochastic delivery model with radiation-chemistry simulations in a cell-like medium. The authors derive track-neighbour and isolation statistics and report simulated chemical-stage overlap patterns across electrons, protons, helium, and carbon ions; they conclude that proximity is necessary but not sufficient for intertrack chemistry. Caveat: The work is model-based, and the authors state that the biological medium remains poorly characterized; it does not directly establish a biological FLASH effect or patient outcome. Evidence: Collector score 0.00 with no score components or external attention signals recorded. Included for biomedical radiation-chemistry relevance, not as a popularity claim.",
+      "refs": [
+        "2612.40823"
+      ]
     },
     {
       "id": "80-trending-research-themes",
@@ -182,7 +385,20 @@
       "title": "Trending Research Themes",
       "rank": null,
       "url": "",
-      "content": "Single-cell data interpretation recurs across atlas confounding (ENRL), morphology-aware labels from expression data (image-oriented supervision) and research workflows on spatial-omics datasets (CellScientist); these papers address distinct issues. Biomedical measurement and reconstruction appear in two different imaging problems: Cherenkov dose–light correspondence and sparse-view CT geometry transfer in NeuRadon. The remaining work is diverse, including DNA storage and theoretical catalysis and membrane-polarization papers; this small pool does not establish a broader field shift."
+      "content": "The strongest recurring cluster is computational interpretation of biological measurements. ENRL addresses cohort and processing shifts in human atlases; image-oriented supervision links histology to deconvolved cell proportions; CellScientist tries to make analysis plans and claims traceable; and Metalign-on-Steroids targets the throughput bottleneck in metagenomic profiling. These are distinct contributions, not independent validation of a single framework.\n\nA second thread is explicit boundaries between models and biological validation. The growth-coupling metabolomics paper finds a limited coherence signal but rejects a stronger validation claim; dynamic catalysis and chemical-flow-network complexity are theoretical; and the radiation-track paper simulates chemistry in a cell-like medium. Their evidence types differ and should not be conflated. Beezy is the sole DNA-storage architecture in this selected set, with an in-vitro proof of concept plus simulations and scale calculations. The FAERS paper applies computational agents to safety-signal review, not causal clinical inference.",
+      "source_markdown": "The strongest recurring cluster is computational interpretation of biological measurements. ENRL addresses cohort and processing shifts in human atlases; image-oriented supervision links histology to deconvolved cell proportions; CellScientist tries to make analysis plans and claims traceable; and Metalign-on-Steroids targets the throughput bottleneck in metagenomic profiling. These are distinct contributions, not independent validation of a single framework.\n\nA second thread is explicit boundaries between models and biological validation. The growth-coupling metabolomics paper finds a limited coherence signal but rejects a stronger validation claim; dynamic catalysis and chemical-flow-network complexity are theoretical; and the radiation-track paper simulates chemistry in a cell-like medium. Their evidence types differ and should not be conflated. Beezy is the sole DNA-storage architecture in this selected set, with an in-vitro proof of concept plus simulations and scale calculations. The FAERS paper applies computational agents to safety-signal review, not causal clinical inference.",
+      "refs": [
+        "2612.40173",
+        "2612.40985",
+        "2612.40632",
+        "2612.41242",
+        "2612.39806",
+        "2612.39970",
+        "2612.41316",
+        "2612.40309",
+        "2612.41023",
+        "2612.40823"
+      ]
     },
     {
       "id": "81-open-problems-and-research-directions",
@@ -190,7 +406,16 @@
       "title": "Open Problems and Research Directions",
       "rank": null,
       "url": "",
-      "content": "Validate atlas and pathology methods on held-out institutions and against matched controls or expert cell annotations; test catalytic predictions with assays that vary conformational switching and energy supply, and DNA storage with larger synthesis/sequencing runs and controlled error profiles; broaden imaging evaluations across scanner geometries, patient plans and measured tissue optical properties; replicate stroke effects in larger prespecified cohorts and compare polarization models with realistic neuronal morphologies and measurements. These are follow-up proposals, not clinical advice."
+      "content": "1. Validate atlas controls prospectively. ENRL’s authors identify residual disease-analysis false discoveries and propose a powered lung-tissue study with paired tumor/adjacent tissue, healthy donors, and chronic-inflammation controls. A follow-up should preregister the estimands and compare ENRL against matched local controls using orthogonal spatial or protein measurements; this tests, rather than presumes, transfer beyond retrospective cohorts.\n\n2. Separate metabolite co-response from production. The single-deletion study cannot validate multi-deletion production predictions. Construct a stratified subset of predicted multi-gene deletion strains, measure growth and target-metabolite flux with isotope tracing, and compare observed combinations with both additive predictions and the paper’s coherence ranking. Include negative strategies matched on deletion-set size and subsystem.\n\n3. Establish independent histology ground truth. The image-supervision paper’s authors call for cell-level expert annotation. Test on a held-out, patient-level cohort with blinded pathologist labels, report uncertainty and calibration by tissue/cell class, and compare the deconvolution-derived labels with spatial molecular measurements.\n\n4. Stress-test computational claims across settings. For Metalign, vary hardware, reference composition, read depth, and taxonomic novelty; for CellScientist, use multiple independent domain experts and factual claim checks; for FAERS, assess reproducibility across reporting periods and compare investigated associations with independent epidemiologic evidence. These proposals are grounded in the reported benchmark and evaluation limits, not clinical recommendations.",
+      "source_markdown": "1. Validate atlas controls prospectively. ENRL’s authors identify residual disease-analysis false discoveries and propose a powered lung-tissue study with paired tumor/adjacent tissue, healthy donors, and chronic-inflammation controls. A follow-up should preregister the estimands and compare ENRL against matched local controls using orthogonal spatial or protein measurements; this tests, rather than presumes, transfer beyond retrospective cohorts.\n\n2. Separate metabolite co-response from production. The single-deletion study cannot validate multi-deletion production predictions. Construct a stratified subset of predicted multi-gene deletion strains, measure growth and target-metabolite flux with isotope tracing, and compare observed combinations with both additive predictions and the paper’s coherence ranking. Include negative strategies matched on deletion-set size and subsystem.\n\n3. Establish independent histology ground truth. The image-supervision paper’s authors call for cell-level expert annotation. Test on a held-out, patient-level cohort with blinded pathologist labels, report uncertainty and calibration by tissue/cell class, and compare the deconvolution-derived labels with spatial molecular measurements.\n\n4. Stress-test computational claims across settings. For Metalign, vary hardware, reference composition, read depth, and taxonomic novelty; for CellScientist, use multiple independent domain experts and factual claim checks; for FAERS, assess reproducibility across reporting periods and compare investigated associations with independent epidemiologic evidence. These proposals are grounded in the reported benchmark and evaluation limits, not clinical recommendations.",
+      "refs": [
+        "2612.40173",
+        "2612.40985",
+        "2612.40632",
+        "2612.41242",
+        "2612.39806",
+        "2612.39970"
+      ]
     },
     {
       "id": "90-takeaway",
@@ -198,7 +423,20 @@
       "title": "Takeaway",
       "rank": null,
       "url": "",
-      "content": "Today's pool includes methods for single-cell inference, computational pathology and biomedical imaging, but the attention signals are too sparse to support a popularity claim. Most results are computational, theoretical or small-sample; Beezy reports an in-vitro recovery test, not large-scale storage performance."
+      "content": "The set is notable for methods that make biological data analysis more scalable or more explicit about controls, but this batch has no measured external-attention leaders: every candidate’s collector score is driven only by cross-list breadth, if at all. The most consequential evidence boundary is that impressive computational or retrospective results do not equal experimental or clinical validation. Prioritize prospective, independent validation where the papers themselves identify gaps.",
+      "source_markdown": "The set is notable for methods that make biological data analysis more scalable or more explicit about controls, but this batch has no measured external-attention leaders: every candidate’s collector score is driven only by cross-list breadth, if at all. The most consequential evidence boundary is that impressive computational or retrospective results do not equal experimental or clinical validation. Prioritize prospective, independent validation where the papers themselves identify gaps.",
+      "refs": [
+        "2612.40173",
+        "2612.40985",
+        "2612.40632",
+        "2612.41242",
+        "2612.39806",
+        "2612.39970",
+        "2612.41316",
+        "2612.40309",
+        "2612.41023",
+        "2612.40823"
+      ]
     }
   ]
 }

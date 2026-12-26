@@ -1,0 +1,514 @@
+{
+  "schema": "arxiv-trending-bio-report/v1",
+  "category": "bio",
+  "window": "weekly",
+  "date": "2026-12-24",
+  "title": "arXiv biology & biomedicine weekly report — 2026-12-25 announcement",
+  "source_report": "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.md",
+  "entry_count": 12,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart. This is an inferred, evidence-ranked selection from a narrow arXiv corpus; arXiv biomedical coverage is incomplete, with much clinical and experimental biology preprinting on bioRxiv, medRxiv, and elsewhere.",
+  "date_range": {
+    "start": "2026-12-17T19:00:00Z",
+    "end": "2026-12-24T19:00:00Z"
+  },
+  "announcement_batch": {
+    "announced": "2026-12-25T01:00:00Z",
+    "date": "2026-12-25"
+  },
+  "snapshot_at": "2026-12-26T02:13:45Z",
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Weekly biology and biomedicine: 2026-12-25 announcement",
+      "rank": 0,
+      "url": null,
+      "summary": "12 papers in the weekly candidate window, led by methods for protein representations, genomic/biomolecular modeling, and biomedical measurement. Spoken agenda: start with a tractography result that dominates the available citation signal, then compare protein and chemistry tools with RNA, imaging, and DNA-storage methods. arXiv has no official trending chart; this is an inferred, evidence-ranked selection from a narrow arXiv corpus, which omits much experimental and clinical preprint activity published on bioRxiv, medRxiv, and elsewhere."
+    },
+    {
+      "id": "01-reinforcement-tractography-a-hybrid-approach-for-rob",
+      "kind": "paper",
+      "title": "Reinforcement Tractography: a Hybrid Approach for Robust Segmentation of Complex Fiber Bundles",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.32600",
+      "arxiv_id": "2612.32600",
+      "arxiv_version": "v1",
+      "published": "2026-12-19T21:42:24Z",
+      "categories": [
+        "cs.CV",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Ryan P. Cabeen",
+        "Arthur W. Toga"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors combine probabilistic pathway exploration with deterministic streamline tracking and conditional-random-field compartment assignment, evaluating against a realistic phantom and 88 Human Connectome Project test–retest scans.",
+      "claimed_contribution": "Authors report higher phantom accuracy and better topographic organization and scan–rescan reliability than the tested deterministic and probabilistic baselines.",
+      "unique_caveat": "The paper assumes one optimal fiber compartment per voxel and explicitly notes that broader comparison with other tractography algorithms is needed; this is a method evaluation, not clinical evidence.",
+      "evidence_for_ranking": "Signal score 5.380 (citation component 5.130; cross-list component 0.250); Semantic Scholar recorded 12 total citations and 0 influential citations, cross-list breadth 1. Citation velocity at the 2026-12-26 02:13:45Z signal snapshot was 1.939 citations/day (12 divided by 6.188 days); this is a current-total/age proxy, not citations gained during this week. No HF or HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.32600",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json"
+      ]
+    },
+    {
+      "id": "02-beyond-the-update-boundary-explanation-reproducibili",
+      "kind": "paper",
+      "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.38057",
+      "arxiv_id": "2612.38057",
+      "arxiv_version": "v1",
+      "published": "2026-12-19T19:53:45Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Fatema Ferdous Tamanna",
+        "K. M. Merajul Arefin",
+        "Md Abdul Masud"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Quantitative methods"
+      ],
+      "abstract": "On an audited MIMIC-IV ICU cohort spanning three eras, the authors compare seed-to-seed Integrated Gradients attribution stability for bounded and fully fine-tuned updates of a two-stream clinical model.",
+      "claimed_contribution": "The authors report that attribution agreement can fall sharply as learning rate rises while AUROC changes little, and that freezing an encoder alone does not preserve its explanations; their MIMIC-IV analysis covers 2,124 vasopressor and 2,044 intubation incident stays in the final-era evaluation cohorts.",
+      "unique_caveat": "This is a retrospective, single-database model analysis, not evidence that explanations are clinically correct or that a model improves patient care; the authors call for external validation such as eICU.",
+      "evidence_for_ranking": "Signal score 1.886 (citations 1.386; cross-lists 0.500); Semantic Scholar total citations 1, influential citations 0, cross-list breadth 2. Age-normalized citation velocity was 0.160/day at the signal snapshot. The arXiv page records acceptance to the AAAI 2027 AI4TS workshop (non-archival); no HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.38057",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json"
+      ]
+    },
+    {
+      "id": "03-alphasurf-on-the-fly-surface-computations-for-protei",
+      "kind": "paper",
+      "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.37254",
+      "arxiv_id": "2612.37254",
+      "arxiv_version": "v1",
+      "published": "2026-12-22T15:13:33Z",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "authors": [
+        "Victor Gertner",
+        "Frédéric Cazals",
+        "Vincent Mallet"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "AlphaSurf uses a proxy surface derived from the boundary of an alpha-complex to avoid costly protein-surface triangulation while retaining useful geometry for learning.",
+      "claimed_contribution": "The authors report surface generation in about 27 ms at roughly 1,300 vertices, competitive benchmark performance, and faster on-the-fly processing that enables data augmentation and learning from molecular-dynamics frames.",
+      "unique_caveat": "The evidence is computational and benchmark-based; it does not demonstrate experimentally improved protein design or binding. The paper notes that spectral preprocessing remains a bottleneck.",
+      "evidence_for_ranking": "Signal score 1.386, entirely its citation component; Semantic Scholar recorded 1 total citation, 0 influential citations, and 0 cross-lists. Age-normalized citation velocity was 0.289/day at the signal snapshot. No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.37254",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json"
+      ]
+    },
+    {
+      "id": "04-0-empirical-laws-guide-atomistic-modeling-at-scale",
+      "kind": "paper",
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.35451",
+      "arxiv_id": "2612.35451",
+      "arxiv_version": "v1",
+      "published": "2026-12-21T18:44:42Z",
+      "categories": [
+        "cs.LG",
+        "cond-mat.mtrl-sci",
+        "physics.chem-ph",
+        "physics.comp-ph",
+        "q-bio.BM"
+      ],
+      "authors": [
+        "Eric Qu",
+        "Tobias Kreiman",
+        "Kelvin Lee",
+        "Atul Thakur",
+        "Yutong Bai",
+        "Aditi S. Krishnapriyan"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Quantitative methods"
+      ],
+      "abstract": "The authors introduce a graph-free atomistic model and empirical scaling rules for allocating data, model size, and compute across chemistry tasks.",
+      "claimed_contribution": "Authors report one set of weights evaluated across molecules, catalysts, and materials, with distillation and rapid fine-tuning as routes to scale.",
+      "unique_caveat": "The reported results are model evaluations and computational demonstrations, not experimental confirmation of new biochemical findings; the biomedical relevance is molecular/atomistic rather than clinical.",
+      "evidence_for_ranking": "Signal score 1.000, all from cross-list breadth 4; Semantic Scholar citations 0 and influential citations 0. No HF/HN item-level signal was attached. A zero citation count here means no recorded citation attention, not lack of merit.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.35451",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json"
+      ]
+    },
+    {
+      "id": "05-dynamic-catalysis-is-the-opposite-of-kinetic-proofre",
+      "kind": "paper",
+      "title": "Dynamic catalysis is the opposite of kinetic proofreading",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.39970",
+      "arxiv_id": "2612.39970",
+      "arxiv_version": "v1",
+      "published": "2026-12-23T21:05:15Z",
+      "categories": [
+        "q-bio.MN",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "physics.chem-ph"
+      ],
+      "authors": [
+        "James B Wang",
+        "Akshit Goyal",
+        "Avi I. Flamholz"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Quantitative methods"
+      ],
+      "abstract": "A stochastic model proposes that uncoordinated catalyst conformational changes can raise turnover using biochemical energy, with a speed–dissipation trade-off but no improvement beyond equilibrium selectivity limits.",
+      "claimed_contribution": "The authors' model predicts turnover enhancement from stochastic conformational switching, paid for by futile-cycle dissipation, and distinguishes this from kinetic proofreading's energy–selectivity relation.",
+      "unique_caveat": "This is a theoretical model; the proposed mechanism and its quantitative predictions need biochemical or catalytic experiments.",
+      "evidence_for_ranking": "Signal score 0.750, all from cross-list breadth 3; Semantic Scholar citations 0 and influential citations 0. No HF/HN item-level signal was attached; the zero score/citation signal is not evidence of low scientific value.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.39970",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-26.rollup.json"
+      ]
+    },
+    {
+      "id": "06-tau2braak-mri-free-tau-pet-braak-staging-via-discret",
+      "kind": "paper",
+      "title": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
+      "rank": 6,
+      "url": "https://arxiv.org/abs/2612.38638",
+      "arxiv_id": "2612.38638",
+      "arxiv_version": "v1",
+      "published": "2026-12-23T09:06:13Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "physics.med-ph"
+      ],
+      "authors": [
+        "Saurav Dosi",
+        "Wanbin Tan",
+        "Hassan Rivaz",
+        "Gloria Chiang",
+        "Amir H. Goldan"
+      ],
+      "themes": [
+        "Biomedical & translational medicine",
+        "Medical physics & imaging"
+      ],
+      "abstract": "Tau2Braak predicts ordinal Braak stage from a single tau-PET scan by sampling plausible anatomy and averaging stage predictions, with disagreement used to flag cases for MRI review.",
+      "claimed_contribution": "The authors report 84.9% seven-stage and 89.6% four-class accuracy on 167 scans from two sites with five-fold cross-validation, plus no-retraining evaluations on ADNI4 and NACC.",
+      "unique_caveat": "Retrospective image-set results do not establish clinical readiness; cohort size, tracer and site mix, and independent prospective validation remain important boundaries.",
+      "evidence_for_ranking": "Signal score 0.500 from cross-list breadth 2; Semantic Scholar citations 0 and influential citations 0. This paper appeared in the 2026-12-24 daily edition at rank 3 (rollup appearances: 1). No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.38638",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-26.rollup.json"
+      ]
+    },
+    {
+      "id": "07-post-hoc-detection-of-ai-generated-proteins-from-seq",
+      "kind": "paper",
+      "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "rank": 7,
+      "url": "https://arxiv.org/abs/2612.38435",
+      "arxiv_id": "2612.38435",
+      "arxiv_version": "v1",
+      "published": "2026-12-23T06:46:41Z",
+      "categories": [
+        "q-bio.BM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Jonathan R. Ouyang"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "ALIBI is an ensemble classifier intended to identify AI-generated protein sequences without requiring generator-side watermarking.",
+      "claimed_contribution": "The author reports high detection rates at specified false-positive thresholds on held-out sequences from several design models, plus tests on other model families and designed PDB entries.",
+      "unique_caveat": "These are sequence-benchmark results, not validation of a deployed biosecurity screen; changing generators, sequence distributions, or adversarial strategies could alter false-positive and detection rates.",
+      "evidence_for_ranking": "Signal score 0.500 from cross-list breadth 2; Semantic Scholar citations 0 and influential citations 0. It appeared in the 2026-12-24 daily edition at rank 1 (rollup appearances: 1). No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.38435",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-26.rollup.json"
+      ]
+    },
+    {
+      "id": "08-oligobench-benchmarking-foundation-models-for-biolog",
+      "kind": "paper",
+      "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
+      "rank": 8,
+      "url": "https://arxiv.org/abs/2612.36282",
+      "arxiv_id": "2612.36282",
+      "arxiv_version": "v1",
+      "published": "2026-12-22T05:01:23Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Pedram Hosseini",
+        "Alexander J. Kral",
+        "Poorya Hosseini"
+      ],
+      "themes": [
+        "RNA & transcriptomics",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "OligoBench tests whether general-purpose foundation models can derive useful target-transcript features for predicting ASO and siRNA activity without receiving binding sites or activity labels.",
+      "claimed_contribution": "Across four ASO/siRNA activity datasets, the authors report that model-derived target-context features improve fixed downstream predictors over oligonucleotide-only baselines.",
+      "unique_caveat": "This is a feature-discovery benchmark, not a wet-lab test of newly designed oligonucleotides or a clinical efficacy study; performance may depend on dataset composition and the fixed predictors.",
+      "evidence_for_ranking": "Signal score 0.500 from cross-list breadth 2; Semantic Scholar citations 0 and influential citations 0. It appeared in the 2026-12-23 daily edition at rank 1 (rollup appearances: 1). No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.36282",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-26.rollup.json"
+      ]
+    },
+    {
+      "id": "09-non-parametric-diffusion-models-for-proteins",
+      "kind": "paper",
+      "title": "Non-parametric diffusion models for proteins",
+      "rank": 9,
+      "url": "https://arxiv.org/abs/2612.37480",
+      "arxiv_id": "2612.37480",
+      "arxiv_version": "v1",
+      "published": "2026-12-22T17:00:00Z",
+      "categories": [
+        "cs.LG",
+        "q-bio.BM",
+        "stat.ML"
+      ],
+      "authors": [
+        "Wujie Wang",
+        "Junhao Xiong",
+        "Liam Bai",
+        "Rian Kormos",
+        "John Ingraham",
+        "Gevorg Grigoryan"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "OracleDiff builds protein structures by retrieving and averaging local fragments from known structures during diffusion, avoiding neural-network training for the denoiser.",
+      "claimed_contribution": "Authors report CPU-scale backbone sampling and extensions to motif scaffolding, unseen topologies, and all-atom sequence/side-chain design without retraining.",
+      "unique_caveat": "Novelty, designability, and structural plausibility are computational claims; experimental folding, stability, and function are not established by the abstract's reported evaluations.",
+      "evidence_for_ranking": "Signal score 0.500 from cross-list breadth 2; Semantic Scholar citations 0 and influential citations 0. No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.37480",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json"
+      ]
+    },
+    {
+      "id": "10-towards-image-oriented-supervision-via-gene-expressi",
+      "kind": "paper",
+      "title": "Towards Image-Oriented Supervision via Gene Expression Deconvolution",
+      "rank": 10,
+      "url": "https://arxiv.org/abs/2612.40632",
+      "arxiv_id": "2612.40632",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T09:07:21Z",
+      "categories": [
+        "cs.CV",
+        "q-bio.GN",
+        "q-bio.TO"
+      ],
+      "authors": [
+        "Emanuele Carelli",
+        "Kazuya Nishimura",
+        "Hajime Nagahara"
+      ],
+      "themes": [
+        "Omics & single-cell methods",
+        "Biomedical & translational medicine"
+      ],
+      "abstract": "The method uses spatial-transcriptomics and single-cell RNA-seq deconvolution as weak supervision to estimate cell-type proportions from H&E image patches.",
+      "claimed_contribution": "The authors report improved performance over adapted baselines on three public datasets using visually coherent gene-to-image categories, consistency regularization, and a proportion-aware ensemble.",
+      "unique_caveat": "The training targets are inferred proportions rather than direct cell-level ground truth; performance depends on the deconvolution and tissue-label assumptions.",
+      "evidence_for_ranking": "Signal score 0.500 from cross-list breadth 2; Semantic Scholar citations 0 and influential citations 0. It appeared in the 2026-12-25 daily edition at rank 2 (rollup appearances: 1). No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.40632",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-26.rollup.json"
+      ]
+    },
+    {
+      "id": "11-a-four-branch-contrastive-learning-framework-for-met",
+      "kind": "paper",
+      "title": "A four-branch contrastive learning framework for metabolite identification from tandem mass spectra",
+      "rank": 11,
+      "url": "https://arxiv.org/abs/2612.30890",
+      "arxiv_id": "2612.30890",
+      "arxiv_version": "v1",
+      "published": "2026-12-18T14:46:36Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Manuel Ruiz-Botella",
+        "Jordi Capellades",
+        "Roger Giné",
+        "Oscar Yanes",
+        "Marta Sales-Pardo",
+        "Roger Guimerà"
+      ],
+      "themes": [
+        "Biochemistry & proteins",
+        "Bioinformatics & sequence analysis"
+      ],
+      "abstract": "QuadCoMS jointly aligns four molecular and tandem-mass-spectrum representations to retrieve metabolite structures from spectra.",
+      "claimed_contribution": "On the held-out MassSpecGym formula-constrained benchmark, authors report Recall@1 25.9%, Recall@5 53.8%, and Recall@20 78.4%, and a data-driven peak vocabulary that does not require precursor formula annotations.",
+      "unique_caveat": "Benchmark retrieval metrics do not by themselves establish metabolite identity in untargeted biological samples; orthogonal standards or experimental confirmation remain important.",
+      "evidence_for_ranking": "Signal score 0.500 from cross-list breadth 2; Semantic Scholar citations 0 and influential citations 0. No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.30890",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json"
+      ]
+    },
+    {
+      "id": "12-beezy-a-hybrid-dna-storage-architecture-for-strand-o",
+      "kind": "paper",
+      "title": "Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery",
+      "rank": 12,
+      "url": "https://arxiv.org/abs/2612.40309",
+      "arxiv_id": "2612.40309",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T04:46:54Z",
+      "categories": [
+        "cs.IR",
+        "q-bio.GN"
+      ],
+      "authors": [
+        "Guanjin Qu",
+        "Tao Han",
+        "Huaming Wu"
+      ],
+      "themes": [
+        "DNA & genomics",
+        "Quantitative methods"
+      ],
+      "abstract": "Beezy combines sequence payload features, short headers, and a digital position map to recover the ordering of DNA-storage strands.",
+      "claimed_contribution": "Authors report full recovery of an image file in vitro at 7× sequencing depth and in simulation at 11× depth with 10% combined insertion/deletion/substitution errors; their 45.45% nucleotide-saving estimate is a calculation for a 48-nt strand budget.",
+      "unique_caveat": "The in-vitro demonstration is a limited file-recovery test, and the storage-efficiency calculation excludes primers and error-correction redundancy.",
+      "evidence_for_ranking": "Signal score 0.250 from cross-list breadth 1; Semantic Scholar citations 0 and influential citations 0. It appeared in the 2026-12-25 daily edition at rank 5 (rollup appearances: 1). No HF/HN item-level signal was attached.",
+      "announcement_type": "new submission",
+      "announcement_date": "2026-12-25",
+      "refs": [
+        "https://arxiv.org/abs/2612.40309",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-24.signals.json",
+        "/home/yizhuan/.research/bio/weekly/arxiv-trending-bio-weekly-2026-12-26.rollup.json"
+      ]
+    },
+    {
+      "id": "80-trending-research-themes",
+      "kind": "themes",
+      "title": "Trending Research Themes",
+      "rank": 0,
+      "url": null,
+      "summary": "- **Protein representation and generation are being optimized for data and compute efficiency.** AlphaSurf targets surface-construction cost; OracleDiff replaces a trained denoiser with fragment retrieval; χ₀ targets scaling of atomistic models. ALIBI addresses provenance screening for designed sequences. All are computational contributions; the papers do not collectively establish experimental protein function or a general shift toward one design paradigm.\n- **Biology-aware inference is moving across modalities.** OligoBench evaluates transcript-context feature discovery for oligonucleotides; image-oriented supervision maps molecular cell-type proportions onto H&E patches; QuadCoMS aligns spectra and molecular structure. Their evidence is benchmark-based, and the labels/tasks differ, so these are parallel method directions rather than independent validation of one approach.\n- **Reliability and measurement boundaries remain central in biomedical ML.** Reinforcement Tractography evaluates fiber-bundle accuracy and repeatability; Beyond the Update Boundary measures seed sensitivity in clinical explanations; Tau2Braak tests PET-only staging against expert labels and other cohorts. They study different data and endpoints, and none establishes clinical utility.\n- **Molecular mechanisms and storage offer smaller, distinct signals.** Dynamic catalysis proposes a testable stochastic mechanism without biochemical validation; Beezy combines simulated error tolerance with an in-vitro DNA-storage demonstration. They do not support a broader field-wide trend by themselves.",
+      "refs": [
+        "https://arxiv.org/abs/2612.32600",
+        "https://arxiv.org/abs/2612.38057",
+        "https://arxiv.org/abs/2612.37254",
+        "https://arxiv.org/abs/2612.35451",
+        "https://arxiv.org/abs/2612.39970",
+        "https://arxiv.org/abs/2612.38638",
+        "https://arxiv.org/abs/2612.38435",
+        "https://arxiv.org/abs/2612.36282",
+        "https://arxiv.org/abs/2612.37480",
+        "https://arxiv.org/abs/2612.40632",
+        "https://arxiv.org/abs/2612.30890",
+        "https://arxiv.org/abs/2612.40309"
+      ]
+    },
+    {
+      "id": "81-open-problems-and-research-directions",
+      "kind": "opportunities",
+      "title": "Open Problems and Research Directions",
+      "rank": 0,
+      "url": null,
+      "summary": "- **Test generality beyond the evaluated setting.** For Reinforcement Tractography, compare additional probabilistic and deterministic algorithms and acquisition protocols, as the authors caution; for Tau2Braak, evaluate prospectively across sites, tracers, and scanners with prespecified abstention/MRI-referral rules.\n- **Connect computational protein results to biological outcomes.** For AlphaSurf and OracleDiff, assess whether speed gains preserve performance on independent protein–protein interaction, binding, and design tasks, then validate selected designs with structural and functional assays. For ALIBI, test held-out and adaptively generated sequences, calibration at operationally low false-positive rates, and robustness to sequence distribution shifts.\n- **Validate data-derived features and supervision against independent measurements.** For OligoBench, test model-generated features on prospective oligonucleotide assays and new target transcripts; for image-oriented supervision, compare inferred proportions with matched pathology annotations or orthogonal spatial assays across tissues and laboratories; for QuadCoMS, confirm candidate metabolites with standards or orthogonal analytical methods.\n- **Probe the modeled mechanisms directly.** For dynamic catalysis, measure turnover and energy dissipation under controlled conformational switching in a biochemical or catalytic system, and test whether increased speed trades off against selectivity as predicted.",
+      "refs": [
+        "https://arxiv.org/abs/2612.32600",
+        "https://arxiv.org/abs/2612.38057",
+        "https://arxiv.org/abs/2612.37254",
+        "https://arxiv.org/abs/2612.35451",
+        "https://arxiv.org/abs/2612.39970",
+        "https://arxiv.org/abs/2612.38638",
+        "https://arxiv.org/abs/2612.38435",
+        "https://arxiv.org/abs/2612.36282",
+        "https://arxiv.org/abs/2612.37480",
+        "https://arxiv.org/abs/2612.40632",
+        "https://arxiv.org/abs/2612.30890",
+        "https://arxiv.org/abs/2612.40309"
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "rank": 0,
+      "url": null,
+      "summary": "The strongest measurable attention signal is an unusually high Semantic Scholar citation total for the tractography paper, but overall external-attention coverage is thin. The more defensible weekly picture is a set of technically varied methods—protein geometry and generation, biological feature learning, and imaging/model reliability—with validation boundaries that remain substantial. Zero or sparse signal scores should be read as missing attention evidence, not as evidence of low importance."
+    }
+  ]
+}

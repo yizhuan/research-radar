@@ -1,0 +1,477 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "weekly",
+  "date": "2026-12-26",
+  "title": "arXiv Giant Watch - Weekly - 2026-12-26",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/weekly/arxiv-giant-watch-summary-weekly-2026-12-26.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "This week's notable verified-organization papers span agentic evaluation, mechanistic safety, and efficient model training, with several results showing that current agents still struggle on complete, multi-step requirements."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "arxiv_id": "2612.39766",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song",
+        "Junwen Miao",
+        "Tianlin Qu",
+        "Xinyang Bai",
+        "Yuxuan Wu",
+        "Jiarong Liang",
+        "Songcheng Cai",
+        "Qiulin Shang",
+        "Qiqi Lin",
+        "Rui-Jie Zhu",
+        "Cong Wei",
+        "Ruoxi Ning",
+        "Ziyang Wu",
+        "Yubo Wang",
+        "Cheng Luo",
+        "Haowen Xue",
+        "Yanfu Chen",
+        "Yulin Qiu",
+        "Liya Zhu",
+        "Zonglin Wu",
+        "Yipeng Zhu",
+        "Xinrui Qin",
+        "Xiangchao Chen",
+        "Zelin Zhao",
+        "Zining Huang",
+        "Yueyang Wang",
+        "Zehao Jin",
+        "Wenlong Deng",
+        "Jingyuan Zhang",
+        "Mingyang Gao",
+        "Jingzhe Ding",
+        "Xingwei Qu",
+        "Jiajun Shi",
+        "Keming Wu",
+        "Ziyan Jiang",
+        "Weicheng Gu",
+        "Xian Wu",
+        "Xueguang Ma",
+        "Wentao Ma",
+        "Yi Lu",
+        "Yuyu Zhang",
+        "Jimmy Lin",
+        "Haodong Duan",
+        "Rui Meng",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Wenhu Chen",
+        "Ping Nie",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "University of California , Santa Cruz 14 Google 15"
+      ],
+      "problem": "Can AI agents rebuild a full-stack website by exploring a reference site through a browser without source-code access?",
+      "method": "WebsiteBench provides 70 expert-built full-stack websites and 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence; agents have 16 hours to explore and build an offline replica.",
+      "key_result": "Across eight frontier models, overall test pass rates range from 7.3% to 26.1%; the best model passes 71.2% of individual page-response tests but only 21.8% of interactive-workflow tests, and agents fail to reproduce 89.7% of explored stateful workflows.",
+      "caveat": "The benchmark is limited to 70 websites, and the human-trace experiment covers only 18 websites; the reported model names and scores are as supplied in the abstract.",
+      "why_it_matters": "It exposes a large gap between discovering how a website behaves and translating that understanding into working code, with diagnostic failure modes for agent evaluation.",
+      "refs": [
+        "2612.39766"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "arxiv_id": "2612.38225",
+      "authors": [
+        "Samuel Schmidgall",
+        "Valentin Liévin",
+        "Lin Yang",
+        "Ningren Han",
+        "Anil Palepu",
+        "Wei-Hung Weng",
+        "Debanshu Das",
+        "Feng Li",
+        "Jun Cheng",
+        "Mike Schaekermann",
+        "Jihyeon Lee",
+        "Po-Hsuan Cameron Chen",
+        "Yongshuo Zong",
+        "Ellery Wulczyn",
+        "Ines Mezerreg",
+        "Theo Guidroz",
+        "Théo Moutakanni",
+        "Ulysse Marteau-Ferey",
+        "Charlotte Caucheteux",
+        "Antonin Dauvin",
+        "Maxime Kayser",
+        "Min Woo Sun",
+        "Alex Bijamov",
+        "Alex Castro-Ros",
+        "Flavien Prost",
+        "James Atwood",
+        "Tim Strother",
+        "Alvin Rajkomar",
+        "Andrew Marshall",
+        "Thi Avrahami",
+        "Kate Olszewska",
+        "Iñaki Iturrate",
+        "Dillon Obika",
+        "Yun Liu",
+        "Cheng-Chun Lee",
+        "Beltrán Labrador",
+        "Abbi Ward",
+        "Anca Stefanoiu",
+        "Lu Yang",
+        "Divy Thakkar",
+        "Pablo Duque",
+        "Patrick Siegler",
+        "Supriya Vijay",
+        "Jonathan Krause",
+        "Jeremy Lai",
+        "Bhawesh Kumar",
+        "Qinghan Xue",
+        "Jimmy Hu",
+        "Jonas Kemp",
+        "Pavlos Kollias",
+        "Christopher Semturs",
+        "Peggy Bui",
+        "Jay Hartford",
+        "Justin Chen",
+        "Nichole Young-Lin",
+        "Dave Steiner",
+        "Julian Acosta",
+        "Nnamdi Ezeanochie",
+        "Lily Sooklal",
+        "Nina Gonzalez",
+        "Hannah Lawrence",
+        "Xin Liu",
+        "Daniel McDuff",
+        "Samuel Jacob Margolis",
+        "Shriya G. Reddy",
+        "Bruna Gomes",
+        "Euan A. Ashley",
+        "Daniel McKinnon",
+        "Lynn Feng",
+        "Felix Richter",
+        "Jake A. Kleinmahon",
+        "Arya S. Rao",
+        "Yasha Ektefaie",
+        "Kenneth B. Hsu",
+        "Pardis C. Sabeti",
+        "Dhyey Mavani",
+        "Chaitanya Asawa",
+        "Abhinav Lal",
+        "Akhilesh Gandhi",
+        "Shashank ND",
+        "Jayanth S. Pratap",
+        "Jeffrey K. Jopling",
+        "Seth S. Martin",
+        "Aleksandra Faust",
+        "David Racz",
+        "Jacqueline Shreibati",
+        "Heather Cole-Lewis",
+        "Megan Jones Bell",
+        "Dale R. Webster",
+        "Katherine Chou",
+        "Saurabh Tiwary",
+        "Raia Hadsell",
+        "Joëlle Barral",
+        "Srini Narayanan",
+        "Avinatan Hassidim",
+        "Yossi Matias",
+        "Benoit Schillings",
+        "Heng-Tze Cheng",
+        "David Thacker",
+        "Shwetak Patel",
+        "Michael Howell",
+        "James Manyika",
+        "Pushmeet Kohli",
+        "Vivek Natarajan",
+        "Meet Shah",
+        "Tao Tu"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Research ,",
+        "Google for Health , 4 Google ,"
+      ],
+      "problem": "Medical AI evaluation lags behind clinical deployment and needs to test real-world workflow performance, safety, and efficiency beyond static text benchmarks.",
+      "method": "The authors evaluate four Gemini 4 models alongside Claude Opus 5.5 and GPT-6 Astra across 12 benchmark suites and 11,359 tasks spanning scanned charts, imaging, telehealth, clinical cases, and live software, plus six partner case studies.",
+      "key_result": "Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort; Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost.",
+      "caveat": "The abstract reports post-run audits identifying factual and planning gaps and notes that source verification and clinician oversight remain necessary; the evaluation is not a clinical deployment study.",
+      "why_it_matters": "It moves medical AI evaluation toward multimodal, agentic, and workflow-level tasks and explicitly surfaces safety and verification risks.",
+      "refs": [
+        "2612.38225"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "Towards Minimax Optimal Regret Bounds for Stochastic Contextual MDPs",
+      "arxiv_id": "2612.39355",
+      "authors": [
+        "Orin Levy",
+        "Aviv Rosenberg",
+        "Alon Cohen",
+        "Yishay Mansour"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Research"
+      ],
+      "problem": "Regret minimization in stochastic contextual MDPs with finite realizable function classes accessed through offline regression oracles has a gap between upper and lower bounds in the horizon H.",
+      "method": "The authors present OVI-CMDP, an optimistic value-iteration algorithm with counterfactual occupancy bonuses, and analyze dynamics error via squared Hellinger distance between trajectory distributions with a trajectory-level confidence bound.",
+      "key_result": "They prove a regret bound of O~(H sqrt(T|S||A| log|P|) + sqrt(TH|S||A| log|F|)) and a matching lower bound up to logarithmic factors in the dynamics term, matching as a whole when |F| <= |P|^H; the same tools improve OPO-CMDP from H^4 to H^{3/2}.",
+      "caveat": "The lower bound matches the upper bound only up to logarithmic factors in the dynamics term and as a whole under the stated condition on |F| and |P|; the result is theoretical.",
+      "why_it_matters": "It narrows a long-standing horizon-factor gap in contextual MDP regret and introduces a trajectory-level confidence tool that may be useful beyond this setting.",
+      "refs": [
+        "2612.39355"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+      "arxiv_id": "2612.37326",
+      "authors": [
+        "Hongjian Zhou",
+        "Sean Wu",
+        "Jinge Wu",
+        "Jaewon Lee",
+        "Junchi Yu",
+        "Fenglin Liu",
+        "Lei Clifton",
+        "David A. Clifton"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google"
+      ],
+      "problem": "Safety monitors need to check the same conversation for several behaviors, including ones hard to infer from the reply alone, without expensive repeated passes.",
+      "method": "SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors.",
+      "key_result": "Across six detection tasks on Llama-3.3-70B, it achieves mean AUROC 0.768 versus 0.692 for a prompted probe, driven by knowledge denial (0.873 versus 0.378); scoring five questions together takes 69.7 ms versus 320.9 ms in separate passes.",
+      "caveat": "Without the knowledge-denial task the means are 0.748 versus 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541); the gain is therefore task-dependent.",
+      "why_it_matters": "It identifies when a shared activation reader helps and quantifies the cost of running several trained safety checks, which matters for scalable monitoring.",
+      "refs": [
+        "2612.37326"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs",
+      "arxiv_id": "2612.36839",
+      "authors": [
+        "Roie Kazoom",
+        "George Leifman",
+        "Genady Beryozkin"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google Research"
+      ],
+      "problem": "Geographic context can be a useful prior in remote sensing but becomes problematic when it overrides fixed visual evidence.",
+      "method": "The authors use pixel-identical geographic counterfactuals, activation patching to localize causal representations, and bias-weighted steering directions for inference-time intervention.",
+      "key_result": "Geographic cues substantially shift predictions even when imagery is identical, and steering consistently reduces geographic counterfactual gaps on unseen images while preserving task-relevant utility.",
+      "caveat": "The abstract reports results across socioeconomic assessment and disaster-damage estimation but does not provide a single aggregate metric; the claim of being the first such framework is the authors' own.",
+      "why_it_matters": "It offers a controlled way to audit, causally localize, and mitigate geographic shortcuts in remote-sensing VLMs without retraining.",
+      "refs": [
+        "2612.36839"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "Learning a Spatial Memory Codec for Video World Models",
+      "arxiv_id": "2612.36761",
+      "authors": [
+        "Maksym Aslianskyi",
+        "Kfir Aberman",
+        "Chaim Baskin",
+        "Or Patashnik"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google DeepMind (United Kingdom)",
+        "Google DeepMind"
+      ],
+      "problem": "Video world models need long-term memory to recover visual information when a place is revisited, but keeping all observations in context is not scalable.",
+      "method": "A learned spatial memory codec compresses each video chunk into compact entries paired with landmark indices recording where and when they were observed; a hierarchical pose-indexed reader selects the most relevant landmarks and entries for each generated view.",
+      "key_result": "The codec balances compact storage, efficient retrieval, and consistent generation across challenging revisits including viewpoint changes and full U-turns, and demonstrates retrieval from nearly two hours of observations beyond the training horizon.",
+      "caveat": "The abstract reports qualitative and retrieval demonstrations rather than a single standardized benchmark score, and the long-horizon result is described as beyond the training horizon rather than as a general guarantee.",
+      "why_it_matters": "It addresses a core scalability bottleneck for long-horizon video world models by learning compact, pose-indexed spatial memory.",
+      "refs": [
+        "2612.36761"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+      "arxiv_id": "2612.38649",
+      "authors": [
+        "Yuezhang Peng",
+        "Hao-Xiang Xu",
+        "Yuxin Liu",
+        "Yunchong Xiao",
+        "Jiajun He",
+        "Wupeng Wang",
+        "Peixin Chen",
+        "Zhifu Gao",
+        "Xie Chen",
+        "Xiangang Li"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Token Hub , Alibaba Group ,"
+      ],
+      "problem": "ASR systems struggle with emerging and long-tail entities because of static parametric knowledge and limited coverage of prebuilt hotword retrieval resources.",
+      "method": "Search-ASR trains speech agents to autonomously query web search engines using acoustic cues and utterance context, retrieve candidate names and semantic information, and combine that evidence with audio; it uses a multi-stage post-training framework and a multi-agent data synthesis system.",
+      "key_result": "Compared with its initialization model Qwen3-Omni, Search-ASR reduces English word error rate by 53.1% and Chinese character error rate by 25.5% while improving entity recall in both languages, and outperforms all evaluated open-source baselines while remaining competitive with evaluated closed-source systems.",
+      "caveat": "Results are on English and Chinese entity-focused ASR benchmarks; the abstract does not report absolute error rates or the full set of closed-source comparisons.",
+      "why_it_matters": "It shows that agentic web search can be integrated into speech recognition to handle long-tail entities, a persistent weakness of static ASR models.",
+      "refs": [
+        "2612.38649"
+      ]
+    },
+    {
+      "id": "08-paper",
+      "kind": "paper",
+      "rank": 8,
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "arxiv_id": "2612.39741",
+      "authors": [
+        "Hongbo Zhao",
+        "Fanhu Zeng",
+        "Mingkun Yang",
+        "Fei Zhu",
+        "Zhibo Yang",
+        "Shuai Bai",
+        "Gaofeng Meng",
+        "Zhaoxiang Zhang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Token Hub , Alibaba Group"
+      ],
+      "problem": "Existing model-merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates.",
+      "method": "DESA is a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame, using controlled budget equalization across experts and retention floors for sensitive experts.",
+      "key_result": "Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery.",
+      "caveat": "The abstract reports consistent improvements but does not give specific numerical margins or the full baseline list; results are limited to the evaluated RLVR expert pools.",
+      "why_it_matters": "It identifies explicit delivered-energy allocation as a key ingredient for merging RL-trained experts, extending model merging beyond supervised fine-tuning assumptions.",
+      "refs": [
+        "2612.39741"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "- Workflow-level evaluation: WebsiteBench tests end-to-end interactive reconstruction, while Capabilities of Gemini 4 in Medicine evaluates multimodal clinical workflows beyond static text benchmarks.",
+        "Mechanistic localization and intervention for safety: SafeJev and geographic-bias steering both use activation-level analysis to monitor or mitigate model behavior.",
+        "Efficient training and merging for specialized models: DESA and Search-ASR both target practical post-training pipelines for RL-trained or speech-agent models.",
+        "Long-horizon memory and retrieval: the spatial memory codec and Search-ASR both address retrieving relevant information beyond static parametric knowledge."
+      ]
+    },
+    {
+      "id": "85-daily-continuity",
+      "kind": "continuity",
+      "title": "Daily-Edition Continuity",
+      "content": {
+        "entries": [
+          {
+            "arxiv_id": "2612.40580",
+            "title": "Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?",
+            "dates": [
+              "2026-12-25"
+            ],
+            "appearances": 1,
+            "best_daily_rank": 1,
+            "recurring": false,
+            "selected_this_week": false
+          },
+          {
+            "arxiv_id": "2612.38500",
+            "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+            "dates": [
+              "2026-12-24"
+            ],
+            "appearances": 1,
+            "best_daily_rank": 1,
+            "recurring": false,
+            "selected_this_week": false
+          },
+          {
+            "arxiv_id": "2612.28290",
+            "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+            "dates": [
+              "2026-12-20"
+            ],
+            "appearances": 1,
+            "best_daily_rank": 1,
+            "recurring": false,
+            "selected_this_week": false
+          }
+        ],
+        "summary": "None recurred across daily editions; each appeared once. None is among this weekly report’s eight selected papers. Weekly ranking is based on this window’s evidence."
+      }
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "This week's verified-organization papers emphasize evaluation and control rather than raw capability claims: agents still fail on complete multi-step tasks, and activation-level monitoring and steering can address specific safety behaviors. At the same time, work on regret bounds, spatial memory, and RLVR expert merging shows continued progress on efficiency and theoretical grounding. The strongest caveats are task dependence in safety monitoring and the limited scope of benchmark and expert-pool evaluations."
+    }
+  ]
+}

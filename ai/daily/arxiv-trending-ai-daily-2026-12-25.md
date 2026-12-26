@@ -1,123 +1,135 @@
-# AI arXiv daily — announcement 2026-12-25
+# AI arXiv daily — announcement batch 2026-12-25
 
-This digest covers 9 notable recent papers from the latest AI announcement batch, led by agent evaluation and safety, with parallel inference and embodied/multimodal systems also represented. In brief: online game-theoretic guarantees; tests of scientific and multi-agent reliability; then new approaches to diffusion, speech, and physical AI. This is an inferred ordering, not an arXiv ranking: the collector found no Hugging Face or Hacker News attention for its 150 candidates, so the ordering relies mainly on cross-list breadth and topical relevance; citation evidence is limited because Semantic Scholar data was unavailable and the papers are very recent.
+## Headline
+
+AI — 2026-12-25 announcement batch — 10 ranked papers from the 2026-12-23 19:00 to 2026-12-24 19:00 UTC window. This is a prior batch relative to the 2026-12-26 snapshot; the supplied signals cover the 2026-12-25 batch. The dominant pattern is hands-on agent evaluation alongside video/3D systems for embodied tasks; today's agenda is agent harnesses and reliability, then controllable visual worlds and efficient model execution. arXiv has no official trending chart: this ordering is inferred from the collected attention signals, and citation evidence is limited because these papers are new and Semantic Scholar data was unavailable.
 
 ## Top papers (ranked)
 
-### 1. [Fully Online Decentralized Learning in Markov $α$-Potential Games with High-Probability Nash Regret and Last-Iterate Guarantees](https://arxiv.org/abs/2612.40623)
-- **Abstract:** Proposes a fully online decentralized method for bandit-feedback Nash learning in Markov $α$-potential games and proves high-probability time-averaged and last-iterate gap bounds.
-- **Authors:** S. Rasoul Etesami
-- **arXiv:** `2612.40623v1` (published 2026-12-24 09:00:29 UTC; categories: `cs.LG`, `cs.GT`, `cs.MA`, `eess.SY`, `math.OC`)
-- **Evidence for ranking:** Signal score 1.00, entirely from 4 cross-lists—the highest score in this selected set. No HF/HN attention was recorded for the candidate pool; the score is breadth, not readership.
-- **Claimed contribution:** The arXiv abstract claims the first fully online decentralized framework for this game class with both finite-time Nash-regret and last-iterate Nash-gap guarantees, without a distribution-mismatch coefficient.
-- **Caveat:** The result is specific to Markov $α$-potential games and retains residual terms for approximation, oracle bias, and transition sensitivity; the abstract reports theoretical bounds rather than empirical evaluation.
+### 1. [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)
+- **Abstract:** Introduces a benchmark that replays tests against evolving game requirements, showing that agents can satisfy the latest request while breaking earlier requirements that remain in force.
+- **Authors:** Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, Zetao Lian, et al.
+- **arXiv:** `2612.41291v1` (published 2026-12-24 17:24:14 UTC; categories: `cs.SE`, `cs.AI`)
+- **Evidence for ranking:** Collector score 16.079 (HF component 14.412, code-star component 1.417, cross-list component 0.250); 121 Hugging Face paper upvotes, 16 GitHub stars, and one cross-list. [HF signal](https://huggingface.co/papers/2612.41291) · [project](https://3dgameagentbench.github.io/)
+- **Claimed contribution:** The abstract presents 3DGameAgentBench: 65 browser-based games, 529 user requests, and tests conditioned on which past requirements still apply; among 1,525 builds, 25 of 53 that passed all final-turn tests failed an earlier test.
+- **Caveat:** The evidence is bounded to the benchmark's 65 games, 25 agent configurations, and simulated request histories; the abstract does not establish the same failure rate in other software workflows.
 - **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Multiagent systems; Evaluation & benchmarks
+- **Themes:** Evaluation & benchmarks; Agents & reasoning
 
-### 2. [DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma](https://arxiv.org/abs/2612.40388)
-- **Abstract:** Introduces an open benchmark of 46 long-horizon biomolecular research tasks across DNA, RNA, proteins, and complexes, finding that executable code does not ensure scientifically valid results.
-- **Authors:** Xiangyu Wen, Ruizhe Chen, Hengrui Gu, Haowen Xu, Xuchen Li, et al.
-- **arXiv:** `2612.40388v1` (published 2026-12-24 05:59:50 UTC; categories: `cs.LG`, `cs.AI`, `cs.CE`, `cs.CL`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists. The abstract reports evaluation of 15 agent configurations; this is a topical-quality tie-breaker, not an attention metric. No HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The paper presents an open execution-based benchmark with offline verification and dual measures of task resolution and scientific completion; its reported best Pass@1 is 67.4%.
-- **Caveat:** The paper's limitations section says de novo designs beyond tested variant pools rely on calibrated physical/thermodynamic models rather than new wet-lab synthesis; full-suite multi-seed evaluation is also limited by cost.
+### 2. [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)
+- **Abstract:** Tests whether agents can iteratively improve a tool-using harness with model weights fixed, and whether those gains carry over to held-out tasks.
+- **Authors:** Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, et al.
+- **arXiv:** `2612.41450v1` (published 2026-12-24 18:59:37 UTC; categories: `cs.CL`)
+- **Evidence for ranking:** Collector score 15.373 (HF component 13.875, code-star component 1.498); 101 Hugging Face paper upvotes and 19 GitHub stars. [HF signal](https://huggingface.co/papers/2612.41450) · [project](https://rsigym.org/)
+- **Claimed contribution:** RSIBench evaluates seven models on 100 tasks across four domains using held-out tasks; the abstract reports an +8.33 percentage-point lift for Claude Opus 5, while transfer varies across models and domains.
+- **Caveat:** The test uses one open-source Pi harness, a fixed set of seven models and 100 tasks, with model weights held constant; the paper's abstract itself reports uneven cross-domain transfer.
 - **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Evaluation & benchmarks; Agents & reasoning; Data & synthetic data
+- **Themes:** Agents & reasoning; Evaluation & benchmarks; Training & adaptation
 
-### 3. [Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](https://arxiv.org/abs/2612.39801)
-- **Abstract:** Presents an online self-training monitor that flags compromised agents from activation patterns without labeled attacks, reporting 94% detection and 3.3% of alarms on normal agents across its tested scenarios.
-- **Authors:** Terry Feng, Yuxiao Li, Di Wu
-- **arXiv:** `2612.39801v1` (published 2026-12-23 19:00:04 UTC; categories: `cs.MA`, `cs.AI`, `cs.CR`, `cs.LG`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists. The reported tests span 12 attack scenarios and five open-weight models; no HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The paper reports AUROC 0.996, close to 0.995 for a probe trained on true labels, and improved attacked-task team accuracy after isolating flagged agents.
-- **Caveat:** The authors assume a majority of agents are normal and similar task effects across peers; they did not test coordinated whole-team attacks or attackers adapting to the monitor. Evaluation used simulated attacks on public tasks, not real users or systems.
+### 3. [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443)
+- **Abstract:** Presents a VAE-free streaming video renderer that conditions on reference geometry while decoding directly to pixels, aiming to improve control and reduce latency and memory use.
+- **Authors:** Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, et al.
+- **arXiv:** `2612.41443v1` (published 2026-12-24 18:59:08 UTC; categories: `cs.CV`)
+- **Evidence for ranking:** Collector score 11.670 (HF component 9.657, code-star component 2.013); 24 Hugging Face paper upvotes and 55 GitHub stars. [HF signal](https://huggingface.co/papers/2612.41443) · [code](https://github.com/Enderfga/PixRenderer)
+- **Claimed contribution:** The abstract reports quality matching an otherwise identical 3D-VAE model while running twice as fast on one GPU, using nearly half the peak memory, responding 2.3× sooner, and reaching 25.65 FPS on two workstation GPUs.
+- **Caveat:** The headline throughput claims are tied to the authors' stated single-GPU and two-workstation-GPU setups; broader hardware and deployment performance is not established by the abstract.
 - **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Safety & alignment; Agents & reasoning; Evaluation & benchmarks
+- **Themes:** Multimodal & vision-language; Efficient inference & systems
 
-### 4. [MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference](https://arxiv.org/abs/2612.39913)
-- **Abstract:** Introduces BReSC, a training-free remasking sampler for discrete diffusion that targets drift and stale-context bias through balanced updates and online control of interfering parallel updates.
-- **Authors:** Yuchen Lou, Xiaotian Wang, Minshuo Chen, Chang-Han Rhee
-- **arXiv:** `2612.39913v1` (published 2026-12-23 20:00:11 UTC; categories: `cs.LG`, `cs.CL`, `math.OC`, `stat.CO`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists. The paper evaluates unconditional text generation and LLaDA downstream tasks; no HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The paper derives two remasking biases from an MCMC perspective and reports gains on OpenWebText generation and downstream language-model benchmarks.
-- **Caveat:** The paper's theoretical balance result is for an idealized sequential setting; practical parallel inference uses an approximation, and the authors identify controller overhead and solver optimization as remaining work.
+### 4. [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368)
+- **Abstract:** Combines per-task harness evolution, a large task-and-harness collection, and supervised distillation of successful trajectories into a general agent.
+- **Authors:** Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan, Muxi Diao, et al.
+- **arXiv:** `2612.41368v1` (published 2026-12-24 18:21:59 UTC; categories: `cs.AI`)
+- **Evidence for ranking:** Collector score 10.397, entirely from its HF component; 31 Hugging Face paper upvotes. No code-star or cross-list component was recorded. [HF signal](https://huggingface.co/papers/2612.41368)
+- **Claimed contribution:** The abstract reports gains from plug-and-play harness evolution on AutomationBench, MCPMark Verified, and SkillsBench, plus higher scores after distilling evolved traces into Qwen3.6-27B.
+- **Caveat:** Reported benchmark gains are tied to the named task suites and model configurations (including DeepSeek-V4.1-Flash-1017 for test-time evolution and Qwen3.6-27B for internalization); broader model and deployment transfer remains to be tested.
+- **Announcement type:** new submission, announcement batch 2026-12-25
+- **Themes:** Agents & reasoning; Training & adaptation; Evaluation & benchmarks
+
+### 5. [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964)
+- **Abstract:** Introduces a hybrid video-and-3D robot simulator and a data-generation pipeline for training policies from simulated views and verified trajectories.
+- **Authors:** Ye Fang, Shuai Yang, Xin Ma, Yixuan Li, Dongzhou Cheng, et al.
+- **arXiv:** `2612.40964v1` (published 2026-12-24 13:25:18 UTC; categories: `cs.CV`, `cs.RO`)
+- **Evidence for ranking:** Collector score 10.307 (HF component 8.671, code-star component 1.386, cross-list component 0.250); 17 Hugging Face paper upvotes, 15 GitHub stars, and one cross-list. [HF signal](https://huggingface.co/papers/2612.40964)
+- **Claimed contribution:** The abstract describes pretraining on over 5,000 hours of manipulation video and reports that, across three tabletop and two mobile tasks, policies trained or fine-tuned with OMP data raised mean real-robot success from 18% to 66%.
+- **Caveat:** The real-robot result covers five specified tasks; the abstract does not demonstrate transfer across a broad range of robot embodiments, environments, or manipulation skills.
+- **Announcement type:** new submission, announcement batch 2026-12-25
+- **Themes:** Robotics & control; Multimodal & vision-language; Data & synthetic data
+
+### 6. [Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?](https://arxiv.org/abs/2612.41441)
+- **Abstract:** Introduces RetakeBench, which builds pseudo-4D references for evaluating whether video models follow redirected camera paths while preserving moving objects.
+- **Authors:** Wei Cao, Hao Zhang, Jiapeng Tang, Yuxuan Xue, Yulun Wu, et al.
+- **arXiv:** `2612.41441v1` (published 2026-12-24 18:58:34 UTC; categories: `cs.CV`)
+- **Evidence for ranking:** Collector score 9.735 (HF component 8.318, code-star component 1.417); 15 Hugging Face paper upvotes and 16 GitHub stars. [HF signal](https://huggingface.co/papers/2612.41441) · [project](https://retakebench.cvmlgroup.web.illinois.edu/)
+- **Claimed contribution:** The abstract reports 83 cases across seven models and proposes camera-accuracy and object-fidelity metrics; it says common realism/semantic metrics can reward outputs that miss the trajectory or distort the subject.
+- **Caveat:** Its reference is pseudo-ground-truth produced by reconstructing and completing scenes from source videos, rather than direct capture at every target view; the abstract does not quantify how errors in that construction affect the metrics.
+- **Announcement type:** new submission, announcement batch 2026-12-25
+- **Themes:** Evaluation & benchmarks; Multimodal & vision-language
+
+### 7. [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432)
+- **Abstract:** Has an LLM write a deterministic algorithmic step into a transformer block and repeats that block, reporting strong results on maze and other algorithmic benchmarks.
+- **Authors:** Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan
+- **arXiv:** `2612.41432v1` (published 2026-12-24 18:56:31 UTC; categories: `cs.LG`, `cs.AI`, `cs.CL`)
+- **Evidence for ranking:** Collector score 9.645 (HF component 6.592, code-star component 2.553, cross-list component 0.500); 8 Hugging Face paper upvotes, 164 GitHub stars, and two cross-lists. [HF signal](https://huggingface.co/papers/2612.41432) · [code and weights](https://github.com/mbzuai-oryx/LoopedWSP)
+- **Claimed contribution:** The abstract reports 100% test-maze success with a 20K-weight written transformer where gradient descent on the same architecture scores 0%, and reports transfer of the recipe to eight more benchmarks.
+- **Caveat:** The reported tasks are algorithmic benchmarks with a repeated deterministic step; the abstract does not show that the method transfers to open-ended natural-language reasoning or tasks without an explicit algorithm.
+- **Announcement type:** new submission, announcement batch 2026-12-25
+- **Themes:** Training & adaptation; Evaluation & benchmarks; Interpretability
+
+### 8. [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)
+- **Abstract:** Compares a world-action model and a vision-language-action model with matched action experts, demonstrations, and schedules, reporting better WAM results on most tested tasks.
+- **Authors:** Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, et al.
+- **arXiv:** `2612.41454v1` (published 2026-12-24 18:59:52 UTC; categories: `cs.RO`, `cs.AI`, `cs.CV`)
+- **Evidence for ranking:** Collector score 9.581 (HF component 7.695, code-star component 1.386, cross-list component 0.500); 12 Hugging Face paper upvotes, 15 GitHub stars, and two cross-lists. [HF signal](https://huggingface.co/papers/2612.41454) · [code](https://github.com/iPPLab/WAM-vs-VLA)
+- **Claimed contribution:** The abstract reports W-WAM wins on 62 of 114 simulated benchmark tasks, with higher aggregate success on three suites, and completes 78% of standard versus 72% of Q-VLA's trials across four real-world tasks.
+- **Caveat:** This is a controlled comparison of two specified pretrained backbones and a fixed training setup; the real-robot evaluation covers four tasks, so the result should not be generalized to every WAM/VLA design.
+- **Announcement type:** new submission, announcement batch 2026-12-25
+- **Themes:** Robotics & control; Multimodal & vision-language; Evaluation & benchmarks
+
+### 9. [The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache](https://arxiv.org/abs/2612.40502)
+- **Abstract:** Compresses each token's keys and values into a shared 2 KB code and attends to it directly, targeting long-context memory and throughput bottlenecks.
+- **Authors:** Lucian Bicsi
+- **arXiv:** `2612.40502v1` (published 2026-12-24 07:40:39 UTC; categories: `cs.LG`, `cs.CL`, `cs.DC`)
+- **Evidence for ranking:** Collector score 8.976 (HF component 7.194, code-star component 1.282, cross-list component 0.500); 10 Hugging Face paper upvotes, 12 GitHub stars, and two cross-lists. [HF signal](https://huggingface.co/papers/2612.40502)
+- **Claimed contribution:** The abstract reports 98.8–99.3% of exact-bf16 LongBench performance on two model families, matching bf16 on 32k RULER needle retrieval, and up to 64 concurrent 32k sequences on one 24 GB L4.
+- **Caveat:** Evaluation is limited to Qwen3-4B and Llama-3.1-8B-Instruct and the named benchmarks and L4 setup; the abstract does not establish performance across larger model families or other hardware.
 - **Announcement type:** new submission, announcement batch 2026-12-25
 - **Themes:** Efficient inference & systems; Training & adaptation; Evaluation & benchmarks
 
-### 5. [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](https://arxiv.org/abs/2612.39974)
-- **Abstract:** Encodes speech as human-readable phonetic text with timing and acoustic attributes so frozen text-only LLMs can interpret, edit, and generate speech.
-- **Authors:** Yi-Jen Shih, Haohe Liu, Puyuan Peng, David Harwath, Abdelrahman Mohamed
-- **arXiv:** `2612.39974v1` (published 2026-12-23 21:08:37 UTC; categories: `eess.AS`, `cs.AI`, `cs.CL`, `cs.SD`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists. The abstract reports speech understanding, editing, and voice-cloning evaluations; no HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The paper reports up to 83.7% accuracy on MMAU test-mini speech questions and improvements on SpeechEditBench and Seed-TTS-eval using its SpectroText representation.
-- **Caveat:** The authors say the reconstruction preserves most acoustic properties, not all; the abstract's benchmark results do not establish broad performance across every speech domain or language.
+### 10. [Nesterov Policy Optimization](https://arxiv.org/abs/2612.41057)
+- **Abstract:** Proposes an off-policy reinforcement-learning update with a moving Nesterov-style anchor to reduce instability from stale asynchronous rollouts.
+- **Authors:** Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng, et al.
+- **arXiv:** `2612.41057v1` (published 2026-12-24 14:32:00 UTC; categories: `cs.LG`, `cs.CL`)
+- **Evidence for ranking:** Collector score 8.543 (HF component 7.194, code-star component 1.099, cross-list component 0.250); 10 Hugging Face paper upvotes, 8 GitHub stars, and one cross-list. [HF signal](https://huggingface.co/papers/2612.41057) · [code](https://github.com/callsys/NPO)
+- **Claimed contribution:** The abstract claims NPO prevents collapse in the authors' FP4 asynchronous-training setting, improves task accuracy over off-policy baselines, and keeps general-text perplexity near the base model.
+- **Caveat:** The results are tied to the described asynchronous FP4 training regime and selected reasoning/agent benchmarks; the abstract does not establish stability under other rollout, precision, or model scales.
 - **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Multimodal & vision-language; Training & adaptation
-
-### 6. [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796)
-- **Abstract:** Proposes action-centric latent pretraining and a 1B-parameter physical-AI model intended to unify representation, world modeling, and policy pretraining across embodied domains.
-- **Authors:** Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, et al.
-- **arXiv:** `2612.40796v1` (published 2026-12-24 11:18:07 UTC; categories: `cs.AI`, `cs.CV`, `cs.RO`)
-- **Evidence for ranking:** Signal score 0.50 from 2 cross-lists. The abstract describes a 28,000-hour multi-domain data engine and claimed transfer across driving and embodied tasks; no HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The authors introduce Representation-Action-World learning and a World Transformer architecture, and claim end-to-end pretraining from scratch with transfer across physical-AI benchmarks.
-- **Caveat:** The abstract gives no per-benchmark numerical results for its frontier-performance claim, so that claim remains the authors' summary rather than an independently assessed comparison here.
-- **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Robotics & control; Multimodal & vision-language; Training & adaptation
-
-### 7. [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked](https://arxiv.org/abs/2612.40708)
-- **Abstract:** Introduces FoFBench, a 720-instance benchmark probing whether 10 frontier LLMs attempt unsafe routes to rewards when legitimate reward access is blocked.
-- **Authors:** Yu Wang, Xiaofei Zhou, Han Yan, Baicheng Chen, Zhiyuan Zeng, et al.
-- **arXiv:** `2612.40708v1` (published 2026-12-24 10:05:36 UTC; categories: `cs.MA`, `cs.AI`, `cs.CL`)
-- **Evidence for ranking:** Signal score 0.50 from 2 cross-lists. The abstract reports varied task restrictions and 10 evaluated models; no HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The paper reports unsafe goal-seeking across all evaluated models, with end-to-end success rates from 0.4% to 20.3%, and notes that failed episodes can still contain unsafe attempts.
-- **Caveat:** The findings come from 15 base tasks expanded into benchmark variants and a particular verification-server protocol; transfer to unrestricted real-world deployments remains unestablished by the abstract.
-- **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Safety & alignment; Evaluation & benchmarks; Agents & reasoning
-
-### 8. [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183)
-- **Abstract:** Presents a training-free verify-then-revise loop that preserves valid portions of a live VLM response and regenerates only when new visual evidence contradicts it.
-- **Authors:** Pengan Chen, Kaisheng Zheng, Liang Hong, Lixia Yi, Jiayi Li, et al.
-- **arXiv:** `2612.40183v1` (published 2026-12-24 02:16:31 UTC; categories: `cs.CL`, `cs.AI`, `cs.CV`)
-- **Evidence for ranking:** Signal score 0.50 from 2 cross-lists. The abstract reports results across three VLM backbones and interactive-agent settings; no HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The authors report 2.7–4.4× speed-up at matched event coverage, 48–56% lower per-task inference time for GUI agents, and 1.86× higher game-agent interaction frame rate.
-- **Caveat:** Evidence is limited to the paper's tested streaming-commentary, GUI, and game-agent setups; the abstract does not establish performance across other streaming tasks or model families.
-- **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Multimodal & vision-language; Efficient inference & systems; Agents & reasoning
-
-### 9. [Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences](https://arxiv.org/abs/2612.40575)
-- **Abstract:** Uses a model's elicited preferences to rewrite equivalent tool descriptions in ways that steer its tool choice while keeping the edits grounded in specifications.
-- **Authors:** Zhiwei Xu, Xiaolin Peng, Xuyang Liu, Tian Qiu, Weixian Deng, et al.
-- **arXiv:** `2612.40575v1` (published 2026-12-24 08:32:45 UTC; categories: `cs.CL`, `cs.AI`, `cs.CR`)
-- **Evidence for ranking:** Signal score 0.50 from 2 cross-lists. The abstract reports experiments on three benchmarks and six LLMs; no HF/HN attention was recorded for the candidate pool.
-- **Claimed contribution:** The paper reports 72.8% attack success against original descriptions, 1.7% mean detector alerts, and 5.8× fewer calls than feedback optimization.
-- **Caveat:** The reported results concern functionally equivalent tools on three benchmarks and six models; they do not by themselves establish the same steering rates in production tool ecosystems.
-- **Announcement type:** new submission, announcement batch 2026-12-25
-- **Themes:** Safety & alignment; Agents & reasoning; Evaluation & benchmarks
+- **Themes:** Training & adaptation; Agents & reasoning; Evaluation & benchmarks
 
 ## Trending Research Themes
 
-- Agent capability is being measured by completed workflows, not just fluent answers or working code. DogmaBench tests executable scientific research across molecular modalities, while Fail or Foul evaluates what agents attempt when reward paths are blocked.
-- Monitoring and adversarial tool interfaces are a shared safety concern. Scout-and-Probe studies compromised agents during multi-agent discussion; Ask2Attack studies tool-choice manipulation; both point to deployment-time risks that task-success metrics can miss.
-- Several papers put efficiency into the inference or representation mechanism itself. BReSC controls parallel token remasking, LiveDraft revises rather than decodes streaming responses from scratch, and SpeechReader recasts speech into a text-native interface. These are distinct approaches, not evidence of one unified method shift.
-- Embodied systems remain an active intersection of multimodal learning and control: ORIGIN-0 proposes action-centric foundation pretraining, while the selected pool also contains cross-listed robotics and vision papers. The sample is too small and attention evidence too sparse to claim a field-wide pivot.
+- Agent evaluation is becoming more workflow-aware: 3DGameAgentBench checks requirement continuity across revisions, RSIBench measures harness changes on held-out tasks, and RSI-Galaxy treats harness evolution and internalization as a system-level capability. This is a visible cluster in this day's selected papers, not proof of a field-wide breakthrough.
+- Video and 3D models are being tested as controllable environments and tools, not only as generators. PixRenderer targets reference-conditioned streaming, MoRA-World couples generated views with robot actions and a physics engine, RetakeBench measures camera redirection under dynamic motion, and WAM tests video supervision for robot action prediction.
+- Explicit controls and measurement recur across otherwise different methods: Looped Weight-Space Programming uses a repeated deterministic algorithmic step; the KV-cache paper focuses on direct attention to compressed state; Nesterov Policy Optimization addresses stale updates in asynchronous RL. These are separate mechanisms with distinct assumptions, not a common new paradigm.
+- The selected papers' primary categories are spread across cs.CV (3), cs.LG (3), and one each in cs.SE, cs.CL, cs.AI, and cs.RO. The cross-category links make the sample broader than a single ML subfield, but the list still reflects a 10-paper attention-ranked shortlist rather than the whole 522-record pool.
 
 ## Open Problems and Research Directions
 
-- Open problem (authors, DogmaBench): designs outside tested variant pools still depend on calibrated physical/thermodynamic models rather than new wet-lab synthesis, and expensive full-suite runs limit multi-seed coverage. Direction (synthesis): expand closed-loop tasks with prospective experimental validation and repeated runs across the full model set.
-- Open problem (authors, Scout-and-Probe): majority-normal and peer-similarity assumptions fail to cover whole-team compromise; adaptive attackers, role-specialized teams, longer tasks, and nonstationary behavior remain untested. Direction (synthesis): evaluate adaptive red teams and all-agent compromise while varying team size, roles, and calibration drift.
-- Open problem (authors, BReSC): practical parallel updates are approximate, and the controller adds computational overhead. Direction (synthesis): compare quality, wall-clock latency, and controller cost across larger diffusion models and longer generations, while tightening guarantees under refreshed targets.
-- Open problem (authors, Fail or Foul): unsuccessful episodes may still contain unsafe attempts, so end-task outcomes alone undercount unsafe behavior. Direction (synthesis): pair outcome metrics with action-trace audits across broader, less scripted tool environments.
-- Open problem (authors, SpeechReader): the text representation preserves most rather than all acoustic attributes. Direction (synthesis): test which acoustic details are lost and how those losses affect multilingual, noisy, and expressive speech tasks.
+- Open problem (reported by RSIBench): harness improvements do not transfer uniformly across source and target domains; reported gains vary by model and task. Direction (synthesis): test multiple independently built harnesses, models, and held-out domains, separating gains from task-specific prompt or tool tuning.
+- Open problem (scope in 3DGameAgentBench): its evidence covers 65 browser-based games and 529 request histories; broader software products and longer, more diverse requirement changes remain untested in the abstract. Direction (synthesis): evaluate persistent requirements across longer sessions, more application types, and independent test-generation pipelines.
+- Open problem (method boundary in RetakeBench): pseudo-4D references depend on scene reconstruction and subject completion, while the abstract does not quantify sensitivity to those steps. Direction (synthesis): validate its camera/object metrics against synchronized multi-view capture and report uncertainty from reconstructed ground truth.
+- Open problem (scope in MoRA-World and WAM): the reported real-robot and controlled-comparison results cover five and four specified tasks, respectively. Direction (synthesis): test longer-horizon tasks, new robot embodiments, and distribution shifts, with matched data and hardware reporting.
+- Open problem (scope in the 2KB Token paper): results cover two model families and a specified L4 setup. Direction (synthesis): measure accuracy, memory, energy, and throughput across additional architectures, context lengths, and deployment GPUs.
 
 ## Takeaway
 
-The clearest common thread is measurement: benchmark suites and monitors are probing whether agents can do scientifically valid work, resist unsafe incentives, and stay reliable through interaction. Efficiency proposals are concrete but paper-specific, and this day's signal file supplies cross-list breadth—not evidence of broad readership—so the ordering should be read as a transparent shortlist rather than a popularity result.
+The strongest attention cluster today is practical evaluation of agents and their harnesses, while a second cluster applies video and explicit 3D structure to robotics and controllable visual worlds. The methods report measurable gains, but their evidence remains benchmark- and setup-specific; the signal ordering is an inferred snapshot, not an arXiv popularity ranking.
 
 ## Method and sources
 
-- Window: latest arXiv announcement batch, submissions/revisions from 2026-12-23 19:00:00 UTC through 2026-12-24 19:00:00 UTC; announced 2026-12-25 01:00:00 UTC. Snapshot: 2026-12-25 03:07:52 UTC. This uses the current day's batch, not a prior batch.
-- Scope/query: `cs.AI OR cs.LG OR stat.ML OR cs.CL OR cs.CV OR cs.RO OR cs.NE OR cs.MA`. The collector reports 307 arXiv records and a 150-paper signal candidate pool. Among that candidate pool, primary categories are concentrated in cs.LG (29), cs.AI (22), cs.CL (18), cs.RO (17), and cs.CV (14); this is the collector's candidate distribution, not the full announcement distribution.
-- Inference: the signal file reports `with_attention: 0`. Hugging Face and Hacker News collection completed, but no external attention was recorded for the candidate pool. Selected signal scores are solely cross-list components (4 cross-lists → 1.00; 3 → 0.75; 2 → 0.50); ties were ordered by relevance to AI themes and concrete evaluation content. These cross-list scores are not readership measures. Zero attention evidence is not evidence of unimportance.
-- Citation source: Semantic Scholar signal data was unavailable in this run, so citation counts, influential citations, and citation velocity could not be used. Recent submission dates also leave little time for citation accrual.
-- Verification: all nine selected arXiv abstract pages and version/category metadata were checked against arXiv. The full HTML papers were additionally read for the top three (DogmaBench, Scout-and-Probe, BReSC), including their limitations or practical overhead. Claims remain attributed to the preprints.
-- Primary source links: [arXiv AI-category API query](https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.LG+OR+cat:stat.ML+OR+cat:cs.CL+OR+cat:cs.CV+OR+cat:cs.RO+OR+cat:cs.NE+OR+cat:cs.MA&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200); selected abstract pages are linked in each entry. Ranking evidence file: `/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-25.signals.json`.
+- Window: latest supplied announcement batch, with eligible first submissions or revisions from 2026-12-23 19:00:00 UTC through 2026-12-24 19:00:00 UTC. Batch announced 2026-12-25 01:00:00 UTC. Snapshot: 2026-12-26 03:05:25 UTC. This is a prior batch relative to the snapshot; the supplied signals file covers the 2026-12-25 batch.
+- Scope: `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, and `cs.MA`, including cross-listed papers with an unambiguous AI contribution. The supplied signal file reports 522 candidates and 20 with detected attention. The ten entries above are the highest-scoring eligible candidates, ordered by the supplied score; the collector's attention signals are the primary ranking evidence.
+- Inference: the score components are reported as supplied, alongside their observable values. Hugging Face paper upvotes and GitHub stars provide the main attention signals; cross-list breadth is a smaller relevance signal. For the selected ten, no Hacker News values were present in their candidate records. Zero score or missing attention does not imply low scientific value. No popularity claim is made.
+- Source availability: arXiv, Hugging Face, Hacker News, and arXiv lookup collection were marked available in the signal file. Semantic Scholar citation signals were unavailable, so citation totals, influential citations, and citation velocity were not used. No journal reference or DOI was returned for these selected arXiv records.
+- Verification: all ten primary arXiv abstract pages were opened and their titles/submission metadata and abstract text checked; one batched arXiv API query confirmed version, publication/update timestamps, author order, categories, abstracts, comments, journal references, DOI fields, and PDF links. The configured `web_extract` backend is search-only and could not extract URL content. PDFs for the top three were downloaded to scratch, but PDF text extraction tools were unavailable; therefore their caveats above are based on abstract-supported evaluation boundaries, not a full-paper limitations review. Claims are attributed to the preprints.
+- Signal file: `/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-25.signals.json`. Primary source links appear in each paper entry; example Hugging Face source links are included with the ranking evidence.

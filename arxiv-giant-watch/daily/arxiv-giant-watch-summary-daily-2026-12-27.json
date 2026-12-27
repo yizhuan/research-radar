@@ -1,0 +1,319 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "daily",
+  "date": "2026-12-27",
+  "title": "arXiv Giant Watch - Daily - 2026-12-27",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/daily/arxiv-giant-watch-summary-daily-2026-12-27.md",
+  "entry_count": 7,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Today's notable papers center on self-improving agents and distillation: RSIBench tests whether agents can revise their own harnesses and generalize to held-out tasks, while two Alibaba-affiliated analyses probe why sparse token supervision suffices in on-policy distillation. Professional-workflow evaluation (CADFlow) and code-anchored self-evolution round out the set."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "arxiv_id": "2612.41450",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "Yiwen Xie",
+        "Zhishang Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang",
+        "Cong Wei",
+        "Rui-Jie Zhu",
+        "Ruoxi Ning",
+        "Haohang Huang",
+        "Xuan Lu",
+        "Wenlong Deng",
+        "Jingzhe Ding",
+        "Yifu Luo",
+        "Zehao Jin",
+        "Zelin Zhao",
+        "Hao Yu",
+        "Shukai Liu",
+        "Siwei Wu",
+        "Zhiheng Lyu",
+        "Jiajun Shi",
+        "Yu Wang",
+        "Yueyang Wang",
+        "Yuxuan Wu",
+        "Jingyuan Zhang",
+        "Han Zhou",
+        "Penghui Du",
+        "Xingwei Qu",
+        "Haodong Duan",
+        "Ziyang Wu",
+        "Cheng Luo",
+        "Jun Feng",
+        "Yuyu Zhang",
+        "Mohan Zhang",
+        "Xiaoyu Shen",
+        "Yaxin Du",
+        "Chengyi Yang",
+        "Zhiling Yan",
+        "Yuwen Li",
+        "Haotian Luo",
+        "Xian Wu",
+        "Jiajun Wu",
+        "Shaoyong Li",
+        "Yipeng Zhu",
+        "Zhengkang Guo",
+        "Tuney Zheng",
+        "Jian Yang",
+        "Yuhao Wu",
+        "Chenghua Lin",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Ping Nie",
+        "Rui Meng",
+        "Wenhu Chen",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "University of California , Santa Cruz 13 Google 14"
+      ],
+      "problem": "Whether today's agents can improve their own harnesses in a recursive self-improvement loop, and whether any gains generalize to unseen tasks.",
+      "method": "RSIBench: at each round an agent revises its open-source Pi harness using task trajectories while model weights stay fixed; revisions that improve training performance replace the current harness, and the final harness is evaluated on held-out tasks across Terminal, Environment Learning, Software Engineering, and Science (100 tasks, seven models).",
+      "key_result": "Claude Opus 5 achieves an RSI lift of +8.33 percentage points across all held-out tasks; GPT-5.5 shows only +0.55 pp overall and uneven transfer, including an 8.33 pp loss on held-out tasks despite gains on Science training tasks.",
+      "caveat": "Results are per-model and uneven, with cross-domain transfer varying across source-target pairs; the benchmark covers a single open-source harness (Pi) and 100 tasks, and the abstract reports no broader generalization claims.",
+      "why_it_matters": "It provides an empirical testbed for a concrete near-term step toward recursive self-improvement and argues that RSI gains must be measured on held-out tasks rather than training performance.",
+      "refs": [
+        "2612.41450"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "arxiv_id": "2612.41332",
+      "authors": [
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu",
+        "Xilin Wei",
+        "Yizhou Wang",
+        "Dayiheng Liu",
+        "Hongsheng Li",
+        "Shuai Bai"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Token Foundry"
+      ],
+      "problem": "Whether multimodal LLM capability advances translate into reliable completion of professional CAD workflows, which existing benchmarks cover only as simple parts and isolated operations.",
+      "method": "CADFlow: 130 professional CAD assignments across five domains (mechanical design, architecture, circuit and PCB design, among others), each pairing an engineering brief with heterogeneous materials such as drawings, specifications, and native CAD projects; evaluation combines programmatic checks of explicit constraints with independent agent inspection scoring functional correctness, engineering quality, and visual quality.",
+      "key_result": "Across twelve frontier (M)LLMs, the strongest agent reaches only 71.93 out of 100 and most score below 50; models often build plausible basic geometry but struggle with long-horizon coherence and professional assembly and manufacturing requirements.",
+      "caveat": "Evaluation relies partly on independent agent inspection rather than purely programmatic checks, and the abstract reports aggregate scores without per-model breakdowns.",
+      "why_it_matters": "It extends agent evaluation from isolated operations to complete professional workflows with explicit constraints, exposing a gap between benchmark capability and deployable expert-level productivity.",
+      "refs": [
+        "2612.41332"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+      "arxiv_id": "2612.41068",
+      "authors": [
+        "Ye Tian",
+        "Chao Tang",
+        "Qingyu Shi",
+        "Wanggui He",
+        "Mushui Liu",
+        "Aixi Zhang",
+        "Jason Li",
+        "Hao Jiang",
+        "Yunhai Tong"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group"
+      ],
+      "problem": "Text-to-video diffusion prompts leave scene layout and motion underspecified, and quantized or re-encoded visual conditioning loses information.",
+      "method": "Prax: an MLLM autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer, using a compact channel bottleneck, History-Adaptive Supervision (HAS) to align training and sampled histories, Temporal Semantic Alignment (TSA) to couple sampling noise across groups and inject temporal positions into cross-attention, and reward-based post-training on synthesized videos.",
+      "key_result": "With a 5B synthesizer, Prax reaches 82.83 Semantic Score and 27.93 Overall Consistency on VBench, and extends to instruction-guided video editing with 3.26 on OpenVE-Bench, remaining competitive with several larger unified models.",
+      "caveat": "Reported metrics come from the authors' own evaluation on VBench and OpenVE-Bench; the abstract does not detail baselines or ablations beyond the stated comparisons.",
+      "why_it_matters": "It shows a direct continuous-token interface between an MLLM planner and a diffusion transformer can improve semantic fidelity and consistency without quantization error or secondary re-encoding.",
+      "refs": [
+        "2612.41068"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?",
+      "arxiv_id": "2612.40580",
+      "authors": [
+        "Rui Su"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba"
+      ],
+      "problem": "Whether a shared soft prompt protects existing skills when several teachers supervise the same frozen language model in multi-teacher on-policy distillation.",
+      "method": "A theoretical analysis restricting prompt and weight update kernels to logit gradients summing to zero at each prefix, comparing restricted quadratic forms, constructing teacher pairs with identical training paths but opposite pairwise transfer signs, and deriving an exact finite-step identity for when a joint update increases a teacher's loss.",
+      "key_result": "The two updates agree on the sign of first-order transfer for every full-support teacher pair if and only if the restricted quadratic forms are positive scalar multiples; otherwise either update can show positive transfer while the other shows interference, and in a three-context example the weight update breaks one of two correct target answers while the prompt update can break neither or both.",
+      "caveat": "The analysis is theoretical and the abstract explicitly states that whether shared prompts reduce interference in trained language models remains open.",
+      "why_it_matters": "It cautions against assuming soft prompts mitigate capability interference and proposes measuring regressions at matched acquisition and reporting unreachable gains.",
+      "refs": [
+        "2612.40580"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
+      "arxiv_id": "2612.40441",
+      "authors": [
+        "Yifan He",
+        "Rui Su",
+        "Feng Lv",
+        "Yang Yang",
+        "Guanjun Jiang"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Business Unit of Alibaba"
+      ],
+      "problem": "Why sparse token supervision works in on-policy distillation, given that dense supervision provides feedback on every student-generated token.",
+      "method": "Gradient-based analysis across distinct teacher-student pairs for mathematical reasoning, code generation, and function calling; NormProxy, a lightweight token-scoring method requiring no per-token backpropagation; and decomposition of each selection method's AdamW update into components parallel and orthogonal to the full OPD update across six selection rules and three tasks.",
+      "key_result": "On average the top 5% of tokens by gradient norm account for over 90% of the net projection across tasks and training stages; with just 1% of tokens per batch, NormProxy rivals full OPD's final performance on all three tasks; training with the parallel component alone preserves most or all gains while the orthogonal component alone is ineffective or harmful.",
+      "caveat": "Findings are empirical across three tasks and six selection rules; the abstract does not establish that the mechanism holds for other distillation settings or model scales.",
+      "why_it_matters": "It offers a mechanistic explanation for sparse on-policy distillation and a cheap token-selection proxy, suggesting effective selection strategies share a gradient-direction preservation mechanism.",
+      "refs": [
+        "2612.40441"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+      "arxiv_id": "2612.40227",
+      "authors": [
+        "Qiyuan Chen",
+        "Yuze Zhao",
+        "Jiahe Chen",
+        "Yingda Chen",
+        "Jian Wu"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group"
+      ],
+      "problem": "Self-evolving reasoning methods that generate their own problems lack reference answers, and Solver majority-vote pseudo-labels fail on hard boundary problems and train on shared errors.",
+      "method": "Anchored Co-Evolution (ACE): a frozen Coder writes a program for each generated question, and that single artifact is used for verified ground-truth labels via execution consensus, privileged step reweighting of intermediate reasoning, and curriculum diversity via code embeddings.",
+      "key_result": "Across four backbones, ACE achieves the highest average accuracy on seven math benchmarks and three general reasoning benchmarks, with steady multi-round improvements and no training collapse.",
+      "caveat": "The abstract reports aggregate benchmark rankings without per-backbone numbers, and the approach depends on a frozen Coder producing executable programs for generated questions.",
+      "why_it_matters": "It replaces model consensus with deterministic code execution as the anchor for self-evolution, addressing a known failure mode of majority-vote pseudo-labels on hard problems.",
+      "refs": [
+        "2612.40227"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "Grid Optimization Foundational Models with Multi-Task Pre-Training",
+      "arxiv_id": "2612.39979",
+      "authors": [
+        "Michael Klamkin",
+        "Eric Perim",
+        "Christoffel Doorman",
+        "Kyri Baker",
+        "Miha Zgubič",
+        "Steven Bohez",
+        "Azzeddine Chenine",
+        "Yuan Chen",
+        "Sofia Liguori",
+        "Çağlar Ünlü",
+        "Sophie Elster",
+        "Sims Witherspoon",
+        "Andreas Fidjeland",
+        "Anna Koivuniemi",
+        "Peter Battaglia",
+        "Marc Peter Deisenroth",
+        "Luis Piloto"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United Kingdom)",
+        "Google DeepMind (United Kingdom)",
+        "Google DeepMind London , United Kingdom"
+      ],
+      "problem": "Prior neural grid optimization work focuses almost entirely on classical Optimal Power Flow, while transmission system operators must solve many other optimization problems in planning and operation.",
+      "method": "Multi-task learning to train a foundational grid optimization model that specializes to a particular TSO's topology, operational capabilities, and responsibilities, rather than attempting topology generalization.",
+      "key_result": "On small and large test cases, models simultaneously pre-trained on three distinct optimization tasks achieve positive transfer and outperform equivalent single-task models.",
+      "caveat": "The abstract reports positive transfer and single-task comparisons without numeric results, and the setting is specialized to a particular TSO rather than topology-general.",
+      "why_it_matters": "It argues that a multi-task, single-operator setting is both more aligned with real deployment constraints and better performing than topology-general approaches.",
+      "refs": [
+        "2612.39979"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Self-improvement and self-evolution of agents and reasoning models, evaluated against held-out tasks or deterministic anchors (RSIBench, ACE)",
+        "Gradient- and theory-level analysis of distillation and capability interference (soft-prompt interference analysis, NormProxy token selection)",
+        "Evaluation of agents on long-horizon professional workflows with explicit constraints (CADFlow)",
+        "Direct continuous visual conditioning for generative video (Prax)"
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The day's strongest signal is a shift from capability claims to verification: RSIBench measures self-improvement on held-out tasks, CADFlow scores complete professional CAD workflows, and ACE replaces majority-vote pseudo-labels with code execution. Alongside this, two analyses of on-policy distillation show that sparse token supervision works because learning concentrates in a small set of high-gradient tokens, while shared soft prompts are not guaranteed to reduce capability interference."
+    }
+  ]
+}

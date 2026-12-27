@@ -19,7 +19,7 @@
     "cs.NE",
     "cs.MA"
   ],
-  "generated_at": "2026-12-26T03:05:01Z",
+  "generated_at": "2026-12-27T03:05:02Z",
   "sources": {
     "arxiv": {
       "status": "ok",
@@ -31,11 +31,11 @@
     },
     "hacker_news": {
       "status": "ok",
-      "count": 18
+      "count": 25
     },
     "arxiv_lookup": {
       "status": "ok",
-      "count": 135
+      "count": 140
     },
     "semantic_scholar": {
       "status": "error",
@@ -52,8 +52,53 @@
     "cross_lists": 0.25
   },
   "pool_size": 522,
-  "with_attention": 20,
+  "with_attention": 21,
   "candidates": [
+    {
+      "arxiv_id": "2612.41450",
+      "version": "1",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "Yiwen Xie",
+        "Zhishang Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang"
+      ],
+      "published": "2026-12-24T18:59:37Z",
+      "updated": "2026-12-24T18:59:37Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41450",
+      "comment": "Project page: https://rsigym.org/",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 181,
+          "comments": 5,
+          "organization": "NAIL-Group",
+          "organization_fullname": "Natural and Artificial Intelligence Lab",
+          "github_stars": 47,
+          "featured_on": "2026-12-25",
+          "url": "https://huggingface.co/papers/2612.41450"
+        }
+      },
+      "score": 17.548,
+      "score_components": {
+        "hf_upvotes": 15.612,
+        "code_stars": 1.936
+      }
+    },
     {
       "arxiv_id": "2612.41291",
       "version": "1",
@@ -85,65 +130,20 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 121,
-          "comments": 2,
+          "upvotes": 142,
+          "comments": 4,
           "organization": "suyoumo",
           "organization_fullname": "3dgameagentbench",
-          "github_stars": 16,
+          "github_stars": 30,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.41291"
         }
       },
-      "score": 16.079,
+      "score": 16.856,
       "score_components": {
-        "hf_upvotes": 14.412,
-        "code_stars": 1.417,
+        "hf_upvotes": 14.889,
+        "code_stars": 1.717,
         "cross_lists": 0.25
-      }
-    },
-    {
-      "arxiv_id": "2612.41450",
-      "version": "1",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "authors": [
-        "Yuxuan Zhang",
-        "Haoxiang Cao",
-        "Weicheng Gu",
-        "Weichu Xie",
-        "Hao Zhang",
-        "Yiwen Xie",
-        "Zhishang Xiang",
-        "Junwen Miao",
-        "Dingjie Song",
-        "Zining Huang",
-        "Liya Zhu",
-        "Jiarong Liang"
-      ],
-      "published": "2026-12-24T18:59:37Z",
-      "updated": "2026-12-24T18:59:37Z",
-      "primary_category": "cs.CL",
-      "categories": [
-        "cs.CL"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.41450",
-      "comment": "Project page: https://rsigym.org/",
-      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points",
-      "signals": {
-        "cross_lists": 0,
-        "hf": {
-          "upvotes": 101,
-          "comments": 2,
-          "organization": "NAIL-Group",
-          "organization_fullname": "Natural and Artificial Intelligence Lab",
-          "github_stars": 19,
-          "featured_on": "2026-12-25",
-          "url": "https://huggingface.co/papers/2612.41450"
-        }
-      },
-      "score": 15.373,
-      "score_components": {
-        "hf_upvotes": 13.875,
-        "code_stars": 1.498
       }
     },
     {
@@ -174,62 +174,19 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 24,
+          "upvotes": 32,
           "comments": 2,
           "organization": "showlab",
           "organization_fullname": "Show Lab",
-          "github_stars": 55,
+          "github_stars": 124,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.41443"
         }
       },
-      "score": 11.67,
+      "score": 12.904,
       "score_components": {
-        "hf_upvotes": 9.657,
-        "code_stars": 2.013
-      }
-    },
-    {
-      "arxiv_id": "2612.41368",
-      "version": "1",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "authors": [
-        "Yingxin Li",
-        "Mingqiao Liu",
-        "Kaiyu Jiang",
-        "Yiyang Fan",
-        "Muxi Diao",
-        "Lele Yang",
-        "Chunyang Li",
-        "Xikai Liu",
-        "Xiaohui Chen",
-        "Bin Wen",
-        "Tingting Gao"
-      ],
-      "published": "2026-12-24T18:21:59Z",
-      "updated": "2026-12-24T18:21:59Z",
-      "primary_category": "cs.AI",
-      "categories": [
-        "cs.AI"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.41368",
-      "comment": "",
-      "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces ga",
-      "signals": {
-        "cross_lists": 0,
-        "hf": {
-          "upvotes": 31,
-          "comments": 2,
-          "organization": "Kling-Keye",
-          "organization_fullname": "Kling-Keye",
-          "github_stars": 0,
-          "featured_on": "2026-12-25",
-          "url": "https://huggingface.co/papers/2612.41368"
-        }
-      },
-      "score": 10.397,
-      "score_components": {
-        "hf_upvotes": 10.397
+        "hf_upvotes": 10.49,
+        "code_stars": 2.414
       }
     },
     {
@@ -263,61 +220,63 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 17,
+          "upvotes": 20,
           "comments": 2,
           "organization": "morphi-ai",
           "organization_fullname": "ShangHai Moqi Intelligent Technology Co., Ltd.",
-          "github_stars": 15,
+          "github_stars": 21,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.40964"
         }
       },
-      "score": 10.307,
+      "score": 10.93,
       "score_components": {
-        "hf_upvotes": 8.671,
-        "code_stars": 1.386,
+        "hf_upvotes": 9.134,
+        "code_stars": 1.546,
         "cross_lists": 0.25
       }
     },
     {
-      "arxiv_id": "2612.41441",
+      "arxiv_id": "2612.41368",
       "version": "1",
-      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "authors": [
-        "Wei Cao",
-        "Hao Zhang",
-        "Jiapeng Tang",
-        "Yuxuan Xue",
-        "Yulun Wu",
-        "Yingying Li",
-        "Ning Yu",
-        "Yaoyao Liu"
+        "Yingxin Li",
+        "Mingqiao Liu",
+        "Kaiyu Jiang",
+        "Yiyang Fan",
+        "Muxi Diao",
+        "Lele Yang",
+        "Chunyang Li",
+        "Xikai Liu",
+        "Xiaohui Chen",
+        "Bin Wen",
+        "Tingting Gao"
       ],
-      "published": "2026-12-24T18:58:34Z",
-      "updated": "2026-12-24T18:58:34Z",
-      "primary_category": "cs.CV",
+      "published": "2026-12-24T18:21:59Z",
+      "updated": "2026-12-24T18:21:59Z",
+      "primary_category": "cs.AI",
       "categories": [
-        "cs.CV"
+        "cs.AI"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.41441",
-      "comment": "Project page: https://retakebench.cvmlgroup.web.illinois.edu/",
-      "abstract": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme viewpoint changes. Its training-free pipeline builds pseudo-4D ground truth by reconstructing each source video as a 4D scene and completing the moving subject, so the same dynamics can be retaken along multiple trajectories. Based on this ground truth, we measure camera accuracy and propose object fidelity. On 83 cases and seven models, CLIP, FID/FVD, and VBench often reward videos that miss the tra",
+      "abs_url": "https://arxiv.org/abs/2612.41368",
+      "comment": "",
+      "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces ga",
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 15,
-          "comments": 2,
-          "organization": "cvml-illinois",
-          "organization_fullname": "CVML Group @ Illinois",
-          "github_stars": 16,
+          "upvotes": 34,
+          "comments": 4,
+          "organization": "Kling-Keye",
+          "organization_fullname": "Kling-Keye",
+          "github_stars": 0,
           "featured_on": "2026-12-25",
-          "url": "https://huggingface.co/papers/2612.41441"
+          "url": "https://huggingface.co/papers/2612.41368"
         }
       },
-      "score": 9.735,
+      "score": 10.666,
       "score_components": {
-        "hf_upvotes": 8.318,
-        "code_stars": 1.417
+        "hf_upvotes": 10.666
       }
     },
     {
@@ -345,19 +304,19 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 8,
+          "upvotes": 10,
           "comments": 2,
           "organization": "MBZUAI",
           "organization_fullname": "Mohamed Bin Zayed University of Artificial Intelligence",
-          "github_stars": 164,
+          "github_stars": 189,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.41432"
         }
       },
-      "score": 9.645,
+      "score": 10.318,
       "score_components": {
-        "hf_upvotes": 6.592,
-        "code_stars": 2.553,
+        "hf_upvotes": 7.194,
+        "code_stars": 2.624,
         "cross_lists": 0.5
       }
     },
@@ -390,19 +349,19 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 12,
-          "comments": 3,
+          "upvotes": 14,
+          "comments": 4,
           "organization": "ipplab",
           "organization_fullname": "intelligence++",
-          "github_stars": 15,
+          "github_stars": 20,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.41454"
         }
       },
-      "score": 9.581,
+      "score": 10.146,
       "score_components": {
-        "hf_upvotes": 7.695,
-        "code_stars": 1.386,
+        "hf_upvotes": 8.124,
+        "code_stars": 1.522,
         "cross_lists": 0.5
       }
     },
@@ -427,20 +386,61 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 10,
-          "comments": 3,
+          "upvotes": 13,
+          "comments": 4,
           "organization": null,
           "organization_fullname": null,
-          "github_stars": 12,
+          "github_stars": 29,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.40502"
         }
       },
-      "score": 8.976,
+      "score": 10.118,
       "score_components": {
-        "hf_upvotes": 7.194,
-        "code_stars": 1.282,
+        "hf_upvotes": 7.917,
+        "code_stars": 1.701,
         "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.41441",
+      "version": "1",
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "authors": [
+        "Wei Cao",
+        "Hao Zhang",
+        "Jiapeng Tang",
+        "Yuxuan Xue",
+        "Yulun Wu",
+        "Yingying Li",
+        "Ning Yu",
+        "Yaoyao Liu"
+      ],
+      "published": "2026-12-24T18:58:34Z",
+      "updated": "2026-12-24T18:58:34Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41441",
+      "comment": "Project page: https://retakebench.cvmlgroup.web.illinois.edu/",
+      "abstract": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme viewpoint changes. Its training-free pipeline builds pseudo-4D ground truth by reconstructing each source video as a 4D scene and completing the moving subject, so the same dynamics can be retaken along multiple trajectories. Based on this ground truth, we measure camera accuracy and propose object fidelity. On 83 cases and seven models, CLIP, FID/FVD, and VBench often reward videos that miss the tra",
+      "signals": {
+        "cross_lists": 0,
+        "hf": {
+          "upvotes": 15,
+          "comments": 2,
+          "organization": "cvml-illinois",
+          "organization_fullname": "CVML Group @ Illinois",
+          "github_stars": 18,
+          "featured_on": "2026-12-25",
+          "url": "https://huggingface.co/papers/2612.41441"
+        }
+      },
+      "score": 9.79,
+      "score_components": {
+        "hf_upvotes": 8.318,
+        "code_stars": 1.472
       }
     },
     {
@@ -473,19 +473,19 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 10,
+          "upvotes": 13,
           "comments": 2,
           "organization": "MicrosoftResearch",
           "organization_fullname": "Microsoft Research",
-          "github_stars": 8,
+          "github_stars": 11,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.41057"
         }
       },
-      "score": 8.543,
+      "score": 9.409,
       "score_components": {
-        "hf_upvotes": 7.194,
-        "code_stars": 1.099,
+        "hf_upvotes": 7.917,
+        "code_stars": 1.242,
         "cross_lists": 0.25
       }
     },
@@ -519,19 +519,107 @@
       "signals": {
         "cross_lists": 2,
         "hf": {
-          "upvotes": 8,
+          "upvotes": 10,
           "comments": 3,
           "organization": "Qwen",
           "organization_fullname": "Qwen",
-          "github_stars": 8,
+          "github_stars": 13,
           "featured_on": "2026-12-25",
           "url": "https://huggingface.co/papers/2612.41332"
         }
       },
-      "score": 8.191,
+      "score": 9.014,
       "score_components": {
-        "hf_upvotes": 6.592,
-        "code_stars": 1.099,
+        "hf_upvotes": 7.194,
+        "code_stars": 1.32,
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.40097",
+      "version": "1",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "authors": [
+        "Yiheng Sun",
+        "Huifei Wang",
+        "Yancheng Zhu",
+        "Zhenyu Li",
+        "Zebin Zhao",
+        "Yifan Yuan"
+      ],
+      "published": "2026-12-24T00:08:05Z",
+      "updated": "2026-12-24T00:08:05Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40097",
+      "comment": "30 pages, 19 figures, 18 tables",
+      "abstract": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. Across 15 controlled variations spanning four categories of natural-language interaction, we examine both what writers convey and how readers act on it. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes. A handoff that supports a correct decis",
+      "signals": {
+        "cross_lists": 2,
+        "hf": {
+          "upvotes": 10,
+          "comments": 4,
+          "organization": "szucn",
+          "organization_fullname": "Shenzhen University",
+          "github_stars": 0,
+          "featured_on": "2026-12-25",
+          "url": "https://huggingface.co/papers/2612.40097"
+        }
+      },
+      "score": 7.694,
+      "score_components": {
+        "hf_upvotes": 7.194,
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.39800",
+      "version": "1",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "authors": [
+        "Xinyu Lian",
+        "Jian Mao",
+        "Wanshui Gan",
+        "Jinghao Yan",
+        "Kaixu Chen",
+        "Manwen Liao",
+        "Weipeng Zhong",
+        "Qiao Yu",
+        "Yunsong Zhou",
+        "Jiafei Cao",
+        "Chunhua Shen",
+        "Guang Chen"
+      ],
+      "published": "2026-12-23T19:00:03Z",
+      "updated": "2026-12-23T19:00:03Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39800",
+      "comment": "51 pages, 15 figures, ICLR 2027, project page: https://yinoqifu00.github.io/parts-to-sim/",
+      "abstract": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified generation of geometry, articulation, and simulation-relevant physical attributes, including joint dynamics. To address the scarcity of fully annotated articulated data, we develop a scalable data pipeline and co-train the model using large-scale part-aware geometry and simulation-ready assets. Experiments demonstrate state-of-the-art performance in geometric fidelity, articulation accuracy, and ",
+      "signals": {
+        "cross_lists": 2,
+        "hf": {
+          "upvotes": 10,
+          "comments": 2,
+          "organization": "Shanghai-AI-Laboratory",
+          "organization_fullname": "Shanghai AI Laboratory",
+          "github_stars": 0,
+          "featured_on": "2026-12-25",
+          "url": "https://huggingface.co/papers/2612.39800"
+        }
+      },
+      "score": 7.694,
+      "score_components": {
+        "hf_upvotes": 7.194,
         "cross_lists": 0.5
       }
     },
@@ -582,91 +670,47 @@
       }
     },
     {
-      "arxiv_id": "2612.40097",
+      "arxiv_id": "2612.40532",
       "version": "1",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
       "authors": [
-        "Yiheng Sun",
-        "Huifei Wang",
-        "Yancheng Zhu",
-        "Zhenyu Li",
-        "Zebin Zhao",
-        "Yifan Yuan"
+        "WorldEngine AI Inc.",
+        ":",
+        "Boqian Li",
+        "Changhao Song",
+        "Jieyu Zhao",
+        "Haonan Chang",
+        "Jiawei Yang",
+        "Di Huang",
+        "Yue Wang"
       ],
-      "published": "2026-12-24T00:08:05Z",
-      "updated": "2026-12-24T00:08:05Z",
-      "primary_category": "cs.CL",
+      "published": "2026-12-24T07:56:50Z",
+      "updated": "2026-12-24T07:56:50Z",
+      "primary_category": "cs.RO",
       "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.MA"
+        "cs.RO",
+        "cs.AI"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.40097",
-      "comment": "30 pages, 19 figures, 18 tables",
-      "abstract": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. Across 15 controlled variations spanning four categories of natural-language interaction, we examine both what writers convey and how readers act on it. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes. A handoff that supports a correct decis",
+      "abs_url": "https://arxiv.org/abs/2612.40532",
+      "comment": "40 pages",
+      "abstract": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 poi",
       "signals": {
-        "cross_lists": 2,
+        "cross_lists": 1,
         "hf": {
-          "upvotes": 9,
-          "comments": 3,
-          "organization": "szucn",
-          "organization_fullname": "Shenzhen University",
-          "github_stars": 0,
-          "featured_on": "2026-12-25",
-          "url": "https://huggingface.co/papers/2612.40097"
-        }
-      },
-      "score": 7.408,
-      "score_components": {
-        "hf_upvotes": 6.908,
-        "cross_lists": 0.5
-      }
-    },
-    {
-      "arxiv_id": "2612.39800",
-      "version": "1",
-      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-      "authors": [
-        "Xinyu Lian",
-        "Jian Mao",
-        "Wanshui Gan",
-        "Jinghao Yan",
-        "Kaixu Chen",
-        "Manwen Liao",
-        "Weipeng Zhong",
-        "Qiao Yu",
-        "Yunsong Zhou",
-        "Jiafei Cao",
-        "Chunhua Shen",
-        "Guang Chen"
-      ],
-      "published": "2026-12-23T19:00:03Z",
-      "updated": "2026-12-23T19:00:03Z",
-      "primary_category": "cs.CV",
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.RO"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.39800",
-      "comment": "51 pages, 15 figures, ICLR 2027, project page: https://yinoqifu00.github.io/parts-to-sim/",
-      "abstract": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified generation of geometry, articulation, and simulation-relevant physical attributes, including joint dynamics. To address the scarcity of fully annotated articulated data, we develop a scalable data pipeline and co-train the model using large-scale part-aware geometry and simulation-ready assets. Experiments demonstrate state-of-the-art performance in geometric fidelity, articulation accuracy, and ",
-      "signals": {
-        "cross_lists": 2,
-        "hf": {
-          "upvotes": 9,
+          "upvotes": 4,
           "comments": 2,
-          "organization": "Shanghai-AI-Laboratory",
-          "organization_fullname": "Shanghai AI Laboratory",
-          "github_stars": 0,
+          "organization": "WorldEngineAI",
+          "organization_fullname": "WorldEngineAI",
+          "github_stars": 12,
           "featured_on": "2026-12-25",
-          "url": "https://huggingface.co/papers/2612.39800"
+          "url": "https://huggingface.co/papers/2612.40532"
         }
       },
-      "score": 7.408,
+      "score": 6.36,
       "score_components": {
-        "hf_upvotes": 6.908,
-        "cross_lists": 0.5
+        "hf_upvotes": 4.828,
+        "code_stars": 1.282,
+        "cross_lists": 0.25
       }
     },
     {
@@ -695,7 +739,7 @@
       "signals": {
         "cross_lists": 0,
         "hf": {
-          "upvotes": 6,
+          "upvotes": 7,
           "comments": 2,
           "organization": null,
           "organization_fullname": null,
@@ -704,53 +748,9 @@
           "url": "https://huggingface.co/papers/2612.40749"
         }
       },
-      "score": 5.838,
+      "score": 6.238,
       "score_components": {
-        "hf_upvotes": 5.838
-      }
-    },
-    {
-      "arxiv_id": "2612.40532",
-      "version": "1",
-      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-      "authors": [
-        "WorldEngine AI Inc.",
-        ":",
-        "Boqian Li",
-        "Changhao Song",
-        "Jieyu Zhao",
-        "Haonan Chang",
-        "Jiawei Yang",
-        "Di Huang",
-        "Yue Wang"
-      ],
-      "published": "2026-12-24T07:56:50Z",
-      "updated": "2026-12-24T07:56:50Z",
-      "primary_category": "cs.RO",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.40532",
-      "comment": "40 pages",
-      "abstract": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 poi",
-      "signals": {
-        "cross_lists": 1,
-        "hf": {
-          "upvotes": 3,
-          "comments": 2,
-          "organization": "WorldEngineAI",
-          "organization_fullname": "WorldEngineAI",
-          "github_stars": 10,
-          "featured_on": "2026-12-25",
-          "url": "https://huggingface.co/papers/2612.40532"
-        }
-      },
-      "score": 5.608,
-      "score_components": {
-        "hf_upvotes": 4.159,
-        "code_stars": 1.199,
-        "cross_lists": 0.25
+        "hf_upvotes": 6.238
       }
     },
     {
@@ -773,8 +773,8 @@
       "signals": {
         "cross_lists": 1,
         "hf": {
-          "upvotes": 3,
-          "comments": 2,
+          "upvotes": 4,
+          "comments": 4,
           "organization": null,
           "organization_fullname": null,
           "github_stars": 1,
@@ -782,9 +782,9 @@
           "url": "https://huggingface.co/papers/2612.41229"
         }
       },
-      "score": 4.756,
+      "score": 5.425,
       "score_components": {
-        "hf_upvotes": 4.159,
+        "hf_upvotes": 4.828,
         "code_stars": 0.347,
         "cross_lists": 0.25
       }
@@ -865,6 +865,42 @@
       "score": 3.296,
       "score_components": {
         "hf_upvotes": 3.296
+      }
+    },
+    {
+      "arxiv_id": "2612.40121",
+      "version": "1",
+      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+      "authors": [
+        "Yeongji Noh",
+        "Mintae Kim",
+        "Youngsub Han",
+        "Byoung-Ki Jeon",
+        "Sangyeob Lee"
+      ],
+      "published": "2026-12-24T00:50:41Z",
+      "updated": "2026-12-24T00:50:41Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40121",
+      "comment": "17 pages, 2 figures",
+      "abstract": "Production RAG teams that already operate a text-search engine are reluctant to add a graph database just to get GraphRAG-style gains. We ask whether LLM-extracted (S,R,O) triplets can instead be stored as a second index in the same standard text-search engine and retrieved by the same hybrid pipeline (BM25 + dense + reranker) used for text, with no graph store or traversal algorithm. In an offline feasibility study on a fixed snapshot of a real 26K-document Korean customer-support corpus (not deployed to live traffic), the deciding variable is the delivery form: inlining the identical verbalized triplets into document bodies lowers retrieval below the text-only baseline, while indexing them separately raises recall@10 by +9.1pp on a 762-query gold set. Under the token-matched control the second index gains on four of five corpora and loses on ESCI (-0.69pp); we do not yet know what determines the size of the gain. On the industrial corpus, answer accuracy rises +4.6pp on average over four GPT-5.1 runs (+2.4 to +7.1pp, every run positive), at +0.3-0.9% retrieval latency; six open-weights runs average +3.9pp (sign test p=0.13), so the direction is consistent but the size is uncertai",
+      "signals": {
+        "cross_lists": 1,
+        "hn": {
+          "points": 2,
+          "comments": 0,
+          "stories": 1,
+          "url": "https://news.ycombinator.com/item?id=51060161"
+        }
+      },
+      "score": 1.898,
+      "score_components": {
+        "hn_points": 1.648,
+        "cross_lists": 0.25
       }
     },
     {
@@ -4649,31 +4685,6 @@
       "abs_url": "https://arxiv.org/abs/2612.40980",
       "comment": "",
       "abstract": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be reduced considerably while retaining useful model quality, making state pruning a direct lever for reducing inference cost. We study an orthogonal question: once a pruning mask and state budget are fixed, can the surviving states be re-optimized to im- prove accuracy? We introduce SURCO, a training-free framework that augments recurrent-state pruning with survivor compensation and layer-wise state allocation. Using the exact additive decomposition of Mamba-3 outputs, SURCO constructs an output-space Gram matrix from realized state responses, ranks pruning units by conditional necessity, and, after the complete pruning mask is fixed, solves a closed- form least-squares problem that reweights the surviving readouts to reconstruct the dense layer response. The resulting scalar gains are folded into the existing readout parameters and add no decode-time operation. At 50% state removal on Mamba-3 SISO/MIMO, SURCO outperforms by 2-6% accuracy (varying mod",
-      "signals": {
-        "cross_lists": 1
-      },
-      "score": 0.25,
-      "score_components": {
-        "cross_lists": 0.25
-      }
-    },
-    {
-      "arxiv_id": "2612.40978",
-      "version": "1",
-      "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
-      "authors": [
-        "Pengwei Xing"
-      ],
-      "published": "2026-12-24T13:39:09Z",
-      "updated": "2026-12-24T13:39:09Z",
-      "primary_category": "cs.SE",
-      "categories": [
-        "cs.SE",
-        "cs.LG"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.40978",
-      "comment": "24 pages, 5 figures, 9 tables",
-      "abstract": "Selecting a program from language-model samples can require thousands of program-test executions after generation has finished. We introduce Certified Partial Execution (CPE), a partition-based evaluator that can determine the same candidate and complete test record as exhaustive evaluation before all execution outcomes are known. CPE accepts a prescribed consensus score that is nondecreasing in passing-test weight and candidate support. Building on partial-feedback certification, it groups unfinished candidates by their observed outcomes, queries tests within a selected block, and bounds the scores of both revealed and unrevealed result groups. It stops when unknown outcomes cannot change the selected candidate or its complete record, under fixed execution outcomes, monotone numerical scoring, and a fixed candidate-index tie rule. Across 77 historical development matrices, the same CPE algorithm reduces aggregate queries by 21.79% to 34.25% under four scoring rules, preserving each rule's exhaustive candidate and complete record in every run. In a 12-task comparison on HumanEval and MBPP with archived CodeGen/StarCoder candidates and the square-root consensus score, CPE reduces ph",
       "signals": {
         "cross_lists": 1
       },

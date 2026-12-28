@@ -1,0 +1,462 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-28",
+  "title": "GitHub Trending Summary - Daily - 2026-12-28",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-28.md",
+  "entry_count": 10,
+  "entry_noun": "repositories",
+  "ranking_basis": "Matching GitHub Trending daily-view stars_gained, descending; source rank breaks ties only.",
+  "ranking_explanation": "All ten listed repositories are ordered by the daily view's displayed stars gained. Persistence-weighted score was not used to rank. Live re-fetch confirmed source positions and gains; total stars are the live page counts.",
+  "global_caveat": "Daily Trending gains measure attention, not adoption or quality. The independent live Trending page confirmed the list, positions, and gains; REST API data supplied default-branch SHAs only. No 30-day snapshot deltas were available. Decepticon is dual-use security tooling.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-27.signals.json",
+    "previous_date": "2026-12-27",
+    "elapsed_days": 1,
+    "previous_count": 11,
+    "current_count": 10,
+    "repeated_count": 8,
+    "entrants": [
+      "BitterSecurity/Decepticon",
+      "thisnick/agent-wechat"
+    ],
+    "exits": [
+      "google-gemini/demolab",
+      "HeyPuter/everything",
+      "openai/whisper"
+    ],
+    "basis_note": "Changes are between two daily signal observations, not independently measured per-day growth."
+  },
+  "themes": [
+    {
+      "id": "agent-enabled-workflows",
+      "title": "Agents gain interfaces and reach",
+      "content": "Agent-Reach adds access to web and social sources; Horizon packages news into briefings; Agent WeChat exposes messaging through CLI/API/agent workflows; Lusor targets real mobile devices.",
+      "supporting_repository_ids": [
+        "repo-panniantong-agent-reach",
+        "repo-thysrael-horizon",
+        "repo-thisnick-agent-wechat",
+        "repo-lusor-ai-lusor"
+      ]
+    },
+    {
+      "id": "agent-skills-output",
+      "title": "Agent skills produce concrete work",
+      "content": "Agent Sprite Forge moves from prompts to game assets and playable browser output, while linkedin-skills packages repeatable content workflows.",
+      "supporting_repository_ids": [
+        "repo-0x0funky-agent-sprite-forge",
+        "repo-sergebulaev-linkedin-skills"
+      ]
+    },
+    {
+      "id": "ai-pipelines-security",
+      "title": "Applied AI pipelines and security",
+      "content": "Decepticon applies agents to red-team security work; MinerU prepares heterogeneous documents for downstream LLM workflows.",
+      "supporting_repository_ids": [
+        "repo-bittersecurity-decepticon",
+        "repo-opendatalab-mineru"
+      ]
+    },
+    {
+      "id": "compute-optimization",
+      "title": "Compute and optimization infrastructure",
+      "content": "NVIDIA Warp targets GPU simulation/robotics/ML, while Google OR-Tools supplies operations-research optimization.",
+      "supporting_repository_ids": [
+        "repo-nvidia-warp",
+        "repo-google-or-tools"
+      ]
+    }
+  ],
+  "sources": {
+    "primary_url": "https://github.com/trending?since=daily",
+    "primary_rechecked_at_utc": "2026-12-28 11:31",
+    "corroboration": "GitHub REST repository/default-branch commit endpoints; current README checks for narration-priority repositories; REST metadata did not corroborate Trending rank or gains."
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2026-12-28 11:30 UTC (signal generated at 11:30:15; live Trending re-fetched at 11:31 UTC). Scope: Daily. Date range: 2026-12-28 through 2026-12-28. Ranking basis: GitHub Trending daily-view star gains, descending; snapshot deltas used only as corroboration."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "Agent-facing tools dominate the daily gains: internet access for agents, AI news briefings, red-team automation, and turning prompts into playable game art. The live daily list independently matched all ten signal entries, their Trending positions, and their displayed gains."
+    },
+    {
+      "id": "10-top-repositories",
+      "kind": "repo-group",
+      "title": "Top Repositories",
+      "content": "Ten repositories ranked by the matching GitHub Trending daily view's stars-gained figure, descending; source Trending positions are retained separately.",
+      "entry_count": 10
+    },
+    {
+      "id": "repo-panniantong-agent-reach",
+      "kind": "repo",
+      "title": "Panniantong/Agent-Reach",
+      "content": "Connects AI agents to search and read across social, video, and code platforms, with local agent integrations and an optional hosted route. Language: Python. Stars gained in window: +2228; total stars: 127886. Why notable: Highest daily-view gain; it repeated from yesterday, moving from Trending position #3 to #8 while the displayed gain rose by 303.",
+      "rank": 1,
+      "source_rank": 8,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Connects AI agents to search and read across social, video, and code platforms, with local agent integrations and an optional hosted route.",
+      "language": "Python",
+      "stars_gained": 2228,
+      "total_stars": 127886,
+      "default_branch_commit": "6b0b283ef90c6078ba1e49d84bfd8b1b24b05722",
+      "why_notable": "Highest daily-view gain; it repeated from yesterday, moving from Trending position #3 to #8 while the displayed gain rose by 303.",
+      "theme_ids": [
+        "agent-enabled-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Agent Reach",
+      "days_trending_30d": 2,
+      "snapshot_deltas": {
+        "delta_1d": 2156,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 3,
+        "previous_stars_gained": 1925,
+        "source_rank_change": -5,
+        "stars_gained_change": 303
+      }
+    },
+    {
+      "id": "repo-thysrael-horizon",
+      "kind": "repo",
+      "title": "Thysrael/Horizon",
+      "content": "A personal AI news radar that turns supported sources into daily briefings with multiple delivery options. Language: Python. Stars gained in window: +1851; total stars: 22078. Why notable: Second-highest gain and a fourth day in its tracked 30-day Trending record; it moved from #1 to #2 as its displayed gain increased by 273.",
+      "rank": 2,
+      "source_rank": 2,
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "A personal AI news radar that turns supported sources into daily briefings with multiple delivery options.",
+      "language": "Python",
+      "stars_gained": 1851,
+      "total_stars": 22078,
+      "default_branch_commit": "d90bdd6f7ab5be3619d661e1e4c64fc903191637",
+      "why_notable": "Second-highest gain and a fourth day in its tracked 30-day Trending record; it moved from #1 to #2 as its displayed gain increased by 273.",
+      "theme_ids": [
+        "agent-enabled-workflows"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Horizon",
+      "days_trending_30d": 4,
+      "snapshot_deltas": {
+        "delta_1d": 1814,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 1,
+        "previous_stars_gained": 1578,
+        "source_rank_change": -1,
+        "stars_gained_change": 273
+      }
+    },
+    {
+      "id": "repo-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "content": "An autonomous red-team hacking agent, with interactive CLI, coding-agent, and library workflows described in its README. Language: Python. Stars gained in window: +1547; total stars: 26757. Why notable: New to yesterday-to-today's daily list and already third by gain; it has appeared in 19 of the tracked last 30 days.",
+      "rank": 3,
+      "source_rank": 4,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "An autonomous red-team hacking agent, with interactive CLI, coding-agent, and library workflows described in its README.",
+      "language": "Python",
+      "stars_gained": 1547,
+      "total_stars": 26757,
+      "default_branch_commit": "07b2fa689be8b2578caf5533ab03fbccb828bf46",
+      "why_notable": "New to yesterday-to-today's daily list and already third by gain; it has appeared in 19 of the tracked last 30 days.",
+      "theme_ids": [
+        "ai-pipelines-security"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Decepticon",
+      "days_trending_30d": 19,
+      "snapshot_deltas": {
+        "delta_1d": 1540,
+        "delta_7d": 5346,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": null,
+        "previous_stars_gained": null,
+        "source_rank_change": null,
+        "stars_gained_change": null
+      },
+      "unique_caveat": "Dual-use security tooling; a Trending signal does not establish safe or authorized use."
+    },
+    {
+      "id": "repo-0x0funky-agent-sprite-forge",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge",
+      "content": "Agent skills generate 2D game characters, animation, maps, and browser-playable games. Language: Python. Stars gained in window: +1490; total stars: 9935. Why notable: Biggest gain increase among yesterday's repeaters (+720); it rose from Trending position #2 to #1.",
+      "rank": 4,
+      "source_rank": 1,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills generate 2D game characters, animation, maps, and browser-playable games.",
+      "language": "Python",
+      "stars_gained": 1490,
+      "total_stars": 9935,
+      "default_branch_commit": "6b4e565a14712af701d94acd13cdbbeb1633d14a",
+      "why_notable": "Biggest gain increase among yesterday's repeaters (+720); it rose from Trending position #2 to #1.",
+      "theme_ids": [
+        "agent-skills-output"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Agent Sprite Forge",
+      "days_trending_30d": 4,
+      "snapshot_deltas": {
+        "delta_1d": 1486,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 2,
+        "previous_stars_gained": 770,
+        "source_rank_change": 1,
+        "stars_gained_change": 720
+      }
+    },
+    {
+      "id": "repo-thisnick-agent-wechat",
+      "kind": "repo",
+      "title": "thisnick/agent-wechat",
+      "content": "An open-source WeChat alternative spanning desktop, CLI, HTTP API, and an OpenClaw plugin on a shared Rust backend. Language: Rust. Stars gained in window: +1183; total stars: 2825. Why notable: A new daily-list entrant with a distinct agent interface; its README also documents a protocol crate usable from Rust, WebAssembly, and Node.js.",
+      "rank": 5,
+      "source_rank": 3,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "An open-source WeChat alternative spanning desktop, CLI, HTTP API, and an OpenClaw plugin on a shared Rust backend.",
+      "language": "Rust",
+      "stars_gained": 1183,
+      "total_stars": 2825,
+      "default_branch_commit": "06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31",
+      "why_notable": "A new daily-list entrant with a distinct agent interface; its README also documents a protocol crate usable from Rust, WebAssembly, and Node.js.",
+      "theme_ids": [
+        "agent-enabled-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Agent WeChat",
+      "days_trending_30d": 1,
+      "snapshot_deltas": {
+        "delta_1d": null,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": null,
+        "previous_stars_gained": null,
+        "source_rank_change": null,
+        "stars_gained_change": null
+      }
+    },
+    {
+      "id": "repo-opendatalab-mineru",
+      "kind": "repo",
+      "title": "opendatalab/MinerU",
+      "content": "Converts complex PDFs and Office documents into LLM-ready Markdown or JSON. Language: Python. Stars gained in window: +1076; total stars: 87773. Why notable: Repeat entry; it moved from #6 to #9 while its displayed gain rose by 114.",
+      "rank": 6,
+      "source_rank": 9,
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Converts complex PDFs and Office documents into LLM-ready Markdown or JSON.",
+      "language": "Python",
+      "stars_gained": 1076,
+      "total_stars": 87773,
+      "default_branch_commit": "61a9969cc6090da503be4c00dd91b761ae31cad3",
+      "why_notable": "Repeat entry; it moved from #6 to #9 while its displayed gain rose by 114.",
+      "theme_ids": [
+        "ai-pipelines-security"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 6,
+      "spoken_name": "MinerU",
+      "days_trending_30d": 3,
+      "snapshot_deltas": {
+        "delta_1d": 1054,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 6,
+        "previous_stars_gained": 962,
+        "source_rank_change": -3,
+        "stars_gained_change": 114
+      }
+    },
+    {
+      "id": "repo-lusor-ai-lusor",
+      "kind": "repo",
+      "title": "lusor-ai/lusor",
+      "content": "Provides cloud-hosted iPhone and Android devices for running agents on mobile. Language: TypeScript. Stars gained in window: +922; total stars: 2184. Why notable: Its displayed gain rose by 876 from yesterday and it advanced from Trending position #10 to #6.",
+      "rank": 7,
+      "source_rank": 6,
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Provides cloud-hosted iPhone and Android devices for running agents on mobile.",
+      "language": "TypeScript",
+      "stars_gained": 922,
+      "total_stars": 2184,
+      "default_branch_commit": "860bb093f6be4fa03b6e6342b054195637fa0b4d",
+      "why_notable": "Its displayed gain rose by 876 from yesterday and it advanced from Trending position #10 to #6.",
+      "theme_ids": [
+        "agent-enabled-workflows"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 7,
+      "spoken_name": "Lusor",
+      "days_trending_30d": 2,
+      "snapshot_deltas": {
+        "delta_1d": 903,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 10,
+        "previous_stars_gained": 46,
+        "source_rank_change": 4,
+        "stars_gained_change": 876
+      }
+    },
+    {
+      "id": "repo-sergebulaev-linkedin-skills",
+      "kind": "repo",
+      "title": "sergebulaev/linkedin-skills",
+      "content": "Claude Code and Codex skills for LinkedIn writing, feed analysis, comments, and publishing cadence. Language: Python. Stars gained in window: +911; total stars: 8473. Why notable: Repeat entry; despite moving from #4 to #10, its displayed daily-view gain increased by 232.",
+      "rank": 8,
+      "source_rank": 10,
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude Code and Codex skills for LinkedIn writing, feed analysis, comments, and publishing cadence.",
+      "language": "Python",
+      "stars_gained": 911,
+      "total_stars": 8473,
+      "default_branch_commit": "690673a8f3a35af334ce5b816dce40d533bad9fe",
+      "why_notable": "Repeat entry; despite moving from #4 to #10, its displayed daily-view gain increased by 232.",
+      "theme_ids": [
+        "agent-skills-output"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "standard",
+      "narration_priority": 8,
+      "spoken_name": "LinkedIn Skills",
+      "days_trending_30d": 3,
+      "snapshot_deltas": {
+        "delta_1d": 908,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 4,
+        "previous_stars_gained": 679,
+        "source_rank_change": -6,
+        "stars_gained_change": 232
+      }
+    },
+    {
+      "id": "repo-nvidia-warp",
+      "kind": "repo",
+      "title": "NVIDIA/warp",
+      "content": "A Python framework for GPU-accelerated simulation, robotics, and machine learning. Language: Python. Stars gained in window: +680; total stars: 8407. Why notable: A useful non-agent counterpoint; it moved from #11 to #5 and its displayed gain increased by 472.",
+      "rank": 9,
+      "source_rank": 5,
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars_gained": 680,
+      "total_stars": 8407,
+      "default_branch_commit": "39433fae3470d30b0de570652ebedbf2595583b2",
+      "why_notable": "A useful non-agent counterpoint; it moved from #11 to #5 and its displayed gain increased by 472.",
+      "theme_ids": [
+        "compute-optimization"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 9,
+      "spoken_name": "NVIDIA Warp",
+      "days_trending_30d": 2,
+      "snapshot_deltas": {
+        "delta_1d": 663,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 11,
+        "previous_stars_gained": 208,
+        "source_rank_change": 6,
+        "stars_gained_change": 472
+      }
+    },
+    {
+      "id": "repo-google-or-tools",
+      "kind": "repo",
+      "title": "google/or-tools",
+      "content": "Google's operations-research optimization toolkit. Language: C++. Stars gained in window: +604; total stars: 16252. Why notable: Established optimization tooling remains in the list, though it slipped from #5 to #7 and its displayed gain fell by 41.",
+      "rank": 10,
+      "source_rank": 7,
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's operations-research optimization toolkit.",
+      "language": "C++",
+      "stars_gained": 604,
+      "total_stars": 16252,
+      "default_branch_commit": "5224c811e72267e6ea500adcc782744c5d25319e",
+      "why_notable": "Established optimization tooling remains in the list, though it slipped from #5 to #7 and its displayed gain fell by 41.",
+      "theme_ids": [
+        "compute-optimization"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "standard",
+      "narration_priority": 10,
+      "spoken_name": "Google OR-Tools",
+      "days_trending_30d": 3,
+      "snapshot_deltas": {
+        "delta_1d": 596,
+        "delta_7d": null,
+        "delta_30d": null
+      },
+      "change_from_previous": {
+        "previous_source_rank": 5,
+        "previous_stars_gained": 645,
+        "source_rank_change": -2,
+        "stars_gained_change": -41
+      }
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- Agents gain interfaces and reach: Agent-Reach adds access to web and social sources; Horizon packages news into briefings; Agent WeChat exposes messaging through CLI/API/agent workflows; Lusor targets real mobile devices.\n- Agent skills produce concrete work: Agent Sprite Forge moves from prompts to game assets and playable browser output, while linkedin-skills packages repeatable content workflows.\n- Applied AI pipelines and security: Decepticon applies agents to red-team security work; MinerU prepares heterogeneous documents for downstream LLM workflows.\n- Compute and optimization infrastructure: NVIDIA Warp targets GPU simulation/robotics/ML, while Google OR-Tools supplies operations-research optimization.\n- Languages: Python 7/10; Rust 1/10; TypeScript 1/10; C++ 1/10."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-27 signal (one day elapsed), 8 of today's 10 repositories repeat from yesterday's 11, so the list is mostly overlapping rather than a wholesale reset. Entrants are BitterSecurity/Decepticon and thisnick/agent-wechat; exits are google-gemini/demolab, HeyPuter/everything, and openai/whisper. Among repeaters, Agent Sprite Forge rose #2→#1 (+720 in the displayed gain), Lusor #10→#6 (+876), and NVIDIA Warp #11→#5 (+472); Agent-Reach fell #3→#8 despite a +303 gain change. Horizon, MinerU, linkedin-skills, and OR-Tools moved #1→#2 (+273), #6→#9 (+114), #4→#10 (+232), and #5→#7 (-41), respectively. Gain changes compare two observations a day apart; they are not independently measured daily growth rates."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today's leading signal is practical agent capability: reaching more sources, handling messaging and mobile environments, and generating usable outputs rather than only text. Eight repeaters keep the broad landscape familiar, but the two new entries and large rank/gain changes show meaningful reshuffling within that agent-heavy pattern; Warp and OR-Tools are the clearest conventional compute counterpoints."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary: https://github.com/trending?since=daily, independently re-fetched at 2026-12-28 11:31 UTC; the list order and all ten displayed gains matched. GitHub REST repository/default-branch commit endpoints corroborated current repository metadata and commits, not Trending rank or gains. Current README content was checked for the five narration-priority repositories. The matching daily Trending view supplies gains; 1-day snapshot deltas exist for 9/10 entries, 7-day deltas for 1/10, and no 30-day deltas. Current displayed totals are from the live Trending page; there was no unresolved freshness warning."
+    }
+  ]
+}

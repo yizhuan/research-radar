@@ -1,0 +1,187 @@
+{
+  "schema": "arxiv-trending-ai/v1",
+  "category": "ai",
+  "window": "daily",
+  "date": "2026-12-28",
+  "title": "Inferred AI arXiv trending — announcement batch 2026-12-28",
+  "source_report": "/home/yizhuan/.research/ai/daily/arxiv-trending-ai-daily-2026-12-28.md",
+  "entry_count": 5,
+  "entry_noun": "papers",
+  "global_caveat": "arXiv has no official trending chart; this ordering is inferred from limited checkable attention signals, and recent papers have little or no usable citation history. The supplied signals file had an empty candidate pool. Its daily window bounds also begin after the selected papers’ displayed v1 timestamps, although the papers appear in the official Friday 2026-12-25 listing for the 2026-12-28 announcement batch.",
+  "sections": [
+    {
+      "id": "paper-2612.41291",
+      "kind": "paper",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "rank": 1,
+      "url": "https://arxiv.org/abs/2612.41291",
+      "arxiv_id": "2612.41291",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T17:24:14Z",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang",
+        "Dongming Zhang",
+        "Zetao Lian",
+        "et al."
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "Introduces a benchmark of browser-based 3D games with evolving user requirements, replaying tests across saved builds to check both new requests and earlier requirements that remain in force.",
+      "claimed_contribution": "The arXiv abstract reports 65 games, 529 user requests, and 1,525 evaluated builds; among 53 deliveries passing every final-turn test, 25 failed at least one earlier test.",
+      "unique_caveat": "The authors’ discussion says the retention cases are too narrow to estimate benchmark-wide regression rates or rank agents by retention; the 53 deliveries passing all final-turn tests came from only 10 of 61 games with both test suites.",
+      "evidence_for_ranking": "Hugging Face Daily Papers for 2026-12-25 showed 232 upvotes and 8 comments; its linked repository showed 37 stars (snapshot 2026-12-28 03:09 UTC), the highest HF upvote count among selected entries.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-28",
+      "refs": [
+        "https://arxiv.org/abs/2612.41291",
+        "https://huggingface.co/papers/date/2026-12-25"
+      ]
+    },
+    {
+      "id": "paper-2612.41450",
+      "kind": "paper",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "rank": 2,
+      "url": "https://arxiv.org/abs/2612.41450",
+      "arxiv_id": "2612.41450",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T18:59:37Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "et al."
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Evaluation & benchmarks",
+        "Training & adaptation"
+      ],
+      "abstract": "Introduces a benchmark for whether agents can iteratively revise their tool-and-context harnesses while model weights stay fixed, finding that held-out gains vary by model and domain.",
+      "claimed_contribution": "The arXiv abstract presents RSIBench as an empirical testbed for harness-level recursive self-improvement; its seven-model, 100-task evaluation reports Claude Opus 5 at +8.33 percentage points on held-out tasks and notes weaker or uneven results for other models.",
+      "unique_caveat": "The authors’ Limitations section says one five-round search per model-domain pair and only 8–15 held-out tasks per domain make small differences unstable; without a fixed-proposer control, the results do not isolate proposer evolution from non-recursive search.",
+      "evidence_for_ranking": "Hugging Face Daily Papers for 2026-12-25 showed 187 upvotes and 7 comments; its linked repository showed 62 stars (snapshot 2026-12-28 03:09 UTC). This was the second-highest checkable paper-level upvote count among selected entries.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-28",
+      "refs": [
+        "https://arxiv.org/abs/2612.41450",
+        "https://huggingface.co/papers/date/2026-12-25"
+      ]
+    },
+    {
+      "id": "paper-2612.41332",
+      "kind": "paper",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "rank": 3,
+      "url": "https://arxiv.org/abs/2612.41332",
+      "arxiv_id": "2612.41332",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T17:55:10Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu",
+        "et al."
+      ],
+      "themes": [
+        "Multimodal & vision-language",
+        "Agents & reasoning",
+        "Evaluation & benchmarks"
+      ],
+      "abstract": "Presents 130 professional CAD assignments across five domains and evaluates multimodal agents on end-to-end workflows using native CAD environments, with separate checks for function, engineering quality, and visual quality.",
+      "claimed_contribution": "The arXiv abstract introduces the CADFlow benchmark and a dual-track evaluator; across twelve tested models, the strongest score is 71.93/100 and most score below 50.",
+      "unique_caveat": "The reported evidence is bounded to 130 assignments, five CAD domains, and twelve evaluated models; it does not establish performance across all professional engineering workflows.",
+      "evidence_for_ranking": "No candidate-level HF or HN attention score was recoverable from the supplied signals file. Among remaining notable papers, it has three core-AI category listings and precedes the other three-category benchmark by its later v1 timestamp.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-28",
+      "refs": [
+        "https://arxiv.org/abs/2612.41332"
+      ]
+    },
+    {
+      "id": "paper-2612.41301",
+      "kind": "paper",
+      "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+      "rank": 4,
+      "url": "https://arxiv.org/abs/2612.41301",
+      "arxiv_id": "2612.41301",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T17:33:01Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Kefei Yan",
+        "Ziyi Yang",
+        "Hanlong Liu"
+      ],
+      "themes": [
+        "Multimodal & vision-language",
+        "Evaluation & benchmarks",
+        "Agents & reasoning"
+      ],
+      "abstract": "Pairs floor-plan images with written logic-puzzle descriptions and reports a substantial text-versus-screenshot performance gap, while finding that adding accurate text descriptions can improve screenshot-based solving.",
+      "claimed_contribution": "The arXiv abstract describes 1,000 paired puzzles and 60 larger text puzzles; three models solve 98.1–98.7% in text but 47.3–71.0% from screenshots, while the effects of model-generated transcription are mixed.",
+      "unique_caveat": "The transcription comparison is inconclusive in the reported evaluation: both 95% paired intervals include zero, and the abstract reports results for only three models on this puzzle set.",
+      "evidence_for_ranking": "No candidate-level HF or HN score was recoverable from the supplied signals file. It has three core-AI category listings and directly addresses multimodal reasoning; it follows CADFlow on the v1 timestamp tie-break.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-28",
+      "refs": [
+        "https://arxiv.org/abs/2612.41301"
+      ]
+    },
+    {
+      "id": "paper-2612.41435",
+      "kind": "paper",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "rank": 5,
+      "url": "https://arxiv.org/abs/2612.41435",
+      "arxiv_id": "2612.41435",
+      "arxiv_version": "v1",
+      "published": "2026-12-24T18:57:07Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Guanlin Mo",
+        "Kangke Cheng",
+        "Hu Ding"
+      ],
+      "themes": [
+        "Agents & reasoning",
+        "Retrieval & knowledge"
+      ],
+      "abstract": "Describes a multi-agent research system that maintains a program-managed tree of claims across campaigns and reports two proofs for the worst-case stretch factor of planar Delaunay triangulations, alongside a separate dense-retrieval study.",
+      "claimed_contribution": "The authors report that Ramulus produced two proofs of a long-open geometric result, with numerical steps checked using interval arithmetic, and generated a separate complete study from a question it posed.",
+      "unique_caveat": "The authors explicitly state that closing one long-open problem does not show how often such campaigns succeed; the reported results concern different questions, and the proofs are not included in the paper body.",
+      "evidence_for_ranking": "No candidate-level external attention signal was recovered for this entry. It is an AI-agent system, but has one core-AI category listing, so it ranks below the three-category benchmark papers under the disclosed cross-list-breadth tie-break; this is not evidence of low importance.",
+      "announcement_type": "new submission",
+      "announcement_batch_date": "2026-12-28",
+      "refs": [
+        "https://arxiv.org/abs/2612.41435"
+      ]
+    }
+  ]
+}

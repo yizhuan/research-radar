@@ -2,155 +2,133 @@
 
 ## Headline
 
-Physics arXiv • announcement batch 25 December 2026 • 11 notable recent papers. Quantum hardware, control and computational methods are the strongest shared thread; the agenda moves from quantum decoding and spin control to materials, then cosmology. This is an inferred ordering, not an official arXiv trending chart, and citation evidence is limited for papers only days old.
+Physics, latest public announcement batch dated Friday 25 December 2026: 9 notable recent papers. The batch's clearest pattern is quantum hardware and control, alongside optical sensing and driven-atom interference. The spoken agenda is: chiral-light measurement, matter-wave fractals, large ytterbium arrays, then the algorithms and mathematical tools behind scalable quantum systems. This is an inferred notable-paper ordering, not an official arXiv trending chart; the supplied signal file has no candidate-level scores, and citation evidence is limited for very recent work.
 
 ## Top papers (ranked)
 
-### 1. [Simultaneous optical and homogeneous mechanical interrogation of multi-scale structure in complex fluids](https://arxiv.org/abs/2612.41319)
-- **Abstract:** The authors demonstrate a rheo-optical method that records bright-field/birefringence images and mechanical stress simultaneously in homogeneous, high-rate shear, illustrating it on colloidal and polymer solutions.
-- **Authors:** Sai Srivatsa Kumar Ganugapati, George K. Herring, Laurel Kroo
-- **arXiv:** `2612.41319v1` (published 2026-12-24T17:46:09Z; categories: `cond-mat.soft`, `physics.chem-ph`, `physics.ins-det`)
-- **Evidence for ranking:** Signal score 1.886 (citation component 1.386; cross-list component 0.500); Semantic Scholar reports 1 current citation and the paper is cross-listed in 2 additional physics categories. No influential citations were recorded.
-- **Claimed result:** The arXiv abstract reports that the instrument avoids high-rate mesoscale sample mutation in colloids and relates polymer birefringence to force response during coil-stretch.
-- **Evidence type:** experimental; rheo-optical measurements on colloidal solutions and semidilute polyisobutylene using a separated motor-transducer rheometer.
-- **Caveat:** Demonstrations cover two material classes; broader calibration across materials and transient flow histories remains to be established.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Condensed matter & materials; Biophysics & soft matter; Instrumentation & detectors
+### 1. [Chiral brightness enhancement of circularly polarized luminescence by silicon metasurfaces](https://arxiv.org/abs/2612.40140)
+- **Abstract:** The authors show that selected achiral silicon metasurfaces can enhance the detected chiral brightness of europium emitters by up to 5.5-fold in thin films, while measuring polarization artifacts that can distort the signal.
+- **Authors:** Tom T. C. Sistermans, Artemijs Krimovs, Robert Pal, Alberto G. Curto
+- **arXiv:** `2612.40140v1` (published 2026-12-24T01:11:39Z; categories: `physics.optics`, `cond-mat.mes-hall`, `physics.chem-ph`)
+- **Evidence for ranking:** A third-party paper review was found, and the work spans optics, mesoscopic physics, and chemical physics. The cross-field reach and reported measurement make it a notable batch entry, not a popularity count.
+- **Claimed result:** The authors report a maximum 5.5-fold detected chiral-brightness enhancement for europium complexes in a thin polymer film; other geometries increase intensity while suppressing circular-polarization contrast.
+- **Evidence type:** experimental; full-Stokes polarimetry with dual photoelastic modulators, time-tagged single-photon detection, and angular imaging of chiral europium-complex films.
+- **Caveat:** Metasurface imperfections and asymmetric collection can create spurious polarization. The demonstration uses a model europium emitter in thin films; it is not a single-molecule sensing demonstration.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Atomic, molecular & optical physics; Condensed matter & materials
 
-### 2. [Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes](https://arxiv.org/abs/2612.40386)
-- **Abstract:** The authors introduce a belief-propagation-assisted matching decoder that enforces atom-loss exclusivity and report substantially lower simulated logical error rates than Envelope-Matching at near-real-time decoding speeds.
-- **Authors:** Pengyu Liu, Steve Yueran Cao, Yunong Shi, Umut A. Acar
-- **arXiv:** `2612.40386v1` (published 2026-12-24T05:57:48Z; categories: `quant-ph`, `cs.IT`)
-- **Evidence for ranking:** Signal score 1.636 (citation component 1.386; cross-list component 0.250); 1 current Semantic Scholar citation and 1 additional cross-listed archive. No influential citations were recorded.
-- **Claimed result:** Authors report up to 18.7× and 78.1× lower per-round logical error rates than Envelope-Matching in specified distance-13 memory and transversal-CNOT simulations; at distance 5, BMPE is roughly 100× faster than the MILP benchmark.
-- **Evidence type:** computational; circuit-level simulations of rotated surface-code memory and repeated transversal-CNOT circuits, with single-core runtime benchmarks.
-- **Caveat:** The authors say proving a BMPE loss-distance lower bound remains open; their factor graph contains short cycles, so belief propagation is approximate on these benchmarks, and hardware noise/prior calibration needs testing.
-- **Announcement type:** new submission, 2026-12-25 batch
+### 2. [Fractal geometries of matter-wave interference in driven atomic collisions](https://arxiv.org/abs/2612.40307)
+- **Abstract:** The authors report that sinusoidal driving organizes matter-wave interference zeros and Floquet resonances into fractal networks, mapped through loss spectroscopy of a cesium Bose–Einstein condensate.
+- **Authors:** Yuqi Liu, Tongkang Wang, Zeyuan Wang, Wenlan Chen, Zhendong zhang, Jiazhong Hu
+- **arXiv:** `2612.40307v1` (published 2026-12-24T04:44:42Z; categories: `physics.atom-ph`, `cond-mat.quant-gas`, `physics.atm-clus`)
+- **Evidence for ranking:** A third-party explainer was found, and the work cross-lists atomic physics, quantum gases, and atomic/molecular clusters. The concrete condensate measurement and cross-subfield relevance support its placement.
+- **Claimed result:** The authors report box-counting dimensions of 3/2 for the network of loss-suppressed zeros and resonances and 4/3 for their crossings, with the structures mapped in driven cesium-condensate loss data.
+- **Evidence type:** experimental and theoretical; a Floquet two-level model is compared with cesium-BEC loss spectroscopy under laser-intensity or magnetic-field modulation.
+- **Caveat:** The experiment covers a finite accessible range of drive amplitudes and frequencies; accumulation toward the zero-frequency boundary is inferred from the model. The proposed geometric-phase measurement is future work, not an observation in this paper.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Atomic, molecular & optical physics; Condensed matter & materials
+
+### 3. [A Low Radioactive Background Design Implementation Framework](https://arxiv.org/abs/2612.39909)
+- **Abstract:** The author proposes a process-oriented framework for designing low-radioactive-background instruments for dark-matter and neutrinoless-double-beta-decay searches, translating physics goals into quantitative design and construction constraints.
+- **Authors:** John L. Orrell
+- **arXiv:** `2612.39909v1` (published 2026-12-23T19:58:19Z; categories: `physics.ins-det`, `hep-ex`, `nucl-ex`)
+- **Evidence for ranking:** The arXiv record gives a journal reference and DOI—Applied Physics Letters 129, 243502 (2026), DOI `10.1063/5.0360949`—and the paper bridges detector, high-energy-experiment, and nuclear-experiment categories.
+- **Claimed result:** The author sets out a transferable workflow for turning rare-event physics requirements into quantitative material, fabrication, and construction choices; it is a design framework, not a new detector-sensitivity measurement.
+- **Evidence type:** review; synthesis of low-background instrumentation methods across physics, chemistry, and engineering.
+- **Caveat:** The framework does not report an end-to-end detector implementation or measured sensitivity improvement; each experiment still needs its own background model and material assay.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Instrumentation & detectors; Particle, nuclear & high-energy physics
+
+### 4. [CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures](https://arxiv.org/abs/2612.40270)
+- **Abstract:** The authors present a compiler that moves two-qubit gates across dependency layers and jointly optimizes circuit structure and atom movement for zoned neutral-atom quantum computers.
+- **Authors:** Zefan Du, Panayiotis Christou, Zhiding Liang, Ying Mao
+- **arXiv:** `2612.40270v1` (published 2026-12-24T03:58:31Z; categories: `quant-ph`, `cs.AR`)
+- **Evidence for ranking:** The paper is marked accepted at ICCD 2026 and evaluates 71 QASMBench circuits; its quantum-physics/computer-architecture cross-list is directly relevant to neutral-atom hardware design.
+- **Claimed result:** The authors report an 11.0% geometric-mean two-qubit-depth reduction over the prior in-layer floor, and up to 95.7% fewer atom movements than a stated reuse baseline under their shared cost model.
+- **Evidence type:** computational; compiler evaluation on QASMBench circuits and simulated zoned-hardware cost models.
+- **Caveat:** The reported gains are benchmark and cost-model results, not measurements on a physical neutral-atom processor; 15 of 71 circuits improve, with no regressions reported by the authors.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
 - **Themes:** Quantum information; Computational & data methods
 
-### 3. [Advanced microwave control of the V2 center in 4H-SiC: multiphoton ladders, Floquet resonances and dark states](https://arxiv.org/abs/2612.40018)
-- **Abstract:** Beyond-rotating-wave numerical simulations predict single- and double-quantum transitions, multiphoton/Floquet resonances and coherent population trapping in microwave-driven silicon-vacancy centers at low magnetic fields.
-- **Authors:** Adalbert Tibiássy, Roland Weiszmüller, László Oroszlány, Viktor Ivády
-- **arXiv:** `2612.40018v1` (published 2026-12-23T21:46:10Z; categories: `quant-ph`, `cond-mat.other`)
-- **Evidence for ranking:** Signal score 1.636 (citation component 1.386; cross-list component 0.250); 1 current Semantic Scholar citation and 1 additional cross-listed archive. No influential citations were recorded.
-- **Claimed result:** The authors identify high-power multiphoton pathways, zero-photon Floquet resonances at ground-state anticrossings, and dark-state trapping, including extensions to small nuclear-spin configurations.
-- **Evidence type:** computational; time-evolution simulations of a driven V2 spin Hamiltonian with Zeeman, hyperfine and nuclear-spin terms.
-- **Caveat:** This is a predictive closed-system simulation, not a new experimental observation; relaxation/dephasing are excluded, and predictions depend on spin-Hamiltonian and hyperfine parameters.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Atomic, molecular & optical physics; Quantum information
+### 5. [Continuous loading of 1080 $^{171}\mathrm{Yb}$ tweezer arrays in dual-wavelength magic-angle optical tweezers](https://arxiv.org/abs/2612.40601)
+- **Abstract:** The authors demonstrate continuous loading of a 1080-site $^{171}\mathrm{Yb}$ optical-tweezer array using two magic-angle wavelengths, with an average filling fraction of about 98.4%.
+- **Authors:** Yang-Guang He, Huan Yang, Xiao-Quan Zhang, Hao-Peng Wang, Shuai-Yu Gong, et al.
+- **arXiv:** `2612.40601v1` (published 2026-12-24T08:49:11Z; categories: `quant-ph`)
+- **Evidence for ranking:** This is a direct experimental scale result—1080 sites with sustained loading and a reported 98.4% average fill—rather than a projected array size.
+- **Claimed result:** The authors show that dual-wavelength magic-angle tweezers can support shared imaging and cooling light while continuously loading 1080 ytterbium sites at approximately 98.4% average filling.
+- **Evidence type:** experimental; continuous loading, fluorescence imaging, and gray-molasses cooling in dual-wavelength $^{171}\mathrm{Yb}$ tweezers.
+- **Caveat:** The measured array is 1080 sites. The paper's suggestion that combining many wavelengths could reach tens of thousands of atoms is a projection that remains to be demonstrated.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Quantum information; Atomic, molecular & optical physics
 
-### 4. [The Poincaré-Hopf theorem implies the dilaton theorem](https://arxiv.org/abs/2612.39791)
-- **Abstract:** The paper uses the Poincaré-Hopf theorem to establish the dilaton theorem in bosonic closed string field theory without relying on local coordinates around ghost-dilaton insertions.
-- **Authors:** Atakan Hilmi Fırat
-- **arXiv:** `2612.39791v1` (published 2026-12-23T19:00:01Z; categories: `hep-th`, `math.AG`)
-- **Evidence for ranking:** Signal score 1.636 (citation component 1.386; cross-list component 0.250); 1 current Semantic Scholar citation and 1 additional cross-listed archive. No influential citations were recorded.
-- **Claimed result:** The arXiv abstract states a mathematical derivation of the dilaton theorem within bosonic closed string field theory.
-- **Evidence type:** theoretical; theorem/proof in string field theory.
-- **Caveat:** The abstract establishes a result in a specific formal framework; it does not report an empirical test or broader string-theory phenomenology.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Particle, nuclear & high-energy physics
+### 6. [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](https://arxiv.org/abs/2612.40791)
+- **Abstract:** The authors combine a large digital-twin experience database with a language model to automate spectroscopic-ellipsometry decisions, reporting expert-level pass rates on 118 real samples while halving analysis time.
+- **Authors:** Ren Iwayama, Yuki Ikarashi, Naoki Kurokawa, James N. Hilfiker, Takuya Matsui, et al.
+- **arXiv:** `2612.40791v1` (published 2026-12-24T11:14:18Z; categories: `physics.optics`)
+- **Evidence for ranking:** The paper reports evaluation on 118 real samples and a million digital twins, giving a concrete test scale for its closed-loop inverse-problem workflow.
+- **Claimed result:** The authors report expert-level pass rates without prior information and roughly half the analysis time of less-experienced human analysts, using a four-dimensional digital-twin oracle and an LLM.
+- **Evidence type:** experimental; a digital-twin-guided ellipsometry workflow evaluated on 118 real samples.
+- **Caveat:** The system's decisions depend on the coverage and fidelity of the digital-twin database; the arXiv version notes that supplementary information is not included, and the reported sample set is finite.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Instrumentation & detectors; Computational & data methods
 
-### 5. [Dimensional classification of bosonic dynamical Lie algebras](https://arxiv.org/abs/2612.39956)
-- **Abstract:** For continuous-variable bosonic systems with finitely many control terms, the authors give criteria for finite-dimensional dynamical Lie algebras and a polynomial-cost visual mode-matching decision procedure.
-- **Authors:** Tim Heib, Robert Zeier, David Edward Bruschi
-- **arXiv:** `2612.39956v1` (published 2026-12-23T20:46:11Z; categories: `quant-ph`)
-- **Evidence for ranking:** Signal score 1.386, entirely from the citation component; Semantic Scholar reports 1 current citation. No cross-list or influential-citation component was recorded.
-- **Claimed result:** The authors provide necessary and sufficient finite-dimensionality criteria under stated Hamiltonian/control assumptions and an algorithm that can also identify an undetermined commuting residual algebra.
-- **Evidence type:** theoretical; algebraic classification with an algorithmic construction.
-- **Caveat:** The necessary-and-sufficient result assumes finitely many independent control terms and free Hamiltonians with positive mode frequencies; the polynomial-control extension is stated as sufficient, not necessary-and-sufficient.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Quantum information; Computational & data methods
-
-### 6. [Integrability breaking in quantum circuits: a quantum cellular automata testbed](https://arxiv.org/abs/2612.40850)
-- **Abstract:** The authors analyze weak integrability breaking in a Goldilocks quantum cellular automaton, deriving protected current sectors and numerically testing dynamics on rings of up to 16 qubits.
-- **Authors:** Pratik Patnaik, Logan E. Hillberry, Tomaž Prosen, Lincoln D. Carr
-- **arXiv:** `2612.40850v1` (published 2026-12-24T11:55:45Z; categories: `quant-ph`)
-- **Evidence for ranking:** Signal score 1.386, entirely from the citation component; Semantic Scholar reports 1 current citation. No cross-list or influential-citation component was recorded.
-- **Claimed result:** The paper proves that, under a stated number-theoretic condition on ring size and current displacement, translation symmetry separates current spectra into dynamically disconnected islands at any perturbation strength.
-- **Evidence type:** Theoretical and computational; analytic results with numerical calculations on rings up to 16 qubits.
-- **Caveat:** The numerical validation is limited to small rings; the proposed processor benchmark remains a prospect rather than a reported hardware measurement.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Quantum information; Computational & data methods
-
-### 7. [Nonlinearity-induced active cooling](https://arxiv.org/abs/2612.41444)
-- **Abstract:** The authors show theoretically that nonlinear probe forces in an active-particle bath can make activity-driven drag exceed random kicks, cooling the probe below the solvent temperature without feedback.
-- **Authors:** Ruicheng Bao, Yijia Cheng, Jing-Bo Zeng, Mengkai Feng, Zhonghuai Hou
-- **arXiv:** `2612.41444v1` (published 2026-12-24T18:59:09Z; categories: `cond-mat.stat-mech`, `cond-mat.mes-hall`, `cond-mat.soft`, `nlin.AO`, `physics.bio-ph`)
-- **Evidence for ranking:** Signal score 1.000 from 4 cross-listed archives; the candidate record shows 0 current Semantic Scholar citations and no influential citations. Its placement reflects cross-field reach plus the abstract's general mechanism, not a citation-popularity claim.
-- **Claimed result:** The authors prove within their models that nonlinear forces can enable autonomous cooling across attractive/repulsive contacts and several active-particle dynamics.
-- **Evidence type:** theoretical; analysis of active-bath probe dynamics.
-- **Caveat:** This is a model-based result, not an experimental cooling demonstration; the arXiv comment says supporting information is forthcoming.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Biophysics & soft matter; Condensed matter & materials
-
-### 8. [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](https://arxiv.org/abs/2612.41411)
-- **Abstract:** The authors connect cohomology operations and topology to constant-depth logical gates in quantum LDPC codes, constructing symmetric-product code families with broad diagonal Clifford-hierarchy gate sets.
+### 7. [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](https://arxiv.org/abs/2612.41411)
+- **Abstract:** The authors connect cohomology operations and topology to constant-depth logical gates and construct quantum-LDPC code families supporting broad diagonal Clifford-hierarchy gate sets with stated scaling bounds.
 - **Authors:** Po-Shen Hsin, Ryohei Kobayashi, Guanyu Zhu
 - **arXiv:** `2612.41411v1` (published 2026-12-24T18:45:31Z; categories: `quant-ph`, `cond-mat.str-el`, `cs.IT`, `hep-th`, `math-ph`)
-- **Evidence for ranking:** Signal score 1.000 from 4 cross-listed archives; 0 current Semantic Scholar citations and no influential citations were recorded. The placement is supported by cross-subfield reach, not measured citation momentum.
-- **Claimed result:** The construction yields qLDPC families implementing diagonal logical gates at constant depth; for the stated level-3 construction, the authors give scaling claims for logical-qubit count and X/Z distances.
-- **Evidence type:** theoretical; topological and coding-theory constructions.
-- **Caveat:** These are code-family constructions and asymptotic/scaling claims, not a hardware demonstration; the authors point to a companion paper for an asymptotically-good-code generalization.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Quantum information; Condensed matter & materials
+- **Evidence for ranking:** The paper is cross-listed across quantum physics, condensed matter, information theory, and high-energy theory; its code-family construction makes a concrete connection between topology and fault-tolerant gate design.
+- **Claimed result:** For the stated level-three construction, the authors report individually addressable logical $T$, $CS$, and $CCZ$ gates on $\Theta(N^{1/4})$ logical qubits, with $d_X=\Theta(N^{3/4})$ and $d_Z=\Theta(N^{1/4})$; they also describe a balanced almost-good family.
+- **Evidence type:** theoretical; topological and coding-theory construction of quantum LDPC codes.
+- **Caveat:** These are mathematical code-family and asymptotic scaling results, not a hardware demonstration; the asymptotically-good-code generalization is assigned to a companion paper.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Quantum information; Condensed matter & materials; Particle, nuclear & high-energy physics
 
-### 9. [Transport closures for charged porous materials](https://arxiv.org/abs/2612.41062)
-- **Abstract:** Combining finite-element simulations with scaling analysis, the authors derive semi-analytical Onsager transport closures for charged porous media and test them on four real X-ray tomograms.
-- **Authors:** Ankur Gupta, Karthik R. Narasimhan
-- **arXiv:** `2612.41062v1` (published 2026-12-24T14:40:26Z; categories: `cond-mat.soft`, `cond-mat.mtrl-sci`, `physics.chem-ph`, `physics.flu-dyn`, `physics.geo-ph`)
-- **Evidence for ranking:** Signal score 1.000 from 4 cross-listed archives; 0 current Semantic Scholar citations and no influential citations were recorded. The cross-list breadth is the measured ranking signal.
-- **Claimed result:** Across 850+ simulations and 48 synthetic architectures, transport falls into five regimes governed by two length ratios and the Dukhin number; the proposed closures reproduce trends in four tomograms and selected literature comparisons.
-- **Evidence type:** computational; GPU finite-element continuum simulations, plus blind tests on four real X-ray tomograms.
-- **Caveat:** Real-structure validation covers four tomograms, and the closures are primarily computationally validated rather than experimentally measured across a broad sample library.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Condensed matter & materials; Computational & data methods
+### 8. [Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco](https://arxiv.org/abs/2612.41007)
+- **Abstract:** The authors formally verify quantum-phase-estimation circuits for a 76-orbital, 113-electron FeMoco Hamiltonian and report lower T-gate and magic-state-supply costs under their resource model.
+- **Authors:** Hao Wu, Honghui Shang
+- **arXiv:** `2612.41007v1` (published 2026-12-24T13:56:37Z; categories: `quant-ph`)
+- **Evidence for ranking:** Lean 4 certification of the stated error bound and a quantified 9.02% T-gate reduction provide checkable formal and resource-accounting results for a large chemistry target.
+- **Claimed result:** The authors certify a 1 mHa capped RMS error bound for every eigenstate in the modeled sector and estimate a 9.02% T-gate reduction to $2.50\times10^9$ on 734 logical qubits versus their baseline.
+- **Evidence type:** computational; Lean 4 formal verification and quantum-resource estimates for phase-estimation circuits.
+- **Caveat:** The gate counts and 6.454-hour magic-state supply estimate depend on the chosen Hamiltonian, baseline, logical architecture, and factory model; they are not measured quantum-computer runtimes.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Quantum information; Computational & data methods
 
-### 10. [Inverse design of a nanophotonic atom-cavity interface for photonic entanglement links](https://arxiv.org/abs/2612.39961)
-- **Abstract:** Numerical inverse design of nanobeam cavities, including thermal and detection effects, predicts higher photon-pair rates or Hong–Ou–Mandel visibility than hand-tuned designs for remote-atom entanglement links.
-- **Authors:** Nathaniel Morrison, Ian Christen, Runjiu Jiang, Makayla Hu, Xujia He, Aziza Suleymanzade, Eric Y. Ma
-- **arXiv:** `2612.39961v1` (published 2026-12-23T20:53:07Z; categories: `quant-ph`, `physics.app-ph`, `physics.atom-ph`, `physics.comp-ph`, `physics.optics`)
-- **Evidence for ranking:** Signal score 1.000 from 4 cross-listed archives; 0 current Semantic Scholar citations and no influential citations were recorded. Cross-listing supplies the attention/reach signal.
-- **Claimed result:** The authors' simulations predict 23–34% higher pair-production rate at specified visibility targets, or 15–35% lower infidelity at specified rate targets, versus conventional hand-tuned cavities.
-- **Evidence type:** computational; numerical photonic design optimization with realistic thermal, multi-excitation, detector-gating and fabrication constraints.
-- **Caveat:** The improvements are simulated; experimental fabrication, measured link rate and visibility are not reported in the abstract.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Quantum information; Instrumentation & detectors; Atomic, molecular & optical physics
-
-### 11. [Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential](https://arxiv.org/abs/2612.41389)
-- **Abstract:** The authors derive an analytic full-shape primordial bispectrum from fermion triangle loops at finite chemical potential and predict oscillatory cosmological-collider signatures beyond the squeezed limit.
-- **Authors:** Jingtao You, Linghao Song, Hong-Jian He, Xingang Chen, Yi Wang
-- **arXiv:** `2612.41389v1` (published 2026-12-24T18:32:53Z; categories: `hep-th`, `astro-ph.CO`, `gr-qc`, `hep-ph`)
-- **Evidence for ranking:** Signal score 0.750 from 3 cross-listed archives; 0 current Semantic Scholar citations and no influential citations were recorded. This is a cross-subfield reach signal, not evidence of external uptake.
-- **Claimed result:** The analytic expression covers general nonzero momentum triangles and predicts enhanced comparable-momentum configurations plus oscillatory signals in three directions of the full shape in specified limits.
-- **Evidence type:** theoretical; analytic quantum-field-theory calculation for primordial perturbations.
-- **Caveat:** The signals are model-dependent predictions for finite-chemical-potential fermions; the paper does not report an observational detection or forecast a measured significance.
-- **Announcement type:** new submission, 2026-12-25 batch
-- **Themes:** Cosmology & gravitation; Particle, nuclear & high-energy physics
+### 9. [Exact Locality Bound for Two-Qubit Werner States](https://arxiv.org/abs/2612.41286)
+- **Abstract:** The authors prove that for two-qubit Werner states a local hidden-variable model for arbitrary POVMs exists exactly up to the same visibility threshold as for projective measurements, $v\leq1/K_G(3)$.
+- **Authors:** Yujie Zhang, Allen Zang, Xinyi Bai, Yixiong Chen
+- **arXiv:** `2612.41286v1` (published 2026-12-24T17:18:12Z; categories: `quant-ph`)
+- **Evidence for ranking:** The paper gives a precise resolution of a long-standing measurement-dependence question for a canonical two-qubit state family, using an explicit lifted model and a computer-assisted geometric proof.
+- **Claimed result:** The authors establish a necessary-and-sufficient POVM-locality condition at the projective threshold for two-qubit Werner states; they do not claim the same result for all entangled states.
+- **Evidence type:** theoretical; local-hidden-variable construction combined with a computer-assisted geometric proof.
+- **Caveat:** The result is restricted to two-qubit Werner states and depends on a computer-assisted geometric argument; it does not settle POVM locality for general states or Bell scenarios.
+- **Announcement type:** new submission, 2026-12-25 announcement batch
+- **Themes:** Quantum information
 
 ## Trending Research Themes
 
-- **Quantum error correction and control:** BMPE addresses delayed atom-loss decoding, while the qLDPC construction classifies constant-depth non-Clifford gates; both target fault-tolerant quantum computing through different layers, decoder design and code structure (papers 2, 8). The silicon-vacancy simulations and quantum-cellular-automaton analysis add control and integrability questions, not independent demonstrations of one platform (papers 3, 6).
-- **Physics-to-computation toolchains:** The bosonic Lie-algebra criteria and BMPE turn difficult structure into algorithms, while the porous-media study uses large-scale finite elements and tomography to connect microgeometry with macroscopic transport (papers 5, 2, 9). These are distinct problem domains, not a shared dataset or benchmark.
-- **Materials and driven nonequilibrium systems:** The rheo-optical instrument measures structure and stress together in fast flow; active cooling gives a theoretical counterexample to the intuition that active baths must always heat probes; charged-porous closures address multiscale transport (papers 1, 7, 9). Only paper 1 reports a new instrument demonstration; paper 7 is theory and paper 9 is simulation-led.
-- **Analytic foundations and cross-scale predictions:** String-field theory, bosonic control algebras, and the full primordial bispectrum each supply analytic frameworks in different areas (papers 4, 5, 11). The shared feature is method development, not evidence that the results confirm one another.
+- **Neutral-atom control and scale:** The cesium-condensate interference map, continuous $^{171}$Yb loading, and CASCO's zoned-array compiler address different layers—driven-atom dynamics, array preparation, and circuit execution (papers 2, 5, 4). They use different species and systems; these are complementary directions, not independent confirmations of one result.
+- **Optical measurement meets inverse analysis:** The silicon metasurface work optimizes collection and polarization fidelity for chiral luminescence, while the ellipsometry paper automates optical-model selection and fitting (papers 1, 6). Both target difficult optical measurements, but they use different instruments, analytes, and validation pipelines.
+- **Formal methods for quantum technologies:** The qLDPC construction, FeMoco phase-estimation verification, and Werner-state locality proof use topology, proof assistants/resource accounting, and geometric analysis, respectively (papers 7, 8, 9). The shared theme is stronger guarantees around quantum systems, not a common dataset or a single hardware platform.
+- **Rare-event detector design:** The low-background framework is an isolated signal in this selected set, connecting instrumentation to dark-matter and neutrinoless-double-beta-decay searches (paper 3). It is a design methodology, not a new experimental confirmation or sensitivity result.
 
 ## Open Problems and Research Directions
 
-- **Author-stated, decoder theory/hardware:** A lower bound on BMPE loss distance remains open; the authors also identify prior miscalibration, shuttling errors, alternative atom-replenishment schedules and sliding-window decoding as follow-up questions. Test these with calibrated hardware-noise models and non-Mid-SWAP syndrome schedules (paper 2).
-- **Sensing/control validation:** The V2 study predicts low-field multiphoton and Floquet structure from a detailed spin Hamiltonian. A direct ODMR sweep across the predicted crossings, with measured hyperfine parameters and field stability, would test whether the simulated dark states and narrow field tolerances survive experimental broadening (paper 3).
-- **Materials generalization:** The rheo-optical study demonstrates two solution systems, while the porous-transport work validates on four tomograms. Extending both to broader compositions and independently measured flow/transport responses would test transfer beyond those examples (papers 1, 9).
-- **Device realization:** The cavity paper reports simulated rate/visibility trade-offs, and the qLDPC paper provides code constructions rather than hardware runs. Fabricating a constrained cavity and implementing representative logical gates would test the practical overheads that these proposals leave open (papers 10, 8).
-- **Cosmological observability:** The full-shape bispectrum is a theoretical prediction. Map its finite-chemical-potential parameter space into survey-specific estimator sensitivity and compare full-triangle shapes against squeezed-limit analyses before interpreting it as a possible observational discriminator (paper 11).
+- **Author-stated open problem — driven-atom geometry:** The authors identify adiabatically varying drive parameters around the predicted degeneracies as a way to test the Floquet–Berry phase. A follow-up could measure phase accumulation over controlled loops and quantify how finite linewidth and drive stability affect the crossing structure (paper 2).
+- **Author-discussed limitation — chiral optical sensing:** The metasurface paper finds that fabrication imperfections and asymmetric collection can create spurious polarization. Follow-up measurements could map sensitivity to alignment and collection angle across multiple geometries, then test whether the enhancement persists for analytes beyond the europium thin-film model (paper 1).
+- **Scale-up question — ytterbium arrays:** The demonstrated result is 1080 sites at about 98.4% filling; larger arrays are proposed, not demonstrated. Test additional magic-angle wavelengths and sustained loading during repeated imaging and gate operations before treating the projected scale as established (paper 5).
+- **Research direction — autonomous ellipsometry:** Because the workflow relies on a digital-twin oracle, a blind evaluation on independently prepared materials and external reference parameters could test sensitivity to twin-distribution shift and quantify reproducibility beyond the reported sample set (paper 6).
+- **Synthesis — theory-to-device validation:** The qLDPC, FeMoco, and Werner-state results provide mathematical or formally checked guarantees, but not hardware runs. Hardware-specific noise, routing, and measurement assumptions could be incorporated into implementations or resource studies to test which guarantees survive realistic operation (papers 7, 8, 9).
 
 ## Takeaway
 
-This announcement batch is strongest in quantum-information methods, especially decoding, control and code construction, alongside a smaller cluster of measurement and computational tools for complex materials. The ordering is useful as a transparent scan of available signals and concrete results, but it is not a popularity leaderboard: most selected papers have no recorded citations, and none of the reported predictions should be mistaken for experimental confirmation.
+This batch pairs direct progress in optical and neutral-atom measurements with theoretical and computational work aimed at making quantum systems more scalable and verifiable. The most consequential next evidence would be replication, scale-up, and tests of the stated guarantees under realistic instrument and hardware constraints.
 
 ## Method and sources
 
-- **Window:** Daily announcement batch; arXiv submission/revision interval 2026-12-23 19:00:00 UTC through 2026-12-24 19:00:00 UTC; announced 2026-12-25 01:00:00 UTC. This is the latest collected batch available in the supplied signals file, prior to the 2026-12-27 snapshot.
-- **Snapshot:** 2026-12-27 03:15:05 UTC.
-- **Coverage:** The supplied collector checked the configured physics archives (`physics.*`, `astro-ph.*`, `cond-mat.*`, `gr-qc`, `hep-ex`, `hep-lat`, `hep-ph`, `hep-th`, `nucl-ex`, `nucl-th`, `quant-ph`), with 412 arXiv candidates; the arXiv, Hugging Face, Hacker News, arXiv lookup and Semantic Scholar sources all reported `ok`. Candidate pool and attention data: `/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-25.signals.json`.
-- **Inference:** arXiv publishes no trending chart. Ordering uses the supplied transparent signal score/components, Semantic Scholar current citation totals, physics cross-lists, then the concreteness and potential relevance of the claimed work. The selected entries' signal scores span 0.750–1.886; the top-scoring entry combines one current citation with two cross-lists. Six of all 412 candidates had any recorded nonzero attention signal; the selected set's Semantic Scholar citation totals are 1 for papers 1–6 and 0 for papers 7–11, with no influential citations recorded. Hugging Face and Hacker News were available in the collector, but no such components appear in these selected entries. Zero attention is not evidence of low scientific importance. Citation values are current totals, not gains during this window.
-- **Verification and source limits:** Every selected abstract, title, author list, version, submission date and category was checked against its arXiv abstract page. Full-text HTML was also inspected for the top three. Some papers' abstracts do not report journal references or DOIs; no such metadata is claimed here. No independent news/expert coverage was required to place these papers, so ranking is explicitly low-confidence as a popularity measure.
-- **Sources:** [arXiv category archives](https://arxiv.org/archive/physics); [Semantic Scholar Graph API](https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.41319); Hugging Face and Hacker News signals as collected in the supplied sidecar; individual arXiv links above.
+- **Window:** The selected latest public batch is listed by arXiv as Friday 2026-12-25. Its submission interval is 2026-12-23T19:00:00Z through 2026-12-24T19:00:00Z, with announcement at 2026-12-25T01:00:00Z. This matches the standard 14:00 Eastern cutoff and the verified submission timestamps of the selected papers. At the snapshot below, no 2026-12-28 batch had yet appeared; arXiv's holiday schedule says submissions accepted from 2026-12-24 14:00 ET through 2026-12-28 14:00 ET are announced at 2026-12-28 20:00 ET (2026-12-29 01:00 UTC).
+- **Snapshot:** 2026-12-28T03:19:35Z.
+- **Scope and archive coverage:** Checked the new, cross-submission, and replacement sections for `physics.*`, `astro-ph.*`, `cond-mat.*`, `gr-qc`, `hep-ex`, `hep-lat`, `hep-ph`, `hep-th`, `nucl-ex`, `nucl-th`, and `quant-ph`. Primary new-submission rows were physics 58, astro-ph 53, cond-mat 96, gr-qc 26, hep-ex 0, hep-lat 4, hep-ph 27, hep-th 49, nucl-ex 2, nucl-th 3, and quant-ph 87 (405 total). The pages also listed 188 cross-submission rows and 319 replacement rows in total; these are archive-section row counts, not unique works. The selected nine are all new submissions, deduplicated by arXiv ID.
+- **Supplied attention signals:** `/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2026-12-28.signals.json` has `pool_size: 0`, `with_attention: 0`, and `candidates: []`. Its source counts are arXiv 0, Hugging Face 84, Hacker News 18, arXiv lookup 99, and Semantic Scholar 0; those aggregate counts could not be attached to individual papers. Its recorded window (2026-12-24T19:00:00Z–2026-12-25T19:00:00Z, announced 2026-12-28T01:00:00Z) conflicts with the arXiv page and the selected papers' verified submission timestamps for the Friday 25 December batch. Therefore I did not use a signal score or treat a zero as evidence of unimportance. The file's damped-score weights were HF upvotes 3.0, HN points 1.5, HN comments 1.0, citations 2.0, influential citations 1.0, code stars 0.5, and cross-lists 0.25. With the candidate pool empty, ordering is a transparent editorial scan of checkable coverage, cross-listing, journal/conference status, and concrete results; it is not a popularity leaderboard.
+- **Verification and retrieval limits:** Each selected title, abstract, author list, version, date, and category was checked against its arXiv abstract page and arXiv API metadata; all nine are v1 new submissions. PDF text for the top three was inspected for methods, results, and limitations. The web-extraction service was unavailable because its configured backend was search-only, so arXiv pages were fetched directly. The supplied file reports no Semantic Scholar records; a direct batch lookup was rate-limited, so no citation totals are reported. Independent web-search results included third-party coverage for papers 1 and 2; no broader attention totals were available.
+- **Sources:** [arXiv Physics new listings](https://arxiv.org/list/physics/new); [astro-ph](https://arxiv.org/list/astro-ph/new); [cond-mat](https://arxiv.org/list/cond-mat/new); [gr-qc](https://arxiv.org/list/gr-qc/new); [hep-ex](https://arxiv.org/list/hep-ex/new); [hep-lat](https://arxiv.org/list/hep-lat/new); [hep-ph](https://arxiv.org/list/hep-ph/new); [hep-th](https://arxiv.org/list/hep-th/new); [nucl-ex](https://arxiv.org/list/nucl-ex/new); [nucl-th](https://arxiv.org/list/nucl-th/new); [quant-ph](https://arxiv.org/list/quant-ph/new); [arXiv availability schedule](https://info.arxiv.org/help/availability.html); [2026 holiday announcement schedule](https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/); individual abstract pages linked above; [third-party review of paper 1](https://www.themoonlight.io/zh/review/chiral-brightness-enhancement-of-circularly-polarized-luminescence-by-silicon-metasurfaces); [third-party explainer of paper 2](https://www.liphysics.com/items/fcqqpltmcoxhuygzblbdycnbj).

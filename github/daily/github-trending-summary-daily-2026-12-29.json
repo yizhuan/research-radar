@@ -1,0 +1,478 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-29",
+  "title": "GitHub Trending Summary - Daily - 2026-12-29",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-29.md",
+  "entry_count": 11,
+  "entry_noun": "repositories",
+  "ranking_basis": "GitHub Trending daily stars_gained, ranked descending; snapshot deltas corroborate where available.",
+  "ranking_explanation": "Sort by stars_gained from the matching daily Trending view, descending, then source rank for ties. Persistence score does not affect order. Total stars are not treated as window gains.",
+  "global_caveat": "The signal was generated at 2026-12-29T11:30:15Z. A separately fetched GitHub Trending today page matched all 11 repositories and each gain figure. Current total-star values may move after the signal snapshot. Changes versus the prior signal are observation-to-observation differences, not independent daily growth measurements.",
+  "comparison_basis": {
+    "source_path": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-28.signals.json",
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T11:30:15Z",
+    "elapsed_days": 1,
+    "current_count": 11,
+    "previous_count": 10,
+    "repeated_count": 5,
+    "new_repositories": [
+      "HeyPuter/everything",
+      "infiniflow/ragflow",
+      "mattpocock/skills",
+      "NousResearch/hermes-agent",
+      "pbakaus/impeccable",
+      "shinyobjectz/raea"
+    ],
+    "dropped_repositories": [
+      "google/or-tools",
+      "lusor-ai/lusor",
+      "NVIDIA/warp",
+      "opendatalab/MinerU",
+      "sergebulaev/linkedin-skills"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false
+  },
+  "themes": [
+    {
+      "id": "agent-applications",
+      "title": "Agents as practical interfaces",
+      "repository_ids": [
+        "01-bittersecurity-decepticon",
+        "03-0xfunky-agent-sprite-forge",
+        "04-thisnick-agent-wechat",
+        "05-panniantong-agent-reach",
+        "06-thysrael-horizon",
+        "07-mattpocock-skills",
+        "08-pbakaus-impeccable",
+        "09-nousresearch-hermes-agent"
+      ],
+      "content": "Agent projects cover red-team automation, creative workflows, messaging, web access, reusable skills, interface critique, news discovery, and general agent infrastructure."
+    },
+    {
+      "id": "agent-data-access",
+      "title": "Agent-accessible data and context",
+      "repository_ids": [
+        "05-panniantong-agent-reach",
+        "10-infiniflow-ragflow"
+      ],
+      "content": "Agent-Reach connects agents to external sites and services; RAGFlow represents retrieval and context infrastructure."
+    },
+    {
+      "id": "creative-generation",
+      "title": "AI-assisted creative software",
+      "repository_ids": [
+        "03-0xfunky-agent-sprite-forge",
+        "11-shinyobjectz-raea"
+      ],
+      "content": "Agent-sprite-forge focuses on generated game assets and browser-playable work, while Raea emphasizes local-GPU multimedia rendering."
+    },
+    {
+      "id": "open-source-application-suite",
+      "title": "Open-source application rebuilding",
+      "repository_ids": [
+        "02-heyputer-everything"
+      ],
+      "content": "Puter/everything is a broad monorepo effort to create open-source alternatives across application categories."
+    },
+    {
+      "id": "languages",
+      "title": "Languages",
+      "repository_ids": [
+        "01-bittersecurity-decepticon",
+        "02-heyputer-everything",
+        "03-0x0funky-agent-sprite-forge",
+        "04-thisnick-agent-wechat",
+        "05-panniantong-agent-reach",
+        "06-thysrael-horizon",
+        "07-mattpocock-skills",
+        "08-pbakaus-impeccable",
+        "09-nousresearch-hermes-agent",
+        "10-infiniflow-ragflow",
+        "11-shinyobjectz-raea"
+      ],
+      "content": "In the 11 listed repositories: Python 5, Rust 2, and JavaScript, Shell, Go, and TypeScript 1 each."
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time 2026-12-29 11:30 UTC; daily window 2026-12-29 through 2026-12-29; ranking by matching daily GitHub Trending star gains, descending."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "AI-agent projects dominate the strongest daily gains: Decepticon leads by stars gained, followed by Puter’s broad software-rebuild effort and agent-sprite-forge. An independent refresh of GitHub Trending today matched all 11 repositories and daily gain figures; this is a verified current list, not a claim that each project is newly trending."
+    },
+    {
+      "id": "01-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 1,
+      "source_rank": 2,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 2514,
+      "total_stars": 29211,
+      "default_branch_commit": "42f56f00e3bf71575360e5f285f5223783d522a5",
+      "why_notable": "Highest daily gain (+2,514), up 967 from the Dec 28 observation; present on 20 tracked trend-list days in the last 30. README clarifies current OSS release is CLI and Docker Compose; desktop is unreleased.",
+      "theme_ids": [
+        "agent-applications"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Decepticon",
+      "enrichment": null,
+      "refs": [
+        "BitterSecurity/Decepticon"
+      ],
+      "unique_caveat": "The README says the current OSS release provides CLI and Docker Compose; the desktop app is not released."
+    },
+    {
+      "id": "02-heyputer-everything",
+      "kind": "repo",
+      "title": "HeyPuter/everything",
+      "rank": 2,
+      "source_rank": 10,
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars_gained": 2380,
+      "total_stars": 16386,
+      "default_branch_commit": "29453aee8ca22aa6128d7eb7a5e91353de000631",
+      "why_notable": "Second-highest daily gain and a new entry versus Dec 28. README describes a JavaScript monorepo with independently runnable applications across multiple software categories.",
+      "theme_ids": [
+        "open-source-application-suite"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Puter Everything",
+      "enrichment": null,
+      "refs": [
+        "HeyPuter/everything"
+      ]
+    },
+    {
+      "id": "03-0x0funky-agent-sprite-forge",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge",
+      "rank": 3,
+      "source_rank": 1,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_gained": 2028,
+      "total_stars": 11959,
+      "default_branch_commit": "76e432ef1901038731ef4404508fe63ab9468342",
+      "why_notable": "Third by daily gain and source-rank #1; gain increased 538 since Dec 28 while source rank held. README describes skills for image-to-sprite/game workflows using available coding-agent CLIs.",
+      "theme_ids": [
+        "agent-applications",
+        "creative-generation"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Agent Sprite Forge",
+      "enrichment": null,
+      "refs": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "id": "04-thisnick-agent-wechat",
+      "kind": "repo",
+      "title": "thisnick/agent-wechat",
+      "rank": 4,
+      "source_rank": 4,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars_gained": 1875,
+      "total_stars": 4694,
+      "default_branch_commit": "06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31",
+      "why_notable": "Gain increased 692 since Dec 28 though source rank moved #3 to #4. README describes desktop, CLI, HTTP/WebSocket and agent clients sharing a Rust backend.",
+      "theme_ids": [
+        "agent-applications"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Agent WeChat",
+      "enrichment": null,
+      "refs": [
+        "thisnick/agent-wechat"
+      ],
+      "unique_caveat": "This is an unofficial WeChat client; its README notes WeChat may restrict accounts using unofficial clients."
+    },
+    {
+      "id": "05-panniantong-agent-reach",
+      "kind": "repo",
+      "title": "Panniantong/Agent-Reach",
+      "rank": 5,
+      "source_rank": 7,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_gained": 1682,
+      "total_stars": 129515,
+      "default_branch_commit": "6b0b283ef90c6078ba1e49d84bfd8b1b24b05722",
+      "why_notable": "A top-five gain and returning entry; gain decreased by 546 while source rank improved #8 to #7. README presents cross-platform read/search integrations for agent workflows.",
+      "theme_ids": [
+        "agent-applications",
+        "agent-data-access"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Agent Reach",
+      "enrichment": null,
+      "refs": [
+        "Panniantong/Agent-Reach"
+      ]
+    },
+    {
+      "id": "06-thysrael-horizon",
+      "kind": "repo",
+      "title": "Thysrael/Horizon",
+      "rank": 6,
+      "source_rank": 3,
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_gained": 1223,
+      "total_stars": 23249,
+      "default_branch_commit": "746636a825e737408178eb0a34d0ce55a13e160c",
+      "why_notable": "Returning repo with a 628 lower gain figure and source-rank move #2 to #3 versus Dec 28; its README describes profile-driven collection from feeds and platforms such as RSS, Hacker News, Reddit, Telegram, X and GitHub, then delivery of AI briefings to several channels.",
+      "theme_ids": [
+        "agent-applications"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 6,
+      "spoken_name": "Horizon",
+      "enrichment": null,
+      "refs": [
+        "Thysrael/Horizon"
+      ]
+    },
+    {
+      "id": "07-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 7,
+      "source_rank": 8,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_gained": 1073,
+      "total_stars": 360009,
+      "default_branch_commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "why_notable": "New entry; seven-day snapshot history shows +4,940 and 12 tracked trend-list days in the last 30. Its README emphasizes small, composable engineering skills that can be adapted and used across models, rather than imposing a single end-to-end process.",
+      "theme_ids": [
+        "agent-applications"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 7,
+      "spoken_name": "Matt Pocock Skills",
+      "enrichment": null,
+      "refs": [
+        "mattpocock/skills"
+      ]
+    },
+    {
+      "id": "08-pbakaus-impeccable",
+      "kind": "repo",
+      "title": "pbakaus/impeccable",
+      "rank": 8,
+      "source_rank": 9,
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars_gained": 528,
+      "total_stars": 132462,
+      "default_branch_commit": "814eac1833422d0d17069e36d81cffcf32acd73e",
+      "why_notable": "New entry adding agent-directed design critique; snapshot history shows +2,971 over 7 days.",
+      "theme_ids": [
+        "agent-applications"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "moderate",
+      "narration_priority": 8,
+      "spoken_name": "Impeccable",
+      "enrichment": null,
+      "refs": [
+        "pbakaus/impeccable"
+      ]
+    },
+    {
+      "id": "09-nousresearch-hermes-agent",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent",
+      "rank": 9,
+      "source_rank": 11,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_gained": 365,
+      "total_stars": 277140,
+      "default_branch_commit": "ee32223812b3f40544899c00672926c4119d6ec8",
+      "why_notable": "New daily-list entry with 12 tracked trend-list days in the last 30 and +1,785 in the seven-day snapshot delta.",
+      "theme_ids": [
+        "agent-applications"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "moderate",
+      "narration_priority": 9,
+      "spoken_name": "Hermes Agent",
+      "enrichment": null,
+      "refs": [
+        "NousResearch/hermes-agent"
+      ]
+    },
+    {
+      "id": "10-infiniflow-ragflow",
+      "kind": "repo",
+      "title": "infiniflow/ragflow",
+      "rank": 10,
+      "source_rank": 6,
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars_gained": 273,
+      "total_stars": 96372,
+      "default_branch_commit": "c3bbe62c62123d7b23880a84c6d7c49ad4c706b1",
+      "why_notable": "New entry at +273 daily gains; a lower-gain counterpoint focused on retrieval and context infrastructure.",
+      "theme_ids": [
+        "agent-data-access"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "moderate",
+      "narration_priority": 10,
+      "spoken_name": "RAGFlow",
+      "enrichment": null,
+      "refs": [
+        "infiniflow/ragflow"
+      ]
+    },
+    {
+      "id": "11-shinyobjectz-raea",
+      "kind": "repo",
+      "title": "shinyobjectz/raea",
+      "rank": 11,
+      "source_rank": 5,
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_gained": 222,
+      "total_stars": 7033,
+      "default_branch_commit": "5f761ae65c7e409565887e58dceea9791af5322e",
+      "why_notable": "New entry with +222 daily gains, adding local-GPU multimedia rendering to a list otherwise led by agent tooling.",
+      "theme_ids": [
+        "creative-generation"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "moderate",
+      "narration_priority": 11,
+      "spoken_name": "Raea",
+      "enrichment": null,
+      "refs": [
+        "shinyobjectz/raea"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "Agents as practical interfaces: Decepticon, agent-sprite-forge, agent-wechat, Agent-Reach, mattpocock/skills, impeccable, and hermes-agent cover security, creativity, messaging, web access, skills, critique, and infrastructure. Agent-Reach and RAGFlow represent external data access and retrieval/context; agent-sprite-forge and raea represent creative production; Puter/everything is a cross-category application suite. Languages: Python 5/11, Rust 2, JavaScript 1, Shell 1, Go 1, TypeScript 1.",
+      "themes": [
+        {
+          "id": "agent-applications",
+          "title": "Agents as practical interfaces",
+          "repository_ids": [
+            "01-bittersecurity-decepticon",
+            "03-0xfunky-agent-sprite-forge",
+            "04-thisnick-agent-wechat",
+            "05-panniantong-agent-reach",
+            "06-thysrael-horizon",
+            "07-mattpocock-skills",
+            "08-pbakaus-impeccable",
+            "09-nousresearch-hermes-agent"
+          ],
+          "content": "Agent projects cover red-team automation, creative workflows, messaging, web access, reusable skills, interface critique, news discovery, and general agent infrastructure."
+        },
+        {
+          "id": "agent-data-access",
+          "title": "Agent-accessible data and context",
+          "repository_ids": [
+            "05-panniantong-agent-reach",
+            "10-infiniflow-ragflow"
+          ],
+          "content": "Agent-Reach connects agents to external sites and services; RAGFlow represents retrieval and context infrastructure."
+        },
+        {
+          "id": "creative-generation",
+          "title": "AI-assisted creative software",
+          "repository_ids": [
+            "03-0xfunky-agent-sprite-forge",
+            "11-shinyobjectz-raea"
+          ],
+          "content": "Agent-sprite-forge focuses on generated game assets and browser-playable work, while Raea emphasizes local-GPU multimedia rendering."
+        },
+        {
+          "id": "open-source-application-suite",
+          "title": "Open-source application rebuilding",
+          "repository_ids": [
+            "02-heyputer-everything"
+          ],
+          "content": "Puter/everything is a broad monorepo effort to create open-source alternatives across application categories."
+        },
+        {
+          "id": "languages",
+          "title": "Languages",
+          "repository_ids": [
+            "01-bittersecurity-decepticon",
+            "02-heyputer-everything",
+            "03-0x0funky-agent-sprite-forge",
+            "04-thisnick-agent-wechat",
+            "05-panniantong-agent-reach",
+            "06-thysrael-horizon",
+            "07-mattpocock-skills",
+            "08-pbakaus-impeccable",
+            "09-nousresearch-hermes-agent",
+            "10-infiniflow-ragflow",
+            "11-shinyobjectz-raea"
+          ],
+          "content": "In the 11 listed repositories: Python 5, Rust 2, and JavaScript, Shell, Go, and TypeScript 1 each."
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the Dec 28 daily signal, five of 11 current entries repeat from the prior 10. Six entered (HeyPuter/everything, NousResearch/hermes-agent, infiniflow/ragflow, mattpocock/skills, pbakaus/impeccable, shinyobjectz/raea); five left (NVIDIA/warp, google/or-tools, lusor-ai/lusor, opendatalab/MinerU, sergebulaev/linkedin-skills). Returning changes: Decepticon source rank #4→#2 and gain figure +967; agent-sprite-forge #1→#1 and +538; agent-wechat #3→#4 and +692; Agent-Reach #8→#7 and -546; Horizon #2→#3 and -628. These are differences between observations, not independently measured daily growth. The list shows material churn, not a largely unchanged roster."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The strongest signal is demand for agent-centered tools, spanning security, creative production, messaging, software-building skills, and data access rather than one narrow framework. The leading daily gain is a red-team agent; new entries broaden the list into open-source application suites, design tooling, and RAG infrastructure. Treat comparisons as changes between collected Trending observations, not precise daily growth rates."
+    },
+    {
+      "id": "95-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary source: https://github.com/trending, independently refreshed; GitHub REST API repository metadata and default-branch commit endpoints for all 11 listed repos. README context read from first-party pages for the top five narration-priority repositories. Ranking is descending matching daily Trending star gains; snapshot deltas are corroborating signals where available. Comparison: /home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-28.signals.json. No daily source warning was present; only one unchanged-rank observation existed, and the independent refresh matched list membership and gains."
+    }
+  ]
+}

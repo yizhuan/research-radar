@@ -1,0 +1,1080 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "physics",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-25T19:00:00Z",
+    "end": "2026-12-28T19:00:00Z",
+    "announced": "2026-12-29T01:00:00Z",
+    "announcement_date": "2026-12-29"
+  },
+  "categories": [
+    "physics.*",
+    "astro-ph.*",
+    "cond-mat.*",
+    "gr-qc",
+    "hep-ex",
+    "hep-lat",
+    "hep-ph",
+    "hep-th",
+    "nucl-ex",
+    "nucl-th",
+    "quant-ph"
+  ],
+  "generated_at": "2026-12-29T03:13:07Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 38
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 63
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 22
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 83
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 38,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.42410",
+      "version": "1",
+      "title": "Multimodal Fragmentation of Hidden-Heavy Scalar Tetraquarks with HF-NRevo",
+      "authors": [
+        "Francesco Giovanni Celiberto"
+      ],
+      "published": "2026-12-25T22:25:25Z",
+      "updated": "2026-12-25T22:25:25Z",
+      "primary_category": "hep-ph",
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-th",
+        "nucl-ex",
+        "nucl-th"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42410",
+      "comment": "42 pages, 9 figures, 3 tables (2 in the main text and 1 in the appendix). Published in Annalen der Physik. The TQHL2.0 fragmentation-function sets, including uncertainty replicas for the $X(3860)$, $X(3960)$, and $X_b(s)$ states, are publicly available in LHAPDF format at https://github.com/FGCeliberto/Collinear_FFs/",
+      "abstract": "Heavy-flavor fragmentation provides a quantitative framework for investigating the production of hidden-heavy tetraquarks at large transverse momentum. A new generation of multimodal fragmentation functions for hidden-heavy scalar tetraquarks, denoted TQHL2.0, is introduced within the heavy-flavor nonrelativistic evolution (HF-NRevo) scheme. Two complementary microscopic production mechanisms, direct and scalar-diquark fragmentation, are embedded into a common perturbative description together with a replica-based treatment of perturbative and nonperturbative fragmentation uncertainties. The resulting phenomenology shows that the relative importance of the two fragmentation mechanisms depends strongly on the internal structure of the produced tetraquark, establishing a state-driven fragmentation paradigm that naturally distinguishes hidden-charm and hidden-bottom systems. Rapidity-differential observables remain sensitive to these microscopic formation mechanisms after perturbative evolution and convolution with proton parton distributions. TQHL2.0 provides a systematically improvable basis for precision studies of exotic-hadron production at present and future colliders, indicatin",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.42404",
+      "version": "1",
+      "title": "Pentaquarks from Multimodal Fragmentation at NLL/NLO$^+$",
+      "authors": [
+        "Francesco Giovanni Celiberto"
+      ],
+      "published": "2026-12-25T22:07:28Z",
+      "updated": "2026-12-25T22:07:28Z",
+      "primary_category": "hep-ph",
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-th",
+        "nucl-ex",
+        "nucl-th"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42404",
+      "comment": "7 pages, 1 figure. Proceedings of the 33rd International Workshop on Deep Inelastic Scattering and Related Subjects (DIS2026), 4-8 May 2026, Bologna, Italy",
+      "abstract": "We investigate the production of all-heavy pentaquark states in the high-energy limit of QCD, with phenomenological emphasis on all-charm configurations. We introduce PQ5Q1.1, an updated set of multimodal collinear fragmentation functions (FFs) that extends our previous release by incorporating a systematic assessment of perturbative missing higher-order uncertainties and nonperturbative effects associated with the transverse-momentum structure of the heavy-quark bound-state wave function. The multimodal construction accounts for two structurally distinct fragmentation mechanisms, corresponding to compact multiquark and scalar-diquark configurations. We then employ the (sym)JETHAD interface to study semi-inclusive pentaquark-plus-jet production at NLL/NLO$^+$ accuracy, focusing on rapidity-differential rates at the HL-LHC and at a future 100 TeV FCC. Our results provide an uncertainty-aware connection between heavy-flavor fragmentation, exotic-hadron structure, and high-energy QCD phenomenology.",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.42456",
+      "version": "1",
+      "title": "Least-squeezing reference vacua: instability, canonical charts and cosmological perturbations",
+      "authors": [
+        "Alejandro Corichi",
+        "Jerónimo Cortez"
+      ],
+      "published": "2026-12-26T01:18:11Z",
+      "updated": "2026-12-26T01:18:11Z",
+      "primary_category": "gr-qc",
+      "categories": [
+        "gr-qc",
+        "hep-th",
+        "math-ph",
+        "quant-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42456",
+      "comment": "21 pages, 2 figures, 2 tables. Companion to arXiv:2611.21426. Ancillary files: Python scripts that check the results (83 checks) and draw the figures",
+      "abstract": "A squeezing parameter has meaning only relative to a reference vacuum. For a stable mode the instantaneous ground state is the natural reference; for an unstable or marginal mode, such as a cosmological perturbation outside the Hubble radius, there is none, and whether one exists depends on the canonical variables. We propose to use the vacua that the instantaneous dynamics squeezes least. The squeezing power of a quadratic Hamiltonian at a vacuum, the size of its pair-creating part, is the speed at which the dynamics moves that vacuum through the space of Gaussian states. It is bounded below by the sum of the squared Lyapunov exponents, and the bound is attained exactly when the generator is diagonalizable. The minimizers are the ground state of a positive Hamiltonian, a unique vacuum exactly when the dynamics is strongly stable in Krein's sense, a family generated by the flow when it is unstable, and none at a transition; mathematically, this is the Kempf--Ness problem for the symplectic group. A time-dependent change of canonical variables acts on these references only through its Maurer--Cartan form, so at each time they select a Fock representation that is insensitive to redef",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.42446",
+      "version": "1",
+      "title": "Solitary Waves in Gain-Managed Fibres with Engineered Nonlinearity: Temporal Compression, Spectral Evolution and Sensitivity",
+      "authors": [
+        "Sunday O. Atuba"
+      ],
+      "published": "2026-12-26T00:28:52Z",
+      "updated": "2026-12-26T00:28:52Z",
+      "primary_category": "physics.optics",
+      "categories": [
+        "physics.optics",
+        "math-ph",
+        "nlin.PS",
+        "nlin.SI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42446",
+      "comment": "This paper has been accepted by International Journal of Optics - Wiley",
+      "abstract": "This study investigates solitary-wave propagation in gain-managed optical fibres with exponentially varying nonlinearity and constant group-velocity dispersion. Using an established integrability condition for the variable-coefficient nonlinear Schrödinger equation, exact analytical solutions are constructed for exponentially increasing and decreasing nonlinearity, together with their corresponding gain profiles. The influence of initial chirp, dispersion and nonlinear modulation on pulse amplitude, width and phase is examined through detailed spatiotemporal and spectral analyses. For the bright sech-type solitary wave, the selected parameters produce approximately 12% temporal compression over a propagation distance of 18.06m, accompanied by peak-intensity increases of approximately 49.1% and 11.8% for the decreasing- and increasing-nonlinearity configurations, respectively. Waveform sensitivity is quantitatively assessed under a controlled 15% field-amplitude perturbation and 35~dB additive white Gaussian noise (AWGN), using peak-intensity deviations, full-width-at-half-maximum (FWHM) deviations and normalised intensity-profile errors. Statistical evaluation over 200 independent ",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.42421",
+      "version": "1",
+      "title": "Design of de Laval nozzles for gas-phase molecular studies in uniform supersonic flow",
+      "authors": [
+        "Olivier Durif"
+      ],
+      "published": "2026-12-25T23:05:40Z",
+      "updated": "2026-12-25T23:05:40Z",
+      "primary_category": "physics.flu-dyn",
+      "categories": [
+        "physics.flu-dyn",
+        "physics.atm-clus",
+        "physics.chem-ph",
+        "physics.class-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42421",
+      "comment": "Revised accepted manuscript of Phys. Fluids 34, 013605 (2022), incorporating post-publication corrections, language editing, redrawn schematics (Figs. 1-6 and 9), an updated vector Fig. 8, a brief post-publication note on reactant-seeded flows (Sec. V C), a corrected discussion of planar nozzles (Sec. VI) with a new Fig. 13, and citing cresu v1.2 (doi:10.5281/zenodo.25562602)",
+      "abstract": "A method for designing de Laval nozzles that generate uniform supersonic flows for gas-phase molecular studies at very low temperatures is presented. The design is tailored for argon, helium, and nitrogen carrier gases up to Mach 5 and down to a few kelvin. Experimental characterizations show that velocity, temperature, and density remain uniform over distances of up to 40 cm, corresponding to kinetic timescales of about 500 microseconds in nitrogen for nozzles with a throat diameter of roughly 3 mm. The design procedure focuses on the diverging section: the isentropic core is calculated following Owen's method for rarefied supersonic flows [J. M. Owen, \"An improved method of supersonic nozzle design for rarefied gas flows,\" M.S. thesis (University of California, 1950)], and the isentropic wall contour is obtained via the method of characteristics using Cronvich's scheme [L. L. Cronvich, \"A numerical-graphical method of characteristics for axially symmetric isentropic flow,\" J. Aeronaut. Sci. 15, 155-162 (1948)]. The laminar boundary layer is then accounted for with Michel's integral method [R. Michel, \"Aerodynamique: Couches limites, frottement et transfert de chaleur\" (ENSA, 1963",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.42487",
+      "version": "1",
+      "title": "Lattice Model Construction of 4+1D Interacting Fermionic Symmetry-Protected Topological Phases: Towards a Complete Classification",
+      "authors": [
+        "Xing-Yu Ren",
+        "Yu-An Chen",
+        "Qing-Rui Wang",
+        "Zheng-Cheng Gu"
+      ],
+      "published": "2026-12-26T02:42:12Z",
+      "updated": "2026-12-26T02:42:12Z",
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42487",
+      "comment": "57 pages, 16 figures, 2 tables. Code and data available at https://github.com/Phy-Ren/FSPT_AHSS",
+      "abstract": "Fermionic symmetry-protected topological (FSPT) phases exhibit a rich interplay between symmetry and interactions, which can both reduce free-fermion classifications and give rise to intrinsically interacting phases with no free-fermion counterparts. Over the past decade, a large class of interacting FSPT phases has been constructed within the fluctuating decorated domain-wall framework, in which lower-dimensional invertible fermionic states decorate symmetry domain walls and their junctions. In this paper, we generalize this construction to $4+1$D FSPT phases protected by general discrete internal symmetries, including anti-unitary symmetries. There are four layers: $p+ip$ superconductors, Majorana chains and complex fermions decorated on the domain walls, and the bosonic symmetry-protected topological phases. For each layer we derive the explicit obstruction function, which tells us whether the decoration can be extended to a consistent RG fixed-point wave function. The obstruction functions of the Majorana chain layer, and the first two obstruction functions of the $p+ip$ layer, are obtained by explicit physical lattice calculations, while the last obstruction function of the $p",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42474",
+      "version": "1",
+      "title": "Uniqueness of the complex SIC in dimension four",
+      "authors": [
+        "Xuan Li"
+      ],
+      "published": "2026-12-26T02:05:58Z",
+      "updated": "2026-12-26T02:05:58Z",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "math.MG",
+        "quant-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42474",
+      "comment": "21 pages, 4 tables. Lean proofs and certificate data are available at https://doi.org/10.5281/zenodo.25517547",
+      "abstract": "We prove that any two sets of sixteen distinct equiangular lines in $\\mathbb{C}^4$ are unitarily equivalent. In particular, every such set is a Weyl--Heisenberg orbit. If four lines admit unit representatives with all six inner products positive, the overlaps of the other twelve with these representatives encode one parity class of permutations of the roots of a quartic. A unitary interchanging two of the four lines exchanges the two completions. To find such a quartet, we compare Gram matrices of functions on ordered triples of lines with those of a fixed example. A finite certificate forces equality of the matrices. Multiplication by the three overlaps around a triangle then recovers a local constraint from these averages. The classification and the finite checks have been formalized in Lean 4.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42468",
+      "version": "1",
+      "title": "FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research",
+      "authors": [
+        "Xiangru Wang",
+        "Xuan Zhou",
+        "Runfa Zhao",
+        "Chunming Xu",
+        "Tianhang Zhou"
+      ],
+      "published": "2026-12-26T01:45:11Z",
+      "updated": "2026-12-26T01:45:11Z",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "cond-mat.mtrl-sci",
+        "cs.CL"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42468",
+      "comment": "30 pages, 5 figures, 2 tables; includes Supporting Information (8 figures)",
+      "abstract": "Redox flow-battery literature spans several chemistries, and results obtained under different processing and operating conditions are not necessarily transferable. We developed FlowBD-R1, a retrieval-augmented generation (RAG) system that combines a source-linked, ontology-guided knowledge graph with hybrid text retrieval and rule-based screening of graph evidence. We tested FlowBD-R1, text-only hybrid RAG and a language model alone on 70 questions used during development and 20 held-out adversarial questions, with two responses per question and setting. Automated rubric-based pass rates were 168/180 (93.3%), 155/180 (86.1%) and 152/180 (84.4%), respectively. On the held-out subset, the two retrieval settings passed 36/40 and 30/40 responses (paired permutation p=0.125). Three domain experts rated the 90 first-round FlowBD-R1 answers with reference key points; mean scores for scientific accuracy, completeness and practical utility were 3.89, 4.44 and 3.96 out of 5. All 1,084 response-reference-number pairs resolved to retrieved documents. In an iron-chromium electrode case, researchers selected and tested a literature-informed precursor route at 900-1100 $^{\\circ}$C. The 1000 $^{\\c",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42454",
+      "version": "1",
+      "title": "Critical Scaling Laws for Neutron-Star Twins and Binary Tides",
+      "authors": [
+        "Hisham Anwer"
+      ],
+      "published": "2026-12-26T01:02:41Z",
+      "updated": "2026-12-26T01:02:41Z",
+      "primary_category": "astro-ph.HE",
+      "categories": [
+        "astro-ph.HE",
+        "gr-qc",
+        "nucl-th"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42454",
+      "comment": "4 pages, 2 figures, 1 table. The TWIN-NS numerical solver is publicly available at https://doi.org/10.5281/zenodo.25643252",
+      "abstract": "As neutron-star twins emerge, their coexistence mass interval narrows faster than their tidal contrast fades. Near a regular cubic onset, we derive a mass width proportional to $D^3$ and an integrated binary tidal contrast proportional to $D^4$ at fixed chirp mass, where $D$ is the midpoint radius separation. Radius and tidal contrasts share a limiting distribution. A fraction $\\sin(3\\arccos f)$ of the mass-ratio interval retains at least $f$ times the midpoint contrast for $\\sqrt{3}/2\\le f\\le1$. Three stellar families approach the predicted $81.5\\%$ at $f=0.95$. Under regularity assumptions, twins can form locally at fixed radii and any finite list of static electric tides of selected heavier stars. We match radii and quadrupolar tides at three masses on two sequences. Near $1.21\\,M_\\odot$ one supports twins separated by $691\\,\\mathrm{m}$ and the other a single stable star under rapid conversion. At the chirp mass of GW170817 and a mass ratio of 0.78672, the twins yield effective tidal deformabilities of 401 and 604. Both predictions are consistent with the reported low-spin $90\\%$ marginal credible interval, illustrating how distinct stable stellar configurations can remain compa",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42450",
+      "version": "1",
+      "title": "Crystallization, melting and superfluidity of charged bosonic complexes in semiconductor bilayers near metals",
+      "authors": [
+        "Igor V. Bondarev",
+        "David W. Snoke"
+      ],
+      "published": "2026-12-26T00:46:03Z",
+      "updated": "2026-12-26T00:46:03Z",
+      "primary_category": "cond-mat.mes-hall",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.quant-gas",
+        "cond-mat.supr-con"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42450",
+      "comment": "10 two-column pages, 7 figures, 2 appendices, 58 references",
+      "abstract": "We present a theoretical study of the interplay between Wigner crystallization and superfluidity for compound doubly-charged bosonic electron-hole complexes --- the quaternions recently observed and analyzed experimentally in transition-metal-dichalcogenide homobilayers placed in close proximity to a metallic surface. We identify the crystal-liquid phase transition by directly calculating the melting surface across experimentally relevant quaternion sheet densities and bilayer thicknesses, followed by an analysis of quaternion superfluidity in the vicinity of the Wigner crystal melting transition. Our theory points to high-temperature quaternion superfluidity --- and, consequently, quaternion superconductivity under an applied external voltage --- as a plausible scenario. We conclude that bosonic quaternion complexes in metal-proximal semiconductor bilayers offer a novel experimental platform for exploring unconventional, light-induced, high-temperature superconductivity.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42423",
+      "version": "1",
+      "title": "Opinion-conviction decoupling explains late-campaign electoral swings and how socio-technical counter-strategies neutralize them",
+      "authors": [
+        "César Rennó-Costa"
+      ],
+      "published": "2026-12-25T23:08:13Z",
+      "updated": "2026-12-25T23:08:13Z",
+      "primary_category": "physics.soc-ph",
+      "categories": [
+        "physics.soc-ph",
+        "cs.SI",
+        "stat.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42423",
+      "comment": "",
+      "abstract": "Voters' core political convictions exhibit strong temporal stability, yet democratic elections can experience abrupt late-campaign volatility that confounds pre-election polling. While single-round polling discrepancies have occurred across major democracies, experiencing consecutive late-campaign reversals in opposite directions across sequential rounds is an empirical anomaly. This study analyzes this two-round divergence using an empirical digital twin of the 2026 Brazilian presidential election, where a runoff reversal followed an eve-of-election conservative surge. Coupling a census-calibrated urban multiplex network, broadcast media, and algorithmic platforms, the model reproduces longitudinal survey trajectories and official ballot totals ($R^2 = 0.9955$, root-mean-square error $0.85$ percentage points). I show that fast-opinion elasticity temporarily decouples expressed voting choices from stable convictions. Amplified by asymmetric candidate aversion ($3.5\\times$ faster accumulation than decay), this decoupling enables dark-social cascades to overturn leads during polling blackouts, while coordinated socio-technical counter-strategies can rapidly neutralize these swings.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42416",
+      "version": "1",
+      "title": "Microlensing signatures of ghost-star formation",
+      "authors": [
+        "Arturo Núñez-Castiñeyra",
+        "Justo Ospino",
+        "Luis Núñez"
+      ],
+      "published": "2026-12-25T22:47:11Z",
+      "updated": "2026-12-25T22:47:11Z",
+      "primary_category": "astro-ph.HE",
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.GA",
+        "gr-qc"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42416",
+      "comment": "",
+      "abstract": "The idea that a given amount of matter could be configured so that its total gravitational mass is arbitrarily small dates back to the 1960s, and recent exact solutions of the Einstein field equations show that configurations with zero total mass are possible in general relativity, these configurations are known as ghost stars. They require a negative energy density in part of the fluid, and whether they form in nature is unknown. A static ghost star does not deflect light, but its formation requires the mass of the progenitor to decrease, and a microlensing event with a forming ghost star as the lens departs from the constant-mass point-lens model and should be distinguishable. Aiming at characterizing the observability of such event we compute the photometric and astrometric signals of a $1.4\\,M_\\odot$ neutron-star lens that undergo recent formation into a ghost star, with the time scale of mass loss $τ$ as a free parameter, and fit constant-mass models to simulated Roman data for common Einstein crossing times. Photometry rejects the constant-mass model at $5σ$ for $τ$ up to between $200$ and $500\\,t_E$, equivalent to a change of about $1\\%$ in the lens mass during the event. As",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42387",
+      "version": "1",
+      "title": "Collaboration Patterns and Scientific Prosopography of Nobel Laureates",
+      "authors": [
+        "Parth Sharma",
+        "Anuradha Rajput",
+        "Rajesh Dey",
+        "Hirdesh K. Pharasi",
+        "Anirban Chakraborti"
+      ],
+      "published": "2026-12-25T21:04:59Z",
+      "updated": "2026-12-25T21:04:59Z",
+      "primary_category": "physics.soc-ph",
+      "categories": [
+        "physics.soc-ph",
+        "cs.DL",
+        "cs.SI"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42387",
+      "comment": "22 pages, 11 figures, 4 tables. Code and data: https://github.com/anirbanchakraborti/nobel-laureate-network",
+      "abstract": "Scientific prizes recognize individuals, but most research is carried out in collaboration. How far the individuals recognized by the Nobel Prize are connected with one another through joint research, across disciplines and generations, remains unclear. Here we show that three-quarters of the 757 laureates in physics, chemistry, physiology or medicine, and economic sciences (1901-2025) belong to a single connected network of joint publications. We reconstruct this network from 222,404 publications and find 1,221 collaborating pairs. The network is much more clustered, and much more strongly divided by discipline, than random networks in which every laureate has the same number of partners. Collaboration is distributed very unequally: most pairs published together only once, whereas a few share hundreds of works. The connections are also fragile. Without the pairs that have a single joint work, the largest connected group decreases from 557 to 199 laureates, although about 330 would remain by chance. Two-thirds of the pairs had published together before both were laureates, and connected laureates often worked in the same country. These results indicate that recognized scientific ac",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42376",
+      "version": "1",
+      "title": "Rank-three D4-D2-D0 invariants on the decantic threefold",
+      "authors": [
+        "Sergei Alexandrov",
+        "Albrecht Klemm",
+        "Boris Pioline for the CYCLOPS collaboration"
+      ],
+      "published": "2026-12-25T20:31:56Z",
+      "updated": "2026-12-25T20:31:56Z",
+      "primary_category": "hep-th",
+      "categories": [
+        "hep-th",
+        "math.AG",
+        "math.NT"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42376",
+      "comment": "35 pages",
+      "abstract": "We determine the generating function of D4-D2-D0 indices (also called rank 0 Donaldson-Thomas or MSW invariants) with three units of D4-brane charge on the degree 10 hypersurface in weighted projective space $\\mathbb{P}_{11125}$. As predicted by S-duality, we find that the generating function $h_3$ is a mock modular form of weight $-3/2$ and depth two, thus providing the first test of depth-two mock modularity on a compact Calabi-Yau threefold. This result is achieved by deriving a wall-crossing identity for rank $-1$ Donaldson-Thomas invariants and MSW invariants of arbitrary D4-brane charge. This identity allows us to compute all polar terms of $h_3$ from Gopakumar-Vafa invariants of sufficiently large genus. Combined with an explicit solution of the modular anomaly, constructed from the generating functions of rank 1 and rank 2 MSW invariants, and of the $SU(2)$ and $SU(3)$ Vafa-Witten invariants of $\\mathbb{P}^2$, this uniquely fixes $h_3$. Non-polar coefficients obtained independently by wall-crossing confirm its expansion and provide a stringent test of the result.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42364",
+      "version": "1",
+      "title": "Local Group Massive-Star Contamination in Gaia DR4 (Gaia-CRF4): Reference-Frame Spin Bias, Dust Mimicry, and Spurious H$α$ Redshifts in M31 and M33",
+      "authors": [
+        "Ayan Mitra",
+        "Phuong M. Cao"
+      ],
+      "published": "2026-12-25T20:01:36Z",
+      "updated": "2026-12-25T20:01:36Z",
+      "primary_category": "astro-ph.GA",
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42364",
+      "comment": "8 pages, 2 figures, 3 tables",
+      "abstract": "Evolved massive stars in nearby galaxies can mimic distant quasars in optical and mid-infrared surveys, contaminating the celestial reference frame. Auditing all 632 Gaia Data Release 4 (DR4) FrameRotatorSource spin calibrators inside $r < 2.0^\\circ$ of M31 and $r < 1.0^\\circ$ of M33 against archival spectroscopy, AllWISE photometry, and M31M33Members yields three results: (i) 17 spectroscopically confirmed M31 and M33 massive stars and compact H II regions (9 in M31, 8 in M33; $G = 16.96$--$19.42$, including Hubble--Sandage variable M33 Var A, warm hypergiants, red supergiants, a WN11 Wolf--Rayet star, and nine candidate Luminous Blue Variables) plus 3 photometric red supergiants carry used_for_reference_frame_spin = True in Gaia-CRF4, with 23.5% (4/17) newly added since Gaia-CRF3; (ii) 100% (13/13) of CRF3-inherited stars entered via AllWISE selection (93.3%, 14/15 have circumstellar-dust $W1 - W2 > 0.70$), and 70.6% (12/17) receive spurious qso_candidates redshifts on discrete H$α$ aliases ($z = 1.34$, $2.45$, $4.34$, $6.38$) despite 64.7% (11/17) carrying classlabel_dsc = star; and (iii) conversely, M31M33Members assigns $P > 0.90$ to 19 spectroscopically confirmed background q",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42343",
+      "version": "1",
+      "title": "Quantum Noise Spectroscopy of Activated Dynamics",
+      "authors": [
+        "Jiajie Cheng",
+        "Zhongyuan Liu",
+        "Chunhao Bao",
+        "Chong Zu",
+        "Shubhayu Chatterjee"
+      ],
+      "published": "2026-12-25T19:08:36Z",
+      "updated": "2026-12-25T19:08:36Z",
+      "primary_category": "cond-mat.supr-con",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42343",
+      "comment": "7+16 pages, 2+8 figures",
+      "abstract": "Thermally activated Arrhenius dynamics of metastable many-body states is ubiquitous in nature. However, a quantitative extraction of the associated activation energy barriers remains a significant challenge. We show that decoherence noise spectroscopy by defect spin-qubits can detect and characterize activated dynamics in a proximate material. Focusing on vortex dynamics in thin-film superconductors with disorder, we develop a theoretical framework to extract the barrier energy scale from the measured decoherence rate. We utilize this framework to extract typical vortex pinning potentials from decoherence data of nitrogen-vacancy (NV) centers near a high-$T_c$ cuprate and a conventional superconductor NbSe$_2$. Our results establish decoherence noise spectroscopy as a powerful probe of thermally activated dynamics and energy barriers in disordered quantum materials.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.42425",
+      "version": "1",
+      "title": "Moving the logarithmic wall of AdS-Rindler reconstruction with stress-tensor dressing",
+      "authors": [
+        "Luong Minh Doan",
+        "Tuan Ngoc Do"
+      ],
+      "published": "2026-12-25T23:10:55Z",
+      "updated": "2026-12-25T23:10:55Z",
+      "primary_category": "hep-th",
+      "categories": [
+        "hep-th",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42425",
+      "comment": "",
+      "abstract": "An evanescent mode near the horizon of an AdS-Rindler wedge leaves an exponentially small imprint on the boundary, and its linear reconstruction breaks down at a depth logarithmic in $N$. We determine how far this wall moves when the reconstructed operator is dressed with the stress tensor of the same boundary region. In a holographic CFT$_2$ with central charge $c\\sim N^2$, the Virasoro Ward identity fixes how a boundary graviton distinguishes the wedge operator from a representative on the boundary light cones. Gravitons of fixed energy meet no logarithmic wall. A graviton whose energy grows with the depth supplies the missing chiral momentum and exposes the full tunnelling factor. We construct two successive dressings that cancel this response. For a scalar of dimension two, the graviton wall moves from $(2/π)\\ln N$ to $(4/π)\\ln N$ and then $(6/π)\\ln N$. Soft gravitons emitted by the dressing set the remaining error. Explicit amplitudes in a free-current model show three well-separated walls at $c=10^6$. Scalar probes with a cubic coupling keep their original wall.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.42407",
+      "version": "1",
+      "title": "Observational signatures of equilibrium thick accretion disks around Kerr black holes",
+      "authors": [
+        "Valentin O. Deliyski",
+        "Inês Rainho",
+        "Galin N. Gyulchev",
+        "Sergio Gimeno-Soler",
+        "José A. Font",
+        "Stoytcho S. Yazadjiev"
+      ],
+      "published": "2026-12-25T22:14:47Z",
+      "updated": "2026-12-25T22:14:47Z",
+      "primary_category": "astro-ph.HE",
+      "categories": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42407",
+      "comment": "",
+      "abstract": "We study the observational appearance of self-consistent equilibrium models of magnetized, thick accretion disks around Kerr black holes and demonstrate their applicability in modeling astrophysical sources, such as M87*. The models we consider incorporate a toroidal magnetic field directly into the hydrostatic balance of the disk and employ a physically motivated prescription for the specific angular momentum profile. We adapt these models to reproduce the observed 500 - 600 mJy radio flux from M87* and discuss how their parameters affect the polarized images seen by a distant observer. In particular, we show the impact of the angular momentum prescription on the polarization scrambling effects, occurring inside the disk, and how they can lead to a coherent generation of circular polarization. We further simulate a realistic observation of one of the models to demonstrate that they can reproduce the main features of the linearly polarized 2017 EHT observations. The main novelty of our approach is that it entirely bypasses the need for costly GRMHD time evolutions of simplistic initial data, namely constant specific angular momentum profile disks. This allows for a direct, controll",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.42399",
+      "version": "1",
+      "title": "Probabilistic inference of air-carbon ablation model parameters using conditional flow matching",
+      "authors": [
+        "Vijay B. Mohan Ramu",
+        "Caedan Burcham",
+        "Aiichiro Nakano",
+        "Savio J. Poovathingal",
+        "Assad A. Oberai"
+      ],
+      "published": "2026-12-25T21:43:55Z",
+      "updated": "2026-12-25T21:43:55Z",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "physics.chem-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42399",
+      "comment": "",
+      "abstract": "Air carbon ablation models are central to predicting the thermochemical response of carbon based thermal protection systems during atmospheric entry. Existing finite-rate air carbon ablation (ACA) models contain numerous reaction rate parameters calibrated primarily using molecular beam scattering experiments performed under near vacuum conditions, introducing uncertainty when extrapolated to practical hypersonic environments. Recent flow reactor experiments provide complementary measurements of graphite oxidation under higher pressure conditions. In this work, we leverage a data driven generative framework to infer 17 ACA parameters from five carbon mass flux measurements obtained at a total pressure of 2 kPa. A numerical analog of the flow reactor experiments is employed to generate 10,000 synthetic parameter observation pairs by sampling from the prior distribution of the ACA parameters. These data are used to train a conditional flow matching (CFM) algorithm to approximate the joint posterior distribution of the parameters, enabling quantification of parameter uncertainties and correlations without explicit likelihood evaluations. The inferred parameters indicate a reduction in",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.42375",
+      "version": "1",
+      "title": "A task-based framework for evaluating low-contrast lesion detectability in simulated wide-cone helical head CT",
+      "authors": [
+        "Zeyu Yang",
+        "Yipeng Sun",
+        "Qizhe Xu",
+        "Hexu Liu",
+        "Frank G. Zöllner"
+      ],
+      "published": "2026-12-25T20:28:29Z",
+      "updated": "2026-12-25T20:28:29Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42375",
+      "comment": "24 pages, 9 figures and 10 tables in the main article. Supplementary material follows with 19 pages, 8 figures and 16 tables. Code and data: https://github.com/musetee/prism-ct",
+      "abstract": "In wide-cone helical head CT, a reconstruction method can improve lesion detection across anatomical sites even when it makes a lesion harder to distinguish at a fixed site. We developed a task-based framework to separate the contributions of local lesion contrast, background stability and lesion-scale noise. We simulated scans of two digital head phantoms with and without lesions, including quantum noise and beam-hardening correction. Four analytical methods reconstructed the same projections. Three model observers assessed detectability across and within combinations of lesion site and tube starting angle. We exchanged mean images and noise components between methods, then replaced background offsets alone. For a non-prewhitening observer with a fixed brain CT number as reference, frequency-split hybrid reconstruction (FS-Hybrid) increased the pooled area under the receiver operating characteristic curve from 0.701 to 0.995 relative to weighted filtered backprojection (WFBP) across six posterior fossa sites and eight starting angles. At matched sites and angles, the within-stratum detectability index fell from 5.90 to 4.69 as lesion-scale noise increased. Lesion contrast changed ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.42365",
+      "version": "1",
+      "title": "Transfer matrix study of the comparison between the residual entropies of cubic ice and hexagonal ice",
+      "authors": [
+        "De-Zhang Li",
+        "Tong-Yu Lin",
+        "Xin Wang"
+      ],
+      "published": "2026-12-25T20:01:59Z",
+      "updated": "2026-12-25T20:01:59Z",
+      "primary_category": "cond-mat.stat-mech",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42365",
+      "comment": "17 pages, 4 figures",
+      "abstract": "Cubic ice (ice Ic) and hexagonal ice (ice Ih) differ in the stacking of identical hexagonal monolayers. We study how the stacking sequence affects the residual entropy. Let $M$ be the transfer matrix of a monolayer of ice Ic. A permutation $A$ of the vertical bonds gives $M^{T}=AMA$, so that $MA$ is a symmetric transfer matrix for a monolayer of ice Ih. We show that cubic stacking minimizes the residual entropy among the ice-I polytypes considered. The largest eigenvalues of $M$ and $MA$ are equal if and only if a nonnegative leading eigenvector of $M$ is invariant under the permutation $A$. For periodic monolayers consisting of $2n^2$ oxygen sites, we obtain $λ_{{\\rm max},M}=λ_{{\\rm max},MA}$ for $n=1,2$ and $λ_{{\\rm max},M}<λ_{{\\rm max},MA}$ for $n=3,4,5$. We relate the entropy difference to two eigenvector overlaps whose scaling with layer size determines whether the difference persists in the thermodynamic limit.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.42354",
+      "version": "1",
+      "title": "Multiscale Kinetic Modelling of Tumour--Immune Bistability Mediated by Subcellular Messengers",
+      "authors": [
+        "Juan Calvo",
+        "René Fábregas",
+        "Juan Soler",
+        "Elena Torres"
+      ],
+      "published": "2026-12-25T19:34:52Z",
+      "updated": "2026-12-25T19:34:52Z",
+      "primary_category": "q-bio.PE",
+      "categories": [
+        "q-bio.PE",
+        "physics.bio-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42354",
+      "comment": "",
+      "abstract": "Active particles can influence one another through messengers that they produce and to which they respond. Within the kinetic theory of active particles, we couple the activity distributions of the populations to balance equations for the concentrations of these messengers. We study how this coupling affects tumour--immune competition when transforming growth factor beta (TGF-$β$) favours tumour growth and suppresses the immune response. A formal monokinetic closure gives a system of three ordinary differential equations for tumour cells, activated T cells and TGF-$β$. We prove global existence, nonnegativity and ultimate boundedness for the reduced system. With the other parameters fixed at their baseline values, two saddle-node bifurcations delimit an interval of messenger clearance rates in which two locally asymptotically stable positive equilibria coexist with a saddle. The stable equilibria correspond to control at low tumour burden and to tumour escape. With the same cellular parameters, the messenger-free system has a unique positive equilibrium, which attracts all solutions with positive initial tumour density. We relate this change in the equilibrium diagram to the consti",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.42352",
+      "version": "1",
+      "title": "Excited-State Structural Relaxation of Point Defects from Analytic Particle-Particle Random Phase Approximation Gradients",
+      "authors": [
+        "Chaoqun Zhang",
+        "Sander Cohen-Janes",
+        "Jiachen Li",
+        "Tianyu Zhu"
+      ],
+      "published": "2026-12-25T19:31:05Z",
+      "updated": "2026-12-25T19:31:05Z",
+      "primary_category": "physics.chem-ph",
+      "categories": [
+        "physics.chem-ph",
+        "physics.comp-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42352",
+      "comment": "",
+      "abstract": "Excited-state structural relaxation shapes the optical spectra of solid-state point defects but is difficult to predict for strongly correlated states. Here, we present analytic nuclear gradients of the particle-particle random phase approximation (ppRPA) for $Γ$-point periodic systems with semilocal and hybrid density functional references. A GPU-accelerated active-space implementation enables large-scale geometry optimization of singlet and triplet states, including those with multireference character, without spin contamination. Diradical benchmarks reproduce equation-of-motion coupled-cluster bond lengths with mean absolute errors under 0.02 Å. For the negatively charged nitrogen vacancy (NV$^-$) and the neutral carbon vacancy in 215-atom diamond supercells, ppRPA with a hybrid functional reference reproduces all three experimental zero-phonon line energies within 0.2 eV. For these transitions, semilocal and hybrid references yield consistent relaxation energies. In NV$^-$, ppRPA predicts distinct Jahn-Teller distortions for the $^3E$ and $^1E$ states. This work offers a route to relaxation of multireference defect states beyond single-determinant descriptions.",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.42513",
+      "version": "1",
+      "title": "Heterogeneous Precipitation Hardening to Enhance Strength-Ductility Synergy in an Al-Cu Alloy with 1 at% of Copper",
+      "authors": [
+        "Runchen Zhou",
+        "Zenji Horita",
+        "Yoji Mine",
+        "Isabelle Martin",
+        "Lazar Vucicevic",
+        "Kaveh Edalati"
+      ],
+      "published": "2026-12-26T03:43:29Z",
+      "updated": "2026-12-26T03:43:29Z",
+      "primary_category": "cond-mat.mtrl-sci",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42513",
+      "comment": "",
+      "abstract": "Breaking the strength-ductility trade-off remains a major challenge in the development of lightweight, high-strength aluminum alloys for the automotive and aerospace sectors. In this study, an Al-Cu system was used to achieve a good balance between strength (605 MPa with only 1 at% Cu) and ductility (5% uniform elongation). The strategy used is heterogeneous precipitation hardening, which is induced via high-pressure torsion (HPT) and solid-state reactive diffusion. Aluminum powder is mixed with 1 and 2 at% of copper by ultra-severe plastic deformation at room temperature under 6 GPa with up to 1000 HPT rotations. Microstructural characterizations via scanning electron microscopy, transmission electron microscopy and atom probe tomography reveal that various intermetallics (Al2Cu, AlCu and Al4Cu9) are formed in situ with a fast interdiffusion rate comparable to surface diffusion. At an intermediate deformation stage, HPT triggers the fragmentation of intermetallic layers into micro- to nano-scale particles, yielding a typical heterogeneous structure composed of intermetallic-dense \"hard zones\" and particle-free \"soft zones\". This structural design effectively activates a cooperativ",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42509",
+      "version": "1",
+      "title": "Experimentally Calibrated Agentic TCAD Simulation for Field-Plate Geometric Optimization in Vertical $β$-$\\mathrm{Ga}_{2}\\mathrm{O}_{3}$ Schottky Barrier Diodes",
+      "authors": [
+        "Ke Zeng",
+        "Nafis Imtiaz Rahman"
+      ],
+      "published": "2026-12-26T03:38:51Z",
+      "updated": "2026-12-26T03:38:51Z",
+      "primary_category": "physics.app-ph",
+      "categories": [
+        "physics.app-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42509",
+      "comment": "",
+      "abstract": "Can autonomous AI agents replace expert-intensive workflows that rely on commercially licensed TCAD software to optimize semiconductor devices? To address this question, an AI agent was tasked with optimizing the geometry of a double-field-plate (FP) termination in vertical $β$-$\\mathrm{Ga}_{2}\\mathrm{O}_{3}$ Schottky barrier diodes. A custom two-dimensional finite element method (FEM) solver was verified against Silvaco ATLAS, and two breakdown models were calibrated using single-FP measurements. Given the design space and objective specified by the researchers, the agent chose to couple differential evolution with the local FEM solver, selected three seeding strategies, and autonomously determined the optimal double-FP geometry without commercial TCAD software. All 15 independently initialized searches converged on the same design, with successive dielectric thickness increments of 140 and 550 nm and lateral spacings of 7 and 8 $μ\\mathrm{m}$. The double-FP design showed an approximately 14% increase in mean breakdown voltage over the best single-FP design during experimental validation. Such an autonomous workflow could extend to more complex TCAD design problems and reduce the n",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42493",
+      "version": "1",
+      "title": "Deformation-induced sign reversal of $D$-meson elliptic flow in U+U collisions at RHIC",
+      "authors": [
+        "Jiamin Liu",
+        "Yunpeng Liu",
+        "Baoyi Chen"
+      ],
+      "published": "2026-12-26T02:59:13Z",
+      "updated": "2026-12-26T02:59:13Z",
+      "primary_category": "nucl-th",
+      "categories": [
+        "nucl-th"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42493",
+      "comment": "8 pages, 6 figures",
+      "abstract": "We investigate the diffusion of charm quarks in the anisotropic quark--gluon plasma (QGP) created in U+U collisions at $\\sqrt{s_{NN}}=193$~GeV, with particular emphasis on the information about the initial nuclear geometry that is encoded in $D$-meson observables. The propagation of the charm quarks through the medium is described by Langevin dynamics, followed by their hadronization into $D$ mesons. To isolate the effect of nuclear deformation, we compare collisions of spherical nuclei with triaxially deformed configurations of triaxiality parameter $γ= 0^{\\circ}$, $30^{\\circ}$, and $60^{\\circ}$, at fixed impact parameter and nuclear orientations. In central collisions, varying $γ$ reverses the sign of the initial eccentricity and, correspondingly, induces a sign change in the reaction-plane elliptic flow, $v_2$, of the $D$ mesons, whereas the nuclear modification factor, $R_{AA}$, turns out to be rather insensitive to the nuclear configuration. We find that the calculated $v_2$ depends approximately linearly on the initial eccentricity over a wide range of intermediate transverse momenta in central and mid-central collisions, while this correlation weakens toward peripheral colli",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42475",
+      "version": "1",
+      "title": "Constraints on Scale-Dependent $A_{\\rm{L}}(\\ell)$ from Planck and ACT DR6: Phenomenological Exploration and Insights from Combined CMB and Lensing Probes",
+      "authors": [
+        "Lu Chen",
+        "Pei-Yuan Xu",
+        "Yu-Jun Dong",
+        "Yang Han",
+        "Guo-Hao Li"
+      ],
+      "published": "2026-12-26T02:08:00Z",
+      "updated": "2026-12-26T02:08:00Z",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42475",
+      "comment": "16 pages, 6figures",
+      "abstract": "The CMB lensing amplitude $A_{\\rm L}$ is a key consistency test of the standard $Λ$CDM model, and recent high-resolution data give weak hints of a scale-dependent lensing amplitude. We explore this possibility with a set of phenomenological parametrizations. Using the joint Planck and ACT DR6 data, we define a primary-only dataset P-ACT (TT, TE and EE) and an extended dataset P-ACT+Lensing that adds the joint lensing-potential reconstruction $C_\\ell^{φφ}$. Three forms are considered: the constant $A_{\\rm L}$, a logarithmic form $A_{\\rm L}(\\ell)=A_0+B_0\\log(\\ell/\\ell_0)$, and a power-law form $A_{\\rm L}(\\ell)=A_0+B_0(\\ell/\\ell_0)^{α_{\\rm L}}$, each tested at five pivots $\\ell_0=30,\\ 100,\\ 600,\\ 800$ and $3000$. Sampling is performed with Cobaya and CAMB, and models are compared through $Δ{\\rm DIC}$. For the constant-$A_{\\rm L}$ model we obtain $A_{\\rm L}=1.077\\pm0.041$ from P-ACT and $A_{\\rm L}=1.049\\pm0.034$ from P-ACT+Lensing, with $Δ{\\rm DIC}$ changing from $-1.170$ to $+2.486$. The logarithmic model shows no significant departure of $B_0$ from zero at any pivot, with $|Δ{\\rm DIC}|<2$ and conclusions independent of $\\ell_0$. %, which limits the running to a fractional change of $",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42470",
+      "version": "1",
+      "title": "MAGIC observations of GRB 190829A and GRB 201015A: Two long GRBs with low isotropic-equivalent prompt gamma-ray energies",
+      "authors": [
+        "K. Abe",
+        "J. Abhir",
+        "A. Abhishek",
+        "V. A. Acciari",
+        "A. Aguasca-Cabot",
+        "I. Agudo",
+        "I. Albanese",
+        "T. Aniello",
+        "L. A. Antonelli",
+        "A. Arbet Engels",
+        "C. Arcaro",
+        "T. T. H. Arnesen"
+      ],
+      "published": "2026-12-26T01:50:16Z",
+      "updated": "2026-12-26T01:50:16Z",
+      "primary_category": "astro-ph.HE",
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42470",
+      "comment": "Accepted in Astronomy and Astrophysics (on December 24th 2026). Corresponding authors (in alphabetical order): Davide Miceli, Yuri Sato, Yusuke Suda, Kenta Terauchi",
+      "abstract": "The discovery of very-high-energy (VHE, $E>100$ GeV) gamma-ray emission from the bright long gamma-ray burst (GRB) GRB 190114C by the MAGIC telescopes opened a new era in GRB physics. While most of VHE GRBs detected so far have high isotropic-equivalent prompt gamma-ray energies ($E_{\\rm γ,iso}>10^{53}$ erg), H.E.S.S. detected VHE photons from a long GRB 190829A ($z=0.0785 \\pm 0.0005$), which has a lower $E_{\\rm γ,iso}$ of $\\sim2\\times10^{50}$ erg. Some models suggest that GRB 190829A has a narrow jet. To deepen our understanding of the VHE emission mechanism in GRBs with low $E_{\\rm γ,iso}$, a larger sample of VHE GRBs is required. With this motivation, we report MAGIC observations of two such GRBs, GRB 190829A and GRB 201015A. The first one is GRB 190829A, which was observed on the second night after the trigger. A detailed analysis of the MAGIC data revealed a gamma-ray excess above $\\sim200$ GeV with a significance of about $3σ$. The derived upper limit on the energy flux of GRB 190829A is consistent with the light curve measured by H.E.S.S. The second GRB is GRB 201015A, which has an $E_{\\rm γ,iso}$ smaller by a factor of two than that of GRB 190829A ($\\sim1\\times10^{50}$ erg)",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42465",
+      "version": "1",
+      "title": "Vision language model based calibration and prediction of RANS turbulence model coefficients",
+      "authors": [
+        "Rabi Pathak",
+        "Derek Lilienthal",
+        "Sameera Horawalavithana",
+        "Rajarshi Biswas",
+        "Shaowu Pan"
+      ],
+      "published": "2026-12-26T01:38:51Z",
+      "updated": "2026-12-26T01:38:51Z",
+      "primary_category": "physics.flu-dyn",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42465",
+      "comment": "",
+      "abstract": "Classical Reynolds-averaged Navier-Stokes closures such as the Spalart-Allmaras model are calibrated on a few canonical flows and can lose accuracy beyond them. Bayesian optimisation and genetic algorithms are often used in calibration of black-box based systems driven by simulation errors. We investigate whether a general-purpose vision language model can use geometry and flow information to calibrate and predict RANS coefficients without fine-tuning. The model receives a small in-context dataset pairing geometry images and physical descriptions with previously calibrated coefficients. Placed in an iterative loop with a computational fluid dynamics solver, the vision language model proposes coefficients from the geometry image and problem description. It then compares skin friction, pressure and separation behaviour with reference data and revises its proposals. The loop is tested on periodic-hill, adverse-pressure-gradient boundary-layer and NASA wall-mounted hump flows, with further applications to three-dimensional duct and diffuser flows. At matched target-case simulation budgets, the three closed-weight vision language models achieve lower mean scores than the main Bayesian o",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42459",
+      "version": "1",
+      "title": "Towards scalable CLEAN imaging: Benchmarking major- and minor-loop strategies",
+      "authors": [
+        "Hendrik Mueller",
+        "Keenan Fiedler",
+        "Dillon Dong",
+        "Sanjay Bhatnagar",
+        "Mingyu Hsieh"
+      ],
+      "published": "2026-12-26T01:28:39Z",
+      "updated": "2026-12-26T01:28:39Z",
+      "primary_category": "astro-ph.IM",
+      "categories": [
+        "astro-ph.IM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42459",
+      "comment": "submitted to AJ",
+      "abstract": "The growing data volumes of next-generation radio interferometers make scalable image reconstruction essential. Recent advances in CLEAN include more flexible minor-loop representations and accelerated major-loop updates, but their interaction remains insufficiently explored. We benchmark combinations of Hogbom, a new neural-network-assisted method, Multiscale, Autocorr, and Asp-CLEAN with Cotton-Schwab and conjugate-gradient (CG) major-loop strategies. These methods build on mature software and established processing pipelines, offering a practical route to near-term improvements. More sophisticated minor loops generally improve convergence and reconstruction quality, but their computational cost can offset these gains. CG major-loop acceleration typically yields larger improvements with little additional cost. The benefits saturate as combinations approach comparable reconstruction quality, limiting the value of pairing CG with increasingly elaborate minor loops. Moderately deep Multiscale CLEAN coupled with CG offers a promising balance between reconstruction quality and runtime for the VLA. Neural-network transformations of Hogbom models into multiscalar representations provide",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42453",
+      "version": "1",
+      "title": "Highly efficient optical structure embedded with a multilayered dielectric filter for noise reduction in NV center diamond",
+      "authors": [
+        "Subhankar Roy",
+        "Jianping Hu",
+        "Ummal Momeen M"
+      ],
+      "published": "2026-12-26T00:59:38Z",
+      "updated": "2026-12-26T00:59:38Z",
+      "primary_category": "physics.optics",
+      "categories": [
+        "physics.optics"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42453",
+      "comment": "",
+      "abstract": "In this work, we present a diamond-based optical structure integrated with a multilayer dielectric filter designed to suppress excitation light source background noise during fluorescence detection. This architecture is directly applicable to nitrogen-vacancy (NV) center diamond magnetometry, NV-based quantum information processing, and nanoscale thermometry. By integrating the multilayer dielectric filter into a diamond micro-waveguide, we substantially enhance the directional far-field fluorescence emission of the NV center at 637 nm while strongly attenuating 532 nm excitation light directed toward the collection optics. Numerical simulations demonstrate that the structure maintains a stable, directional radiation pattern that is robust against minor emitter displacements. Overall, incorporating this multilayered filter significantly reduces background noise, offering a compact and reliable approach to improve signal-to-noise ratios in diamond based quantum devices.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42427",
+      "version": "1",
+      "title": "Transmission Lens for Ultrasound Focusing in Water",
+      "authors": [
+        "Mariia Krasikova",
+        "Sergey Tsysar",
+        "Anton Melnikov",
+        "Marcus Maeder",
+        "Steffen Marburg"
+      ],
+      "published": "2026-12-25T23:14:28Z",
+      "updated": "2026-12-25T23:14:28Z",
+      "primary_category": "physics.app-ph",
+      "categories": [
+        "physics.app-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42427",
+      "comment": "",
+      "abstract": "Ultrasound focusing is one of the key aspects in a large variety of industrial and biomedical applications. While approaches relying on active devices are well established, passive techniques for ultrasound focusing are under rapid development, especially given the growing scientific interest in metamaterials. Effective focusing of ultrasound in the far zone using a passive structure remains a challenging engineering task due to the typically high levels of loss and the complex lens geometries. This work contributes to solving the problem by introducing a procedure that combines grating theory and analysis of acousto-structural interaction for the design of focusing lenses. Specifically, the design procedure is based on the tuning of 2D gratings, which are then utilized to construct an axially-symmetric geometry. The calculations are verified by measurements at 1 MHz using a 3D-printed polymer lens. As a main result, a distinct focal point is observed approximately 18 wavelengths from the lens. Numerical calculations also reveal extremely low reflection, with most of the energy being redistributed in the transmission zone. This work helps develop novel passive ultrasound-focusing d",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42386",
+      "version": "1",
+      "title": "TOSTADA: a unified toolkit for generating and characterising correlated disordered media",
+      "authors": [
+        "Prerak Dhawan",
+        "Elias Mende",
+        "Alexander Sprafke"
+      ],
+      "published": "2026-12-25T21:04:21Z",
+      "updated": "2026-12-25T21:04:21Z",
+      "primary_category": "cond-mat.mtrl-sci",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42386",
+      "comment": "22 pages, 5 figures. Software: https://github.com/prerakdhawan/TOSTADA ; v0.11.0 archived at doi:10.5281/zenodo.25578100",
+      "abstract": "Correlated disorder, ranging from stealthy hyperuniform point patterns to spinodal and phase-field morphologies, is produced by a variety of routes, such as geometric constructions, equilibrium sampling under a pair potential, inverse optimisation against reciprocal space features, and the integration of free-energy dynamics. However, these routes have little in common with each other. Each route usually comes with its own code and its own way of measuring the result, which makes structures from different routes hard to compare. We present TOSTADA (TOolkit for Spatially TAilored Disordered Arrangements), an open-source Python package that places four distinct routes behind two shared representations, point distributions and two-phase fields, and a single characterisation layer. Generators are organised by what the user prescribes, i.e., a geometric rule, an interaction, a target statistic or a dynamics. Point patterns can be converted to two-phase fields, and two-dimensional fields made of discrete features back to point patterns, so that structures of either origin are measured with the same descriptors, including the structure factor $\\tilde{S}(\\mathbf{q})$, the spectral density ",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42383",
+      "version": "1",
+      "title": "Wave Scattering and Quasinormal Modes of Radially Stable Singustars",
+      "authors": [
+        "Pablo Laguna"
+      ],
+      "published": "2026-12-25T20:44:07Z",
+      "updated": "2026-12-25T20:44:07Z",
+      "primary_category": "gr-qc",
+      "categories": [
+        "gr-qc"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42383",
+      "comment": "13 pages, 7 figures",
+      "abstract": "We use singustars, polytropic shells surrounding a naked negative-mass singularity with an exactly Schwarzschild exterior, as a mathematical laboratory to investigate the intrinsic wave response of compact objects. We restrict attention to radially stable configurations without light rings. Scalar and axial gravitational waves encounter a singular endpoint at finite tortoise distance, with zero absorbed flux in both sectors. Pulse scattering shows that the surface location determines the earliest causal departure from Schwarzschild, while the surface density gradient and exterior propagation govern its amplitude. Despite perfect reflection at the singularity, the fundamental $\\ell=2$ quasinormal modes decay more rapidly than their black-hole counterparts, with damping times between $39\\%$ and $55\\%$ of the corresponding black-hole values. Along a fixed-mass sequence approaching marginal radial stability, the quasinormal frequencies vary smoothly, exhibiting no evidence of critical behavior. At high frequencies, the overtones form a leaky-cavity spectrum whose spacing is set by the interior tortoise length and whose damping is governed by partial reflection at the outer surface. The",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42359",
+      "version": "1",
+      "title": "Photon Regions and Sky Maps in Genuine Kerr-Bertotti-Robinson Spacetime",
+      "authors": [
+        "Haider Khan"
+      ],
+      "published": "2026-12-25T19:41:21Z",
+      "updated": "2026-12-25T19:41:21Z",
+      "primary_category": "gr-qc",
+      "categories": [
+        "gr-qc"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42359",
+      "comment": "25 pages, 10 figures",
+      "abstract": "We study gravitational lensing and finite-distance sky maps in the neutral branch, Kerr-BR$_0$, of the Kerr-Newman-Bertotti-Robinson spacetime which describes a charged rotating black hole in an external electromagnetic field. We classify the spherical photon regions outside the horizon, or outside an excised core in the horizonless case, by their radial bands and stability. Based on the structure of the photon regions, we identify four regimes of the spin parameter $a$ and discuss the photon region features by varying the magnetic field parameter $B$. We identify multiple critical values of $B$ that mark the merging, disappearance, re-appearance and stability of these photon regions including in the naked singularity regime. We then classify the past-directed null rays of a finite-distance observer into direct and reflected capture, direct and reflected arrival at a source sphere, and trapping. This classification influences the black hole shadow as we show that the critical curve need not coincide with the shadow edge.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42357",
+      "version": "1",
+      "title": "Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$",
+      "authors": [
+        "Christoph Fleckenstein",
+        "Enrique Naranjo-Bejarano",
+        "Wolfgang Lechner"
+      ],
+      "published": "2026-12-25T19:39:18Z",
+      "updated": "2026-12-25T19:39:18Z",
+      "primary_category": "quant-ph",
+      "categories": [
+        "quant-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42357",
+      "comment": "",
+      "abstract": "Repeat-until-success circuits and circuits with fallback approximate single-qubit gates with fewer $T$ gates than ancilla-free Clifford$+T$ circuits, but existing protocols approximate $z$ rotations, so a general unitary needs three of them. We compile an arbitrary single-qubit unitary directly into one two-qubit repeat-until-success circuit with a single ancilla. Because the success probability does not have to be $1$, candidate solutions no longer need unit norm, which enlarges the search region compared with deterministic synthesis. This halves the $T$-count per bit of precision: one attempt scales as $1.55\\log_2(1/\\varepsilon)$ for precision $\\varepsilon$, against $3\\log_2(1/\\varepsilon)$ for deterministic synthesis. With retries after failures or a deterministic fallback, the prefactor grows only mildly, to $1.57$. Mixing protocols halves the cost once more, to $0.77\\log_2(1/\\varepsilon)$.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42350",
+      "version": "1",
+      "title": "Gaussian-Expansion Analysis of the Resonant $P_{3/2}$ Channel in Neutron--Alpha Scattering",
+      "authors": [
+        "Lucas A. Souza",
+        "Edson Otoniel"
+      ],
+      "published": "2026-12-25T19:26:51Z",
+      "updated": "2026-12-25T19:26:51Z",
+      "primary_category": "nucl-th",
+      "categories": [
+        "nucl-th"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42350",
+      "comment": "",
+      "abstract": "The resonant $P_{3/2}$ partial wave of neutron--alpha scattering is investigated using local, energy-independent potentials represented by finite Gaussian expansions. The expansion coefficients are determined by fitting two published phase-shift analyses within the variable-phase formalism. Four-term Gaussian expansions reproduce the respective data sets with circular root-mean-square deviations of $1.074^\\circ$ and $1.028^\\circ$. Despite substantial differences in the reconstructed radial potentials, both interactions exhibit similar low-energy scattering behavior. The response of the phase shifts to localized Gaussian perturbations is enhanced in the resonance region, consistently with the rapid phase evolution indicated by the Wigner--Smith time delay. The normalized energy dependence of this response remains stable under the tested variations in the Gaussian representation and perturbation parameters. The influence of the fitted energy interval on the potential reconstruction is also examined through forward calculations and singular-value analysis. These results demonstrate that Gaussian expansions provide a useful phenomenological framework for resonant neutron--alpha scatter",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.42347",
+      "version": "1",
+      "title": "Simultaneous optimization of fluid flows and wall shapes for heat transfer enhancement in channels",
+      "authors": [
+        "Shivani Prabala",
+        "Silas Alben"
+      ],
+      "published": "2026-12-25T19:20:28Z",
+      "updated": "2026-12-25T19:20:28Z",
+      "primary_category": "physics.flu-dyn",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42347",
+      "comment": "",
+      "abstract": "We optimize steady, incompressible, two-dimensional fluid flows in channels, together with the shapes of the channel walls, to enhance convective heat transfer. Both walls are hot, and cold fluid is pumped through the channel at a fixed input power, $Pe^{2}$, where the Péclet number $Pe$ measures heat transport by advection relative to thermal diffusion. Over $Pe = 10^{2}$-$10^{6}$, we maximize $Nu_{\\mathrm{v}}$, the heat carried out of the channel by the flow. We use two constructions for the walls, Chebyshev-based sinusoidal walls whose lower-wall position and channel height are bounded using $A_{\\mathrm{max}}$ (Construction 1), and B-spline walls confined to the bounding box of an optimum of Construction 1 (Construction 2). At low $Pe$ the optimal channels are straight or sloping, and at higher $Pe$ they wind up and down with decreasing wavelength. We give scaling laws in $Pe$ for the mean channel widths, the wavelengths, and the total wall lengths of the optima. For Construction 1, $Nu_{\\mathrm{v}} \\propto A_{\\mathrm{max}}^{0.25}Pe^{0.49}$. Construction 2 follows nearly the same scaling, with $Nu_{\\mathrm{v}}$ up to 19% larger than that of Construction 1 in the same box. Our re",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

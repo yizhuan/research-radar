@@ -1,0 +1,92 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-25T19:00:00Z",
+    "end": "2026-12-28T19:00:00Z",
+    "announced": "2026-12-29T01:00:00Z",
+    "announcement_date": "2026-12-29"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-29T03:07:17Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 1
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 63
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 22
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 83
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: "
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 1,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.42375",
+      "version": "1",
+      "title": "A task-based framework for evaluating low-contrast lesion detectability in simulated wide-cone helical head CT",
+      "authors": [
+        "Zeyu Yang",
+        "Yipeng Sun",
+        "Qizhe Xu",
+        "Hexu Liu",
+        "Frank G. Zöllner"
+      ],
+      "published": "2026-12-25T20:28:29Z",
+      "updated": "2026-12-25T20:28:29Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.42375",
+      "comment": "24 pages, 9 figures and 10 tables in the main article. Supplementary material follows with 19 pages, 8 figures and 16 tables. Code and data: https://github.com/musetee/prism-ct",
+      "abstract": "In wide-cone helical head CT, a reconstruction method can improve lesion detection across anatomical sites even when it makes a lesion harder to distinguish at a fixed site. We developed a task-based framework to separate the contributions of local lesion contrast, background stability and lesion-scale noise. We simulated scans of two digital head phantoms with and without lesions, including quantum noise and beam-hardening correction. Four analytical methods reconstructed the same projections. Three model observers assessed detectability across and within combinations of lesion site and tube starting angle. We exchanged mean images and noise components between methods, then replaced background offsets alone. For a non-prewhitening observer with a fixed brain CT number as reference, frequency-split hybrid reconstruction (FS-Hybrid) increased the pooled area under the receiver operating characteristic curve from 0.701 to 0.995 relative to weighted filtered backprojection (WFBP) across six posterior fossa sites and eight starting angles. At matched sites and angles, the within-stratum detectability index fell from 5.90 to 4.69 as lesion-scale noise increased. Lesion contrast changed ",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

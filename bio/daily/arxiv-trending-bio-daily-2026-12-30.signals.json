@@ -1,0 +1,313 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-28T19:00:00Z",
+    "end": "2026-12-29T19:00:00Z",
+    "announced": "2026-12-30T01:00:00Z",
+    "announcement_date": "2026-12-30"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-30T03:07:05Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 9
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 66
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 16
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 82
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 9,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.46034",
+      "version": "1",
+      "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
+      "authors": [
+        "Daanish Aleem Qureshi",
+        "Syed Asad Rizvi",
+        "Jenel Armstrong",
+        "Aakash Patel",
+        "Shiyang Zhang",
+        "Sizhuang He",
+        "Peiwen Li",
+        "Albert Higgins-Chen",
+        "David van Dijk"
+      ],
+      "published": "2026-12-29T06:33:06Z",
+      "updated": "2026-12-29T06:33:06Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.DB",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.46034",
+      "comment": "14 pages, 10 figures, 5 tables",
+      "abstract": "AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured. In this work, we conduct a controlled study of different data storage formats for DNA methylation data, a domain which requires structured retrieval. We introduce MethylGraph, a multilayer heterogeneous knowledge graph with over 131,000 entities and 766,000 edges covering DNA methylation concepts and literature. Holding the facts fixed, we give the same agent MethylGraph or one of four other storage formats and compare accuracy and token use on MethylForms, a benchmark of 701 questions derived from existing DNA methylation databases. On ordinary questions, MethylGraph with gpt-5.6-luna as the model was as accurate as SQL (97.7% against 98.3%, 95% CI for the difference -1.7 to 0.5) and used 32% fewer tokens. On long-path questions spanning many relation types, MethylGraph was more accurate than SQL by 52.3% (100% against 47.7%, 95% CI 42.4 to 62.1) and used 83% fewer tokens, showing that graph traversal outperforms SQL on these questions. The open-weight Qwen3.8-27B was also more accurate with Meth",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.45901",
+      "version": "1",
+      "title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
+      "authors": [
+        "Haojin Zhou",
+        "Jiaqi Wang"
+      ],
+      "published": "2026-12-29T04:16:43Z",
+      "updated": "2026-12-29T04:16:43Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM",
+        "stat.AP",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.45901",
+      "comment": "",
+      "abstract": "Motivation: Peptides hold broad promise in drug discovery and materials science, yet predicting their physicochemical properties across vast sequence libraries remains a grand challenge. Viewing all peptides collectively as a physicochemical space embedded in a topological geometric space, we aim to comprehend its global structure and best utilize otherwise isolated observations. Building on Uniform Experimental Design (UD)-embedded machine learning (Yan et al., 2025; Zhu et al., 2026), we audit and refine the one-shot UD pipeline (UD-AI-Peptide), identifying three scaling bottlenecks: input-space UD under-represents rare response tails (e.g., AP > 2.3 at 0.45% of pentapeptides); GenUD scales as O(n^2 s) and can emit duplicate sequences (up to 766 at n=16,000); and the reference Transformer has implementation issues that limit tail extrapolation. Results: (i) Sub-50 ms, duplicate-free constructors (Fast-Algebraic-OA, Fast-GGLP-CF, Fast-O(1)-DD-CE) yield lower DD than GenUD at s=4, n=16,000, and construct exact Strength-3 OA(n, 5, 20, 3) designs at s = 5 in <26 ms. (ii) We prove asymptotic weighted-MSE optimality of a D1-inclusive warped-quantile double-sampling design, which matche",
+      "signals": {
+        "cross_lists": 3
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.46114",
+      "version": "1",
+      "title": "Clustering-declustering dynamics of hard-core particles under the influence of stochastic active centers",
+      "authors": [
+        "Debojit Sen",
+        "Chandradip Khamrai",
+        "Sakuntala Chatterjee"
+      ],
+      "published": "2026-12-29T07:28:42Z",
+      "updated": "2026-12-29T07:28:42Z",
+      "primary_category": "cond-mat.stat-mech",
+      "categories": [
+        "cond-mat.stat-mech",
+        "physics.bio-ph",
+        "q-bio.SC"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.46114",
+      "comment": "19 pages, 23 figures",
+      "abstract": "We study clustering-declustering dynamics of hard-core particles driven by stochastic active centers. The particles and the active centers move on two parallel lanes. The active centers stochastically switch between ON and OFF states. While in the OFF state they have no influence on the particles, in the ON state they act as attractors and attempt to draw the nearby particles towards themselves. The stochastic switching between ON and OFF states results in repeated formation and breakup of particle clusters. To understand this dynamics we first consider the simple limit of a single active center and zero switching rate. Our analytical calculations and numerical simulations in this case show three distinct cluster growth regimes: linear growth at early times, diffusive growth at intermediate times, and saturation at late times. We have also been able to analytically derive the two timescales that separate these three regimes and verify this by showing scaling collapse of the simulation data. Many of these results remain valid even in the more general case of multiple active centers with finite switching rates. We provide physical explanations for those results where deviations are o",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.45780",
+      "version": "1",
+      "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+      "authors": [
+        "Wenbo Zhang",
+        "Qingxu Xian"
+      ],
+      "published": "2026-12-29T02:13:17Z",
+      "updated": "2026-12-29T02:13:17Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.45780",
+      "comment": "",
+      "abstract": "Cold-start protein--protein interaction (PPI) prediction supports functional characterization of newly discovered proteins and the investigation of host--pathogen mechanisms. The central difficulty is to model similarities between unseen and known proteins, yet existing methods capture these cross-protein relationships only implicitly and therefore fail to fully exploit potentially transferable association information when PPI records are sparse or absent. To address this issue, we develop a Similarity-Aware Association Learning Framework (SALF) with two complementary designs: (1) a graph neural network encoder learns complementary protein representations by adaptively aggregating multimodal knowledge graphs; (2) a similarity-guided association retrieval module identifies related training proteins from their shared biomedical neighbors and conditionally incorporates the available interaction evidence into the neural prediction. These designs explicitly model similarities between unseen and known proteins and exploit latent association information beyond sparse or unavailable PPI neighborhoods. Experiments on two human PPI datasets show that SALF consistently achieves superior overa",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.45461",
+      "version": "1",
+      "title": "Classification of minimal zero-one reaction networks admitting nondegenerate Hopf bifurcations",
+      "authors": [
+        "Kaizhang Wang",
+        "Bican Xia"
+      ],
+      "published": "2026-12-28T19:16:27Z",
+      "updated": "2026-12-28T19:16:27Z",
+      "primary_category": "math.DS",
+      "categories": [
+        "math.DS",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.45461",
+      "comment": "",
+      "abstract": "We address the problem of classifying the smallest zero-one mass-action reaction networks that admit a nondegenerate Hopf bifurcation at a positive steady state. The smallest zero-one networks admitting a Hopf bifurcation have four species, five reactions and stoichiometric rank four. In this paper, we combine algebraic criteria with computations to give a classification of networks of this size according to whether they admit a nondegenerate Hopf bifurcation. Up to relabeling of species and reactions, exactly 73552 of the 3213813 networks admitting a positive steady state admit a transverse Hopf point. Among these networks, we determine all attainable criticalities for 64340 networks. Specifically, 64062 admit both supercritical and subcritical Hopf bifurcations, 117 admit only supercritical Hopf bifurcations and 161 admit only subcritical Hopf bifurcations. For each of the remaining 9212 networks, we establish the occurrence of one criticality, while the attainability of the other remains open. Existing inheritance results allow us to infer the occurrence of nondegenerate Hopf bifurcations of the same criticality in larger networks obtained by suitable enlargements of the minimal",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.46350",
+      "version": "1",
+      "title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+      "authors": [
+        "Gufeng Yu",
+        "Letian Chen",
+        "Zhenran Xiao",
+        "Junkun Guo",
+        "Francesca Grisoni",
+        "Yang Yang"
+      ],
+      "published": "2026-12-29T10:28:39Z",
+      "updated": "2026-12-29T10:28:39Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.46350",
+      "comment": "Accepted at KDD 2027. 12 pages, 5 figures, 4 tables",
+      "abstract": "AI-driven peptide design has emerged as a prominent frontier for immunotherapy, especially cancer vaccines and T-cell therapies. However, given the intricate binding specificity of the major histocompatibility complex (MHC), current generative approaches struggle to balance precise target conditioning with biophysical validity, thereby limiting their therapeutic utility. To address this, we introduce EpiFlow, a framework for target-conditioned epitope design that integrates discrete flow matching based on protein language models (PLMs) with post-training preference alignment. EpiFlow employs an adaptive context modulation mechanism to inject MHC information directly into the generative PLM backbone. During post-training, EpiFlow aligns the generative model's preference toward stable peptides with strong MHC-binding affinity, thereby harmonizing target-specific binding with biological validity. It achieves a mean binding free energy of -46.14 REU across 100 HLA alleles, demonstrating state-of-the-art structural performance and high interface quality while preserving intrinsic stability. Crucially, the model maintains favorable distributional naturalness and high diversity. By captur",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.46044",
+      "version": "1",
+      "title": "The equitable head coil: adaptive 108-channel receive-only coil for improved 3-T MRI cortical imaging",
+      "authors": [
+        "William Mathieu",
+        "Charbel Matta",
+        "Jorge Campos Pazmiño",
+        "Evan McNabb",
+        "Marcus J. Couch",
+        "Ives R. Levesque",
+        "Milica Popović",
+        "Reza Farivar"
+      ],
+      "published": "2026-12-29T06:42:33Z",
+      "updated": "2026-12-29T06:42:33Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.46044",
+      "comment": "Submitted to Magnetic Resonance in Medicine. Not peer reviewed",
+      "abstract": "Purpose: To assess the feasibility of improving cortical image quality across varying head geometries by employing an adaptable coil design. Methods: 108 elements were patterned onto 8 plates, 7 semi-flexible sub-array meshed plates (100 channels), 6 of which are movable (80 channels), and 1 rigid face plate (8 channels). The forms of the meshed plates follow the cranial bones of the head. The 108-channel size-adaptable coil was compared to a standard 64-channel product head coil. Signal-to-noise ratio (SNR), noise correlation, and acceleration performance were assessed. Anthropomorphic phantoms were constructed to represent the 5th- and 50th-percentile head sizes. Performance was validated on 3 human volunteers. Results: In phantom tests, average SNR at grey matter depths increased by as much as 2.65-fold and overall average SNR improved by as much as 2.9-fold. In vivo average SNR improved by +55.4% +/- 7.8% (mean +/- SD, n = 3). Average noise correlation was 2.29% in the adaptive coil compared to 8.35% in the product coil. In acceleration tests, the designed coil was approximately one R-factor ahead of the product's performance. For further comparison, the 1/g_mean was 0.905 at R",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.45825",
+      "version": "1",
+      "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
+      "authors": [
+        "Taewon Kim",
+        "Hyosoon Jang",
+        "Sungsoo Ahn"
+      ],
+      "published": "2026-12-29T02:59:18Z",
+      "updated": "2026-12-29T02:59:18Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.45825",
+      "comment": "",
+      "abstract": "Co-folding models accurately predict biomolecular complexes, yet steering them requires residue-indexed restraints or task-specific training. We introduce TalkFold, allowing frontier large language models (LLMs) to control pretrained predictors from natural language without training. An LLM inspects an initial predicted structure and its pairwise distance distribution (distogram) to ground prompts into distance clauses. We update the predictor's pair representations through its frozen distogram head to satisfy these clauses and regenerate structures. Across pairwise-trunk architectures, TalkFold outperforms supervised adapters on monomers and enables bidirectional multi-chain switching and continuous geometric control, while matching trained binding-site conditioning. Overall, TalkFold provides a general control interface that scales with LLM capability and test-time reasoning.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.45754",
+      "version": "1",
+      "title": "Image-Based Modeling of Viscoelastic Effects in Human Lung Mechanics",
+      "authors": [
+        "Emilio A. Mendiola",
+        "Sunder Neelakantan",
+        "Kyle J. Myers",
+        "Rahim Rizi",
+        "Reza Avazmohammadi"
+      ],
+      "published": "2026-12-29T01:46:17Z",
+      "updated": "2026-12-29T01:46:17Z",
+      "primary_category": "q-bio.TO",
+      "categories": [
+        "q-bio.TO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.45754",
+      "comment": "",
+      "abstract": "Lung function is fundamentally governed by the biomechanical properties of the parenchyma, yet many computational models simplify it to a purely elastic medium to reduce complexity. Such simplifications risk overlooking the time-dependent behaviors that may be altered in diseased states. This study investigates the influence of parenchymal viscoelasticity using a high-fidelity, patient-specific computational framework. A 3D finite-element model of the human lung was reconstructed from CT data, featuring an anatomically extended airway tree generated via a space-filling algorithm. Simulations were performed to compare purely elastic and viscoelastic constitutive behavior during the respiratory cycle, implementing separate volumetric and deviatoric dissipation rates. Results demonstrate that elastic models fail to capture energy dissipation and viscoelastic models exhibit distinct pressure-volume hysteresis loops and differences in volume-time responses. These findings suggest that incorporating time-dependent material properties may be important for accurately estimating the work of breathing and identifying early mechanical markers of pathologies such as emphysema.",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

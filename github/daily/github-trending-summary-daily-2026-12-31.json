@@ -1,0 +1,486 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "daily",
+  "date": "2026-12-31",
+  "title": "GitHub Trending Summary - Daily - 2026-12-31",
+  "source_report": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-31.md",
+  "entry_count": 11,
+  "entry_noun": "repositories",
+  "ranking_basis": "GitHub Trending daily stars gained, descending; ties by source rank.",
+  "ranking_explanation": "The matching daily Trending view’s displayed stars-today figure is primary. Independently fetched daily view matched every repository, source rank, and gain. Snapshot deltas and persistence score were context only and did not reorder entries.",
+  "global_caveat": "Single-day snapshot; daily-gain differences between two observations are not independent daily-growth measurements. For repositories whose snapshot deltas are null, no corresponding historical snapshot was available. README-based details were reviewed only for the five highest-gain repositories.",
+  "themes": [
+    {
+      "id": "agent-skills-and-orchestration",
+      "title": "Agent skills and orchestration",
+      "summary": "Reusable agent capabilities and longer-running execution are prominent: mattpocock/skills, 0x0funky/agent-sprite-forge, bytedance/deer-flow, and hatchet-dev/hatchet.",
+      "repo_ids": [
+        "03-mattpocock-skills",
+        "04-0x0funky-agent-sprite-forge",
+        "07-bytedance-deer-flow",
+        "11-hatchet-dev-hatchet"
+      ]
+    },
+    {
+      "id": "agent-context-and-documents",
+      "title": "Agent context from web and documents",
+      "summary": "firecrawl/firecrawl and opendatalab/MinerU target ingestion and transformation of external content into forms agents can use.",
+      "repo_ids": [
+        "05-firecrawl-firecrawl",
+        "06-opendatalab-mineru"
+      ]
+    },
+    {
+      "id": "creative-and-multimodal",
+      "title": "Creative and multimodal generation",
+      "summary": "shinyobjectz/raea and 0x0funky/agent-sprite-forge apply agents to media/game production, while OpenBMB/MiniCPM-o represents multimodal interaction.",
+      "repo_ids": [
+        "02-shinyobjectz-raea",
+        "04-0x0funky-agent-sprite-forge",
+        "08-openbmb-minicpm-o"
+      ]
+    },
+    {
+      "id": "security-and-osint",
+      "title": "Security and OSINT tooling",
+      "summary": "KeygraphHQ/shannon focuses on web/API penetration testing; soxoj/maigret on username-based discovery, with different defensive and privacy implications.",
+      "repo_ids": [
+        "09-keygraphhq-shannon",
+        "10-soxoj-maigret"
+      ]
+    },
+    {
+      "id": "low-level-gpu",
+      "title": "Low-level GPU enablement",
+      "summary": "physicsdolphin/nv-uefi-unlocker is the largest single daily-gain signal and stands apart from the agent-heavy cluster with firmware-adjacent GPU experimentation.",
+      "repo_ids": [
+        "01-physicsdolphin-nv-uefi-unlocker"
+      ]
+    }
+  ],
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-30.signals.json",
+    "previous_date": "2026-12-30",
+    "previous_generated_at": "2026-12-30T11:30:16Z",
+    "current_generated_at": "2026-12-31T11:30:15Z",
+    "elapsed_days": 1,
+    "repeated_count": 5,
+    "current_count": 11,
+    "previous_count": 16,
+    "new_repositories": [
+      "bytedance/deer-flow",
+      "hatchet-dev/hatchet",
+      "KeygraphHQ/shannon",
+      "OpenBMB/MiniCPM-o",
+      "shinyobjectz/raea",
+      "soxoj/maigret"
+    ],
+    "dropped_repositories": [
+      "BitterSecurity/Decepticon",
+      "coreyhaines31/marketingskills",
+      "cursor/plugins",
+      "infiniflow/ragflow",
+      "NousResearch/hermes-agent",
+      "obra/superpowers",
+      "OpenBMB/VoxCPM",
+      "pbakaus/impeccable",
+      "thisnick/agent-wechat",
+      "togg53192-cmd/jailbreaks",
+      "yushui2022/Moltskin-Browser"
+    ],
+    "same_roster_and_ranks": false,
+    "same_metrics": false
+  },
+  "sources": {
+    "trending_url": "https://github.com/trending?since=daily",
+    "trending_recheck": "HTTP 200; same 11 repo memberships, source ranks, and displayed gains as signal",
+    "repository_api": "https://api.github.com/repos/<owner>/<repo>",
+    "commit_api": "https://api.github.com/repos/<owner>/<repo>/commits/<default-branch>",
+    "readme_reviewed": [
+      "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/README.md",
+      "https://github.com/shinyobjectz/raea/blob/main/README.md",
+      "https://github.com/mattpocock/skills/blob/main/README.md",
+      "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+      "https://github.com/firecrawl/firecrawl/blob/main/README.md"
+    ]
+  },
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time: 2026-12-31 11:30 UTC. Scope: daily. Date range: 2026-12-31 through 2026-12-31. Ranking is by matching GitHub Trending daily star gains, independently re-fetched and matched."
+    },
+    {
+      "id": "01-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "The leading signal is unusually broad: a firmware-adjacent NVIDIA GPU unlocker tops the daily gain table, followed by agent-led creative tooling and reusable coding-agent skills. Agent infrastructure and content ingestion also remain visible, while security and OSINT tools add smaller, distinct signals."
+    },
+    {
+      "id": "01-physicsdolphin-nv-uefi-unlocker",
+      "kind": "repo",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "rank": 1,
+      "trending_rank": 10,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "A Rust UEFI pre-driver tool that claims to unlock NVIDIA GPU features on supported hardware.",
+      "language": "Rust",
+      "stars_gained": 1777,
+      "total_stars": 6848,
+      "default_branch_commit": "7e0f3a5f59b5900bd58b40a24e0bcc4cb1d61c63",
+      "why_notable": "Leads the observed daily gain table at +1,777, up from +541 on the prior observation; its README documents a pre-driver UEFI workflow and hardware-specific compatibility claims.",
+      "theme_ids": [
+        "low-level-gpu"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "nv uefi unlocker",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "https://api.github.com/repos/physicsdolphin/nv-uefi-unlocker"
+      ],
+      "primary_readme_note": "Primary README highlights a UEFI pre-driver flow, no VBIOS flashing, and a compatibility matrix; its performance/compatibility statements are project claims and hardware-specific.",
+      "unique_caveat": "Compatibility and performance are hardware-specific project claims; firmware-adjacent use carries risk and is not independently validated here.",
+      "comparison": {
+        "previous_source_rank": 13,
+        "source_rank_change": 3,
+        "previous_stars_gained": 541,
+        "stars_gained_change": 1236,
+        "previous_total_stars": 5076,
+        "total_stars_change": 1772
+      }
+    },
+    {
+      "id": "02-shinyobjectz-raea",
+      "kind": "repo",
+      "title": "shinyobjectz/raea",
+      "rank": 2,
+      "trending_rank": 7,
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "A TypeScript engine for agent-directed videos, motion graphics, 3D, and games rendered on the user’s GPU.",
+      "language": "TypeScript",
+      "stars_gained": 1489,
+      "total_stars": 8936,
+      "default_branch_commit": "6e2620cd9dc1f349f5d3be244593d124dcf62773",
+      "why_notable": "Second by daily gains (+1,489) and a new entrant; the README describes a local, agent-driven video and graphics workflow with browser-based review and reusable edits.",
+      "theme_ids": [
+        "creative-and-multimodal"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "raea",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/shinyobjectz/raea",
+        "https://api.github.com/repos/shinyobjectz/raea"
+      ],
+      "primary_readme_note": "Primary README describes a local CLI plus browser review, reuse of shared edit components across variants, and AI-agent-operated media creation.",
+      "comparison": null
+    },
+    {
+      "id": "03-mattpocock-skills",
+      "kind": "repo",
+      "title": "mattpocock/skills",
+      "rank": 3,
+      "trending_rank": 2,
+      "url": "https://github.com/mattpocock/skills",
+      "description": "A collection of small, composable engineering skills for coding agents.",
+      "language": "Shell",
+      "stars_gained": 1482,
+      "total_stars": 363052,
+      "default_branch_commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "why_notable": "Third by gains (+1,482), up one source rank and +348 in the displayed daily-gain figure; the repo has trended on 14 of the last 30 days, signaling sustained developer interest in small, composable agent skills.",
+      "theme_ids": [
+        "agent-skills-and-orchestration"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "skills",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/mattpocock/skills",
+        "https://api.github.com/repos/mattpocock/skills"
+      ],
+      "primary_readme_note": "Primary README emphasizes small, adaptable, composable skills that can be installed across multiple coding agents.",
+      "comparison": {
+        "previous_source_rank": 3,
+        "source_rank_change": 1,
+        "previous_stars_gained": 1134,
+        "stars_gained_change": 348,
+        "previous_total_stars": 361635,
+        "total_stars_change": 1417
+      }
+    },
+    {
+      "id": "04-0x0funky-agent-sprite-forge",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge",
+      "rank": 4,
+      "trending_rank": 1,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills for generating 2D game art, character moves, maps, and playable browser games.",
+      "language": "Python",
+      "stars_gained": 1251,
+      "total_stars": 15463,
+      "default_branch_commit": "b04eff2879d7197150dc0cc62ced638d3f0ddeb8",
+      "why_notable": "Still a top-four leader but its displayed daily gains fell by 835 to +1,251; it connects agent skills to 2D game assets and playable browser games.",
+      "theme_ids": [
+        "agent-skills-and-orchestration",
+        "creative-and-multimodal"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "agent sprite forge",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/0x0funky/agent-sprite-forge",
+        "https://api.github.com/repos/0x0funky/agent-sprite-forge"
+      ],
+      "primary_readme_note": "Primary README describes agent-specific skill workflows for 2D game art and browser-playable games, with multilingual docs.",
+      "comparison": {
+        "previous_source_rank": 2,
+        "source_rank_change": 1,
+        "previous_stars_gained": 2086,
+        "stars_gained_change": -835,
+        "previous_total_stars": 14231,
+        "total_stars_change": 1232
+      }
+    },
+    {
+      "id": "05-firecrawl-firecrawl",
+      "kind": "repo",
+      "title": "firecrawl/firecrawl",
+      "rank": 5,
+      "trending_rank": 6,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Web scraping and knowledge infrastructure for agents, available locally, self-hosted, or as a hosted service.",
+      "language": "TypeScript",
+      "stars_gained": 1192,
+      "total_stars": 226886,
+      "default_branch_commit": "3e2c88348f54b023c370a46d1c8d2aa48797ed13",
+      "why_notable": "Moved from source rank 11 to 6 and its displayed gain rose by 688 to +1,192; the project spans local scraping, self-hosting, and a hosted web/data interface for agents.",
+      "theme_ids": [
+        "agent-context-and-documents"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "firecrawl",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/firecrawl/firecrawl",
+        "https://api.github.com/repos/firecrawl/firecrawl"
+      ],
+      "primary_readme_note": "Primary README distinguishes local, cloud, and self-hosted modes and describes scraping/search plus an MCP interface.",
+      "comparison": {
+        "previous_source_rank": 11,
+        "source_rank_change": 5,
+        "previous_stars_gained": 504,
+        "stars_gained_change": 688,
+        "previous_total_stars": 225747,
+        "total_stars_change": 1139
+      }
+    },
+    {
+      "id": "06-opendatalab-mineru",
+      "kind": "repo",
+      "title": "opendatalab/MinerU",
+      "rank": 6,
+      "trending_rank": 4,
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Converts complex PDFs and Office documents into LLM-ready Markdown or JSON.",
+      "language": "Python",
+      "stars_gained": 971,
+      "total_stars": 90199,
+      "default_branch_commit": "60228aa09f6cddd46949b95759aeeb2cb1ea2473",
+      "why_notable": "Moved from rank 10 to 4 while the displayed gain dipped by 54 to +971; this keeps document-to-structured-content tooling among the stronger signals.",
+      "theme_ids": [
+        "agent-context-and-documents"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "signal-only",
+      "narration_priority": null,
+      "spoken_name": "MinerU",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/opendatalab/MinerU",
+        "https://api.github.com/repos/opendatalab/MinerU"
+      ],
+      "comparison": {
+        "previous_source_rank": 10,
+        "source_rank_change": 6,
+        "previous_stars_gained": 1025,
+        "stars_gained_change": -54,
+        "previous_total_stars": 89259,
+        "total_stars_change": 940
+      }
+    },
+    {
+      "id": "07-bytedance-deer-flow",
+      "kind": "repo",
+      "title": "bytedance/deer-flow",
+      "rank": 7,
+      "trending_rank": 9,
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon agent harness for research, coding, and creation.",
+      "language": "Python",
+      "stars_gained": 329,
+      "total_stars": 88007,
+      "default_branch_commit": "2638760367bd9f686423100a3c5c6b0c25197fbf",
+      "why_notable": "A new entrant at +329, representing long-running agent orchestration with sandboxes, memory, skills, and subagents.",
+      "theme_ids": [
+        "agent-skills-and-orchestration"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "signal-only",
+      "narration_priority": null,
+      "spoken_name": "deer flow",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/bytedance/deer-flow",
+        "https://api.github.com/repos/bytedance/deer-flow"
+      ],
+      "comparison": null
+    },
+    {
+      "id": "08-openbmb-minicpm-o",
+      "kind": "repo",
+      "title": "OpenBMB/MiniCPM-o",
+      "rank": 8,
+      "trending_rank": 11,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "A multimodal model project focused on seeing, listening, speaking, and acting.",
+      "language": "Python",
+      "stars_gained": 208,
+      "total_stars": 27840,
+      "default_branch_commit": "7b03afe0852a3507a8177b5c75f831679dcb195b",
+      "why_notable": "A new entrant at +208, adding a multimodal see/listen/speak model to a list otherwise weighted toward agent tooling.",
+      "theme_ids": [
+        "creative-and-multimodal"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "signal-only",
+      "narration_priority": null,
+      "spoken_name": "MiniCPM o",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/OpenBMB/MiniCPM-o",
+        "https://api.github.com/repos/OpenBMB/MiniCPM-o"
+      ],
+      "comparison": null
+    },
+    {
+      "id": "09-keygraphhq-shannon",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon",
+      "rank": 9,
+      "trending_rank": 3,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "An AI-assisted web/API penetration-testing tool that analyzes source and validates vulnerabilities with exploits.",
+      "language": "TypeScript",
+      "stars_gained": 178,
+      "total_stars": 55750,
+      "default_branch_commit": "79b79a9a003682293ec589b60adcb48bcec283e4",
+      "why_notable": "A new entrant at +178 and a security counterpoint: source-aware web/API pentesting rather than general-purpose agent productivity.",
+      "theme_ids": [
+        "security-and-osint"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "signal-only",
+      "narration_priority": null,
+      "spoken_name": "shannon",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/KeygraphHQ/shannon",
+        "https://api.github.com/repos/KeygraphHQ/shannon"
+      ],
+      "comparison": null
+    },
+    {
+      "id": "10-soxoj-maigret",
+      "kind": "repo",
+      "title": "soxoj/maigret",
+      "rank": 10,
+      "trending_rank": 5,
+      "url": "https://github.com/soxoj/maigret",
+      "description": "A username-based OSINT tool that searches profiles across many websites.",
+      "language": "Python",
+      "stars_gained": 134,
+      "total_stars": 42590,
+      "default_branch_commit": "ea04ca2f7a8681cd07c20c1a676d82de29138dbd",
+      "why_notable": "A new entrant at +134; its username-based cross-site dossier collection is a distinct OSINT/privacy-sensitive tool category.",
+      "theme_ids": [
+        "security-and-osint"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "signal-only",
+      "narration_priority": null,
+      "spoken_name": "maigret",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/soxoj/maigret",
+        "https://api.github.com/repos/soxoj/maigret"
+      ],
+      "unique_caveat": "Username-based cross-site discovery has privacy and dual-use implications.",
+      "comparison": null
+    },
+    {
+      "id": "11-hatchet-dev-hatchet",
+      "kind": "repo",
+      "title": "hatchet-dev/hatchet",
+      "rank": 11,
+      "trending_rank": 8,
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "A workflow orchestration engine for background tasks, AI agents, and durable workflows.",
+      "language": "Go",
+      "stars_gained": 22,
+      "total_stars": 8591,
+      "default_branch_commit": "8af437058902dc6034117085832346c0cc2fa45d",
+      "why_notable": "A new entrant with a modest +22, a useful infrastructure counterpoint for durable background jobs and agent workflows.",
+      "theme_ids": [
+        "agent-skills-and-orchestration"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "signal-only",
+      "narration_priority": null,
+      "spoken_name": "hatchet",
+      "enrichment": null,
+      "refs": [
+        "https://github.com/hatchet-dev/hatchet",
+        "https://api.github.com/repos/hatchet-dev/hatchet"
+      ],
+      "comparison": null
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agent skills and orchestration**: Reusable agent capabilities and longer-running execution are prominent: mattpocock/skills, 0x0funky/agent-sprite-forge, bytedance/deer-flow, and hatchet-dev/hatchet.\n- **Agent context from web and documents**: firecrawl/firecrawl and opendatalab/MinerU target ingestion and transformation of external content into forms agents can use.\n- **Creative and multimodal generation**: shinyobjectz/raea and 0x0funky/agent-sprite-forge apply agents to media/game production, while OpenBMB/MiniCPM-o represents multimodal interaction.\n- **Security and OSINT tooling**: KeygraphHQ/shannon focuses on web/API penetration testing; soxoj/maigret on username-based discovery, with different defensive and privacy implications.\n- **Low-level GPU enablement**: physicsdolphin/nv-uefi-unlocker is the largest single daily-gain signal and stands apart from the agent-heavy cluster with firmware-adjacent GPU experimentation."
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "notable-shifts",
+      "title": "Notable Shifts",
+      "content": "Compared with the 2026-12-30 daily signal (11:30:16 UTC; one day elapsed), 5 of today’s 11 repositories repeat and 6 are new; 11 prior entries exited, so the roster is not largely unchanged. Among repeaters, physicsdolphin/nv-uefi-unlocker rose from source rank 13 to 10 and its displayed daily gain increased by 1,236 (541→1,777); mattpocock/skills rose 3→2 (+348, 1,134→1,482); 0x0funky/agent-sprite-forge rose 2→1 while its gain fell by 835 (2,086→1,251); firecrawl/firecrawl rose 11→6 (+688, 504→1,192); and opendatalab/MinerU rose 10→4 (−54, 1,025→971). These gain changes compare two observations of the Trending daily figure; they are not independent daily-growth measurements. New entrants are shinyobjectz/raea, bytedance/deer-flow, OpenBMB/MiniCPM-o, KeygraphHQ/shannon, soxoj/maigret, and hatchet-dev/hatchet. Exits: BitterSecurity/Decepticon, coreyhaines31/marketingskills, cursor/plugins, infiniflow/ragflow, NousResearch/hermes-agent, obra/superpowers, OpenBMB/VoxCPM, pbakaus/impeccable, thisnick/agent-wechat, togg53192-cmd/jailbreaks, and yushui2022/Moltskin-Browser."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Today’s page combines continued momentum in agent skills and content plumbing with a sharp, technically unusual GPU-unlocking surge. Creative production is the clearest adjacent application cluster; the smaller security and OSINT entries show that agent-era tooling is also spreading into higher-risk domains."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "GitHub Trending daily was independently re-fetched and all 11 memberships, source ranks, and daily gains matched. GitHub REST confirmed repository metadata and current default-branch commits for all entries. README files were reviewed for the five highest-gain entries. Daily gains are the Trending page figures, not persistence scores."
+    }
+  ]
+}

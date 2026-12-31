@@ -1,0 +1,87 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-29T19:00:00Z",
+    "end": "2026-12-30T19:00:00Z",
+    "announced": "2026-12-31T01:00:00Z",
+    "announcement_date": "2026-12-31"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2026-12-31T03:07:50Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 1
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 80
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 15
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 95
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: "
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 1,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.47424",
+      "version": "1",
+      "title": "Commutative Algebra Uncovers Pathogens across Viruses and Bacteria",
+      "authors": [
+        "Alice Wachira",
+        "Ziqin Feng",
+        "Guo-Wei Wei"
+      ],
+      "published": "2026-12-29T22:26:37Z",
+      "updated": "2026-12-29T22:26:37Z",
+      "primary_category": "q-bio.GN",
+      "categories": [
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.47424",
+      "comment": "",
+      "abstract": "Comparing pathogen genomes across scales, from small viruses to large bacteria, remains a significant challenge. Here we introduce multiparameter persistent commutative algebra (MPCA), an alignment-free framework that jointly encodes k-mer positions and local sequence context. For each k-mer, MPCA builds a Vietoris-Rips bifiltration indexed by occurrence distance and local Shannon entropy, and summarizes the resulting persistence module using multigraded Betti numbers or Hilbert functions. On six phylogenetic benchmarks spanning viral, mammalian mitochondrial, and bacterial genomes, MPCA attained a tree purity of 1.00 on every dataset, whereas baseline methods ranged from 0.25 to 1.00 and fragmented lineages most severely on SARS-CoV-2, whose variants are closely related. At finer taxonomic resolution, MPCA resolved four Salmonella enterica subspecies with a mean purity of 0.9524, against 0.8831 for the strongest benchmark. In viral family classification across six NCBI datasets, comprising up to 15,098 genomes in 278 families, MPCA achieved the highest 1-NN accuracy on every dataset (mean 0.913, 7.4 percentage points above the next best method) and generalized to newly deposited g",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

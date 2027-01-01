@@ -1,0 +1,468 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "github",
+  "category": "github",
+  "window": "daily",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:30:17Z",
+  "sources": {
+    "trending_daily": {
+      "status": "ok",
+      "count": 15
+    },
+    "trending_weekly": {
+      "status": "ok",
+      "count": 14
+    },
+    "trending_monthly": {
+      "status": "ok",
+      "count": 25
+    },
+    "star_snapshots": {
+      "status": "ok",
+      "count": 221
+    }
+  },
+  "weights": {
+    "period_gain": 1.0,
+    "snapshot_gain": 1.0,
+    "days_trending_30d": 0.5
+  },
+  "tracked_repositories": 221,
+  "candidates": [
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "rank": 1,
+      "stars_gained": 1568,
+      "stars_total": 8387,
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "language": "Rust",
+      "stars_now": 8388,
+      "delta_1d": 1539,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "first_seen_trending": "2026-12-30",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "score": 16.198,
+      "score_components": {
+        "period_gain": 7.358,
+        "snapshot_gain": 7.34,
+        "days_trending_30d": 1.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 9,
+        "stars_gained_change": -209,
+        "stars_total_change": 1539
+      }
+    },
+    {
+      "repo": "mattpocock/skills",
+      "rank": 2,
+      "stars_gained": 1052,
+      "stars_total": 364057,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_now": 364057,
+      "delta_1d": 1005,
+      "delta_7d": 6836,
+      "delta_30d": null,
+      "days_trending_30d": 15,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/mattpocock/skills",
+      "score": 21.373,
+      "score_components": {
+        "period_gain": 6.959,
+        "snapshot_gain": 6.914,
+        "days_trending_30d": 7.5
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 0,
+        "stars_gained_change": -430,
+        "stars_total_change": 1005
+      }
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "rank": 3,
+      "stars_gained": 912,
+      "stars_total": 227749,
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars_now": 227749,
+      "delta_1d": 863,
+      "delta_7d": 3881,
+      "delta_30d": null,
+      "days_trending_30d": 6,
+      "first_seen_trending": "2026-11-21",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 16.579,
+      "score_components": {
+        "period_gain": 6.817,
+        "snapshot_gain": 6.762,
+        "days_trending_30d": 3.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 3,
+        "stars_gained_change": -280,
+        "stars_total_change": 863
+      }
+    },
+    {
+      "repo": "soxoj/maigret",
+      "rank": 8,
+      "stars_gained": 683,
+      "stars_total": 43264,
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars_now": 43265,
+      "delta_1d": 675,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-31",
+      "url": "https://github.com/soxoj/maigret",
+      "score": 14.044,
+      "score_components": {
+        "period_gain": 6.528,
+        "snapshot_gain": 6.516,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -3,
+        "stars_gained_change": 549,
+        "stars_total_change": 674
+      }
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "rank": 7,
+      "stars_gained": 450,
+      "stars_total": 56186,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_now": 56186,
+      "delta_1d": 436,
+      "delta_7d": 976,
+      "delta_30d": null,
+      "days_trending_30d": 4,
+      "first_seen_trending": "2026-12-13",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "score": 14.191,
+      "score_components": {
+        "period_gain": 6.111,
+        "snapshot_gain": 6.08,
+        "days_trending_30d": 2.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -4,
+        "stars_gained_change": 272,
+        "stars_total_change": 436
+      }
+    },
+    {
+      "repo": "DavidHDev/react-bits",
+      "rank": 15,
+      "stars_gained": 374,
+      "stars_total": 56106,
+      "description": "The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "stars_now": 56106,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2027-01-01",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "score": 6.427,
+      "score_components": {
+        "period_gain": 5.927,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "OpenBMB/MiniCPM-o",
+      "rank": 6,
+      "stars_gained": 365,
+      "stars_total": 28196,
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars_now": 28196,
+      "delta_1d": 356,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-31",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "score": 12.781,
+      "score_components": {
+        "period_gain": 5.903,
+        "snapshot_gain": 5.878,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": 5,
+        "stars_gained_change": 157,
+        "stars_total_change": 356
+      }
+    },
+    {
+      "repo": "google/osv-scanner",
+      "rank": 9,
+      "stars_gained": 358,
+      "stars_total": 12373,
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "stars_now": 12374,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2027-01-01",
+      "url": "https://github.com/google/osv-scanner",
+      "score": 6.383,
+      "score_components": {
+        "period_gain": 5.883,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "rank": 11,
+      "stars_gained": 336,
+      "stars_total": 86333,
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_now": 86333,
+      "delta_1d": 194,
+      "delta_7d": 1176,
+      "delta_30d": null,
+      "days_trending_30d": 19,
+      "first_seen_trending": "2026-12-05",
+      "url": "https://github.com/unslothai/unsloth",
+      "score": 20.593,
+      "score_components": {
+        "period_gain": 5.82,
+        "snapshot_gain": 5.273,
+        "days_trending_30d": 9.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "rank": 13,
+      "stars_gained": 313,
+      "stars_total": 8893,
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars_now": 8894,
+      "delta_1d": 303,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 2,
+      "first_seen_trending": "2026-12-31",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "score": 12.466,
+      "score_components": {
+        "period_gain": 5.749,
+        "snapshot_gain": 5.717,
+        "days_trending_30d": 1.0
+      },
+      "change": {
+        "seen_in_previous": true,
+        "rank_change": -5,
+        "stars_gained_change": 291,
+        "stars_total_change": 302
+      }
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "rank": 10,
+      "stars_gained": 303,
+      "stars_total": 73393,
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars_now": 73393,
+      "delta_1d": 151,
+      "delta_7d": 620,
+      "delta_30d": null,
+      "days_trending_30d": 19,
+      "first_seen_trending": "2026-12-04",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "score": 20.241,
+      "score_components": {
+        "period_gain": 5.717,
+        "snapshot_gain": 5.024,
+        "days_trending_30d": 9.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "t8y2/motty",
+      "rank": 4,
+      "stars_gained": 271,
+      "stars_total": 6573,
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars_now": 6573,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2027-01-01",
+      "url": "https://github.com/t8y2/motty",
+      "score": 6.106,
+      "score_components": {
+        "period_gain": 5.606,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "huggingface/speech-to-speech",
+      "rank": 12,
+      "stars_gained": 258,
+      "stars_total": 14442,
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "stars_now": 14443,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2027-01-01",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "score": 6.057,
+      "score_components": {
+        "period_gain": 5.557,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "rank": 14,
+      "stars_gained": 153,
+      "stars_total": 5400,
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars_now": 5400,
+      "delta_1d": null,
+      "delta_7d": null,
+      "delta_30d": null,
+      "days_trending_30d": 1,
+      "first_seen_trending": "2027-01-01",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "score": 5.537,
+      "score_components": {
+        "period_gain": 5.037,
+        "days_trending_30d": 0.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "rank": 5,
+      "stars_gained": 37,
+      "stars_total": 42268,
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_now": 42268,
+      "delta_1d": 45,
+      "delta_7d": 322,
+      "delta_30d": null,
+      "days_trending_30d": 3,
+      "first_seen_trending": "2026-12-13",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "score": 8.967,
+      "score_components": {
+        "period_gain": 3.638,
+        "snapshot_gain": 3.829,
+        "days_trending_30d": 1.5
+      },
+      "change": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      }
+    }
+  ],
+  "requested_date": null,
+  "notes": [
+    "stars_gained is GitHub Trending's own figure for the today view.",
+    "Candidates are ordered by window star gains, then source rank. The persistence-aware score is secondary context, not the ranking basis or evidence of fresh momentum.",
+    "delta_Nd values come from this project's daily snapshots and are null until a snapshot from about N days earlier exists."
+  ],
+  "comparison": {
+    "previous_signal": "/home/yizhuan/.research/github/daily/github-trending-summary-daily-2026-12-31.signals.json",
+    "previous_date": "2026-12-31",
+    "previous_generated_at": "2026-12-31T11:30:15Z",
+    "elapsed_days": 1,
+    "current_count": 15,
+    "previous_count": 11,
+    "repeated_count": 7,
+    "new_repositories": [
+      "AlexsJones/llmfit",
+      "DavidHDev/react-bits",
+      "google/osv-scanner",
+      "huggingface/speech-to-speech",
+      "LadybirdBrowser/ladybird",
+      "NVIDIA/SkillEvaluator",
+      "t8y2/motty",
+      "unslothai/unsloth"
+    ],
+    "dropped_repositories": [
+      "0x0funky/agent-sprite-forge",
+      "bytedance/deer-flow",
+      "opendatalab/MinerU",
+      "shinyobjectz/raea"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "unchanged_metrics": false,
+    "unchanged_rank_observations": 1
+  }
+}

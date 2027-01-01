@@ -1,0 +1,416 @@
+{
+  "schema": "rrc-signals/v1",
+  "kind": "arxiv",
+  "category": "bio",
+  "window": "daily",
+  "arxiv_window": {
+    "start": "2026-12-30T19:00:00Z",
+    "end": "2026-12-31T19:00:00Z",
+    "announced": "2027-01-01T01:00:00Z",
+    "announcement_date": "2027-01-01"
+  },
+  "categories": [
+    "q-bio.BM",
+    "q-bio.GN",
+    "q-bio.MN",
+    "q-bio.SC",
+    "q-bio.CB",
+    "q-bio.TO",
+    "q-bio.QM",
+    "cs.BI",
+    "physics.med-ph"
+  ],
+  "generated_at": "2027-01-01T03:08:09Z",
+  "sources": {
+    "arxiv": {
+      "status": "ok",
+      "count": 12
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 95
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 12
+    },
+    "arxiv_lookup": {
+      "status": "ok",
+      "count": 107
+    },
+    "semantic_scholar": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
+    }
+  },
+  "weights": {
+    "hf_upvotes": 3.0,
+    "hn_points": 1.5,
+    "hn_comments": 1.0,
+    "citations": 2.0,
+    "influential_citations": 1.0,
+    "code_stars": 0.5,
+    "cross_lists": 0.25
+  },
+  "pool_size": 12,
+  "with_attention": 0,
+  "candidates": [
+    {
+      "arxiv_id": "2612.49638",
+      "version": "1",
+      "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+      "authors": [
+        "Anqi Zhang",
+        "Miguel P. Eckstein"
+      ],
+      "published": "2026-12-31T02:53:00Z",
+      "updated": "2026-12-31T02:53:00Z",
+      "primary_category": "q-bio.NC",
+      "categories": [
+        "q-bio.NC",
+        "cs.CV",
+        "eess.IV",
+        "eess.SP",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49638",
+      "comment": "39 pages, 5 main figures, 8 supplementary figures, and 2 supplementary tables. Five supplementary movies are included as ancillary files",
+      "abstract": "Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or combine both. In breast images, they fixate more often on regions with higher contrast and low-spatial-frequency content. Unknown is what gives rise to these strategies and whether they optimize accuracy given the interaction between target/background properties and human peripheral visual processing. We assess the causal influence of search strategy on 3D target localization accuracy by instructing human observers to drill or scan (verified with eye-tracking) while searching with different targets and backgrounds. For explanation, we compare human accuracy to image-computable foveated models constrained to drill or scan. Critically, we develop a 3D Foveated Ideal Searcher (3D-FIS) and analyze its emergent strategies. Two experiments show drilling outperforms scanning for large (mass-like) targets and low-contrast (fatty) backgrounds, in which the target is detectable in the periphery. Scan",
+      "signals": {
+        "cross_lists": 4
+      },
+      "score": 1.0,
+      "score_components": {
+        "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.49962",
+      "version": "1",
+      "title": "Transcranial Ultrasound Focus Localization Using the Parametric Array Effect",
+      "authors": [
+        "Pradosh Pritam Dash",
+        "Scott Schoen",
+        "Costas D. Arvanitis"
+      ],
+      "published": "2026-12-31T07:20:27Z",
+      "updated": "2026-12-31T07:20:27Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "math-ph",
+        "physics.app-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49962",
+      "comment": "9 pages, 5 figures, with supplementary material. This work has been submitted to the IEEE for possible publication",
+      "abstract": "Verifying the location of the focus is critical for safe and effective transcranial focused ultrasound (tFUS), yet it still relies largely on MRI. We investigate whether the parametric array effect offers a simpler means. When the therapeutic beam is transmitted at two nearby frequencies near 1 MHz, nonlinear mixing generates a 100 kHz difference-frequency field whose 15 mm wavelength crosses the skull with tenfold less phase aberration and can be recorded outside the head. We develop the heterogeneous angular spectrum parametric array model (HASPA), which predicts both fields through the skull in minutes on a laptop, and its inverse (iHASPA), and evaluate them against nonlinear full-wave simulations through a micro-CT human skull model. The external field is detected (1.1 kPa, 33 dB below the primaries, for 2 MPa per tone in focus) and scales with the square of the transmitted pressure, confirming its nonlinear origin. HASPA reproduces the full-wave reference (external field correlation 0.98, focus within 1.5 mm). In HASPA, the external wavefront tilts in proportion to the lateral displacement of the focus (9.5 mrad/mm) while remaining nearly insensitive to focal depth. Using this",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.49864",
+      "version": "1",
+      "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+      "authors": [
+        "Zehong Wang",
+        "Xiaoguang Guo",
+        "Ziming Li",
+        "Ziyu Zeng",
+        "Weixiang Sun",
+        "Fang Wu",
+        "Zheyuan Zhang",
+        "Kyrie Zhao",
+        "Chuxu Zhang",
+        "Yanfang Ye"
+      ],
+      "published": "2026-12-31T06:08:25Z",
+      "updated": "2026-12-31T06:08:25Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49864",
+      "comment": "project page: https://github.com/Zehong-Wang/CellExam",
+      "abstract": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. We draw four takeaways. (1) The best LLMs exceed random selection in all five tasks, but a linear model is ahead of every LLM in 9 of the 13 subtasks. (2) The knowledge of an LLM is worth hundreds of labeled examples in cell annotation, cell-cell interaction, and identifying a perturbation from its response, but only about two in predicting which genes a perturbation changes. (3) LLMs answer mainly from the gene names, not from the expression va",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.49772",
+      "version": "1",
+      "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+      "authors": [
+        "Junda Ying",
+        "Zhiwei Zeng",
+        "Siyi Song",
+        "Muxin Hu",
+        "Peijie Zhou",
+        "Lei Zhang"
+      ],
+      "published": "2026-12-31T04:32:54Z",
+      "updated": "2026-12-31T04:32:54Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49772",
+      "comment": "",
+      "abstract": "Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences knowledge provided by lineage barcodes. Conversely, OT-based methods that exploit such knowledge are largely static, leaving principled continuous time reconstruction underexplored. To bridge this gap, we introduce Coupled OT Flow Matching (COT-FM), a framework that encodes partial correspondence knowledge through a shared deformation field to guide both transport couplings and continuous time dynamics. Theoretically, we develop a dynamic formulation of COT and establish its static-dynamic equivalence. Algorithmically, we derive an efficient, simulation-free flow matching method for learning dynamic COT flows. Experiments demonstrate that COT-FM effectively incorporates lineage knowledge into dynamics inference and generalizes to unseen clonal lineages.",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.49470",
+      "version": "1",
+      "title": "Sparse-ILT Densities for Spectroscopy: Recovering Lifetime Distributions in Standard-FOV Clinical PET",
+      "authors": [
+        "Aleix Boquet-Pujadas",
+        "Lars Gerchow",
+        "Carlos Vigo",
+        "Irene A. Burger",
+        "Mirja C. Nolff",
+        "Patricia Beer",
+        "Valerie Treyer",
+        "Benjamín Béjar"
+      ],
+      "published": "2026-12-30T23:12:41Z",
+      "updated": "2026-12-30T23:12:41Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "physics.ins-det",
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49470",
+      "comment": "",
+      "abstract": "Positron annihilation lifetime spectroscopy could complement PET imaging within the same acquisition by providing information on tissue oxygenation and molecular-scale structure relevant to cancer characterization, but is challenging on clinical scanners because counts are scarce and acquisition protocols are fixed. We approach the problem through continuous density estimation to avoid binning. Our statistical model captures both the physics of positron annihilation and the effects of hardware and post-processing in acquisition systems. This includes a correction for censoring, which otherwise shortens the longer lifescales. We formulate lifetime reconstruction as a likelihood estimation problem over the model's inverse Laplace transform (ILT) to leverage linearity and computational efficiency, while mitigating grid limitations by jointly pruning excess timescales with a sparsity prior. We validate the approach on simulated and clinical PET data, demonstrating the feasibility of recovering lifetime distributions across different anatomical regions in acquisitions with an unmodified standard-FOV commercial scanner. Code will be available at https://github.com/AleixBP/PASTIS and gene",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.49460",
+      "version": "1",
+      "title": "From Shape to Signaling in Cellular Nanodomains: Voltage and Ionic Transport Regulation",
+      "authors": [
+        "Frederic Paquin-Lefebvre",
+        "Daria Mozheiko",
+        "Zelai Xu",
+        "Nathalie Rouach",
+        "Juergen Reingruber",
+        "Thibault Lagache",
+        "David Holcman"
+      ],
+      "published": "2026-12-30T23:05:49Z",
+      "updated": "2026-12-30T23:05:49Z",
+      "primary_category": "cond-mat.mes-hall",
+      "categories": [
+        "cond-mat.mes-hall",
+        "math.AP",
+        "q-bio.SC"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49460",
+      "comment": "25 figures",
+      "abstract": "The study of cellular nanodomains has emerged at the interface of live cell nanoscale measurements, signal processing, and biophysical modeling. Within confined cellular compartments, local ionic and molecular variations can initiate signaling. Local voltage dynamics play a central role in synaptic transmission, neuronal spike integration, mitochondrial energy production, and sensory transduction. The small dimensions of nanodomains limit experimental access, with trade-offs between spatial and temporal resolution and signal-to-noise ratio. Theoretical challenges arise from the coexistence of multiple ionic species and the nonlinear coupling between ionic concentrations and the electric field under geometric confinement. We review recent progress in local voltage measurements, signal denoising and reconstruction, diffusion and electrodiffusion, and biophysical modeling of ionic transport and voltage regulation. We examine nanopipette electrophysiology and voltage-sensitive fluorescent indicators, which provide access to local voltage time series with complementary spatial and temporal resolution. We then discuss computational approaches and asymptotic analysis based on the Poisson-",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.49320",
+      "version": "1",
+      "title": "First-passage times for chaperone-assisted protein delivery",
+      "authors": [
+        "Radek Erban",
+        "Alan E. Lindsay"
+      ],
+      "published": "2026-12-30T20:26:58Z",
+      "updated": "2026-12-30T20:26:58Z",
+      "primary_category": "math.AP",
+      "categories": [
+        "math.AP",
+        "cond-mat.stat-mech",
+        "q-bio.SC"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49320",
+      "comment": "",
+      "abstract": "Molecular chaperones are proteins that bind to client proteins to stabilise them or modify their properties in order to facilitate their proper function. The mobility of the resulting complex depends on the relative sizes of the chaperone and its client protein, which can vary considerably across biological systems. Mean first-passage-time theory for chaperone-mediated protein delivery to target sites in cellular environments is developed by modelling the complex as a dimer consisting of two particles, a protein $P$ and a molecular chaperone $C$, connected by a harmonic spring. The effectiveness of chaperone-assisted transport is investigated as a function of (i) the size of the chaperone $C$, (ii)~the strength of the bond between $P$ and $C$, and (iii) the affinity of the chaperone $C$ for the target site. In one dimension, we find numerically that a chaperone with no affinity for the target slows delivery, and for sufficiently small chaperones the delivery time is maximised at an intermediate bond strength. Binding of the chaperone to the target accelerates delivery compared with a non-binding chaperone, with an optimal bond strength unless the chaperone is much larger than the p",
+      "signals": {
+        "cross_lists": 2
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.49539",
+      "version": "1",
+      "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+      "authors": [
+        "Wuchao Liu",
+        "Jihong Guan",
+        "Shuigeng Zhou"
+      ],
+      "published": "2026-12-31T01:25:04Z",
+      "updated": "2026-12-31T01:25:04Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49539",
+      "comment": "",
+      "abstract": "Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar, an LLM-driven tool that synthesizes gene knowledge from publicly available literature for biomedical research. GeneScholar prioritizes gene-relevant articles and uses three instances of the same general-purpose LLM to extract, verify, and aggregate gene knowledge without task-specific fine-tuning. It produces coherent summaries in which each statement is linked to supporting sources, and these summaries can be embedded for diverse gene-related research tasks. Applied to 19,323 human genes, GeneScholar built a large-scale gene knowledge resource. Compared with expert-curated gene summaries from the authoritative databases NCBI Gene and UniProt, GeneScholar-generated summaries received highe",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.49451",
+      "version": "1",
+      "title": "Supervised Machine Learning Enables Portable, Reference-Free Imputation of Common Structural Variants",
+      "authors": [
+        "Dat Thanh Nguyen",
+        "Alexey A. Shadrin",
+        "Ole A. Andreassen",
+        "Oleksandr Frei"
+      ],
+      "published": "2026-12-30T22:56:44Z",
+      "updated": "2026-12-30T22:56:44Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.GN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49451",
+      "comment": "29 pages, 4 figures, 2 tables; supplementary material with 3 tables and 3 figures included",
+      "abstract": "Structural variants (SVs) are biologically important, yet their imputation from genotyping arrays remains less developed than that of single-nucleotide polymorphisms. Standard imputation tools are hidden Markov models that need the individual-level genotypes of the reference panel at every run. We formulate SV imputation as supervised learning from the surrounding short variants and implement it in SNP2SV. We trained one convolutional neural network (CNN) per chromosome and, as a simpler alternative, one LightGBM model per SV. Once trained, the models impute a new cohort without access to the reference panel. We compared both with Beagle 5.4, Minimac4 4.1.6, STICI 1.1 and a best-tag-SNP baseline by cross-validation on an 888-sample multi-ancestry long-read SV panel. For common SVs (minor allele frequency of 5% or more), both trained models were more accurate than Beagle 5.4 and Minimac4 4.1.6. Per-SV LightGBM with hyperparameter tuning had the highest mean r^2 (0.612 and 0.617 on chromosomes 1 and 2), followed by the CNN (0.600 and 0.603), compared with 0.577 and 0.579 for Beagle 5.4 and 0.537 and 0.539 for Minimac4 4.1.6. Tuned LightGBM was more accurate than Beagle 5.4 for 82% an",
+      "signals": {
+        "cross_lists": 1
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.49822",
+      "version": "1",
+      "title": "Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges",
+      "authors": [
+        "Hyeongwoo Kim",
+        "Seokhyun Moon",
+        "Woo Youn Kim"
+      ],
+      "published": "2026-12-31T05:29:29Z",
+      "updated": "2026-12-31T05:29:29Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49822",
+      "comment": "17 pages, 5 figures. Supplementary Information (15 pages) is available as an ancillary file",
+      "abstract": "Predicting how a ligand binds to a protein requires locating the binding site and accommodating conformational changes in both molecules. Here we introduce Rifit, a generative model of protein-ligand induced fit that predicts the bound complex from the structures of the individual partners without prior knowledge of the binding site. Rifit learns interactions between ligand atoms and residues across the protein and reuses them as a Riemannian diffusion bridge adjusts both molecules. We trained the model on diverse starting conformations generated by perturbing unbound receptors with RieProDy, our structure-preserving unbound protein data augmentation algorithm. On two retrospective benchmarks, the top-ranked pose preserved ligand chemical identity and fell within 2 angstroms of the experimental pose for 53.6% of complexes in PoseBusters and 50.5% of complexes in our single-chain, single-ligand subset of Runs N' Poses, averaged across repeats. On the 53 single-chain PoseBusters complexes, joint success rates were similar for Rifit (71.7%) and AlphaFold 3 (69.8%). Reducing refinement from 20 to eight steps lowered mean GPU time per PoseBusters target from 1.68 to 1.03 s in batches, w",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.49680",
+      "version": "1",
+      "title": "Enabling Photon Minibeam Radiation Therapy on a Modern Clinical Linear Accelerator: Technical Development and Dosimetric Characterization",
+      "authors": [
+        "Xingyu Lu",
+        "Wenqiang Gu",
+        "Kai Jiang",
+        "Lixiang Guo",
+        "Fardous Reaz",
+        "Andrew Godley",
+        "Yang Kyun Park",
+        "Ken Kang Hsin Wang",
+        "Hao Gao",
+        "Yuting Lin"
+      ],
+      "published": "2026-12-31T03:24:24Z",
+      "updated": "2026-12-31T03:24:24Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49680",
+      "comment": "35 pages, 6 figures, 7 tables, 4 supplementary figures",
+      "abstract": "Objective: To develop and dosimetrically characterize a photon minibeam radiation therapy (MBRT) system using an accessory tray-mounted multi-slit collimator (MSC) on an Elekta Versa C-arm linac. Approach: The MSC had 17 parallel slits, each 2 mm wide with 6 mm center-to-center spacing. EBT-XD film was the primary high-resolution dosimeter. EBT4 provided an independent low-dose comparison, and Sphinx Compact and MyQA SRS provided array comparisons. Central-axis percentage depth dose (PDD) was measured for $2\\times2$ to $20\\times20$ cm$^2$ fields and two orthogonal MSC orientations. Planar profiles covered 6 MV and 6 FFF beams, $4\\times4$ and $10\\times10$ cm$^2$ fields, depths of 2, 5 and 10 cm, air gaps of 50-300 mm and multiple collimator-angle combinations. Main results: At 6 MV, $10\\times10$ cm$^2$ and a 243-mm air gap, 11 central peaks were resolved. From 2 to 10 cm depth, mean peak spacing increased from 9.35 to 10.09 mm and mean FWHM from 4.28 to 5.20 mm. Mean PVDR fell from 4.051 at 2 cm to 3.608 at 5 cm and 3.058 at 10 cm, reflecting beamlet broadening and increased relative valley dose. Normalized PDD differed by at most 2.18 percentage points between orientations. At matc",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    },
+    {
+      "arxiv_id": "2612.49338",
+      "version": "1",
+      "title": "Robust proton lattice therapy using translation-invariant optimization functions",
+      "authors": [
+        "Albin Fredriksson",
+        "Erik Engwall",
+        "Johan Sundström",
+        "Gian Guyer",
+        "Rémy Kinj",
+        "David Patin",
+        "Agnes Angerud"
+      ],
+      "published": "2026-12-30T20:44:27Z",
+      "updated": "2026-12-30T20:44:27Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.49338",
+      "comment": "",
+      "abstract": "Intensity-modulated proton therapy (IMPT) may reduce normal tissue dose compared with volumetric-modulated arc therapy (VMAT) for lattice therapy, but range and setup uncertainties can compromise vertex coverage and the peak-to-valley dose ratio (PVDR). Conventional robust optimization protects fixed anatomical regions and tends to broaden vertices and increase the valley dose, whereas existing alternatives restrict which field may treat each vertex. We introduce translation-invariant optimization functions, defined such that the lattice regions of interest (ROIs) remain fixed in treatment room coordinates under simulated patient translations. Two patients previously treated with single-fraction abdominal VMAT lattice therapy were replanned with five-field IMPT using translation-invariant, conventional robust, and non-robust optimization (21 scenarios: $\\pm5$ mm setup, $\\pm3$% density). All plans, including the clinical VMAT plans, were robustly evaluated over the same scenarios. Translation-invariant IMPT kept the mean vertex D95 at or above prescription in all evaluation scenarios (worst case 101.8% and 103.9% for patients 1 and 2), compared with 95.1%/94.9% for conventional robu",
+      "signals": {
+        "cross_lists": 0
+      },
+      "score": 0,
+      "score_components": {}
+    }
+  ],
+  "notes": [
+    "Scores are log1p-damped weighted sums of the listed signals; zero means no external attention was found, not that the paper is unimportant.",
+    "The pool is the arXiv listing for the window (capped) plus window papers discussed on Hugging Face or Hacker News; it is not exhaustive for very large categories."
+  ]
+}

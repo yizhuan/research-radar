@@ -1,140 +1,118 @@
-# Mathematics — arXiv announcement batch 2027-01-01 — 10 notable new submissions
+# Mathematics — arXiv announcement batch 2027-01-01 — 8 notable new submissions
 
-Today's selected set ranges from quantum information and integrable systems to algebraic topology, spectral theory, and combinatorics. The agenda: a new classification of quantum divergences, low-regularity Toda asymptotics, and several crisp conjecture, spectral-gap, and structure results. This is an inferred ordering, not an official arXiv trending chart; external-attention evidence is exceptionally thin for such a fresh batch, and citation data could not be obtained.
+Today's batch spans zero distributions, random hyperbolic surfaces, singularity homology, PDE, and discrete algorithms. Spoken agenda: a conjecture-resolving analysis paper, a striking spectral statistic for high-genus surfaces, and a counterexample that changes the landscape of a knot-homology conjecture. arXiv supplies no official trending chart; this is an inferred ordering, and citation evidence is limited for such a fresh batch.
 
 ## Top papers (ranked)
 
-### 1. [Characterization of additive quantum Rényi divergences](https://arxiv.org/abs/2612.50025)
-- **Abstract:** For faithful finite-dimensional quantum states, the authors classify additive, channel-monotone extensions of classical Rényi divergence, including a unique-mixture description of the extreme extensions.
-- **Authors:** Pratik Roy
-- **arXiv:** `2612.50025v1` (published 2026-12-31T07:59:52Z; categories: `quant-ph`, `cs.IT`, `hep-th`, `math-ph`, `math.FA`)
-- **Evidence for ranking:** The supplied candidate pool assigns score 1.00, entirely from 4 cross-lists (0.25 each); no HF/HN attention was recorded for the pool. This tied top score plus the breadth of the stated classification places it first. Citation evidence is unavailable.
-- **Claimed result:** The abstract and Theorems A–B in the paper classify the extensions at each positive finite order: for orders other than one they form a Bauer simplex with unique probability mixtures of extreme points; the extreme points arise as simultaneous limits of a two-circle complex-interpolation construction. The paper also gives a one-circle limiting representation at order one.
-- **Assumptions and setting:** Faithful states on finite-dimensional systems; extensions agree with classical Rényi divergence on commuting states and are additive under tensor products and monotone under quantum channels. No continuity assumption is imposed.
-- **Caveat:** The classification is stated for this finite-dimensional faithful-state setting; extension to nonfaithful states or infinite-dimensional systems is not established here.
+### 1. [Zeros of the Deformed Exponential and Conjectures of Sokal](https://arxiv.org/abs/2612.50806)
+- **Abstract:** For the deformed exponential, the authors prove simplicity and modulus separation of its zeros for the stated complex-q range, resolve a question of Eremenko and Ostrovskii, and bound Taylor coefficients of normalized zeros.
+- **Authors:** Guiyu Xie, Cheng Zhang
+- **arXiv:** `2612.50806v1` (published 2026-12-31T16:20:22Z; categories: `math.CA`, `math-ph`, `math.CO`, `math.NT`, `math.PR`)
+- **Evidence for ranking:** Supplied signal score 1.00, entirely from 4 cross-lists (0.25 each), the highest component-based score in this selection. The paper states resolutions of named conjectures/questions and a coefficient estimate; this is a significance-based tie-break, not evidence of readership.
+- **Claimed result:** The paper's Theorems 1.1–1.2 claim that for `0<|q|≤1`, `q≠1`, all zeros are simple and the indexed zeros satisfy `|x_k(q)|<|q||x_{k+1}(q)|`; normalized zeros extend holomorphically to `|q|<1`, with two-sided coefficient bounds and square-summable convergence to `1/(ke)` for fixed `k`.
+- **Assumptions and setting:** The deformed exponential `F(z,q)`; the zero claims use `0<|q|≤1`, excluding `q=1`. Coefficient estimates concern positive integers `k,n` and the divisor sum `σ₁(n)`.
+- **Caveat:** The boundary value `q=1` is excluded from the zero-separation theorem; the report checked the stated theorems but did not independently assess their proofs.
 - **Announcement type:** new submission, announcement-batch date 2027-01-01
-- **Themes:** Mathematical physics; Algebra & number theory
+- **Themes:** Analysis & PDE; Combinatorics & discrete mathematics; Algebra & number theory
 
-### 2. [On the long-time asymptotics for the Toda lattice with low-regularity initial data](https://arxiv.org/abs/2612.50168)
-- **Abstract:** For Toda-lattice initial data in the weighted space $\ell^{3,1}$, the authors derive soliton-resolution asymptotics in the similarity region and Painlevé-II transition behavior near critical rays using a $\bar\partial$ steepest-descent method.
-- **Authors:** Zhuojie Lin, Zhenya Yan, Guoqiang Zhang
-- **arXiv:** `2612.50168v1` (published 2026-12-31T10:05:14Z; categories: `nlin.SI`, `math-ph`, `math.AP`, `math.DS`, `nlin.PS`)
-- **Evidence for ranking:** Candidate-pool score 1.00, solely from 4 cross-lists (0.25 each), tied for the highest score; the abstract states both a weaker-regularity extension and a resolved transition-zone asymptotic. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The authors claim soliton-resolution asymptotics with a parabolic-cylinder radiation model in the similarity region, and leading Painlevé-II structure in transition zones around critical rays.
-- **Assumptions and setting:** The Toda lattice with low-regularity initial data in the weighted sequence space $\ell^{3,1}$; the claims concern the specified similarity and transition regions.
-- **Caveat:** The result is tied to the stated weighted-data class and asymptotic regions; it does not by itself settle long-time behavior for arbitrary initial data or other lattice models.
+### 2. [Ramanujan hyperbolic surfaces of large genus](https://arxiv.org/abs/2612.50608)
+- **Abstract:** For a closed hyperbolic surface sampled from Weil–Petersson measure, the authors determine the limiting expected count of positive Laplace eigenvalues at most `1/4` and deduce that more than 83% of sufficiently high-genus surfaces have first positive eigenvalue above `1/4`.
+- **Authors:** Yuxin He, Tianyi Sun, Yunhui Wu
+- **arXiv:** `2612.50608v1` (published 2026-12-31T14:42:02Z; categories: `math.GT`, `math.DG`, `math.NT`, `math.SP`)
+- **Evidence for ranking:** Supplied signal score 0.75 from 3 cross-lists. Its main theorem gives a precise limiting spectral statistic and a consequence for existence in every sufficiently large genus; the result's concrete scope breaks a score tie.
+- **Claimed result:** Theorem 1.1 gives `E[N_X(0)] → 5/36+√3/(18π)` as genus `g→∞`; Corollary 1.2 yields `lim inf P(λ₁>1/4) ≥ 31/36−√3/(18π)>0.83048`, hence a Ramanujan surface in each sufficiently large genus.
+- **Assumptions and setting:** Closed connected oriented hyperbolic surfaces of curvature `−1`, sampled from Weil–Petersson probability measure on genus-`g` moduli space; eigenvalues are counted with multiplicity.
+- **Caveat:** The result is asymptotic and gives a lower bound on the probability, not its exact limit or an explicit construction for a specified genus.
 - **Announcement type:** new submission, announcement-batch date 2027-01-01
-- **Themes:** Analysis & PDE; Mathematical physics
+- **Themes:** Geometry & topology; Analysis & PDE; Algebra & number theory
 
 ### 3. [A counterexample to the Oblomkov-Rasmussen-Shende conjecture](https://arxiv.org/abs/2612.49281)
-- **Abstract:** For one plane branch, the authors show that the predicted relation between Khovanov-Rozansky homology and weight polynomials of nested punctual Hilbert schemes fails by a quantified amount, also yielding a counterexample to a related KhR-vs-Quot conjecture.
+- **Abstract:** For a particular plane branch, the author proves a quantified failure of the predicted relation between Khovanov–Rozansky homology and weight polynomials of nested punctual Hilbert schemes, also refuting a related KhR-vs-Quot conjecture.
 - **Authors:** Tao Su
 - **arXiv:** `2612.49281v1` (published 2026-12-30T19:52:59Z; categories: `math.AG`, `math-ph`, `math.GT`, `math.RT`)
-- **Evidence for ranking:** Candidate-pool score 0.75 from 3 cross-lists (0.25 each); the paper's main theorem gives a concrete counterexample to a named conjecture, with algebraic-geometry, knot-homology, and representation-theory cross-listing. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The paper's Theorem 1.2 proves that for $x=u^{32}, y=u^{56}+u^{115}$, the odd part of the reduced bottom row has dimension at least 29,070, forcing a coefficient discrepancy of at least 58,140 for every colength $r\ge2118$; the authors also derive failure of the related KhR-vs-Quot conjecture for this branch.
-- **Assumptions and setting:** The claim concerns the specified complex plane branch and the paper's reduced bottom-row comparison; it is not a universal statement about all plane-curve singularities.
-- **Caveat:** This is a counterexample for one branch, not a classification of the singularities or cases where either conjecture might still hold.
+- **Evidence for ranking:** Supplied signal score 0.75 from 3 cross-lists. The abstract and Theorem 1.2 give an explicit counterexample with a large numerical discrepancy to a named conjecture; this concrete result, rather than popularity data, places it here.
+- **Claimed result:** For `x=u^32`, `y=u^56+u^115`, the paper proves the reduced bottom row has at least 29,070 odd classes, forcing a coefficient discrepancy of at least 58,140 for every colength `r≥2118`; it also derives failure of the KhR-vs-Quot conjecture for this branch.
+- **Assumptions and setting:** The claim concerns the specified complex plane branch with two Puiseux pairs and the paper's reduced-bottom-row comparison; it is not a statement about every plane-curve singularity.
+- **Caveat:** This single branch disproves the universal conjecture but does not classify which other branches satisfy or violate it.
 - **Announcement type:** new submission, announcement-batch date 2027-01-01
 - **Themes:** Geometry & topology; Algebra & number theory
 
-### 4. [The infimum of the fundamental gap over convex potentials in Euclidean space](https://arxiv.org/abs/2612.49514)
-- **Abstract:** For every bounded convex domain in dimension at least two, the authors prove that the infimum of the Dirichlet spectral gap over convex potentials equals the sharp diameter-based lower bound $3\pi^2/D^2$.
-- **Authors:** Xuan Hien Nguyen, Alina Stancu
-- **arXiv:** `2612.49514v1` (published 2026-12-31T00:38:29Z; categories: `math.AP`, `math.DG`, `math.SP`)
-- **Evidence for ranking:** Candidate-pool score 0.50 from 2 cross-lists (0.25 each). The introduction states a sharp result for every bounded convex domain and identifies an explicit concentrating-potential construction; no HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The authors prove $\inf_{V\,\mathrm{convex}}(\lambda_2-\lambda_1)=3\pi^2/D^2$ for each bounded convex $\Omega\subset\mathbb R^n$, $n\ge2$, with $D=\operatorname{diam}(\Omega)$. Potentials proportional to distance from a line near a diameter chord approach the infimum.
-- **Assumptions and setting:** A bounded convex Euclidean domain, dimension $n\ge2$, Dirichlet operator $-\Delta+V$, and a potential convex on a neighborhood of the domain closure.
-- **Caveat:** The theorem determines the infimum, not generally a potential attaining it; the paper conjectures when equality for an individual convex potential can occur.
-- **Announcement type:** new submission, announcement-batch date 2027-01-01
-- **Themes:** Analysis & PDE; Optimization & control
-
-### 5. [On Zhu's Algebra and the Rationality of Vertex Operator Algebras](https://arxiv.org/abs/2612.49573)
-- **Abstract:** Under finite-generation and module-cofiniteness hypotheses, the authors prove that a simple vertex operator algebra is rational exactly when its Zhu algebra is finite-dimensional and semisimple, obtaining regularity and a semisimple braided fusion category as consequences.
-- **Authors:** Angela Gibney, Daniel Krashen
-- **arXiv:** `2612.49573v1` (published 2026-12-31T01:56:52Z; categories: `math.QA`, `math.CT`, `math.RT`)
-- **Evidence for ranking:** Candidate-pool score 0.50 from 2 cross-lists (0.25 each); the paper addresses a long-standing criterion and states a precise theorem with explicit hypotheses. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** Theorem 1.1 says that if $V$ is simple and of CFT type, finitely strongly generated, has finite-dimensional semisimple ordinary Zhu algebra, and every irreducible admissible module is $C_1$-cofinite, then $V$ is rational, $C_2$-cofinite, and regular. Its grading-restricted generalized modules form a semisimple rigid braided fusion category, modular when $V$ is self-contragredient.
-- **Assumptions and setting:** Complex VOAs of CFT type under the four stated hypotheses; self-contragredience is needed for the modular-category conclusion, not for the main rationality result.
-- **Caveat:** The converse criterion is established with the module $C_1$-cofiniteness hypothesis; the authors explicitly leave open whether the other stated hypotheses imply it.
-- **Announcement type:** new submission, announcement-batch date 2027-01-01
-- **Themes:** Algebra & number theory
-
-### 6. [A proof of spectral stability of plane Couette and pipe Poiseuille flows at all Reynolds numbers](https://arxiv.org/abs/2612.49478)
-- **Abstract:** The authors prove spectral stability at every positive Reynolds number for plane Couette flow and pipe Poiseuille flow, with explicit spectral-gap bounds for the two geometries.
-- **Authors:** Matthew J. Colbrook, Christiane Tretter
-- **arXiv:** `2612.49478v1` (published 2026-12-30T23:20:39Z; categories: `math.AP`, `math.SP`, `physics.flu-dyn`)
-- **Evidence for ranking:** Candidate-pool score 0.50 from 2 cross-lists (0.25 each); the abstract makes an all-$R>0$ stability claim and gives quantitative gaps. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The authors claim spectral stability for every $R>0$; the plane-channel gap is exactly $\pi^2/(4R)$, while the unit pipe gap lies strictly above $1/R$ and at most $\mu/R$, with $\mu$ the specified first Dirichlet eigenvalue.
-- **Assumptions and setting:** Linearized plane Couette flow between $y=\pm1$ and pipe Poiseuille flow in the unit circular pipe; the bounds are stated for unbounded domains and arbitrary periods.
-- **Caveat:** Spectral stability is not a claim of nonlinear stability or absence of transient growth; the result covers these two flow configurations.
+### 4. [The linear BBM equation on the quarter-plane, revisited: A comprehensive rigorous analytical theory via the unified transform](https://arxiv.org/abs/2612.49325)
+- **Abstract:** For fully inhomogeneous initial-boundary-value problems for the linearized Benjamin–Bona–Mahony equation on the quarter-plane, the authors justify unified-transform integral formulas, identify corner compatibility conditions, and prove eventual periodicity in specified boundary cases.
+- **Authors:** Jerry L. Bona, Andreas Chatziafratis, Hongqiu Chen, Spyridon Kamvissis
+- **arXiv:** `2612.49325v1` (published 2026-12-30T20:31:35Z; categories: `math.AP`, `math-ph`, `math.CV`, `math.DS`)
+- **Evidence for ranking:** Supplied signal score 0.75 from 3 cross-lists. The abstract combines rigorous representation formulas, necessary-and-sufficient corner compatibility, and a long-time conclusion, with analysis/PDE cross-listing.
+- **Claimed result:** The authors rigorously justify explicit integral representations for admissible Dirichlet, Neumann, and Robin problems, identify necessary and sufficient corner compatibility conditions, and establish eventual periodicity at fixed spatial positions for eventually periodic Dirichlet/Neumann forcing and certain critical Robin cases.
+- **Assumptions and setting:** Linearized BBM equation on the spacetime quarter-plane with admissible initial, boundary, and forcing data; the eventual-periodicity result has the narrower boundary conditions stated above.
+- **Caveat:** Eventual periodicity is not asserted for every Robin parameter or arbitrary data; validity depends on the paper's admissibility and compatibility conditions.
 - **Announcement type:** new submission, announcement-batch date 2027-01-01
 - **Themes:** Analysis & PDE; Mathematical physics
 
-### 7. [An explicit Fourier-odd Schwartz function on $\mathbb{R}^{2c}$ vanishing on the integral-spin locus](https://arxiv.org/abs/2612.49537)
-- **Abstract:** For every integer $c\ge1$, the authors construct a nonzero Fourier-odd Schwartz function with specified orthogonal and swap symmetries that vanishes on the integral-spin locus, refuting a modular-bootstrap conjecture.
-- **Authors:** Malik Amir, Andreas Hatziiliou
-- **arXiv:** `2612.49537v1` (published 2026-12-31T01:22:08Z; categories: `math.CA`, `hep-th`, `math.MG`)
-- **Evidence for ranking:** Candidate-pool score 0.50 from 2 cross-lists (0.25 each); it is an explicit construction that the authors use to disprove a stated conjecture, cross-listed in analysis, high-energy theory, and metric geometry. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The authors construct, for every integer $c\ge1$, a real nonzero Schwartz function on $\mathbb R^c\times\mathbb R^c$ with Fourier eigenvalue $-1$, invariant under $O(c)\times O(c)$ and factor interchange, and zero whenever $\|x\|^2-\|y\|^2\in2\mathbb Z$.
-- **Assumptions and setting:** The construction is in the stated Euclidean spaces with those symmetry and vanishing conditions; the conjecture application concerns the relaxed nonnegative-at-origin sign condition described in the abstract.
-- **Caveat:** Refuting that relaxed auxiliary-function condition does not itself exhibit a physical conformal-field-theory spectrum satisfying the associated bootstrap constraints.
+### 5. [An Efficient Polynomial-Time Approximation Scheme for Watching Systems on Interval Graphs](https://arxiv.org/abs/2612.50079)
+- **Abstract:** The authors give an EPTAS for minimum watching systems on interval graphs and complementary inapproximability results on split and bounded-degree bipartite graphs.
+- **Authors:** Gennaro Cordasco, Luisa Gargano, Adele A. Rescigno
+- **arXiv:** `2612.50079v1` (published 2026-12-31T08:54:22Z; categories: `cs.DS`, `cs.CC`, `cs.DM`, `math.CO`)
+- **Evidence for ranking:** Supplied signal score 0.75 from 3 cross-lists. The paper pairs a near-optimal approximation guarantee with explicit hardness thresholds, giving a checkable algorithmic-combinatorics result.
+- **Claimed result:** For an `n`-vertex interval graph and `0<ε≤1`, the authors give a `(1+ε)`-approximation in `2^{O(ε^{-4})} n^3 log(n+1)` time; they also prove stated hardness bounds on split/chordal graphs and APX-completeness on degree-three bipartite graphs.
+- **Assumptions and setting:** Watching systems as defined in the paper; the EPTAS is for interval graphs, while the hardness and separate approximation results concern other graph classes.
+- **Caveat:** The parameter dependence is exponential in `ε^{-4}` and the EPTAS applies to interval graphs, not arbitrary graphs.
 - **Announcement type:** new submission, announcement-batch date 2027-01-01
-- **Themes:** Analysis & PDE; Mathematical physics
+- **Themes:** Combinatorics & discrete mathematics; Optimization & control
 
-### 8. [Complex-hyperbolic cycles and Betti-number growth for cocompact lattices in $F_4^{-20}$](https://arxiv.org/abs/2612.49743)
-- **Abstract:** For cocompact lattices in the isometry group of the Cayley hyperbolic plane, the authors construct finite covers containing nonbounding complex-hyperbolic surfaces and prove a polynomial lower bound for fourth and twelfth Betti numbers along a residual tower.
-- **Authors:** Baiying Liu, D. B. McReynolds, Brian Wen
-- **arXiv:** `2612.49743v1` (published 2026-12-31T04:08:51Z; categories: `math.GT`, `math.GR`, `math.NT`)
-- **Evidence for ranking:** Candidate-pool score 0.50 from 2 cross-lists (0.25 each); the abstract combines an explicit homology-class construction with a quantitative growth exponent. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The authors claim that for every cocompact lattice $\Gamma<F_4^{-20}$ there is a nested residual normal tower in which the span of the specified surface classes, and hence $b_4$ and $b_{12}$, is bounded below by a positive constant times $[\Gamma:\Delta]^{2/13}$; normalized Betti numbers still tend to zero.
-- **Assumptions and setting:** Cocompact lattices in $F_4^{-20}$ and the paper's constructed residual normal covers; the result concerns the indicated Betti degrees and surface classes.
-- **Caveat:** The lower bound is sublinear in cover degree and does not prevent normalized Betti numbers from vanishing; indeed, the authors state that they do vanish in every residual normal tower.
+### 6. [The Glauber dynamics mixes rapidly on (Δ+2)-colorings](https://arxiv.org/abs/2612.51126)
+- **Abstract:** For every finite simple graph of maximum degree `Δ` and every integer `q≥Δ+2`, the author proves a polynomial upper bound on the relaxation time of single-site heat-bath Glauber dynamics, alongside lower-bound examples.
+- **Authors:** Clayton Mizgerd
+- **arXiv:** `2612.51126v1` (published 2026-12-31T18:44:08Z; categories: `cs.DS`, `math.CO`, `math.PR`)
+- **Evidence for ranking:** Supplied signal score 0.50 from 2 cross-lists. The abstract explicitly resolves Jerrum's conjecture in the stated range and provides matching-in-spirit lower-bound examples; ranking is significance-based, not social momentum.
+- **Claimed result:** For all such graphs and `q≥Δ+2`, relaxation time is at most `C n Δ^C` for an absolute constant `C`; conversely, specified bipartite examples have mixing and relaxation times at least `c n q/(q−Δ)`, including `Ω(n^{4/3})` examples at `q=Δ+2` for sufficiently large `n`.
+- **Assumptions and setting:** Finite simple graphs on `n` vertices, maximum degree at most `Δ>0`, integer `q≥Δ+2`, and single-site heat-bath dynamics on proper colorings.
+- **Caveat:** The upper bound's absolute constants are not specified in the abstract, and the lower bound applies to constructed examples rather than every graph.
+- **Announcement type:** new submission, announcement-batch date 2027-01-01
+- **Themes:** Combinatorics & discrete mathematics; Probability & statistics
+
+### 7. [Learning Mixtures of Linear Regressions in Polynomial Time](https://arxiv.org/abs/2612.50967)
+- **Abstract:** With standard Gaussian covariates and an unknown common Gaussian noise level, the authors give a polynomial-time, polynomial-sample algorithm to learn a mixture of `k` linear regressions in total variation distance.
+- **Authors:** Yang Cao, Haoran Qi, Hanzhi Wang
+- **arXiv:** `2612.50967v1` (published 2026-12-31T17:33:28Z; categories: `cs.LG`, `cs.DS`, `math.ST`)
+- **Evidence for ranking:** Supplied signal score 0.50 from 2 cross-lists. The authors state that the bound resolves an explicitly cited open question, with the mathematical-statistics cross-list documenting its archive relevance.
+- **Claimed result:** The authors give an algorithm using `(dk/ε)^{O(1)}` samples and real-arithmetic operations, succeeding with probability at least `9/10` and outputting a sampler within `ε` total variation; in the noiseless case they exactly recover distinct slopes under a lower bound `α` on mixing weights.
+- **Assumptions and setting:** Covariates are standard Gaussian in `R^d`; all components share an unknown Gaussian noise standard deviation `σ≥0`. Exact noiseless recovery assumes every mixing weight is at least a specified `α>0`.
+- **Caveat:** The polynomial guarantee is for this Gaussian-covariate/common-noise model; it does not establish the same rate for arbitrary covariate or noise distributions.
+- **Announcement type:** new submission, announcement-batch date 2027-01-01
+- **Themes:** Machine learning theory; Probability & statistics
+
+### 8. [A proof of the Gaitsgory--Raskin characteristic cycle identity in geometric Langlands for central quotients of SL_n](https://arxiv.org/abs/2612.51055)
+- **Abstract:** For smooth complex projective curves of genus at least two, the author claims the Gaitsgory–Raskin characteristic-cycle identity for every central quotient of `SL_n`, with further computations for `GL_n`.
+- **Authors:** Steven Rayan
+- **arXiv:** `2612.51055v1` (published 2026-12-31T18:15:46Z; categories: `math.AG`, `math.NT`, `math.RT`)
+- **Evidence for ranking:** Supplied signal score 0.50 from 2 cross-lists. The abstract states a resolution of a named identity across geometric Langlands, arithmetic, and representation theory; an ancillary Lean 4 package is available, but the geometric core is not fully formalized.
+- **Claimed result:** For each irreducible parameter, the paper claims equality of the canonical Hecke eigensheaf's characteristic cycle and the Hitchin zero-fibre scheme cycle in every degree for every central quotient of `SL_n`; it also reports specified `GL_n` multiplicity computations.
+- **Assumptions and setting:** Smooth complex projective curve of genus at least two; central quotients of `SL_n` and irreducible parameters. The additional `GL_n` claims have their own rank and label restrictions.
+- **Caveat:** The arXiv abstract explicitly says the geometric identification of lengths and comparison of characteristic cycles lie outside the Lean formalization; the formalized arithmetic checks do not by themselves verify those geometric steps.
 - **Announcement type:** new submission, announcement-batch date 2027-01-01
 - **Themes:** Geometry & topology; Algebra & number theory
-
-### 9. [Quadratic Triangulations of Unimodular Zonotopes](https://arxiv.org/abs/2612.49341)
-- **Abstract:** The authors prove that every unimodular zonotope has a regular unimodular flag triangulation, yielding a quadratic Gröbner basis for its toric ideal and a positive answer to a Gröbner form of White's conjecture for graphical zonotopes.
-- **Authors:** Spencer Backman, Francisco Santos
-- **arXiv:** `2612.49341v1` (published 2026-12-30T20:51:17Z; categories: `math.CO`, `math.AC`, `math.MG`)
-- **Evidence for ranking:** Candidate-pool score 0.50 from 2 cross-lists (0.25 each); the paper proves a universal statement for unimodular zonotopes and gives a named conjecture consequence. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The authors prove every unimodular zonotope admits a regular unimodular flag triangulation, so its toric ideal has a quadratic Gröbner basis; for graphical zonotopes this resolves the stated Gröbner version of White's conjecture for the corresponding integral polymatroids.
-- **Assumptions and setting:** The theorem is for unimodular zonotopes; graphical zonotopes are a specified special case.
-- **Caveat:** The authors give examples showing that the natural extension of their method to general hypergraphic polytopes does not always yield flag triangulations.
-- **Announcement type:** new submission, announcement-batch date 2027-01-01
-- **Themes:** Combinatorics & discrete mathematics; Algebra & number theory
-
-### 10. [The coordinate ring of the invariant anti-commuting variety of $6\times6$ matrices](https://arxiv.org/abs/2612.50239)
-- **Abstract:** For two anticommuting complex $6\times6$ matrices, the authors describe the polynomial invariant ring by 15 trace generators and 28 relations, and establish Cohen-Macaulayness and an optimal homogeneous system of parameters.
-- **Authors:** Rustam Turdibaev, Laylo Umarova
-- **arXiv:** `2612.50239v1` (published 2026-12-31T10:58:27Z; categories: `math.AG`, `math.AC`, `math.RA`)
-- **Evidence for ranking:** Candidate-pool score 0.50 from 2 cross-lists (0.25 each); the paper reports a finite explicit presentation and includes an ancillary Macaulay2 file. No HF/HN attention was recorded for the pool. Citation evidence is unavailable.
-- **Claimed result:** The authors give 15 minimal trace generators and 28 relations for the invariant ring of pairs of anticommuting $6\times6$ complex matrices; they show 14 generators form a minimal separating set, and that the ring is Cohen-Macaulay with an optimal homogeneous system of parameters.
-- **Assumptions and setting:** Pairs of anticommuting matrices of fixed size six over $\mathbb C$; the abstract contrasts the separating-set result with sizes at most five.
-- **Caveat:** This explicit invariant-ring description is for size six and does not itself classify the rings in arbitrary matrix size.
-- **Announcement type:** new submission, announcement-batch date 2027-01-01
-- **Themes:** Algebra & number theory
 
 ## Trending Research Themes
 
-- **Sharp structural statements, but no shared method:** Several selected papers give exact classifications, thresholds, or counterexamples: the simplex structure for quantum Rényi extensions (2612.50025), the fixed-domain fundamental-gap infimum (2612.49514), the VOA rationality criterion under module hypotheses (2612.49573), and the zonotope triangulation theorem (2612.49341). These results are mathematically distinct; this is a pattern in today's highlights, not evidence of a field-wide methodological shift.
-- **Analysis meeting mathematical physics:** Toda asymptotics in a weighted low-regularity class (2612.50168), spectral gaps for two canonical viscous flows (2612.49478), and the convex-potential spectral-gap result (2612.49514) all concern long-time or spectral behavior, but use different settings and tools; only the first explicitly uses a $\bar\partial$ steepest-descent construction.
-- **Geometry and topology via explicit algebraic or homological data:** The plane-branch counterexample (2612.49281) turns excess intersection and odd homology into a conjecture failure; the $F_4^{-20}$ work (2612.49743) uses arithmetic and representation-theoretic constructions to force homology growth in covers. These are separate bridges, not one common technique.
-- **Combinatorial algebra:** A regular flag triangulation yields quadratic equations for zonotope toric ideals (2612.49341), while trace generators and relations describe a fixed-size matrix invariant ring (2612.50239). Both make algebraic structure explicit, though the underlying objects and arguments differ.
+- **Explicit extremal or threshold statements recur across subfields:** the Sokal-zero separation and coefficient bounds (2612.50806), the high-genus spectral count (2612.50608), the watching-system approximation/hardness boundary (2612.50079), and the Glauber mixing bounds (2612.51126) all sharpen a boundary or threshold. These are distinct techniques, not evidence of one shared method.
+- **Conjectures tested by decisive examples or theorem-strengthening:** the plane-branch counterexample (2612.49281) directly refutes a universal prediction, while the deformed-exponential paper (2612.50806) proves conjectures and answers a prior question. These are isolated but notable conjecture-level contributions.
+- **Mathematical structures meet applications or neighboring fields:** spectral geometry and probability meet in the Weil–Petersson surface result (2612.50608); combinatorics and algorithms meet in coloring dynamics and watching systems (2612.51126, 2612.50079); geometric Langlands links algebraic geometry, number theory, and representation theory (2612.51055). These are cross-field bridges, not evidence of an archive-wide shift.
+- **Rigorous analysis of dynamics and boundary behavior:** the quarter-plane BBM study (2612.49325) and the Glauber result (2612.51126) both analyze evolution, but the former is a PDE initial-boundary problem and the latter a finite-state Markov chain; no common technique is claimed.
 
 ## Open Problems and Research Directions
 
-- **Author-stated open question:** Gibney and Krashen ask whether a simple CFT-type VOA with finite strong generation and finite-dimensional semisimple Zhu algebra necessarily has every irreducible admissible module $C_1$-cofinite. Their rationality theorem assumes this fourth condition; determining whether it follows from the others would test the scope of the criterion (2612.49573).
-- **Author-stated conjecture:** Nguyen and Stancu conjecture that equality with the fundamental-gap lower bound for a convex potential occurs only in the one-dimensional constant-potential case. Their theorem identifies the infimum in every bounded convex domain of dimension at least two but does not generally identify an attaining potential; studying attainment or nonattainment for particular domain geometries would sharpen the result (2612.49514).
-- **Proposed extension:** Roy's classification is for faithful states in finite dimensions. One way to probe its boundary is to ask which parts of the extreme-point and unique-mixture description survive for nonfaithful states or suitable infinite-dimensional classes, with the hypotheses made explicit (2612.50025).
-- **Proposed extension:** The results of Colbrook and Tretter concern spectral stability of two linearized flow profiles. A separate follow-up could test whether the estimates imply nonlinear stability or control transient amplification under specified perturbation norms; neither conclusion is claimed in this preprint (2612.49478).
+- **Author-reported comparison/prediction:** He, Sun, and Wu discuss a Tracy–Widom edge-law prediction for the Weil–Petersson model; their theorem gives a lower bound above 0.83048 for the probability of `λ₁>1/4`, while the predicted value discussed in the introduction is about 0.8319. A follow-up could seek convergence of the edge statistic or tighter control of multiple eigenvalues below `1/4` to test that prediction (2612.50608).
+- **Proposed extension:** The counterexample is one plane branch with two Puiseux pairs. Testing nearby branches and identifying which geometric features force odd classes would help map the scope of the ORS and KhR-vs-Quot failures; this is a proposed program, not a claim of novelty or tractability (2612.49281).
+- **Proposed sharpening:** The Glauber upper bound is polynomial for all `q≥Δ+2`, while the paper supplies lower bounds for constructed bipartite graphs. Finding graph families or parameter ranges that close the gap between these estimates would refine the mixing-time picture (2612.51126).
+- **Author-stated scope gap:** The BBM paper establishes eventual periodicity only for Dirichlet/Neumann forcing and certain critical Robin cases. Extending the analysis to remaining Robin parameters, or determining which compatibility conditions are necessary there, is a concrete follow-up direction (2612.49325).
 
 ## Takeaway
 
-The day's clearest headline results are the classification of additive quantum Rényi divergences, the Toda transition asymptotics at low regularity, and several sharp theorem/counterexample papers. Their mathematical claims are concrete, but the ranking cannot measure actual readership today: the candidate signals found no external-attention activity and citation counts were unavailable.
+The most substantial mathematical claims in this batch are the deformed-exponential zero theorems, the high-genus Weil–Petersson spectral statistic, and the plane-branch counterexample, alongside crisp algorithmic bounds in graph theory. Signals support only a cautious notable-paper ordering; they do not establish popularity or independent validation.
 
 ## Method and sources
 
-- **Window:** 2026-12-30 19:00:00 UTC through 2026-12-31 19:00:00 UTC; the arXiv batch was announced 2027-01-01 at 01:00:00 UTC. This is today's batch, not a fallback to a prior announcement.
-- **Snapshot:** signal file generated 2027-01-01T03:11:21Z. Archive scope: arXiv `math.*` candidates plus selected neighboring-category papers only where math categories are cross-listed and the central contribution is mathematical. The supplied collector reports 347 arXiv candidates for this batch; 10 selected abstracts and metadata were checked on their primary arXiv pages.
-- **Inference:** no official arXiv trending chart exists. The signal pool reports 0 candidates with external attention; selected scores (1.00, 0.75, or 0.50) are entirely cross-list components weighted 0.25 per cross-list. The order is therefore presented as notable recent papers, with cross-field breadth and concrete stated results used to break ties—not as a popularity ranking. All 10 are new submissions, not revisions.
-- **Sources:** arXiv abstract pages linked above; arXiv HTML full text was inspected for the three highest-ranked papers. The provided signal file is `/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2027-01-01.signals.json`. Hugging Face and Hacker News collection completed but yielded no attention-bearing candidates. Semantic Scholar citation data was unavailable (HTTP 429), so no current citation totals or age-normalized citation comparisons are reported. The configured `web_extract` backend is search-only; arXiv records were verified via the live browser instead.
+- **Window:** 2026-12-30 19:00:00 UTC through 2026-12-31 19:00:00 UTC. The arXiv batch was announced 2027-01-01 at 01:00:00 UTC; this is the latest batch and not a fallback to an earlier announcement.
+- **Snapshot:** supplied signal file generated 2027-01-02T03:10:58Z. Scope is the Mathematics archive (`math.*`), with neighboring categories retained only when cross-listed in math and centrally mathematical. The signal file reports 678 math-archive listings and 150 candidates in its scored pool; 8 selected abstract pages were verified.
+- **Inference:** arXiv has no official trending chart. The pool had 0 candidates with external attention. Selected scores were solely cross-list components: 4 cross-lists = 1.00, 3 = 0.75, and 2 = 0.50 at weight 0.25 each. Ties were broken by the concreteness and mathematical scope of claimed results. Accordingly this is a notable-recent-papers ranking, not a measured popularity ranking. All selected papers are new submissions.
+- **Sources:** Primary arXiv abstract pages linked per paper; HTML full text was inspected for the three highest-ranked papers. Signal file: `/home/yizhuan/.research/math/daily/arxiv-trending-math-daily-2027-01-01.signals.json`. Hugging Face and Hacker News collectors were available but reported no attention-bearing candidates. Semantic Scholar was unavailable in the signal file (HTTP 429), so citation counts and age-normalized citation momentum could not be used. The configured `web_extract` backend was search-only, so primary-page checks were performed in the live browser.

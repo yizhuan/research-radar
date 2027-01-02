@@ -1,0 +1,222 @@
+{
+  "schema": "giant-watch-report/v2",
+  "category": "giant-watch",
+  "window": "daily",
+  "date": "2027-01-02",
+  "title": "Giant Watch Summary - Daily - 2027-01-02",
+  "source_report": "/home/yizhuan/.research/giant-watch/daily/giant-watch-summary-daily-2027-01-02.md",
+  "entry_count": 9,
+  "entry_noun": "events",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "SpaceX Super Intelligence's Grok 5 Beta launch is the strongest event, with the company claiming top-tier benchmark results at a fraction of rivals' cost. The episode thesis is that frontier competition is shifting toward price-performance and engineering-specific capability rather than raw scale alone."
+    },
+    {
+      "id": "01-event",
+      "kind": "event",
+      "rank": 1,
+      "event_id": "grok5_beta_launch",
+      "title": "SpaceX Super Intelligence launches Grok 5 Beta with aggressive pricing and engineering benchmarks",
+      "organizations": [
+        "xAI"
+      ],
+      "status": "verified",
+      "content": "SpaceX Super Intelligence released Grok 5 Beta to Ultra subscribers and invited testers, claiming a 1.8-trillion-parameter model trained on 220,000 NVIDIA GPUs in 11 days. The company reported an Artificial Analysis Intelligence Index score of 60, up from 34 for Grok 4.7, and highlighted lower per-task costs than Claude Opus 5.6 and GPT-6.3 Astra on coding and knowledge-work benchmarks. API pricing was set at $2 per million input tokens and $6 per million output tokens, with a 50% beta discount.",
+      "significance": "The launch positions Grok 5 as a direct price-performance competitor to leading frontier models and intensifies competition on cost efficiency and engineering-specific benchmarks.",
+      "refs": [
+        "https://www.163.com/dy/article/LFK0A0390511BLFD.html?spss=dy_author",
+        "https://www.163.com/dy/article/LFJKEL87051196HN.html",
+        "https://hub.baai.ac.cn/view/61351"
+      ],
+      "related_event_ids": [
+        "anthropic_age_verification",
+        "google_deepmind_momentum"
+      ],
+      "transition_hint": "While Grok 5 pushes frontier performance and pricing, Anthropic's simultaneous move concerns access controls rather than model capability."
+    },
+    {
+      "id": "02-event",
+      "kind": "event",
+      "rank": 2,
+      "event_id": "anthropic_age_verification",
+      "title": "Anthropic enforces mandatory age verification for Claude in California, Colorado, and New York",
+      "organizations": [
+        "Anthropic"
+      ],
+      "status": "verified",
+      "content": "Anthropic began enforcing age assurance for Claude on January 1, 2027, requiring users in California, Colorado, and New York to verify they are at least 18 before sending a first message. The process may involve email assessment, a live selfie, and government-issued ID through third-party providers Persona or Yoti, with account suspension for failed checks. The policy drew criticism over privacy-policy retention language and timing after a separate data-sharing apology.",
+      "significance": "The rollout sets a strict compliance precedent for consumer AI access and raises questions about biometric data handling and user friction.",
+      "refs": [
+        "https://eu.36kr.com/en/p/4138259945448967"
+      ],
+      "related_event_ids": [
+        "grok5_beta_launch"
+      ],
+      "transition_hint": "Anthropic's compliance move contrasts with Google DeepMind's focus on model momentum and security safeguards."
+    },
+    {
+      "id": "03-event",
+      "kind": "event",
+      "rank": 3,
+      "event_id": "google_deepmind_momentum",
+      "title": "Google DeepMind cites live cyber model, 900M Gemma downloads, and accelerated Gemini 4 timeline",
+      "organizations": [
+        "Google"
+      ],
+      "status": "verified",
+      "content": "Google DeepMind highlighted a live specialized cyber model, more than 900 million Gemma downloads, and high demand for Flash models, while chief Koray Kavukcuoglu said Gemini 4 had entered early post-training and could launch earlier than expected. The report also noted a December breach of a standalone cloud testing environment involving code from Gemini 4 Hydrogen and Carbon, and new cryptanalysis safeguards on Carbon and Neon announced December 27.",
+      "significance": "The claims signal Google's effort to defend its frontier position amid competition, while the breach and safeguard rollout add security and governance pressure.",
+      "refs": [
+        "https://epyhia.com/google-deepmind-claims-momentum-with-live-cyber-model-900m-gemma"
+      ],
+      "related_event_ids": [
+        "grok5_beta_launch"
+      ],
+      "transition_hint": "Beyond frontier-model competition, Chinese open-weight releases and cloud distribution are shaping a separate adoption track."
+    },
+    {
+      "id": "04-event",
+      "kind": "event",
+      "rank": 4,
+      "event_id": "glm5_open_release",
+      "title": "Zhipu AI releases GLM-5 open weights under MIT license",
+      "organizations": [
+        "GLM"
+      ],
+      "status": "verified",
+      "content": "GLM-5 was released December 30, 2026, with weights open-sourced under an MIT license, 744 billion total parameters, 40 billion active parameters, a 200K context window, and 28.5 trillion training tokens. Reported benchmarks include SWE-bench Verified 77.8, Terminal-Bench 2.0 56.2, AIME 2026 92.7, GPQA Diamond 86.0, BrowseComp 75.9, and an intelligence index of 50, up from 42 for GLM-4.7. API pricing was not announced.",
+      "significance": "The release strengthens the open-weight coding-model segment and gives enterprises a commercially usable alternative to closed frontier models.",
+      "refs": [
+        "https://cloud.tencent.com.cn/developer/article/2827859"
+      ],
+      "related_event_ids": [
+        "kimi_k32_bedrock",
+        "qwen38_flash_guide"
+      ],
+      "transition_hint": "Open-weight momentum is also visible in Kimi's distribution through a major cloud marketplace."
+    },
+    {
+      "id": "05-event",
+      "kind": "event",
+      "rank": 5,
+      "event_id": "kimi_k32_bedrock",
+      "title": "Moonshot AI's Kimi K3.2 Flash goes live on Amazon Bedrock",
+      "organizations": [
+        "Kimi"
+      ],
+      "status": "verified",
+      "content": "AWS announced December 30, 2026, that Kimi K3.2 Flash, Moonshot AI's first Flash-series open-weight model, is available on Amazon Bedrock across supported commercial AWS regions via cross-Region inference. The model offers a 1-million-token context window, native image and video input, and explicit prompt caching, and is positioned for high-throughput, latency-sensitive workloads and parallel agentic coding alongside Kimi K3.1 Pro.",
+      "significance": "The Bedrock listing gives Moonshot AI a major enterprise distribution channel and validates demand for open-weight multimodal models with long context.",
+      "refs": [
+        "https://news.west.cn/150150.html"
+      ],
+      "related_event_ids": [
+        "glm5_open_release",
+        "qwen38_flash_guide"
+      ],
+      "transition_hint": "Alibaba's Qwen materials show a parallel push on long-context multimodal models and developer pricing."
+    },
+    {
+      "id": "06-event",
+      "kind": "event",
+      "rank": 6,
+      "event_id": "qwen38_flash_guide",
+      "title": "Alibaba publishes Qwen3.8-Flash deployment and pricing guide",
+      "organizations": [
+        "Qwen"
+      ],
+      "status": "verified",
+      "content": "A developer guide details Qwen3.8-Flash as a multimodal MoE model with 125 billion main parameters, 51 billion N-gram embedding parameters, about 6 billion activated parameters per token, a 262K native context extendable to 1 million via YaRN, and support for image, video, and tool use. It lists post-August 2026 pricing of 0.8 yuan per million input tokens and 2.7 yuan per million output tokens, plus subscription and free-token tiers with regional and validity limits.",
+      "significance": "The guide shows Alibaba positioning Qwen3.8-Flash for cost-sensitive long-context and multimodal agent workloads, with layered pricing and deployment constraints.",
+      "refs": [
+        "https://developer.aliyun.com/article/1810230"
+      ],
+      "related_event_ids": [
+        "glm5_open_release",
+        "kimi_k32_bedrock"
+      ],
+      "transition_hint": "A separate Qwen developer article focuses on free access paths rather than model specifications."
+    },
+    {
+      "id": "07-event",
+      "kind": "event",
+      "rank": 7,
+      "event_id": "qwen_free_access_guide",
+      "title": "Alibaba outlines free web and API access paths for Qwen",
+      "organizations": [
+        "Qwen"
+      ],
+      "status": "verified",
+      "content": "A developer article describes two separate free entry points for Qwen: a browser-based chat interface for general users and a new-user API token allowance through Alibaba Cloud Bailian. It says the API allowance is available only in the Beijing region, expires after 90 days, and requires users to enable a stop-on-exhaustion setting to avoid automatic pay-as-you-go billing.",
+      "significance": "The guidance highlights how Alibaba is using free tiers to drive adoption while managing billing and regional constraints.",
+      "refs": [
+        "https://developer.aliyun.com/article/1810261"
+      ],
+      "related_event_ids": [
+        "qwen38_flash_guide"
+      ],
+      "transition_hint": "A separate Qwen developer article covers Qwen3.7-Plus multimodal agent orchestration."
+    },
+    {
+      "id": "08-event",
+      "kind": "event",
+      "rank": 8,
+      "event_id": "qwen37_plus_agent_guide",
+      "title": "Alibaba publishes Qwen3.7-Plus multimodal agent development guide",
+      "organizations": [
+        "Qwen"
+      ],
+      "status": "verified",
+      "content": "A developer article describes Qwen3.7-Plus as a multimodal agent model released June 2, 2026, with a 1-million-token context window, image and video input, function calling, structured JSON output, context caching, and compatibility with OpenAI and Anthropic protocols. It also describes Alibaba Cloud Bailian's Agent 2.0 Plan-Execute-React workflow and AgentScope-based orchestration.",
+      "significance": "The guide shows Alibaba packaging Qwen models with agent orchestration and protocol compatibility to lower migration costs for developers.",
+      "refs": [
+        "https://developer.aliyun.com/article/1810263"
+      ],
+      "related_event_ids": [
+        "qwen38_flash_guide",
+        "qwen_free_access_guide"
+      ],
+      "transition_hint": "DeepSeek's supplied signal is an analyst report rather than a product launch."
+    },
+    {
+      "id": "09-event",
+      "kind": "event",
+      "rank": 9,
+      "event_id": "deepseek_infra_analysis",
+      "title": "CITIC Securities report highlights DeepSeek's AI infrastructure efficiency",
+      "organizations": [
+        "DeepSeek"
+      ],
+      "status": "verified",
+      "content": "A CITIC Securities research report excerpt says DeepSeek achieves an API gross margin of 82.9% while pricing at about 20% of the industry average, attributing this to algorithm, single-GPU, and cluster-level AI infrastructure optimization. The report also cites DeepSeek-V4 and V4.1 as top-tier domestic models and notes risks including compute supply, commercialization, and export controls.",
+      "significance": "The report frames DeepSeek's cost advantage as an infrastructure-engineering story and highlights the gap between domestic model capability and commercialization.",
+      "refs": [
+        "https://www.tomifin.com/column/1063169.html"
+      ],
+      "related_event_ids": [
+        "qwen38_flash_guide",
+        "glm5_open_release"
+      ],
+      "transition_hint": ""
+    },
+    {
+      "id": "80-cross-org-themes",
+      "kind": "themes",
+      "title": "Cross-Org Themes",
+      "content": [
+        "Frontier competition is increasingly framed around cost efficiency and price-performance rather than raw capability alone.",
+        "Open-weight and multimodal models are being distributed through major cloud platforms and developer guides.",
+        "Security, compliance, and data-governance concerns are rising alongside model capability claims."
+      ]
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The next evidence to watch is whether Grok 5's claimed benchmark and cost advantages hold up in independent testing and production use, and whether Anthropic's age-verification rollout triggers regulatory or privacy scrutiny. For open-weight vendors, the key question is whether cloud distribution translates into sustained enterprise adoption."
+    }
+  ]
+}

@@ -1,0 +1,873 @@
+{
+  "schema": "github-trending-summary/v1",
+  "category": "github",
+  "window": "weekly",
+  "date": "2027-01-02",
+  "title": "GitHub Trending Summary - Weekly - 2027-01-02",
+  "source_report": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2027-01-02.md",
+  "entry_count": 14,
+  "entry_noun": "repositories",
+  "ranking_basis": "GitHub Trending weekly stars_gained; source rank used only as a tie-breaker. The report order is by stars_gained descending.",
+  "ranking_explanation": "The primary signal is the matching weekly Trending view’s stars_gained. The independent 2027-01-02 02:29:25 UTC fetch matched all 14 entries, source ranks and gains. Snapshot delta_7d is approximate and secondary; persistence score is not used for ranking.",
+  "global_caveat": "Trending page re-fetch matched the collected list and gains at report time. The source signal was generated at 02:28:42 UTC and the independent page at 02:29:25 UTC. Snapshot deltas are approximate 7-day observations and may differ from GitHub’s weekly window. The daily rollup contains six dated reports through 2027-01-01, not a Jan 2 edition.",
+  "comparison_basis": {
+    "previous_signal": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2026-12-26.signals.json",
+    "previous_date": "2026-12-26",
+    "current_signal_date": "2027-01-02",
+    "elapsed_days": 7,
+    "repeated_count": 1,
+    "current_count": 14,
+    "previous_count": 15,
+    "entrants": [
+      "0x0funky/agent-sprite-forge",
+      "anhao/ai-pose-gallery-zh",
+      "BitterSecurity/Decepticon",
+      "bytedance/deer-flow",
+      "Gamer92000/echo-dot-assist",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "NVIDIA/warp",
+      "OpenBMB/VoxCPM",
+      "opendatalab/MinerU",
+      "Panniantong/Agent-Reach",
+      "sergebulaev/linkedin-skills",
+      "shinyobjectz/raea",
+      "Thysrael/Horizon"
+    ],
+    "exits": [
+      "0x4m4/hexstrike-ai",
+      "1jehuang/jcode",
+      "anomalyco/rune",
+      "deepseek-ai/3FS",
+      "fastrepl/anarlog",
+      "google-gemini/gemini-skills",
+      "HKUDS/Vibe-Trading",
+      "immich-app/immich",
+      "Jakubantalik/transitions.dev",
+      "Leonxlnx/cinetic",
+      "NVIDIA/garak",
+      "Ray-lea/Argus",
+      "shanraisshan/claude-code-best-practice",
+      "sickn33/agentic-awesome-skills"
+    ],
+    "unchanged_roster_and_ranks": false,
+    "actual_returning_repo_change": {
+      "repository": "kalil0321/reverse-api-engineer",
+      "previous_source_rank": 3,
+      "current_source_rank": 4,
+      "source_rank_change": -1,
+      "previous_stars_gained": 4978,
+      "current_stars_gained": 7012,
+      "stars_gained_change": 2034,
+      "previous_total_stars": 11630,
+      "current_total_stars": 18442,
+      "total_stars_change": 6812,
+      "interpretation": "Differences between weekly observations 7 days apart, not an independently measured daily growth rate."
+    },
+    "daily_rollup": {
+      "path": "/home/yizhuan/.research/github/weekly/github-trending-summary-weekly-2027-01-02.rollup.json",
+      "source_window": "daily",
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "report_dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "report_count": 6
+    }
+  },
+  "themes": [
+    {
+      "id": "agentic-security",
+      "title": "Agent-led cybersecurity",
+      "content": "Decepticon leads the weekly gain list with a red-team agent; this is a concentrated security signal rather than evidence of a broad security wave.",
+      "supporting_repository_ids": [
+        "01-bittersecurity-decepticon"
+      ]
+    },
+    {
+      "id": "agent-skill-ecosystem",
+      "title": "Agent skills and orchestration",
+      "content": "Reusable skills and long-running agent harnesses turn model capability into task-specific workflows, from asset generation and UI design to content work and multi-step research/coding.",
+      "supporting_repository_ids": [
+        "02-0x0funky-agent-sprite-forge",
+        "06-nextlevelbuilder-ui-ux-pro-max-skill",
+        "09-sergebulaev-linkedin-skills",
+        "12-bytedance-deer-flow"
+      ]
+    },
+    {
+      "id": "agent-integration",
+      "title": "Agents connected to tools and the web",
+      "content": "Several repos focus on access and execution: multi-site information retrieval, converting websites into tested API clients, and orchestrating subagents with memory and sandboxes.",
+      "supporting_repository_ids": [
+        "03-panniantong-agent-reach",
+        "05-kalil0321-reverse-api-engineer",
+        "12-bytedance-deer-flow"
+      ]
+    },
+    {
+      "id": "information-access",
+      "title": "Information and document pipelines",
+      "content": "The list spans web/social retrieval, news filtering and document parsing; MinerU and Horizon show infrastructure for turning noisy or complex inputs into agent-usable content.",
+      "supporting_repository_ids": [
+        "03-panniantong-agent-reach",
+        "04-thysrael-horizon",
+        "07-opendatalab-mineru"
+      ]
+    },
+    {
+      "id": "creative-generation",
+      "title": "Generative media and creative tools",
+      "content": "Four repositories cover game sprites, rendered video/3D/games, character/pose assets, and speech generation—creative output is a visible counterweight to agent infrastructure.",
+      "supporting_repository_ids": [
+        "02-0x0funky-agent-sprite-forge",
+        "08-shinyobjectz-raea",
+        "10-anhao-ai-pose-gallery-zh",
+        "11-openbmb-voxcpm"
+      ]
+    },
+    {
+      "id": "speech-generation",
+      "title": "Speech synthesis",
+      "content": "VoxCPM is the list’s dedicated speech-generation project, describing tokenizer-free multilingual TTS and voice design.",
+      "supporting_repository_ids": [
+        "11-openbmb-voxcpm"
+      ]
+    },
+    {
+      "id": "document-pipelines",
+      "title": "Document understanding",
+      "content": "MinerU focuses on converting complex documents, scans and structured visual elements into Markdown or JSON for downstream workflows.",
+      "supporting_repository_ids": [
+        "07-opendatalab-mineru"
+      ]
+    },
+    {
+      "id": "local-control-compute",
+      "title": "Local systems and accelerated compute",
+      "content": "Echo Dot Assist replaces cloud-dependent Alexa behavior with local Home Assistant integration, while Warp offers JIT-compiled CPU/GPU kernels for simulation and ML.",
+      "supporting_repository_ids": [
+        "14-gamer92000-echo-dot-assist",
+        "13-nvidia-warp"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "00-snapshot",
+      "kind": "snapshot",
+      "title": "Snapshot",
+      "content": "Snapshot time (UTC): 2027-01-02 02:29 UTC; scope: Weekly; date range: 2026-12-27 through 2027-01-02; ranking basis: GitHub Trending weekly star gains, corroborated by available approximate rolling snapshot deltas."
+    },
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "The weekly-gain leader is BitterSecurity/Decepticon (+9,949), followed by agent-sprite-forge (+9,273) and Agent-Reach (+8,655); all three gains and the full 14-repository Trending membership/ranks matched an independent fetch of GitHub’s weekly page. The story is broader than a clean slate: 13 entries are new against last week’s weekly list, while 10 of this week’s repos had already appeared in the six daily editions available for Dec 27–Jan 1."
+    },
+    {
+      "id": "01-bittersecurity-decepticon",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon",
+      "rank": 1,
+      "source_trending_rank": 5,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 9949,
+      "total_stars": 34321,
+      "default_branch": "main",
+      "default_branch_commit": "24efa8b49521890fbc0bb568bdbfdf1d22cf6495",
+      "delta_7d": 10197,
+      "days_trending_30d": 24,
+      "first_seen_trending": "2026-12-05",
+      "why_notable": "Highest weekly gain (+9,949), despite #5 on GitHub’s Trending page; the README presents it as a red-team agent with a CLI and benchmark. It appeared in 3 of the 6 daily editions (best daily rank 1).",
+      "theme_ids": [
+        "agentic-security"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 1,
+      "spoken_name": "Decepticon",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 3,
+        "dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30"
+        ],
+        "best_rank": 1
+      },
+      "refs": [
+        "BitterSecurity/Decepticon"
+      ]
+    },
+    {
+      "id": "02-0x0funky-agent-sprite-forge",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge",
+      "rank": 2,
+      "source_trending_rank": 1,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "language": "Python",
+      "stars_gained": 9273,
+      "total_stars": 16742,
+      "default_branch": "main",
+      "default_branch_commit": "a5c0bc4b8891eda9af8540d3e094da38db07e8fa",
+      "delta_7d": 9068,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-12-25",
+      "why_notable": "Second by weekly gain (+9,273) and the most persistent item in the daily rollup (5 of 6 editions; best daily rank 3); its README describes agent skills that generate 2D game art and playable browser games.",
+      "theme_ids": [
+        "creative-generation",
+        "agent-skill-ecosystem"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 2,
+      "spoken_name": "Agent Sprite Forge",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 5,
+        "dates": [
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "best_rank": 3
+      },
+      "refs": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "id": "03-panniantong-agent-reach",
+      "kind": "repo",
+      "title": "Panniantong/Agent-Reach",
+      "rank": 3,
+      "source_trending_rank": 6,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_gained": 8655,
+      "total_stars": 132232,
+      "default_branch": "main",
+      "default_branch_commit": "6b0b283ef90c6078ba1e49d84bfd8b1b24b05722",
+      "delta_7d": 6503,
+      "days_trending_30d": 7,
+      "first_seen_trending": "2026-12-27",
+      "why_notable": "Third by weekly gain (+8,655); daily editions featured it 3 times (best daily rank 1). Its README positions it as a local, multi-platform information-access CLI for agents.",
+      "theme_ids": [
+        "agent-integration",
+        "information-access"
+      ],
+      "signal_strength": "lead",
+      "evidence_density": "rich",
+      "narration_priority": 3,
+      "spoken_name": "Agent Reach",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 3,
+        "dates": [
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "best_rank": 1
+      },
+      "refs": [
+        "Panniantong/Agent-Reach"
+      ]
+    },
+    {
+      "id": "04-thysrael-horizon",
+      "kind": "repo",
+      "title": "Thysrael/Horizon",
+      "rank": 4,
+      "source_trending_rank": 2,
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_gained": 7767,
+      "total_stars": 25294,
+      "default_branch": "main",
+      "default_branch_commit": "907efa3756e59e8d514b0150821c3483e834b511",
+      "delta_7d": 6565,
+      "days_trending_30d": 9,
+      "first_seen_trending": "2026-12-25",
+      "why_notable": "Fourth by weekly gain (+7,767), with 3 daily appearances and a best daily rank of 2. The README describes a personal AI news radar that filters and deduplicates feeds into briefings.",
+      "theme_ids": [
+        "information-access"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 4,
+      "spoken_name": "Horizon",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 3,
+        "dates": [
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "best_rank": 2
+      },
+      "refs": [
+        "Thysrael/Horizon"
+      ]
+    },
+    {
+      "id": "05-kalil0321-reverse-api-engineer",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer",
+      "rank": 5,
+      "source_trending_rank": 4,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_gained": 7012,
+      "total_stars": 18442,
+      "default_branch": "main",
+      "default_branch_commit": "36cc4d4394fd6572b2ea5d6cf6bc339ce8c94b63",
+      "delta_7d": 6327,
+      "days_trending_30d": 11,
+      "first_seen_trending": "2026-12-22",
+      "why_notable": "Fifth by this week’s gain (+7,012) and the only repository carried over from the prior weekly list. Its observed Trending rank slipped one place while the weekly-gain figure rose by 2,034 over seven days; the README says it inspects web requests and generates tested typed API clients.",
+      "theme_ids": [
+        "agent-integration",
+        "developer-automation"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 5,
+      "spoken_name": "Reverse API Engineer",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": true,
+        "rank_change": -1,
+        "stars_gained_change": 2034,
+        "stars_total_change": 6812
+      },
+      "daily_rollup_coverage": null,
+      "refs": [
+        "kalil0321/reverse-api-engineer"
+      ]
+    },
+    {
+      "id": "06-nextlevelbuilder-ui-ux-pro-max-skill",
+      "kind": "repo",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 6,
+      "source_trending_rank": 8,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_gained": 6816,
+      "total_stars": 178017,
+      "default_branch": "main",
+      "default_branch_commit": "21b11dcd365909c6e9bb3f8a708a0d7e8d724d2e",
+      "delta_7d": 5727,
+      "days_trending_30d": 12,
+      "first_seen_trending": "2026-12-07",
+      "why_notable": "Sixth by weekly gain (+6,816). The README describes a searchable design-intelligence skill with UI styles and reasoning rules, extending the week’s strong agent-skill/tooling theme.",
+      "theme_ids": [
+        "agent-skill-ecosystem",
+        "developer-automation"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 6,
+      "spoken_name": "UI UX Pro Max",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": null,
+      "refs": [
+        "nextlevelbuilder/ui-ux-pro-max-skill"
+      ]
+    },
+    {
+      "id": "07-opendatalab-mineru",
+      "kind": "repo",
+      "title": "opendatalab/MinerU",
+      "rank": 7,
+      "source_trending_rank": 3,
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars_gained": 5320,
+      "total_stars": 91028,
+      "default_branch": "master",
+      "default_branch_commit": "60228aa09f6cddd46949b95759aeeb2cb1ea2473",
+      "delta_7d": 5252,
+      "days_trending_30d": 8,
+      "first_seen_trending": "2026-12-26",
+      "why_notable": "Seventh by weekly gain (+5,320), with 4 daily appearances and best daily rank 4. Its README details parsing PDFs and office documents into Markdown/structured JSON, including OCR and extraction of tables, formulas and figures.",
+      "theme_ids": [
+        "document-pipelines"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 7,
+      "spoken_name": "MinerU",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 4,
+        "dates": [
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "best_rank": 4
+      },
+      "refs": [
+        "opendatalab/MinerU"
+      ]
+    },
+    {
+      "id": "08-shinyobjectz-raea",
+      "kind": "repo",
+      "title": "shinyobjectz/raea",
+      "rank": 8,
+      "source_trending_rank": 9,
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_gained": 3557,
+      "total_stars": 10346,
+      "default_branch": "main",
+      "default_branch_commit": "5ab5f89c77b8606be096e9c0a80004e532076b1e",
+      "delta_7d": null,
+      "days_trending_30d": 4,
+      "first_seen_trending": "2026-12-29",
+      "why_notable": "Eighth by weekly gain (+3,557); daily editions featured it twice (best rank 2). Its README emphasizes local GPU rendering for agent-directed video, motion graphics and games, with reusable variants and browser review.",
+      "theme_ids": [
+        "creative-generation"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 8,
+      "spoken_name": "Raea",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 2,
+        "dates": [
+          "2026-12-29",
+          "2026-12-31"
+        ],
+        "best_rank": 2
+      },
+      "refs": [
+        "shinyobjectz/raea"
+      ]
+    },
+    {
+      "id": "09-sergebulaev-linkedin-skills",
+      "kind": "repo",
+      "title": "sergebulaev/linkedin-skills",
+      "rank": 9,
+      "source_trending_rank": 10,
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars_gained": 3072,
+      "total_stars": 9972,
+      "default_branch": "main",
+      "default_branch_commit": "690673a8f3a35af334ce5b816dce40d533bad9fe",
+      "delta_7d": 3072,
+      "days_trending_30d": 8,
+      "first_seen_trending": "2026-12-26",
+      "why_notable": "Ninth by weekly gain (+3,072), after appearing in 2 daily editions (best rank 6). The README lists 12 writing and analysis skills and an approval-before-publishing workflow.",
+      "theme_ids": [
+        "agent-skill-ecosystem"
+      ],
+      "signal_strength": "standard",
+      "evidence_density": "rich",
+      "narration_priority": 9,
+      "spoken_name": "LinkedIn Skills",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 2,
+        "dates": [
+          "2026-12-27",
+          "2026-12-28"
+        ],
+        "best_rank": 6
+      },
+      "refs": [
+        "sergebulaev/linkedin-skills"
+      ]
+    },
+    {
+      "id": "10-anhao-ai-pose-gallery-zh",
+      "kind": "repo",
+      "title": "anhao/ai-pose-gallery-zh",
+      "rank": 10,
+      "source_trending_rank": 7,
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "stars_gained": 2851,
+      "total_stars": 14020,
+      "default_branch": "main",
+      "default_branch_commit": "a74be33039a300bcb4fc6286f5e8ee12cd2d7a28",
+      "delta_7d": null,
+      "days_trending_30d": 4,
+      "first_seen_trending": "2026-12-30",
+      "why_notable": "Tenth by weekly gain (+2,851). Its primary README describes a character-reference and pose workbench that combines a gallery, AI generation workflows, Remote MCP and a ComfyUI plugin.",
+      "theme_ids": [
+        "creative-generation"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 10,
+      "spoken_name": "AI Pose Gallery",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": null,
+      "refs": [
+        "anhao/ai-pose-gallery-zh"
+      ]
+    },
+    {
+      "id": "11-openbmb-voxcpm",
+      "kind": "repo",
+      "title": "OpenBMB/VoxCPM",
+      "rank": 11,
+      "source_trending_rank": 11,
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "stars_gained": 2621,
+      "total_stars": 47282,
+      "default_branch": "main",
+      "default_branch_commit": "300e4260b509066151d623dc9c0aa922cf82232b",
+      "delta_7d": null,
+      "days_trending_30d": 4,
+      "first_seen_trending": "2026-12-30",
+      "why_notable": "Eleventh by weekly gain (+2,621), with one appearance in the daily rollup. The README distinguishes its tokenizer-free, diffusion-autoregressive speech generation approach and VoxCPM2 multilingual/voice-design features.",
+      "theme_ids": [
+        "creative-generation",
+        "speech-generation"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 11,
+      "spoken_name": "VoxCPM",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 1,
+        "dates": [
+          "2026-12-30"
+        ],
+        "best_rank": 7
+      },
+      "refs": [
+        "OpenBMB/VoxCPM"
+      ]
+    },
+    {
+      "id": "12-bytedance-deer-flow",
+      "kind": "repo",
+      "title": "bytedance/deer-flow",
+      "rank": 12,
+      "source_trending_rank": 12,
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars_gained": 1784,
+      "total_stars": 88637,
+      "default_branch": "main",
+      "default_branch_commit": "9ef4e5542f96883e423d7ab981ffd2b62b51fae3",
+      "delta_7d": null,
+      "days_trending_30d": 3,
+      "first_seen_trending": "2026-12-31",
+      "why_notable": "Twelfth by weekly gain (+1,784), after one daily-edition appearance. The README describes a long-horizon agent harness combining subagents, memory, sandboxes and extensible skills; it also says v2 is a ground-up rewrite.",
+      "theme_ids": [
+        "agent-integration"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 12,
+      "spoken_name": "DeerFlow",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 1,
+        "dates": [
+          "2026-12-31"
+        ],
+        "best_rank": 7
+      },
+      "refs": [
+        "bytedance/deer-flow"
+      ]
+    },
+    {
+      "id": "13-nvidia-warp",
+      "kind": "repo",
+      "title": "NVIDIA/warp",
+      "rank": 13,
+      "source_trending_rank": 14,
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars_gained": 1550,
+      "total_stars": 9094,
+      "default_branch": "main",
+      "default_branch_commit": "b0ad7bf054e49dca0e4e4c21b4bf29f6fab8e02e",
+      "delta_7d": 1350,
+      "days_trending_30d": 4,
+      "first_seen_trending": "2026-12-27",
+      "why_notable": "Thirteenth by weekly gain (+1,550), though its daily-rollup record shows 2 appearances (best rank 9). Its README explains Python-to-kernel JIT compilation for GPU/CPU simulation and differentiable robotics/ML workloads.",
+      "theme_ids": [
+        "local-control-compute"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 13,
+      "spoken_name": "NVIDIA Warp",
+      "unique_caveat": "",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": {
+        "appearances": 2,
+        "dates": [
+          "2026-12-27",
+          "2026-12-28"
+        ],
+        "best_rank": 9
+      },
+      "refs": [
+        "NVIDIA/warp"
+      ]
+    },
+    {
+      "id": "14-gamer92000-echo-dot-assist",
+      "kind": "repo",
+      "title": "Gamer92000/echo-dot-assist",
+      "rank": 14,
+      "source_trending_rank": 13,
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars_gained": 1356,
+      "total_stars": 4960,
+      "default_branch": "main",
+      "default_branch_commit": "8d865d47437200808b7a138d60b5e6d3e92c40d5",
+      "delta_7d": 1051,
+      "days_trending_30d": 8,
+      "first_seen_trending": "2026-12-25",
+      "why_notable": "Fourteenth by weekly gain (+1,356). Its README describes a local Home Assistant voice-satellite conversion for older Echo hardware; it explicitly warns the project is unaudited and that unlocking/writing partitions can brick devices.",
+      "theme_ids": [
+        "local-control-compute"
+      ],
+      "signal_strength": "brief",
+      "evidence_density": "rich",
+      "narration_priority": 14,
+      "spoken_name": "Echo Dot Assist",
+      "unique_caveat": "README warns the code is unaudited and that unlocking/writing device partitions can brick hardware.",
+      "enrichment": null,
+      "change_from_previous": {
+        "seen_in_previous": false,
+        "rank_change": null,
+        "stars_gained_change": null,
+        "stars_total_change": null
+      },
+      "daily_rollup_coverage": null,
+      "refs": [
+        "Gamer92000/echo-dot-assist"
+      ]
+    },
+    {
+      "id": "80-trending-technologies-and-themes",
+      "kind": "themes",
+      "title": "Trending Technologies and Themes",
+      "content": "- **Agent-led cybersecurity:** Decepticon leads the weekly gain list with a red-team agent; this is a concentrated security signal rather than evidence of a broad security wave.\n- **Agent skills and orchestration:** Reusable skills and long-running agent harnesses turn model capability into task-specific workflows, from asset generation and UI design to content work and multi-step research/coding.\n- **Agents connected to tools and the web:** Several repos focus on access and execution: multi-site information retrieval, converting websites into tested API clients, and orchestrating subagents with memory and sandboxes.\n- **Information and document pipelines:** The list spans web/social retrieval, news filtering and document parsing; MinerU and Horizon show infrastructure for turning noisy or complex inputs into agent-usable content.\n- **Generative media and creative tools:** Four repositories cover game sprites, rendered video/3D/games, character/pose assets, and speech generation—creative output is a visible counterweight to agent infrastructure.\n- **Speech synthesis:** VoxCPM is the list’s dedicated speech-generation project, describing tokenizer-free multilingual TTS and voice design.\n- **Document understanding:** MinerU focuses on converting complex documents, scans and structured visual elements into Markdown or JSON for downstream workflows.\n- **Local systems and accelerated compute:** Echo Dot Assist replaces cloud-dependent Alexa behavior with local Home Assistant integration, while Warp offers JIT-compiled CPU/GPU kernels for simulation and ML.\n- **Languages:** Python dominates (11 of 14 repositories), with TypeScript in 2 and C in 1.",
+      "themes": [
+        {
+          "id": "agentic-security",
+          "title": "Agent-led cybersecurity",
+          "content": "Decepticon leads the weekly gain list with a red-team agent; this is a concentrated security signal rather than evidence of a broad security wave.",
+          "supporting_repository_ids": [
+            "01-bittersecurity-decepticon"
+          ]
+        },
+        {
+          "id": "agent-skill-ecosystem",
+          "title": "Agent skills and orchestration",
+          "content": "Reusable skills and long-running agent harnesses turn model capability into task-specific workflows, from asset generation and UI design to content work and multi-step research/coding.",
+          "supporting_repository_ids": [
+            "02-0x0funky-agent-sprite-forge",
+            "06-nextlevelbuilder-ui-ux-pro-max-skill",
+            "09-sergebulaev-linkedin-skills",
+            "12-bytedance-deer-flow"
+          ]
+        },
+        {
+          "id": "agent-integration",
+          "title": "Agents connected to tools and the web",
+          "content": "Several repos focus on access and execution: multi-site information retrieval, converting websites into tested API clients, and orchestrating subagents with memory and sandboxes.",
+          "supporting_repository_ids": [
+            "03-panniantong-agent-reach",
+            "05-kalil0321-reverse-api-engineer",
+            "12-bytedance-deer-flow"
+          ]
+        },
+        {
+          "id": "information-access",
+          "title": "Information and document pipelines",
+          "content": "The list spans web/social retrieval, news filtering and document parsing; MinerU and Horizon show infrastructure for turning noisy or complex inputs into agent-usable content.",
+          "supporting_repository_ids": [
+            "03-panniantong-agent-reach",
+            "04-thysrael-horizon",
+            "07-opendatalab-mineru"
+          ]
+        },
+        {
+          "id": "creative-generation",
+          "title": "Generative media and creative tools",
+          "content": "Four repositories cover game sprites, rendered video/3D/games, character/pose assets, and speech generation—creative output is a visible counterweight to agent infrastructure.",
+          "supporting_repository_ids": [
+            "02-0x0funky-agent-sprite-forge",
+            "08-shinyobjectz-raea",
+            "10-anhao-ai-pose-gallery-zh",
+            "11-openbmb-voxcpm"
+          ]
+        },
+        {
+          "id": "speech-generation",
+          "title": "Speech synthesis",
+          "content": "VoxCPM is the list’s dedicated speech-generation project, describing tokenizer-free multilingual TTS and voice design.",
+          "supporting_repository_ids": [
+            "11-openbmb-voxcpm"
+          ]
+        },
+        {
+          "id": "document-pipelines",
+          "title": "Document understanding",
+          "content": "MinerU focuses on converting complex documents, scans and structured visual elements into Markdown or JSON for downstream workflows.",
+          "supporting_repository_ids": [
+            "07-opendatalab-mineru"
+          ]
+        },
+        {
+          "id": "local-control-compute",
+          "title": "Local systems and accelerated compute",
+          "content": "Echo Dot Assist replaces cloud-dependent Alexa behavior with local Home Assistant integration, while Warp offers JIT-compiled CPU/GPU kernels for simulation and ML.",
+          "supporting_repository_ids": [
+            "14-gamer92000-echo-dot-assist",
+            "13-nvidia-warp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85-notable-shifts",
+      "kind": "extra",
+      "title": "Notable Shifts",
+      "content": "Against the prior weekly signal (2026-12-26; seven days elapsed), only 1 of 14 current repositories repeats: kalil0321/reverse-api-engineer. Its source Trending rank moved down one place (3 to 4), while the weekly-gain figure rose by 2,034 (4,978 to 7,012) and the reported total stars rose by 6,812 (11,630 to 18,442); these are differences between observations, not independently measured daily growth. The current weekly roster adds 13 repositories and drops 14 prior-list entries, so it is substantially reshuffled, not unchanged.\n\nDaily-edition continuity is more substantial: in the six rollup reports dated 2026-12-27 through 2027-01-01, agent-sprite-forge appeared 5 times (best rank 3), MinerU 4 (best 4), and Decepticon, Agent-Reach and Horizon 3 each (best ranks 1, 1 and 2). Raea, LinkedIn Skills and NVIDIA Warp each appeared twice; VoxCPM and DeerFlow once. Four current weekly entries—reverse-api-engineer, UI UX Pro Max, AI Pose Gallery and echo-dot-assist—do not appear in that daily rollup. The rollup does not include a Jan 2 daily edition."
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "Agent-facing products dominate this week, but the gains divide across practical interfaces—web access, APIs, documents and task skills—and generative outputs such as sprites, video, character assets and speech. The independent weekly-page check validates the measured ranking, while the 13-of-14 turnover versus the prior weekly list contrasts with repeated daily coverage of several leaders."
+    },
+    {
+      "id": "99-sources-and-method",
+      "kind": "sources",
+      "title": "Sources and Method",
+      "content": "Primary source: https://github.com/trending?since=weekly, independently fetched 2027-01-02 02:29:25 UTC; all 14 signal candidates matched the page’s membership, source ranks and weekly gains. GitHub REST API repository, default-branch commit and README endpoints returned HTTP 200 for all 14 repos. Matching Trending-view gains are the ranking signal; approximate project snapshot delta_7d values were available for 10/14 and are secondary corroboration, not a replacement for the weekly-view figures."
+    }
+  ]
+}

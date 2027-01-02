@@ -1,0 +1,320 @@
+{
+  "schema": "arxiv-giant-watch-report/v1",
+  "category": "arxiv-giant-watch",
+  "window": "weekly",
+  "date": "2027-01-02",
+  "title": "arXiv Giant Watch - Weekly - 2027-01-02",
+  "source_report": "/home/yizhuan/.research/arxiv-giant-watch/weekly/arxiv-giant-watch-summary-weekly-2027-01-02.md",
+  "entry_count": 8,
+  "entry_noun": "papers",
+  "sections": [
+    {
+      "id": "00-headline",
+      "kind": "headline",
+      "title": "Headline",
+      "content": "This week's strongest attributed papers focus on agent evaluation and the feedback loops that make it useful: OmniALE and BenchAudit test whether benchmarks capture production-ready work, while Meta-Rubrics and Privileged Critics turn task criteria into rewards and training signal. Other contributions target cheaper real-time computer use, long-term memory, and more statistically efficient LLM evaluation."
+    },
+    {
+      "id": "01-paper",
+      "kind": "paper",
+      "rank": 1,
+      "title": "Omni Agents' Last Exam",
+      "arxiv_id": "2612.48994",
+      "authors": [
+        "Jiahao Wang",
+        "Yize Zhang",
+        "Yukai Huang",
+        "Tong Wu",
+        "Qize Yang",
+        "Jiafu Tang",
+        "Zhongmou Ji",
+        "Jiaming Wang",
+        "An Ping",
+        "Junxian Zhang",
+        "Yinlong Zhou",
+        "Siyi Xie",
+        "Bofan Hua",
+        "Yiyan Ji",
+        "Jiangtao Wu",
+        "Yuxuan Wang",
+        "Jin Xu",
+        "Dayiheng Liu",
+        "Jiaheng Liu"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Token Hub , Alibaba Group"
+      ],
+      "problem": "Existing benchmarks do not test whether multimodal agents can independently complete real-world professional audio-visual workflows where sound and vision are jointly essential.",
+      "method": "OmniALE: 88 long-horizon professional audio-visual tasks across 8 domains in a unified GPU environment with professional media software and 24 local specialist models, graded by host-side verifiers (integrity checks, project re-rendering, deterministic metrics, multimodal judging).",
+      "key_result": "Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores come from missing deliverables or failed verification gates, with perception and understanding the leading error source.",
+      "caveat": "Results are from the authors' own harness and verifier design; the abstract reports a single top score and error breakdown without per-model detail.",
+      "why_it_matters": "It reframes agent evaluation around production-ready audio-visual deliverables rather than question answering, and shows that verification gates, not just perception, dominate failures.",
+      "refs": [
+        "2612.48994"
+      ]
+    },
+    {
+      "id": "02-paper",
+      "kind": "paper",
+      "rank": 2,
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "arxiv_id": "2612.49083",
+      "authors": [
+        "Anikait Singh",
+        "Chelsea Finn",
+        "Aviral Kumar",
+        "Rémi Munos"
+      ],
+      "organizations": [
+        "Meta"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Meta (United States)"
+      ],
+      "problem": "In open-ended tasks there is no task-specific evaluator, so the verification-generation gap that powers RL and search in math and coding cannot be assumed.",
+      "method": "A reward-discovery framework in which a rubric generator infers task-specific natural-language criteria and an LLM judge scores candidate trajectories with criterion-level feedback; generator and judge are jointly optimized with RL over branched rollouts so induced scores recover oracle reward orderings.",
+      "key_result": "The inferred reward can rank responses or drive lightweight policy optimization at deployment, and outperforms the highest non-oracle adaptation approaches (in-context learning, evolutionary search, rubric-based fine-tuning) in user simulation and unseen-task data curation.",
+      "caveat": "Evaluation is limited to two settings (Human-LM user simulation and data curation for an unseen task); the abstract gives no numeric margins.",
+      "why_it_matters": "It treats reward construction itself as a learnable deployment-time capability, a prerequisite for RL in domains without verifiable answers.",
+      "refs": [
+        "2612.49083"
+      ]
+    },
+    {
+      "id": "03-paper",
+      "kind": "paper",
+      "rank": 3,
+      "title": "A Deep Dive into Privileged Critics for Agentic RL",
+      "arxiv_id": "2612.46772",
+      "authors": [
+        "Xintong Zhang",
+        "Yingqi Peng",
+        "Zicheng Liu",
+        "Wenhui Chen",
+        "Shuyi Ouyang",
+        "Zijian Zou",
+        "Guannan Zhang",
+        "Yuwei Wu",
+        "Zhi Gao",
+        "Hongwei Xue"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Accio Team , Alibaba Group"
+      ],
+      "problem": "With only terminal rewards, PPO critics must judge progress across interdependent decisions, yet interaction histories alone may not reveal how tasks are evaluated.",
+      "method": "Privileged PPO adds each task's existing evaluation criteria (grading rubrics, functional tests, verification scripts) to the critic's input while the actor sees only its interaction history, requiring no extra annotations, rollouts, or inference cost.",
+      "key_result": "Outperforms Standard PPO by 0.76-3.37 points across five benchmarks and reaches the same training reward targets with 10.4%-18.7% fewer rollouts; the privileged critic ranks same-task trajectories more accurately by final reward.",
+      "caveat": "Gains are measured on Work General, Code, and Terminal-style environments where evaluation criteria already exist; the mechanism analysis is correlational (advantage shifts, gradient projection).",
+      "why_it_matters": "It shows that evaluation artifacts already present in training environments are a free source of privileged information for long-horizon agent RL.",
+      "refs": [
+        "2612.46772"
+      ]
+    },
+    {
+      "id": "04-paper",
+      "kind": "paper",
+      "rank": 4,
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "arxiv_id": "2612.48821",
+      "authors": [
+        "Yuhan Guo",
+        "Pengfei Wang",
+        "Qiankun Shi",
+        "Feng Ji",
+        "Wang Qi",
+        "Yidong He",
+        "Sicong Xie",
+        "Guannan Zhang",
+        "Xin Jin",
+        "Wenjun Zeng"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Accio Team , Alibaba Group"
+      ],
+      "problem": "Generating a reasoning trace before every click delays computer-use agents, making real-time interaction impractical.",
+      "method": "A dual-speed framework on a shared frozen backbone: learned thinking slots and structured heads let a fast policy predict clicks in one forward pass; a slow teacher's pre-action hidden state is distilled into the fast action slot; fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan.",
+      "key_result": "Consistently reduces inference time across desktop, web, and mobile web tasks and outperforms native reasoning on most multi-step benchmarks, with reduced response times on reactive tasks and real-time games.",
+      "caveat": "The abstract reports directional improvements without specific latency or accuracy numbers, and the evaluation is on the authors' chosen task suites.",
+      "why_it_matters": "It offers a concrete recipe for keeping explicit reasoning available while removing it from the critical path of every action.",
+      "refs": [
+        "2612.48821"
+      ]
+    },
+    {
+      "id": "05-paper",
+      "kind": "paper",
+      "rank": 5,
+      "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+      "arxiv_id": "2612.48131",
+      "authors": [
+        "Zhipeng Zhang",
+        "Haoran Xiong",
+        "Yang Yang",
+        "Junbo Wang",
+        "Yipeng Yu",
+        "Guoqing Chao",
+        "Liang Yao"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Taobao & Tmall Group , Alibaba"
+      ],
+      "problem": "Structured memory for long-term agents must be built cost-effectively while preserving fine-grained evidence, and must reliably retrieve sufficient evidence from growing dialogue histories.",
+      "method": "Lightweight entity and keyword extraction incrementally links original sentences through shared anchors into graph memory without LLM calls; at query time, local graph propagation retrieves candidate evidence across sessions and stateful reflection identifies gaps and refines queries iteratively.",
+      "key_result": "With GPT-5.6-Luna, improves LongMemEval-S QA accuracy by 2.5% relative to the strongest baseline while cutting generative token consumption for memory construction and access by 97.95%; on BEAM (100K-1M tokens) reports 8.4%-13.3% relative QA gains and 28.2%-84.5% token reductions.",
+      "caveat": "Headline numbers are tied to a specific backbone (GPT-5.6-Luna) and benchmark set; the abstract does not report absolute accuracy or failure cases.",
+      "why_it_matters": "It demonstrates that most of the cost of agent memory can be shifted from LLM calls to cheap graph construction and retrieval without losing QA quality.",
+      "refs": [
+        "2612.48131"
+      ]
+    },
+    {
+      "id": "06-paper",
+      "kind": "paper",
+      "rank": 6,
+      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+      "arxiv_id": "2612.43785",
+      "authors": [
+        "Hao Hu",
+        "Xander Xu",
+        "Jin Hao",
+        "Jia Li"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "Alibaba Group , China"
+      ],
+      "problem": "LLM evaluation faces response stochasticity and high repeated-sampling costs, and Neyman-style allocation relies on inaccurate initial variance estimates under tight budgets while unbiased weighting can create uneven within-item weights.",
+      "method": "Multi-Model Neyman Allocation (MMNA), an IRT-based three-stage Neyman allocation method that jointly models items and models to improve variance estimation and uses a dynamic weighting strategy that preserves unbiasedness.",
+      "key_result": "Under a tight budget of 8 samples per item, MMNA reduces MSE on average by over 10% versus the strongest baseline and by about 20% versus uniform sampling in both warm-start and cold-start settings.",
+      "caveat": "Reported gains are averaged across multiple models and benchmarks; the abstract does not specify which benchmarks or how sensitive results are to the IRT modeling assumptions.",
+      "why_it_matters": "It makes fixed-budget model comparisons more statistically efficient, which matters as evaluation cost becomes a practical bottleneck.",
+      "refs": [
+        "2612.43785"
+      ]
+    },
+    {
+      "id": "07-paper",
+      "kind": "paper",
+      "rank": 7,
+      "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+      "arxiv_id": "2612.45996",
+      "authors": [
+        "Xikai Yang",
+        "Xuan Liu",
+        "Dong Sun",
+        "Wenyang Wu",
+        "Hongbo Bi",
+        "Lingtao Kong",
+        "Jiawei He"
+      ],
+      "organizations": [
+        "Qwen"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Alibaba Group (China)",
+        "AMAP , Alibaba Group , China ; Xuan Liu , AMAP , Alibaba Group , China"
+      ],
+      "problem": "Multi-dimensional app-generation benchmarks aggregate scores over success, quality, experience, stability, aesthetics, and backend completeness, but the measurement of each dimension is rarely verified.",
+      "method": "A validity-audit protocol that reconstructs scoring formulas from source, audits construct alignment over the full production corpus, measures judge reliability via controlled re-scoring under byte-exact archived prompts, and recomputes rankings under ten aggregation rules.",
+      "key_result": "On 2,120 platform entries from 172 workspaces, the success-rate metric collapses to a generation-and-launch gate on all 2,119 checkable entries, and 98.6% of perfect-score entries still fail at least one business test case.",
+      "caveat": "The supplied abstract is truncated after 'We further find that ...', so later findings and the five-rule calibration protocol are not fully described here.",
+      "why_it_matters": "It shows that internally consistent agent benchmarks can measure the wrong construct, and offers a reusable protocol for auditing scoring pipelines.",
+      "refs": [
+        "2612.45996"
+      ]
+    },
+    {
+      "id": "08-paper",
+      "kind": "paper",
+      "rank": 8,
+      "title": "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
+      "arxiv_id": "2612.48619",
+      "authors": [
+        "Shubh Garg",
+        "Divyansh Pandey",
+        "Kapil Wanaskar",
+        "Aman Chadha",
+        "Vinija Jain",
+        "Gaytri Jena",
+        "Amit Sheth"
+      ],
+      "organizations": [
+        "Google"
+      ],
+      "attribution_status": "verified",
+      "attribution_evidence": [
+        "Google (United States)",
+        "Google , USA"
+      ],
+      "problem": "World models are read through surprise, but a moved object and a change of daylight, dust, or exposure produce prediction error alike, so error does not distinguish world change from nuisance variation.",
+      "method": "Interaction contrast (IC) adds one term to an action-conditioned patch JEPA, using the robot's own before/after views to push apart patches the robot changed and pull together those it did not, without manual annotations.",
+      "key_result": "In held-out simulated houses, IC raises AUC for 'did anything change while I was away?' from 0.54 to 0.77 and beats seven world-model baselines; gains carry to an unseen simulator under darkness and dust (+0.28 AUC over DINOv3), real kitchen videos (+0.17), and training on 3,753 real robot episodes (+0.09).",
+      "caveat": "The abstract also reports that on a balanced test only models combining paired supervision with an action-conditioned world model rise above chance (IC 0.64), so the task remains far from solved.",
+      "why_it_matters": "It identifies paired before/after supervision, which robots collect for free, as the signal that separates meaningful change from prediction noise.",
+      "refs": [
+        "2612.48619"
+      ]
+    },
+    {
+      "id": "80-research-themes",
+      "kind": "themes",
+      "title": "Research Themes",
+      "content": [
+        "Agentic RL can reuse or learn its own evaluators: Meta-Rubrics learns task-specific rubrics, while Privileged Critics feed existing evaluation criteria into the critic.",
+        "Benchmark validity is a concern across long-horizon multimodal work and app generation: OmniALE checks completed audio-visual deliverables, while BenchAudit finds major construct-validity problems in app-generation scores.",
+        "Measurement efficiency and benchmark reliability meet in MMNA and BenchAudit: one reduces sampling variance under fixed evaluation budgets, the other audits what benchmark scores actually measure.",
+        "Several papers reduce the cost of agent operation or assessment: SkyCUA targets faster computer use, LGMem cuts memory-related token use, and MMNA allocates evaluation samples more efficiently."
+      ]
+    },
+    {
+      "id": "85-daily-continuity",
+      "kind": "continuity",
+      "title": "Daily-edition continuity",
+      "content": {
+        "note": "The supplied daily rollup covers one report, dated 2026-12-27. Each listed paper appeared once, so none recurred across daily editions in this evidence. None is among this week's top-eight selections; the weekly ranking is based on the weekly window's own evidence.",
+        "covered_entries": [
+          {"arxiv_id": "2612.41450", "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?", "appearances": 1, "dates": ["2026-12-27"], "best_rank": 1, "refs": ["2612.41450"]},
+          {"arxiv_id": "2612.41332", "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows", "appearances": 1, "dates": ["2026-12-27"], "best_rank": 2, "refs": ["2612.41332"]},
+          {"arxiv_id": "2612.41068", "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation", "appearances": 1, "dates": ["2026-12-27"], "best_rank": 3, "refs": ["2612.41068"]},
+          {"arxiv_id": "2612.40580", "title": "Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?", "appearances": 1, "dates": ["2026-12-27"], "best_rank": 4, "refs": ["2612.40580"]},
+          {"arxiv_id": "2612.40441", "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis", "appearances": 1, "dates": ["2026-12-27"], "best_rank": 5, "refs": ["2612.40441"]},
+          {"arxiv_id": "2612.40227", "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution", "appearances": 1, "dates": ["2026-12-27"], "best_rank": 6, "refs": ["2612.40227"]},
+          {"arxiv_id": "2612.39979", "title": "Grid Optimization Foundational Models with Multi-Task Pre-Training", "appearances": 1, "dates": ["2026-12-27"], "best_rank": 7, "refs": ["2612.39979"]}
+        ],
+        "recurring_entries": []
+      }
+    },
+    {
+      "id": "90-takeaway",
+      "kind": "takeaway",
+      "title": "Takeaway",
+      "content": "The week's strongest attributed contributions treat evaluation and reward construction as central to agent progress: OmniALE and BenchAudit expose limits in current benchmarks, while Meta-Rubrics and Privileged Critics show how evaluation criteria can become training signal. SkyCUA, LGMem, and MMNA target lower costs for computer use, long-term memory, and model evaluation. The common thread is making agents' feedback loops and measurements more useful while controlling cost."
+    }
+  ]
+}

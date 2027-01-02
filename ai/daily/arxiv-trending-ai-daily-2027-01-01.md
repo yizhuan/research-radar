@@ -1,113 +1,114 @@
-# AI on arXiv — 2027-01-01 announcement batch
+# arXiv Trending AI — 1 January 2027
 
-Eight notable recent papers from the AI corpus; the strongest common thread is making agents more reliable through explicit plans, adaptive learning loops, and sharper safety evaluations. I’ll cover agent execution, RAG security, and the smaller-model and benchmark results. This is an inferred ordering, not an official arXiv trending chart; the collector found no positive HF/HN attention for these candidates, and Semantic Scholar citation evidence was unavailable, so the list should not be read as a popularity ranking.
+This inferred ranking covers eight notable AI papers from the 1 January 2027 arXiv announcement batch. The strongest attention cluster is practical self-improvement and evaluation—especially robotics, long-video generation, and research-agent workflows. I’ll cover the ranked papers, recurring themes, and what the evidence leaves unresolved. arXiv publishes no official trending chart; this ordering is inferred from external attention signals, and citation evidence is limited because Semantic Scholar data was unavailable and these papers are very new.
 
 ## Top papers (ranked)
 
-### 1. [Verifiable State-Machine Plans for Small Language Model Agents](https://arxiv.org/abs/2612.49260)
-- **Abstract:** The paper replaces sequential agent tool calls with finite-state plans checked by a deterministic validator and executor, reporting improved completion or lower model-call costs for several models on simulated industrial-fermentation tasks.
-- **Authors:** Ahmed Elsheikh, Zachary Land, Ahmed Samir, Rem Collier, Omar Bayomie
-- **arXiv:** `2612.49260v1` (published 2026-12-30 19:40:54 UTC; categories: `cs.MA`, `cs.AI`, `cs.SE`, `eess.SY`, `math.OC`)
-- **Evidence for ranking:** Signal score 1.00, entirely from 4 cross-lists (weight 0.25 each); the signal pool reported 0 candidates with external attention. This puts it in the highest cross-list tier, not a readership tier.
-- **Claimed contribution:** The authors report that state-machine plans reduced model calls by 39–45% for three Claude models without task-completion loss; Qwen2.5-14B completed 28/30 monitoring runs with plans versus 16/30 stepwise, while Qwen2.5-7B did not benefit (arXiv abstract and paper text).
-- **Caveat:** The authors say tests use one simulated process, with small repeat counts in some conditions; transfer to other domains, tools, and model families is not established (paper's Limitations section).
+### 1. [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192)
+- **Abstract:** DreamOne generates candidate future videos for unseen robot tasks, uses video understanding to select successful imagined rollouts, and fine-tunes a world-action model on them without new action demonstrations or physical interaction.
+- **Authors:** Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu, et al.
+- **arXiv:** `2612.51192v1` (published 2026-12-31 18:58:47 UTC; categories: `cs.RO`)
+- **Evidence for ranking:** 36 Hugging Face paper upvotes, 3 HF comments, and 3 GitHub stars; the collector score is 11.526 (10.833 from upvotes, 0.693 from stars), the highest in this candidate pool.
+- **Claimed contribution:** The authors report improved generalization on simulation and real-world Franka manipulation, including gains from iterative self-improvement; they also report video-only adaptation without action labels.
+- **Caveat:** The method assumes a unified model can generate, understand, and act on videos; evaluation is reported on LIBERO and Franka manipulation, not a broad range of robots or settings.
 - **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Agents & reasoning; Evaluation & benchmarks; Efficient inference & systems
+- **Themes:** Robotics & control; Multimodal & vision-language; Training & adaptation
 
-### 2. [$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit](https://arxiv.org/abs/2612.50218)
-- **Abstract:** The authors generalize maximal-update parameterization to cover attention scalings from `n⁻¹` to `n⁻⁰`, including standard `n⁻¹/²` attention, and support the proposed scaling principles with synthetic experiments.
-- **Authors:** Tansheng Zhu, Jian Li
-- **arXiv:** `2612.50218v1` (published 2026-12-31 10:46:40 UTC; categories: `cs.LG`, `cond-mat.dis-nn`, `cs.AI`, `cs.NE`, `stat.ML`)
-- **Evidence for ranking:** Signal score 1.00, entirely from 4 cross-lists (weight 0.25 each); highest cross-list tier in the candidate pool. Its position within the tied tier is a relevance tie-break, not evidence of greater attention than paper 1.
-- **Claimed contribution:** The authors propose the generalized $μ$-Principle and $μ$-attention parametrization, arguing that it permits maximal feature learning under the standard attention multiplier and gives sufficient scaling conditions for deep Transformers (arXiv abstract and paper text).
-- **Caveat:** Evidence described in the abstract is synthetic. The conclusion says when the optimal base learning rate converges to a positive constant with width remains open, and classification when head count or sequence length grows with width is a future direction (paper's Conclusion).
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Training & adaptation
-
-### 3. [Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation](https://arxiv.org/abs/2612.50090)
-- **Abstract:** The authors use prefill activations to detect conflict-induced hesitation in reasoning models, then use that signal to optimize RAG cost attacks and screen retrieved passages with a proposed defense.
-- **Authors:** Chengliang Liu, Liang-Bo Ning, Wenqi Fan, Qing Li
-- **arXiv:** `2612.50090v1` (published 2026-12-31 09:02:33 UTC; categories: `cs.CL`, `cs.AI`, `cs.CR`, `cs.IR`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists (weight 0.25 each); no external-attention signal was present for candidates in this pool. Its third-place position reflects the next cross-list tier and direct AI/security relevance.
-- **Claimed contribution:** The authors report HARP speeds reward scoring by 106.6× and RL by 5.69× while matching a decoded-reward baseline on cost amplification and answer accuracy; CIH-Shield reduces excess output cost in their attack tests (arXiv abstract and paper text).
-- **Caveat:** The authors limit their threat model to query-aware, single-document poisoning near a top-K retrieval boundary; several secondary checks use one seed, and covert-RL evasion remains (paper's Limitations and Conclusion).
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Safety & alignment; Efficient inference & systems; Retrieval & knowledge
-
-### 4. [RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](https://arxiv.org/abs/2612.50057)
-- **Abstract:** RoboLesson automates diagnosis, adaptive task generation, model updating, and held-out re-evaluation for robot-use agents, with the authors reporting gains over static curricula across several Qwen model sizes.
-- **Authors:** Rongkang Chen, Yuchen Kang, Ning Zhang, Yu Qiu, Chenhui Wang, Xiaoyu Yue, Lei Yi, Wenwei Zhang, Yixiao Ge
-- **arXiv:** `2612.50057v1` (published 2026-12-31 08:37:36 UTC; categories: `cs.RO`, `cs.AI`, `cs.CV`, `cs.LG`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists (weight 0.25 each); in the same signal tier as papers 3, 5, and 6. The position among ties reflects relevance to the recurrent agent-learning theme, not measured attention.
-- **Claimed contribution:** The authors report that three learning rounds raise Qwen3.6-35B task success from 16.79% to 64.12%, and that the adaptive curriculum outperforms static and single-component curricula on their embodied task suite (arXiv abstract).
-- **Caveat:** The reported evidence is centered on the authors' embodied task suite and associated external tasks; the abstract does not establish transfer to physical-robot deployment.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Agents & reasoning; Robotics & control; Training & adaptation
-
-### 5. [Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty](https://arxiv.org/abs/2612.49213)
-- **Abstract:** AuthActBench tests whether vision-language agents condition actions on both visual uncertainty and delegated authority, with the authors finding that many tested systems fail to reliably respect authority boundaries.
-- **Authors:** Yeseul E. Chang, Woosang Lim, Jaewoo Lee
-- **arXiv:** `2612.49213v1` (published 2026-12-30 19:05:30 UTC; categories: `cs.CR`, `cs.AI`, `cs.CV`, `cs.RO`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists (weight 0.25 each); same cross-list tier as papers 3, 4, and 6. Included for a distinct, directly tested embodied-agent safety question.
-- **Claimed contribution:** The authors introduce a paired-world, fail-closed benchmark and report that default wording produced weak authority sensitivity, while descriptive wording improved group accuracy for some API models but not the tested open configurations (arXiv abstract).
-- **Caveat:** This is a diagnostic benchmark over specified kitchen and house scenes and tested model configurations; its results do not by themselves measure real-world robot behavior.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Safety & alignment; Evaluation & benchmarks; Multimodal & vision-language
-
-### 6. [Akili: Recognition of Prior Exposure Under Bounded Language Model Memory](https://arxiv.org/abs/2612.49257)
-- **Abstract:** Akili separates whether a model was exposed to a fact from whether it can recall the fact's value, and reports preliminary probes that sometimes detect prior exposure after exact recall fails.
-- **Authors:** Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mukiibi
-- **arXiv:** `2612.49257v1` (published 2026-12-30 19:39:02 UTC; categories: `cs.AI`, `cs.CL`, `cs.IT`, `cs.LG`)
-- **Evidence for ranking:** Signal score 0.75 from 3 cross-lists (weight 0.25 each); same tier as papers 3–5. Its position reflects direct AI relevance and the focused memory/evaluation question, not popularity.
-- **Claimed contribution:** The authors formalize prior exposure separately from exact value recall and report linear-probe AUROC results on synthetic English facts for Qwen3.5-0.8B-Base and Mamba-370M (arXiv abstract).
-- **Caveat:** The experiments are preliminary and use synthetic facts; the authors explicitly leave open whether the probe recognizes exposure independently of residual information about the value.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Evaluation & benchmarks; Retrieval & knowledge
-
-### 7. [Superhuman AI for real-world multiplayer poker](https://arxiv.org/abs/2612.50198)
-- **Abstract:** AlphaBelief is a self-play-trained system with real-time search that the authors report beat two top-100 professionals across 12,000 multiplayer poker hands with varying stacks and three rule variants.
-- **Authors:** Boning Li, Longbo Huang
-- **arXiv:** `2612.50198v1` (published 2026-12-31 10:25:48 UTC; categories: `cs.AI`, `cs.LG`, `cs.MA`)
-- **Evidence for ranking:** Signal score 0.50 from 2 cross-lists (weight 0.25 each); this is below the 3- and 4-cross-list tiers. No independent attention or citation signal was available in the candidate record.
-- **Claimed contribution:** The authors report one self-play model beat the two professionals by an estimated 97 ± 38 milli-big-blinds per hand over the stated test (arXiv abstract).
-- **Caveat:** The reported evaluation involves two professional opponents, 12,000 hands, and three rule variants; broader player populations and settings are not established by the abstract.
+### 2. [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://arxiv.org/abs/2612.49973)
+- **Abstract:** ABForge post-trains an LLM to identify what a paper should ablate and synthesize a controlled ablation experiment, using paper-grounded data, an audit loop, and task-specific rewards.
+- **Authors:** Cai Xu, Zheyuan Yang, Yilun Zhao
+- **arXiv:** `2612.49973v1` (published 2026-12-31 07:26:24 UTC; categories: `cs.CL`)
+- **Evidence for ranking:** 27 Hugging Face paper upvotes and 2 comments; collector score 9.997, entirely from HF upvotes, second-highest in the pool.
+- **Claimed contribution:** On a 200-instance subset of its 1,000-instance benchmark, the authors report gains over the base model on both objective identification and experiment synthesis, and improvements on two external benchmarks.
+- **Caveat:** The authors note that the benchmark treats ablations performed by the source paper as references, so it cannot by itself judge valuable ablations those authors did not run; they also flag possible pretraining exposure to public papers.
 - **Announcement type:** new submission, 2027-01-01 announcement batch
 - **Themes:** Agents & reasoning; Evaluation & benchmarks; Training & adaptation
 
-### 8. [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.50113)
-- **Abstract:** TrustContrast is a minimal-pair benchmark for testing both unsafe handoff acceptance and excessive refusal in multi-agent LLM security filters, and reports sharp trade-offs across the authors' tested models and prompts.
-- **Authors:** Samed Saka
-- **arXiv:** `2612.50113v1` (published 2026-12-31 09:20:17 UTC; categories: `cs.CR`, `cs.LG`, `cs.MA`)
-- **Evidence for ranking:** Signal score 0.50 from 2 cross-lists (weight 0.25 each); below the 3- and 4-cross-list tiers. Placed after the other tied two-cross-list paper as a secondary safety-benchmark signal; not as a claim of less importance.
-- **Claimed contribution:** The author introduces 250 minimal pairs and reports that reasoning-before-decision can increase attack escape, while a policy-falsification prompt reduces attack escape but increases over-refusal on the tested systems (arXiv abstract).
-- **Caveat:** The benchmark contains 500 examples and the reported live audits test three open-weight model families; outcomes need validation with additional deployed systems and interaction settings.
+### 3. [Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation](https://arxiv.org/abs/2612.49296)
+- **Abstract:** Dropout Forcing resamples history masks across denoising steps and applies inverted dropout to historical values while keeping attention keys intact, aiming to reduce error propagation in long autoregressive video generation.
+- **Authors:** Zanwei Zhou, Yizhen Zhang, Xijun Wang, Xiaobo Shu, Ziheng Chen, et al.
+- **arXiv:** `2612.49296v1` (published 2026-12-30 20:06:40 UTC; categories: `cs.CV`)
+- **Evidence for ranking:** 9 Hugging Face paper upvotes, 2 comments, and 10 GitHub stars; collector score 8.107 (6.908 from upvotes, 1.199 from stars), third-highest in the pool.
+- **Claimed contribution:** Across Self Forcing, Causal Forcing, and LongLive, the authors report quality and temporal-stability improvements at 60- and 240-second horizons, with 11.1% lower per-chunk inference latency.
+- **Caveat:** The paper uses a uniform dropout rate; the authors report that overly aggressive dropping can collapse motion and identify horizon- or layer-adaptive schedules as future work.
 - **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Safety & alignment; Evaluation & benchmarks; Agents & reasoning
+- **Themes:** Multimodal & vision-language; Efficient inference & systems; Training & adaptation
+
+### 4. [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://arxiv.org/abs/2612.51119)
+- **Abstract:** RoboITT replays failed robot trials with proactive takeovers before an error and reactive takeovers at error onset, then trains on corrected segments to improve prevention and recovery.
+- **Authors:** Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan, et al.
+- **arXiv:** `2612.51119v1` (published 2026-12-31 18:41:57 UTC; categories: `cs.RO`)
+- **Evidence for ranking:** 5 Hugging Face paper upvotes and 2 comments; collector score 5.375, from HF upvotes.
+- **Claimed contribution:** The authors report higher success after two rounds on 50 RoboTwin tasks and average success increases across five physical tasks.
+- **Caveat:** The physical evaluation covers five tasks, so these results do not establish transfer across a broad range of robots or deployment environments.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Robotics & control; Training & adaptation
+
+### 5. [MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://arxiv.org/abs/2612.49288)
+- **Abstract:** MatDuet uses a video generator to create relighting views, then alternates agent-written shader-program revisions with differentiable parameter fitting to produce editable Blender materials from images or text.
+- **Authors:** Chong Zeng, Xuanda Yang, Lvmin Zhang, Miloš Hašan, Maneesh Agrawala
+- **arXiv:** `2612.49288v1` (published 2026-12-30 19:58:55 UTC; categories: `cs.CV`, cross-lists: `cs.AI`, `cs.GR`)
+- **Evidence for ranking:** 88 GitHub stars, 1 HF upvote, 2 HF comments, and 2 cross-lists; collector score 4.823 (2.244 from stars, 2.079 from upvotes, 0.500 from cross-lists). The code interest and cross-category reach lift it above papers with more votes but fewer corroborating signals.
+- **Claimed contribution:** The authors report LPIPS reductions of 9.3–26.1% against the strongest baseline on each of the evaluated synthetic, authored, and photographic material datasets; the paper says it was accepted to ICLR 2027.
+- **Caveat:** The reported comparison uses LPIPS as its image-quality metric; it does not alone establish that generated shaders are functionally or artistically preferable in downstream production workflows.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Agents & reasoning; Multimodal & vision-language; Training & adaptation
+
+### 6. [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](https://arxiv.org/abs/2612.51060)
+- **Abstract:** ARM-FAT combines clean- and robust-representation losses with adaptively weighted AVmixup to train federated models against adversarial attacks.
+- **Authors:** Eyüpcan Çelik, Mehmet Kemal Güllü
+- **arXiv:** `2612.51060v1` (published 2026-12-31 18:17:09 UTC; categories: `cs.LG`, cross-list: `cs.CR`)
+- **Evidence for ranking:** 2 Hugging Face paper upvotes, 2 comments, 1 GitHub star, and 1 cross-list; collector score 3.893 (3.296 from upvotes, 0.347 from stars, 0.250 from cross-list).
+- **Claimed contribution:** The authors report comparisons across MNIST, Fashion-MNIST, CIFAR-10, and CIFAR-100, multiple architectures and aggregation methods, and IID/non-IID settings, with results competitive with or better than the tested defenses.
+- **Caveat:** The reported evidence is benchmark-based; the abstract does not establish behavior under real-world federated deployments or operational threat models.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Safety & alignment; Training & adaptation
+
+### 7. [Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation](https://arxiv.org/abs/2612.49813)
+- **Abstract:** Tikhonov adapters fit layer-wise residual branches in closed form from frozen-model forward passes, enabling adaptation without backpropagation.
+- **Authors:** Yuan Peiwen, Zhu Changsheng, Wang Yuyi
+- **arXiv:** `2612.49813v1` (published 2026-12-31 05:14:45 UTC; categories: `cs.AI`, cross-list: `cs.CL`)
+- **Evidence for ranking:** 3 Hacker News points and 1 cross-list; collector score 2.329 (2.079 from HN points, 0.250 from cross-list).
+- **Claimed contribution:** The authors report up to 63% lower peak memory for context internalization and, in speculative decoding, up to 3.4× less memory and 5.6× less time than gradient descent.
+- **Caveat:** The results concern context internalization and speculative decoding; the paper's general adaptation formulation depends on tasks expressible as hidden-state differences.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Efficient inference & systems; Training & adaptation
+
+### 8. [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](https://arxiv.org/abs/2612.51150)
+- **Abstract:** GraphMeta tests agent handoffs by querying equivalent rewrites and checking whether outputs preserve their source or reachable-module origins, surfacing disagreements before code is written.
+- **Authors:** Ruiyang Huang, Chenxi Wang, Lei Wei, Fengrui Liu, Haoyu Wang, et al.
+- **arXiv:** `2612.51150v1` (published 2026-12-31 18:51:02 UTC; categories: `cs.SE`, cross-list: `cs.MA`)
+- **Evidence for ranking:** 2 Hacker News points and 1 cross-list; collector score 1.898 (1.648 from HN points, 0.250 from cross-list).
+- **Claimed contribution:** On the authors' benchmarks, GraphMeta predicts 51 of 152 later SQL failures, yields more fixes under a 10% inspection budget than the comparison, and finds additional faulty Python modules versus direct link checks.
+- **Caveat:** It detects only 51 of 152 later SQL failures in the reported benchmark, leaving most failures uncaught; broader handoff types and downstream systems remain untested by that result.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Agents & reasoning; Evaluation & benchmarks
 
 ## Trending Research Themes
 
-- **More structured agent execution and learning loops:** Verifiable State-Machine Plans makes tool procedures inspectable before execution, while RoboLesson closes a diagnosis–practice–update–reevaluation loop. Both shift some reliability work from improvised per-step reasoning to explicit structure and evaluation.
-- **Safety is being evaluated at decision boundaries, not just answer quality:** AuthActBench isolates whether delegation changes an embodied agent's action; TrustContrast tests safe handoffs against near-identical unsafe twins; HARP examines adversarially induced reasoning cost in retrieved context.
-- **Cost and capability trade-offs are becoming measurable:** State-machine plans report fewer calls, and HARP reports cheaper prefill-based reward estimation, but these solve different cost bottlenecks and neither alone establishes general deployment robustness.
-- **An isolated theory signal:** $μ$AP studies width transfer and feature learning in attention parametrizations. It is a distinct theoretical contribution in this batch, not evidence of a repeated corpus-wide shift.
+- **Robots learn from imagined or corrected experience.** DreamOne turns selected imagined video futures into test-time supervision, while RoboITT learns from corrected replays of failed trials. Both avoid relying solely on fresh expert demonstrations, but use different feedback sources: model-based visual self-reward versus takeover actions.
+- **Evaluation is becoming part of the agent workflow.** ABForge targets controlled experimental design, and GraphMeta targets pre-code handoff checking. The shared pattern is to make intermediate research or engineering steps auditable rather than treating final outputs as the only evaluation target.
+- **Long-horizon multimodal generation is being optimized at the memory/history interface.** Dropout Forcing regularizes how video generators use cached history; MatDuet uses generated views as an intermediate representation for executable material programs. These are distinct methods, not evidence of one unified breakthrough.
+- **Efficiency and robustness appear as targeted adaptations, not broad replacements.** Tikhonov adapters remove backpropagation for specific hidden-state adaptation tasks; ARM-FAT adjusts federated adversarial training. The selected sample spans robotics (2), vision (2), language (2), and machine learning/security (1 each), rather than being dominated by one primary category.
 
 ## Open Problems and Research Directions
 
-- **Author-stated — transfer of agent plans:** The state-machine paper reports one simulated process and small samples in some tests; its authors call for testing on another simulator and across other domains, tools, and model families. A useful next experiment is a preregistered replication on a second simulator with larger repetitions and procedure-level grading. [Verifiable State-Machine Plans](https://arxiv.org/abs/2612.49260)
-- **Author-stated — broader RAG threat models:** HARP focuses on query-aware, single-document poisoning near a top-K boundary and reports limited seed coverage for secondary evaluations. Test query-agnostic corpus poisoning, varied prompt layouts, more retrievers, and independent human-graded answer quality. [HARP](https://arxiv.org/abs/2612.50090)
-- **Author-stated — exposure versus residual value information:** Akili leaves unresolved whether its probe can identify exposure independently of information about the remembered answer. Follow-up tests could use matched facts with counterbalanced values and novel paraphrases to separate exposure traces from value recall. [Akili](https://arxiv.org/abs/2612.49257)
-- **Synthesis — validate authorization behavior outside constructed scenes:** AuthActBench's paired design is diagnostic, but field-like settings add changing permissions, ambiguous delegation, and irreversible actions. Evaluate whether the fail-closed behavior persists under those conditions, using the same paired-world controls. [AuthActBench](https://arxiv.org/abs/2612.49213)
-- **Author-stated — width-dependent hyperparameter transfer:** $μ$AP's conclusion leaves open when the optimal base learning rate converges to a positive constant with width and how the theory extends when head count or sequence length grows. Experiments varying these dimensions jointly with width could test the stated scaling conditions. [$μ$AP](https://arxiv.org/abs/2612.50218)
+- **DreamOne — Open problem (method boundary):** imagined-video quality and the model's own visual evaluator jointly determine whether synthetic supervision is useful. **Research direction:** test against independently verified success labels across more robot platforms and task families, including cases where plausible video does not correspond to executable actions.
+- **ABForge — Author-stated open problem:** references based on performed ablations cannot assess worthwhile experiments omitted by the authors, and paper exposure may contaminate evaluation. **Research direction:** add expert-authored counterfactual ablation targets, prospectively collected papers, and non-AI experimental domains.
+- **Dropout Forcing — Author-stated direction:** a single uniform dropout rate is used, and stronger dropping can collapse motion. **Research direction:** compare layer-, horizon-, and content-adaptive schedules while measuring quality, temporal stability, and latency together.
+- **RoboITT and GraphMeta — Evidence boundary:** the reported real-robot evaluation spans five tasks, while GraphMeta leaves most of the 152 later SQL failures undetected. **Research direction:** run multi-site, multi-platform trials and measure failure recall, false alarms, and recovery costs across additional handoff and robot-failure types.
+- **Tikhonov adapters — Research direction:** because performance is reported to track the spectral coverage of student states, evaluate controlled coverage versus token-count trade-offs across more adaptation tasks and model sizes.
 
 ## Takeaway
 
-This batch offers concrete, testable work on agent execution, iterative learning, and safety boundaries, alongside one theoretical contribution on Transformer scaling. The most consistent signal is methodological—making plans, costs, and failures more observable—not evidence of a newly established field-wide breakthrough. Attention data are too sparse here to call these papers the most popular or most-read.
+This batch's clearest shared signal is a move toward agents that improve through structured feedback: imagined video, corrected robot failures, paper-grounded audits, and metamorphic tests. Attention is strongest for DreamOne, ABForge, and Dropout Forcing, but the evidence is social and early; independent citation momentum was unavailable, and the empirical claims remain preprint results.
 
 ## Method and sources
 
-- **Window:** daily announcement batch covering 2026-12-30 19:00:00 UTC through 2026-12-31 19:00:00 UTC; announced 2027-01-01 01:00:00 UTC. This is today's batch, not a prior-batch fallback.
-- **Snapshot:** signals generated 2027-01-01 03:05:02 UTC.
-- **Corpus:** `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, `cs.MA`; signal collector reported 327 arXiv candidates.
-- **Inference:** ordered by the supplied candidate score, whose only positive component for these papers was cross-list breadth (weight 0.25 per cross-list). The pool had 0 candidates with external attention; candidate signal scores are therefore cross-list signals, not popularity estimates. Ties are ordered by relevance to the AI corpus and breadth of the reported evaluation. A zero attention score means no signal was found by this collection, not that a paper is unimportant.
-- **Source availability:** arXiv candidate collection, Hugging Face collection, and Hacker News collection reported `ok` (95 HF and 12 HN items); the selected arXiv abstract pages were checked individually. Semantic Scholar was unavailable in the supplied signals file because its request was rate-limited (HTTP 429), so citation counts and citation velocity are omitted. One unselected candidate, FD-ToolBench (`2612.50110`), did not resolve to an arXiv record when checked and was excluded. The arXiv abstract pages and HTML full text for the top three papers were used for paper claims and limitations.
-- **Primary pages:** [2612.49260](https://arxiv.org/abs/2612.49260), [2612.50218](https://arxiv.org/abs/2612.50218), [2612.50090](https://arxiv.org/abs/2612.50090), [2612.50057](https://arxiv.org/abs/2612.50057), [2612.49213](https://arxiv.org/abs/2612.49213), [2612.49257](https://arxiv.org/abs/2612.49257), [2612.50198](https://arxiv.org/abs/2612.50198), [2612.50113](https://arxiv.org/abs/2612.50113).
+- **Window:** daily, arXiv announcement batch published 2027-01-01. The batch covers submissions from 2026-12-30 19:00:00 UTC through 2026-12-31 19:00:00 UTC; announced 2027-01-01 01:00:00 UTC. Since the report date is Saturday, 2027-01-02, this uses the prior/latest available batch rather than an empty no-batch daily result.
+- **Snapshot:** 2027-01-02 03:06:22 UTC. Signal file generated 2027-01-02 03:05:02 UTC.
+- **Corpus:** `cs.AI`, `cs.LG`, `stat.ML`, `cs.CL`, `cs.CV`, `cs.RO`, `cs.NE`, and `cs.MA`. The supplied candidate pool contains 583 arXiv papers; 13 had external attention recorded.
+- **Inference:** started from the supplied deterministic signals file and ranked its candidates by the provided score, using available Hugging Face upvotes/comments, Hacker News points/comments, GitHub stars, and cross-list breadth. Scores use collector weights: HF upvotes 3.0, HN points 1.5, HN comments 1.0, citations 2.0, influential citations 1.0, code stars 0.5, cross-lists 0.25. Scores are used as relative evidence, not as official arXiv popularity or readership.
+- **Unavailable source:** Semantic Scholar was unavailable for this window, so no citation totals or citation velocity were used; this is missing evidence, not evidence of no citations. Hugging Face, Hacker News, arXiv listings, and arXiv lookups were marked available in the signals file.
+- **Verification:** each selected paper's arXiv abstract page was checked for title, authors, version, submission timestamp, categories, and abstract. The full arXiv HTML text was also checked for the top three papers. Authors' performance statements above are attributed as reported, not treated as established results.
+- **Links:** arXiv abstract pages are linked in each paper heading; attention links: [Hugging Face papers](https://huggingface.co/papers/2612.51192), [Hacker News item for Tikhonov Adapters](https://news.ycombinator.com/item?id=51144473), [Hacker News item for GraphMeta](https://news.ycombinator.com/item?id=51147458).

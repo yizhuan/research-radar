@@ -1,132 +1,122 @@
-# arXiv Physics — 1 January 2027: 9 notable recent papers
+# arXiv physics — 1 January 2027 announcement batch
 
-The clearest pattern in this batch is quantum many-body physics meeting information theory, integrability, and new computational or experimental probes. In this short tour: boundary memory and quantum divergences, then gauge pumping, electron flow, and lattice calculations. This is an inferred ordering, not an official arXiv trending chart: no candidate in the signal file had a recorded Hugging Face/Hacker News attention hit, and citation evidence is limited for such recent papers; cross-listing is a topical-spread signal, not proof of popularity or importance.
+Eight notable papers from the latest batch, with a strong thread in theoretical frameworks and frustrated quantum magnets; the short agenda is new constructions in conformal field theory, causal quantum dynamics, and the role of disorder in magnetic spectra. This ordering is inferred from corroborated attention signals because arXiv publishes no official trending chart; recent papers have little citation history, so the signal base is limited.
 
 ## Top papers (ranked)
 
-### 1. [Characterization of additive quantum Rényi divergences](https://arxiv.org/abs/2612.50025)
-- **Abstract:** For faithful finite-dimensional quantum states, the paper characterizes additive, channel-monotone extensions of classical Rényi divergences and their extreme points.
-- **Authors:** Pratik Roy
-- **arXiv:** `2612.50025v1` (published 2026-12-31T07:59:52Z; categories: `quant-ph`, `cs.IT`, `hep-th`, `math-ph`, `math.FA`)
-- **Evidence for ranking:** Signal score 1.00, entirely from four cross-list categories (cross-list component 1.00); first in this score tier by submission recency. No direct attention hit was recorded for the candidate.
-- **Claimed result:** The author proves a unique probability-mixture representation of the divergences at positive finite orders other than one, characterizes the extreme extensions via complex interpolation, and gives a finite-order criterion for identifying faithful binary quantum experiments up to mutual simulation (arXiv abstract and introduction/main-results text).
-- **Evidence type:** theoretical; mathematical characterization for finite-dimensional quantum experiments.
-- **Caveat:** The stated setting is faithful states in finite dimensions; the results do not by themselves cover non-faithful or infinite-dimensional states.
+### 1. [The Landscape of Rational Conformal Field Theories II: Constructing VOAs](https://arxiv.org/abs/2612.49655)
+- **Abstract:** The authors assess 596 candidate unitary rational vertex operator algebras for central charge 1–8 and ranks 2–12, exclude ten, construct 468 without extra hypotheses, and realize many remaining candidates conditionally.
+- **Authors:** Yu-Ping Wang, Yu-tin Huang, Sungjay Lee
+- **arXiv:** `2612.49655v1` (published 2026-12-31T03:05:03Z; categories: `hep-th`)
+- **Evidence for ranking:** Signals file score 2.079, comprising 1 Semantic Scholar citation and 1 influential citation (current counts); no HF-upvote or HN-point component is recorded for this entry. The unusually high score among the new submissions is therefore citation-based, not a measure of readership.
+- **Claimed result:** The authors establish 468 realizations without additional hypotheses and give conditional constructions for many of the remaining viable candidates, including twelve they classify as exotic.
+- **Evidence type:** theoretical; constructive classification and proofs using modular data, vertex operator algebras, and explicit algebraic constructions.
+- **Caveat:** 118 constructions depend on assumptions, notably completeness of the Anyon Atlas and rationality/identification hypotheses; the authors also rely on recent unrefereed results for some module unitarity arguments.
 - **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Quantum information; Computational & data methods
+- **Themes:** Particle, nuclear & high-energy physics
 
-### 2. [Conserved boundary charges for integrable boundary defects](https://arxiv.org/abs/2612.49188)
-- **Abstract:** The authors construct quasi-local conserved edge charges for integrable defects in an open spin-1/2 XXZ chain and connect them to persistent boundary memory.
-- **Authors:** Abay Zhakenov, Pradip Kattel, Yicheng Tang, Natan Andrei
-- **arXiv:** `2612.49188v1` (published 2026-12-30T19:00:02Z; categories: `cond-mat.str-el`, `cond-mat.stat-mech`, `math-ph`, `nlin.SI`, `quant-ph`)
-- **Evidence for ranking:** Signal score 1.00, entirely from four cross-list categories (cross-list component 1.00); among the tied 30 December submissions, its arXiv ID precedes the other selected tie. No direct attention hit was recorded for the candidate.
-- **Claimed result:** For a boundary impurity and a boundary field, the authors derive a bond-dimension-16 matrix-product projector whose weight decays exponentially into the chain, and derive Mazur bounds for persistent infinite-temperature edge autocorrelation (arXiv abstract; full text, Introduction and numerical discussion).
-- **Evidence type:** theoretical and computational; transfer-matrix construction with tensor-network time-evolution illustrations for finite chains.
-- **Caveat:** The construction concerns integrable XXZ chains; numerical illustrations use finite systems and finite evolution times, so they do not establish robustness to generic integrability-breaking perturbations.
+### 2. [Magnus Weights from Observable Causality](https://arxiv.org/abs/2612.49888)
+- **Abstract:** The authors use causal zero-responses of observables to fix graph-by-graph Magnus-expansion weights and derive rules for retarded-line structure in products of observables.
+- **Authors:** Li Guo, Sungsoo Kim
+- **arXiv:** `2612.49888v1` (published 2026-12-31T06:26:53Z; categories: `hep-th`)
+- **Evidence for ranking:** Signals file score 2.079, comprising 1 Semantic Scholar citation and 1 influential citation (current counts); no HF-upvote or HN-point component is recorded. It ties the highest retained score, alongside the CFT construction above.
+- **Claimed result:** The authors prove that causal vanishing conditions uniquely determine the Magnus weights at every loop order and test the rules on oscillator correlators through a six-point out-of-time-order amplitude.
+- **Evidence type:** theoretical; graph/Hopf-algebra and perturbative quantum-field-theory analysis, with worked correlator and amplitude examples.
+- **Caveat:** The abstract's all-order statement is a formal theoretical result; the explicit checks are examples, not experimental tests, and the setup is organized around the paper's graph and timefold framework.
 - **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Condensed matter & materials; Quantum information; Computational & data methods
+- **Themes:** Particle, nuclear & high-energy physics
 
-### 3. [Integrable Spin-Chain Models for General Riemann Surfaces: The Case of Cotangent Lie Algebras](https://arxiv.org/abs/2612.49190)
-- **Abstract:** The authors construct classical dynamical r-matrices and associated integrable spin-chain structures on arbitrary-genus compact Riemann surfaces using cotangent Lie algebras.
-- **Authors:** Raschid Abedin, Seyed Faroogh Moosavian, Wenjun Niu
-- **arXiv:** `2612.49190v1` (published 2026-12-30T19:00:02Z; categories: `hep-th`, `math-ph`, `math.AG`, `math.QA`, `math.RT`)
-- **Evidence for ranking:** Signal score 1.00, entirely from four cross-list categories (cross-list component 1.00); tied with the preceding entry and ordered by arXiv ID. The signal is cross-list spread, not a measured readership signal.
-- **Claimed result:** The authors derive generalized classical dynamical Yang–Baxter equations from Dolbeault kernels on families of holomorphic bundles and give a four-dimensional holomorphic-topological BF-theory construction of the corresponding line-defect crossings (arXiv abstract and full-text introduction).
-- **Evidence type:** theoretical; mathematical constructions and formal quantization in integrable systems and gauge theory.
-- **Caveat:** The construction uses a regularly stable bundle locus and a fixed classical bundle background for crossings; the quantum R-matrix is discussed rather than established as a general result.
+### 3. [Disorder-Induced Magnetization Plateaus in a Triangular Bilayer Quantum Magnet](https://arxiv.org/abs/2612.49207)
+- **Abstract:** Measurements and iPEPS simulations on K2Co2(SeO3)3 show fractional magnetization plateaus, with the authors attributing the one-half and five-sixths plateaus to disorder in inter-dimer exchange.
+- **Authors:** Tong Chen, Yi Xu, Juraj Hasik, Bin Gao, Chien-Lung Huang, et al.
+- **arXiv:** `2612.49207v1` (published 2026-12-30T19:02:47Z; categories: `cond-mat.str-el`, `cond-mat.dis-nn`, `cond-mat.stat-mech`)
+- **Evidence for ranking:** Signals file score 1.886: 1 Semantic Scholar citation (current count) plus 2 cross-listings. This is a higher cross-subfield score than the one-citation, single-cross-list candidates below.
+- **Claimed result:** The authors report plateaus near 1/3, 1/2, 2/3, and 5/6 of saturation and use magnetic-excitation comparisons with iPEPS to infer an intermediate-coupling effective spin Hamiltonian.
+- **Evidence type:** experimental and computational; magnetization, neutron scattering, and infinite projected entangled-pair-state (iPEPS) simulations.
+- **Caveat:** The proposed disorder mechanism for the half and five-sixths plateaus is a material-specific interpretation supported by the model; the abstract gives no numerical uncertainty for these assignments.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Condensed matter & materials
+
+### 4. [Revised crystal structure, disordered spin dynamics, and dichotomous magnetic excitations in a field-induced intermediate state of the honeycomb Kitaev magnet Na$_2$Co$_2$TeO$_6$](https://arxiv.org/abs/2612.49970)
+- **Abstract:** Neutron diffraction, muon-spin measurements, and inelastic neutron scattering revise the Na ordering and report a field-induced quantum-disordered phase with low-energy magnons coexisting with higher-energy spinon-like excitations.
+- **Authors:** Suheon Lee, Poonam Yadav, Raju Kalaivanan, Xianghan Xu, Kapil Kumar, et al.
+- **arXiv:** `2612.49970v1` (published 2026-12-31T07:23:12Z; categories: `cond-mat.str-el`, `cond-mat.mtrl-sci`)
+- **Evidence for ranking:** Signals file score 1.636: 1 Semantic Scholar citation (current count) plus 1 cross-listing. No HF-upvote or HN-point component is recorded.
+- **Claimed result:** The authors report a muon-spin signature of a transition near 5.7 T and, at 8.55 T, dichotomous excitations they interpret as magnons coexisting with spinons in a spin-liquid-like intermediate state.
+- **Evidence type:** experimental; single-crystal neutron diffraction, transverse-field muon spin rotation/relaxation, and inelastic neutron scattering.
+- **Caveat:** “Spin-liquid-like” is the authors’ interpretation of the field-induced phase, not an unambiguous identification of a spin liquid; the reported conclusions apply to the measured field orientations and conditions.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Condensed matter & materials
+
+### 5. [Disentangling Disorder and Quantum Fluctuations in a Triangular Bilayer Antiferromagnet](https://arxiv.org/abs/2612.49193)
+- **Abstract:** In K2Ni2(SeO3)3, neutron spectra show a broad continuum and sharp modes; the authors model how positional Se disorder reshapes spectral weight while quantum fluctuations renormalize modes and generate continuum weight.
+- **Authors:** Bhushan Thipe, Yi Xu, Joseph A. Paddison, David Dahlbom, Barry Winn, et al.
+- **arXiv:** `2612.49193v1` (published 2026-12-30T19:00:03Z; categories: `cond-mat.str-el`, `cond-mat.mtrl-sci`)
+- **Evidence for ranking:** Signals file score 1.636: 1 Semantic Scholar citation (current count) plus 1 cross-listing. No HF-upvote or HN-point component is recorded.
+- **Claimed result:** The authors’ spin-wave analysis assigns much of the one-magnon-band redistribution to exchange disorder and the continuum above it to quantum fluctuations, while finding the effects remain intertwined.
+- **Evidence type:** experimental and computational; inelastic neutron scattering, crystal-structure-informed modeling, and spin-wave calculations.
+- **Caveat:** Disorder and quantum fluctuations are not fully separable in the spectra: the paper itself reports that exchange disorder smears two-magnon van Hove features, making interpretation model-dependent.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Condensed matter & materials
+
+### 6. [Dissociative recombination and excitation of H$_2^+$ and its isotopologues by multichannel quantum-defect theory](https://arxiv.org/abs/2612.50410)
+- **Abstract:** A multichannel quantum-defect calculation supplies level-resolved dissociative-recombination and excitation cross sections and rates for six hydrogen molecular ions as input to collisional-radiative plasma models.
+- **Authors:** Seiki Saito
+- **arXiv:** `2612.50410v1` (published 2026-12-31T12:52:10Z; categories: `physics.atom-ph`, `physics.plasm-ph`)
+- **Evidence for ranking:** Signals file score 1.636: 1 Semantic Scholar citation (current count) plus 1 cross-listing. The ancillary tables and uncertainty components are noted in the arXiv comment; no HF-upvote or HN-point component is recorded.
+- **Claimed result:** The author provides modeled rates for H2+, HD+, HT+, D2+, DT+, and T2+ using two-step MQDT with R-matrix input, while explicitly finding that the absolute recombination of vibrationally excited ions remains unvalidated.
+- **Evidence type:** theoretical and computational; MQDT/R-matrix calculations compared with storage-ring and older beam measurements, with level-resolved ancillary data.
+- **Caveat:** For hot H2+, available reference rates differ by factors of 2.8–2.9 at electron temperatures 0.3–1 eV; the author also neglects low-energy rotational-changing collisions for heteronuclear ions.
+- **Announcement type:** new submission, 2027-01-01 announcement batch
+- **Themes:** Atomic, molecular & optical physics; Plasma & fluid physics
+
+### 7. [Infrared Structure of Soft-Photon Decoherence in Fermion Scattering](https://arxiv.org/abs/2612.49187)
+- **Abstract:** A one-loop analysis finds how unresolved soft photons reduce helicity coherence in charged-neutral fermion scattering, with the leading soft double logarithm canceling in the normalized density matrix.
+- **Authors:** Ian Low, Sokratis Trifinopoulos, Zhewei Yin
+- **arXiv:** `2612.49187v1` (published 2026-12-30T19:00:02Z; categories: `hep-ph`, `quant-ph`)
+- **Evidence for ranking:** Signals file score 1.636: 1 Semantic Scholar citation (current count) plus 1 cross-listing between high-energy and quantum physics. No HF-upvote or HN-point component is recorded.
+- **Claimed result:** The authors derive a leading loss of coherence proportional to (ΔE/Ec)^2, with a single collinear logarithm only for charged-fermion helicity mismatch; a nonzero mass regulates that logarithm but permits helicity-flip effects.
+- **Evidence type:** theoretical; one-loop perturbative calculation at fixed hard momenta for a vector-vector contact interaction.
+- **Caveat:** The massless result is not collinear safe, and the conclusions are derived at one loop for a specified interaction and kinematic setup.
 - **Announcement type:** new submission, 2027-01-01 announcement batch
 - **Themes:** Particle, nuclear & high-energy physics; Quantum information
 
-### 4. [Jet modification in a (3+1)-dimensional medium using the JETSCAPE framework](https://arxiv.org/abs/2612.49841)
-- **Abstract:** The JETSCAPE study uses event-by-event 3+1D hydrodynamics and a multistage jet model to compare jet and hadron observables with LHC heavy-ion data.
-- **Authors:** Y. Tachibana, R. Datta, A. Majumder, S. A. Bass, M. Chartier, et al. (JETSCAPE Collaboration)
-- **arXiv:** `2612.49841v1` (published 2026-12-31T05:47:21Z; categories: `hep-ph`, `hep-ex`, `nucl-ex`, `nucl-th`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-list categories (cross-list component 0.75); the newest submission in this score tier. No direct attention hit was recorded for the candidate.
-- **Claimed result:** The collaboration reports that r-MATTER+r-LBT with hadronic-phase energy loss simultaneously describes jet and charged-hadron suppression in 5.02 TeV Pb+Pb and measured charged-hadron suppression in 5.36 TeV O+O collisions (arXiv abstract).
-- **Evidence type:** computational; event-by-event hydrodynamic and multistage jet simulations compared with LHC observables.
-- **Caveat:** The agreement depends on the medium and energy-loss model, including a temperature-dependent hadronic-phase parametrization; the authors report elliptic anisotropies as described only within current uncertainties.
+### 8. [Proof of the Belinski-Khalatnikov-Lifshitz conjecture](https://arxiv.org/abs/2612.51146)
+- **Abstract:** The authors prove a probabilistic form of BKL behavior for vacuum Einstein initial data, showing that positive-probability sets of observers encounter finite-proper-time singularities with the predicted sequence of Kasner epochs and Bianchi II transitions.
+- **Authors:** Bruno Le Floch, Philippe G. LeFloch
+- **arXiv:** `2612.51146v1` (published 2026-12-31T18:50:38Z; categories: `gr-qc`, `math.AP`)
+- **Evidence for ranking:** Signals file score 1.636: 1 Semantic Scholar citation (current count) plus 1 cross-listing. This score is a modest corroborating signal, not a measure of how widely the result has been read.
+- **Claimed result:** The authors establish the stated BKL asymptotics with positive probability under a constructed measure on Gevrey-regular vacuum initial data; they prove infinitely many gravitational bounces in spatial dimensions 3–9, with dimension-dependent qualifications.
+- **Evidence type:** theoretical; mathematical analysis of vacuum Einstein evolution, Gevrey estimates, and cosmological-billiard dynamics.
+- **Caveat:** The theorem is a probabilistic statement for the paper’s constructed initial-data measure and observer sets, not a claim that every solution or observer has this behavior; the result spans a 677-page preprint.
 - **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Particle, nuclear & high-energy physics; Computational & data methods
-
-### 5. [Dual-branch Neural Quantum States](https://arxiv.org/abs/2612.49803)
-- **Abstract:** DuoNQS combines symmetry-preserving neural quantum states with autoregressive sampling and is applied to a frustrated square-lattice Heisenberg model.
-- **Authors:** Wenli Duan, Lu Zhong, Lei Wang, Pan Zhang, Ying Tang
-- **arXiv:** `2612.49803v1` (published 2026-12-31T05:07:16Z; categories: `cond-mat.str-el`, `cond-mat.dis-nn`, `cs.LG`, `quant-ph`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-list categories (cross-list component 0.75); second-newest in the 0.75 tier. The candidate has no direct attention hit in the signal file.
-- **Claimed result:** The authors report simulations of 20×20 sites on one GPU, at least 14.77× faster per variational step than their best baseline, and finite-size scaling consistent with a gapless quantum spin liquid at J₂/J₁=0.5 (arXiv abstract).
-- **Evidence type:** computational; neural quantum state calculations and finite-size scaling for the spin-1/2 square-lattice J₁-J₂ Heisenberg model.
-- **Caveat:** The phase interpretation rests on finite-size scaling at a specific coupling ratio; the abstract does not establish the thermodynamic phase independently of the method or model.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Condensed matter & materials; Computational & data methods; Quantum information
-
-### 6. [Quantum Magic and Multipartite Entanglement in Cosmology: From Gluons and Gravitons to Qubits](https://arxiv.org/abs/2612.49184)
-- **Abstract:** The authors map tree-level three-gluon and three-graviton de Sitter wavefunctions to three-qubit states and analyze their magic and tripartite entanglement across momentum configurations.
-- **Authors:** Jinwei Chu, Savan Kharel
-- **arXiv:** `2612.49184v1` (published 2026-12-30T19:00:01Z; categories: `hep-th`, `gr-qc`, `hep-ph`, `quant-ph`)
-- **Evidence for ranking:** Signal score 0.75, entirely from three cross-list categories (cross-list component 0.75); third-newest in the 0.75 tier. No direct attention hit was recorded for the candidate.
-- **Claimed result:** The authors derive closed-form order-two diagnostics and show that the tripartite entropy distinguishes product, GHZ-equivalent, and W-equivalent states in cases with equal magic (arXiv abstract).
-- **Evidence type:** theoretical; tree-level de Sitter wavefunction amplitudes for Yang–Mills theory and Einstein gravity, with a Weyl-cubed interaction.
-- **Caveat:** These are analytic properties of idealized tree-level states, not an observational measurement of primordial particles or cosmological correlations.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Cosmology & gravitation; Particle, nuclear & high-energy physics; Quantum information
-
-### 7. [Fractional and Integer Thouless Pumping in $\mathbb{Z}_N$ Lattice Gauge Theories on a Quantum Computer](https://arxiv.org/abs/2612.50217)
-- **Abstract:** The authors study integer and fractional pumping of confined gauge-neutral composites in Zₙ lattice gauge theories, including a Z₂ implementation on a quantum processor.
-- **Authors:** Alexander Roth, Maciej Lewenstein, Luca Barbiero
-- **arXiv:** `2612.50217v1` (published 2026-12-31T10:44:53Z; categories: `quant-ph`, `cond-mat.quant-gas`, `cond-mat.str-el`)
-- **Evidence for ranking:** Signal score 0.50, entirely from two cross-list categories (cross-list component 0.50); newest of the selected papers in the 0.50 tier. No direct attention hit was recorded for the candidate.
-- **Claimed result:** The authors report integer and fractional meson pumping on IBM's `ibm_kingston` processor, with transferred fermion numbers 1.98±0.01 (statistical) and 0.99±0.01 after extrapolation to zero gate errors; exact diagonalization and tensor-network simulations extend the filling rules to Z₃ and Z₄ chains (arXiv abstract).
-- **Evidence type:** experimental and computational; quantum-processor measurements, exact diagonalization, and tensor-network simulations.
-- **Caveat:** The fractional-pump value is extrapolated to zero gate errors, and the abstract gives statistical uncertainty but no systematic-error budget for the extrapolation.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Quantum information; Condensed matter & materials; Particle, nuclear & high-energy physics
-
-### 8. [Lattice corrections and the determination of critical couplings in two- and three-dimensional $\phi^4$ theories](https://arxiv.org/abs/2612.50183)
-- **Abstract:** The paper combines Symanzik effective theory and new lattice measurements to reassess critical couplings in two- and three-dimensional phi-four theories.
-- **Authors:** Takuya Okuda
-- **arXiv:** `2612.50183v1` (published 2026-12-31T10:18:25Z; categories: `hep-lat`, `cond-mat.stat-mech`, `hep-th`)
-- **Evidence for ranking:** Signal score 0.50, entirely from two cross-list categories (cross-list component 0.50); second-newest of the selected papers in the 0.50 tier. The arXiv record also lists code and data as ancillary files, a reproducibility signal rather than an attention measure.
-- **Claimed result:** The author reports that calculated lattice corrections reconcile competing three-dimensional estimates and substantially reduce a two-dimensional discrepancy with a tensor-network estimate; lattice estimates are consistent with ten-loop continuum resummations (arXiv abstract).
-- **Evidence type:** computational and theoretical; new lattice measurements, Symanzik corrections, and comparisons with perturbative resummation and tensor-network results.
-- **Caveat:** The revised estimates depend on correction terms and extrapolation fits; the two-dimensional discrepancy is reduced, not claimed to be fully resolved.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Particle, nuclear & high-energy physics; Condensed matter & materials; Computational & data methods
-
-### 9. [Direct observation of nonlinear hydrodynamic electron flow in graphene](https://arxiv.org/abs/2612.50093)
-- **Abstract:** Using a scanning single-spin magnetometer, the authors image non-reciprocal electron flow through a graphene constriction at room temperature and argue that it reveals nonlinear hydrodynamic transport.
-- **Authors:** Chaoxin Ding, Jorge Estrada-Álvarez, Maya Klang, Debang Shi, Sofie Kölling, et al.
-- **arXiv:** `2612.50093v1` (published 2026-12-31T09:04:50Z; categories: `cond-mat.mes-hall`, `cond-mat.str-el`, `physics.flu-dyn`)
-- **Evidence for ranking:** Signal score 0.50, entirely from two cross-list categories (cross-list component 0.50); third-newest of the selected papers in the 0.50 tier. No direct attention hit was recorded for the candidate.
-- **Claimed result:** The authors report carrier-sign-dependent non-reciprocal flow and a transverse deflection that they say requires a Hall-convection term beyond classical hydrodynamics (arXiv abstract).
-- **Evidence type:** experimental; local magnetic imaging of transport in a graphene constriction.
-- **Caveat:** The arXiv abstract supplies no uncertainty budget; the claims are based on a particular graphene device and the interpretation of its magnetotransport images.
-- **Announcement type:** new submission, 2027-01-01 announcement batch
-- **Themes:** Condensed matter & materials; Plasma & fluid physics; Instrumentation & detectors
+- **Themes:** Cosmology & gravitation
 
 ## Trending Research Themes
 
-- **Quantum many-body systems through information-theoretic observables:** boundary charges quantify persistent edge memory in an XXZ chain (Zhakenov et al.); additive quantum Rényi divergences characterize distinguishability under channels (Roy); and DuoNQS uses symmetry-preserving sampling to study a frustrated magnet (Duan et al.). These are separate theoretical/computational directions, not independent confirmations of one result.
-- **Integrability connects distinct geometries and subfields:** the boundary-defect charges (Zhakenov et al.) and arbitrary-Riemann-surface spin chains (Abedin et al.) extend transfer-matrix and Yang–Baxter tools in different settings; the former targets condensed-matter dynamics, the latter mathematical/high-energy theory.
-- **Quantum simulation and transport as probes of emergent phenomena:** the gauge-theory pump is measured on IBM's `ibm_kingston` processor (Roth et al.), while scanning spin-magnetometry images nonlinear flow in graphene (Ding et al.). These are distinct systems and instruments, not replications of each other.
-- **Model-to-data computation remains prominent:** JETSCAPE compares multistage energy-loss calculations with Pb+Pb and O+O observables (Tachibana et al.); Okuda's lattice study combines new measurements, Symanzik corrections, and code/data release to compare critical-coupling estimates. They use different datasets and methods.
+- **Disorder is a mechanism, not just a nuisance, in frustrated magnets.** Three distinct materials use neutron data to separate exchange disorder from collective quantum behavior: the K2Co2(SeO3)3 plateaus (Chen et al.), the broad continuum in K2Ni2(SeO3)3 (Thipe et al.), and field-dependent excitations in Na2Co2TeO6 (Lee et al.). These are separate systems and experiments, not independent confirmations of one material’s result.
+- **Quantum magnetism is increasingly resolved through combined probes and computation.** Magnetization, neutron scattering, muon spin rotation/relaxation, iPEPS, and spin-wave modeling link bulk phase diagrams to excitation spectra across the three magnet papers above.
+- **Causality and algebraic structure organize high-energy theory.** Guo and Kim use observable causality to constrain the Magnus expansion; Wang, Huang, and Lee construct the chiral algebras underlying candidate rational conformal field theories. These are separate mathematical programs, but both turn consistency constraints into constructive results.
+- **Quantum information concepts cross into particle and plasma physics.** Low, Trifinopoulos, and Yin treat soft-radiation decoherence as a density-matrix problem, while Saito supplies molecular-ion reaction rates needed in edge-plasma modeling. These are isolated cross-field signals in this batch rather than evidence of a single coordinated trend.
 
 ## Open Problems and Research Directions
 
-- **Author-stated model boundary:** Zhakenov et al. construct charges for integrable XXZ defects. A useful follow-up would test how finite-size edge memory and localization length change under controlled integrability-breaking terms; this is a proposed extension, not a result of the paper.
-- **Author-stated domain:** Roy's characterization is for faithful finite-dimensional states. Extending it to non-faithful states or infinite-dimensional systems would test which representation and identifiability results survive those limits.
-- **Author-stated error treatment:** Roth et al. report a zero-gate-error extrapolation for the fractional pump and statistical errors. Repeating the pump across system sizes and with an explicit systematic-error budget could test the extrapolation and the predicted degeneracy signature.
-- **Synthesis from finite-size evidence:** DuoNQS interprets finite-size scaling at J₂/J₁=0.5 as a gapless spin liquid. Larger-size calculations and independent observables or methods could probe whether the inferred phase persists in the thermodynamic limit.
-- **Synthesis from the imaging result:** Ding et al. identify a transverse response outside classical hydrodynamics and propose Hall convection. Measurements across device geometries, carrier densities, and temperatures could distinguish this interpretation from device-specific or alternative transport effects.
-- **Author-stated residual discrepancy:** Okuda substantially reduces, but does not claim to eliminate, the two-dimensional critical-coupling discrepancy. Independent fits with varied lattice actions and correction terms could test the remaining extrapolation dependence.
+- **Author-stated — CFT classification remains conditional:** the 118 constructions that require additional assumptions leave unresolved whether the needed completeness and rationality hypotheses hold in general (Wang et al.). A natural next step is to prove those hypotheses or independently construct and test the remaining VOAs.
+- **Author-stated — disorder and quantum fluctuations remain entangled in spectra:** exchange disorder blurs two-magnon features in K2Ni2(SeO3)3 (Thipe et al.). Further measurements across temperature, field, and momentum, paired with disorder-aware calculations, could test which spectral features are robust; this would complement, not independently confirm, the different compounds in Chen et al. and Lee et al.
+- **Author-stated — molecular-ion rates need better validation:** Saito reports large disagreement for vibrationally hot H2+ and up to factor-2.4 sensitivity for individual low vibrational levels. More level-resolved storage-ring measurements, especially for excited ions and heteronuclear isotopologues, could constrain the rates used in fusion-edge models.
+- **Synthesis — test generality of the field-induced Kitaev-like regime:** Lee et al. observe coexisting low- and high-energy modes at a specific field and orientation. Mapping the excitation spectrum over field, angle, and temperature, with independent structural refinement, could distinguish a robust spin-liquid-like regime from other partially polarized phases.
+- **Synthesis — connect perturbative decoherence results to measurable observables:** Low et al. identify energy-resolution, collinear, and mass dependencies at one loop. Extending the calculation beyond the contact interaction and connecting it to infrared-safe collider observables would test how much of the derived helicity decoherence survives realistic measurement definitions.
 
 ## Takeaway
 
-The batch pairs rigorous constructions in quantum information and integrability with practical computational and device-based probes of many-body physics. The strongest signals available here indicate cross-list breadth, not actual readership momentum, so the list is best read as a transparent set of notable recent papers rather than a defensible popularity chart.
+The clearest scientific cluster in this batch is the effort to disentangle disorder from intrinsic quantum dynamics in frustrated magnets, supported by complementary neutron, muon, and modeling approaches. The strongest nominal attention scores belong to two theory papers, but the daily evidence remains sparse and citation totals are cumulative rather than gains from this announcement window.
 
 ## Method and sources
 
-- **Window:** daily arXiv announcement batch covering 2026-12-30 19:00:00 UTC through 2026-12-31 19:00:00 UTC; announced 2027-01-01T01:00:00Z. This is the 1 January batch, not a prior batch.
-- **Snapshot:** signal file generated 2027-01-01T03:14:13Z.
-- **Scope:** signal collector reports 295 arXiv announcements across `physics.*`, `astro-ph.*`, `cond-mat.*`, `gr-qc`, `hep-ex`, `hep-lat`, `hep-ph`, `hep-th`, `nucl-ex`, `nucl-th`, and `quant-ph`; its candidate set contains 150 papers. The nine selected arXiv records and abstracts were checked against their primary arXiv pages; full arXiv HTML was also inspected for the first three entries.
-- **Inference:** ranking follows the supplied deterministic scores: four cross-list categories = 1.00; three = 0.75; two = 0.50. Within equal scores, newer submission timestamps break ties, then arXiv ID. The scores for the selected entries have no other positive components. The collector reports zero candidates with external-attention hits (`with_attention: 0`); this is not evidence of unimportance. Hugging Face and Hacker News collectors were available, but no selected candidate had an attention hit. Semantic Scholar citation and influential-citation data were unavailable, so no citation-based ranking was possible.
-- **Sources:** supplied signal file `/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2027-01-01.signals.json`; primary arXiv abstract/full-text records linked above. The signal file lists arXiv (295), Hugging Face (95), Hacker News (12), and arXiv lookup (107) as available; Semantic Scholar was unavailable during collection. No independent coverage was used as a popularity claim.
+- **Window:** daily arXiv announcement batch for 2027-01-01; underlying submission/revision interval 2026-12-30 19:00:00Z through 2026-12-31 19:00:00Z. The current date is 2027-01-02 and no newer batch was present in the supplied signals file, so this report uses the prior batch.
+- **Snapshot:** 2027-01-02T03:15:07Z (arXiv API metadata verification; signals file generated 2027-01-02T03:14:28Z).
+- **Coverage:** The supplied collector checked the physics group and the configured archives `physics.*`, `astro-ph.*`, `cond-mat.*`, `gr-qc`, `hep-ex`, `hep-lat`, `hep-ph`, `hep-th`, `nucl-ex`, `nucl-th`, and `quant-ph`; its arXiv candidate pool contains 523 records, of which 19 had an external attention signal. All recorded source statuses were `ok` (arXiv, Hugging Face, Hacker News, arXiv lookup, and Semantic Scholar).
+- **Inference:** Candidate scores and component values come from `/home/yizhuan/.research/physics/daily/arxiv-trending-physics-daily-2027-01-01.signals.json`; the ranking uses those scores first, then concrete scientific relevance to break ties. Selected entries have one current Semantic Scholar citation each; two have one influential citation. Citation totals are current counts, not changes during this window. No HF-upvote or HN-point component was recorded for the selected papers, and a score of zero elsewhere would not imply scientific unimportance.
+- **Curation note:** The highest-score candidate (2612.49889; score 2.773 from three Semantic Scholar citations) carries a 2024 journal reference and DOI. It was not treated as an arXiv-trending new result because those citations should not be read as attention gained by a paper first posted in this batch.
+- **Primary verification:** Each selected abstract and metadata record was checked against arXiv’s API/abstract record; the top three papers’ full-text HTML was inspected for context. `web_extract` was unavailable through the configured search-only backend, so direct arXiv API and HTML retrieval were used instead.
+- **Sources:** [arXiv API](https://export.arxiv.org/api/query); [arXiv abstracts](https://arxiv.org/); [Semantic Scholar Graph API](https://api.semanticscholar.org/graph/v1/); collector signals file cited above.

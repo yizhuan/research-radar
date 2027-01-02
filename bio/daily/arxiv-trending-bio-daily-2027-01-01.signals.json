@@ -20,27 +20,27 @@
     "cs.BI",
     "physics.med-ph"
   ],
-  "generated_at": "2027-01-01T03:08:09Z",
+  "generated_at": "2027-01-02T03:07:48Z",
   "sources": {
     "arxiv": {
       "status": "ok",
-      "count": 12
+      "count": 21
     },
     "huggingface": {
       "status": "ok",
-      "count": 95
+      "count": 114
     },
     "hacker_news": {
       "status": "ok",
-      "count": 12
+      "count": 20
     },
     "arxiv_lookup": {
       "status": "ok",
-      "count": 107
+      "count": 134
     },
     "semantic_scholar": {
-      "status": "error",
-      "error": "HTTPError: HTTP Error 400: Bad Request"
+      "status": "ok",
+      "count": 21
     }
   },
   "weights": {
@@ -52,9 +52,103 @@
     "code_stars": 0.5,
     "cross_lists": 0.25
   },
-  "pool_size": 12,
-  "with_attention": 0,
+  "pool_size": 21,
+  "with_attention": 3,
   "candidates": [
+    {
+      "arxiv_id": "2612.50521",
+      "version": "1",
+      "title": "Stiffness and sloppiness in simple information theoretic optimization problems",
+      "authors": [
+        "William Bialek",
+        "Stephanie E. Palmer"
+      ],
+      "published": "2026-12-31T13:56:48Z",
+      "updated": "2026-12-31T13:56:48Z",
+      "primary_category": "q-bio.NC",
+      "categories": [
+        "q-bio.NC",
+        "cond-mat.stat-mech",
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.50521",
+      "comment": "",
+      "abstract": "It is an old idea that the brain encodes sensory data to maximize information transmission with limited resources. Simple examples include matching the correlations of multidimensional signals or the probability distribution of a single variable to the corresponding structures in the limiting noise source. These optimization principles have been proposed as schematic theories for spatial receptive fields and color opponency in vision, and for the nonlinear input/output relations of neurons more generally. We use a combination of numerical and analytic methods to explore the landscape for simple versions of these optimization problems. Results illustrate three major possibilities: stiff problems where optimization constrains almost all parameters tightly, true zero modes that arise because of over-parameterization, and sloppy problems where the constraints along different dimensions vary enormously with a nearly scale invariant spectrum. These results provide a guide to thinking about the interplay of optimality and variability in real brains.",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 1,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.886,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.51191",
+      "version": "1",
+      "title": "Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport",
+      "authors": [
+        "Alexis Farman",
+        "Adriana T. Dawes",
+        "Benjamin J. Walker"
+      ],
+      "published": "2026-12-31T18:58:38Z",
+      "updated": "2026-12-31T18:58:38Z",
+      "primary_category": "q-bio.TO",
+      "categories": [
+        "q-bio.TO",
+        "math.DS"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.51191",
+      "comment": "",
+      "abstract": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport and is itself regulated by auxin. This second part of a two-part study considers the with-the-flux hypothesis, where each membrane recruits PIN proportionally to the outgoing auxin flux. Transport then reinforces itself into polarised channels, in which every cell places PIN on the membrane facing the direction of transport and almost none on the opposite membrane. Here, in Part 2, we combine direct lattice analysis with a systematic discrete-to-continuum reduction, complementing our analysis of the up-the-gradient hypothesis in Part 1. With-the-flux feedback creates an auxin threshold that separates weak, diffusive transport below it from self-sustained directed transport above it. Once polarity develops, transport can remain steady, form circulating pulses, or repeatedly reverse, depending on the conditions imposed at the boundaries of the domain. Our multiple-scales analysis identifies which parts of this behaviour admit a continuum description, which require independent PIN dynamics, and which retain essential cell-scale structur",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 1,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.636,
+      "score_components": {
+        "citations": 1.386,
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.50998",
+      "version": "1",
+      "title": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
+      "authors": [
+        "Alexis Farman",
+        "Adriana T. Dawes",
+        "Benjamin J. Walker"
+      ],
+      "published": "2026-12-31T17:52:08Z",
+      "updated": "2026-12-31T17:52:08Z",
+      "primary_category": "q-bio.QM",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.50998",
+      "comment": "",
+      "abstract": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport and is itself regulated by auxin. This first part of a two-part study considers the up-the-gradient hypothesis for PIN regulation, in which cells place more PIN towards neighbours with more auxin, so that auxin is pumped up its own gradient. Part 2 treats the with-the-flux hypothesis. Here in Part 1, for a minimal discrete auxin-PIN model, we combine direct lattice analysis with a systematic discrete-to-continuum reduction to follow pattern formation across cellular, tissue and temporal scales, from smooth onset to strongly localised spikes and their slow interaction. Near onset, a distinguished continuum equation captures weak pattern development and a subcritical bifurcation. As peaks sharpen to a few cells, this description loses its asymptotic ordering and the lattice determines the spike structure. We obtain a closed-form spike profile and a reduced interaction law governing slow coarsening. We also confirm that a quasi-steady-state approximation for the PIN dynamics preserves the leading-order structure of the pattern, and main",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 1,
+          "influential_citations": 0
+        }
+      },
+      "score": 1.386,
+      "score_components": {
+        "citations": 1.386
+      }
+    },
     {
       "arxiv_id": "2612.49638",
       "version": "1",
@@ -77,11 +171,81 @@
       "comment": "39 pages, 5 main figures, 8 supplementary figures, and 2 supplementary tables. Five supplementary movies are included as ancillary files",
       "abstract": "Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or combine both. In breast images, they fixate more often on regions with higher contrast and low-spatial-frequency content. Unknown is what gives rise to these strategies and whether they optimize accuracy given the interaction between target/background properties and human peripheral visual processing. We assess the causal influence of search strategy on 3D target localization accuracy by instructing human observers to drill or scan (verified with eye-tracking) while searching with different targets and backgrounds. For explanation, we compare human accuracy to image-computable foveated models constrained to drill or scan. Critically, we develop a 3D Foveated Ideal Searcher (3D-FIS) and analyze its emergent strategies. Two experiments show drilling outperforms scanning for large (mass-like) targets and low-contrast (fatty) backgrounds, in which the target is detectable in the periphery. Scan",
       "signals": {
-        "cross_lists": 4
+        "cross_lists": 4,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 1.0,
       "score_components": {
         "cross_lists": 1.0
+      }
+    },
+    {
+      "arxiv_id": "2612.50374",
+      "version": "1",
+      "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+      "authors": [
+        "Vishvendra S. Poonia"
+      ],
+      "published": "2026-12-31T12:31:44Z",
+      "updated": "2026-12-31T12:31:44Z",
+      "primary_category": "cond-mat.mes-hall",
+      "categories": [
+        "cond-mat.mes-hall",
+        "physics.bio-ph",
+        "q-bio.QM",
+        "quant-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.50374",
+      "comment": "24 pages, 8 figures (main manuscript)",
+      "abstract": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell. Optical indicators report voltage as a brightness, which also depends on expression, illumination, and bleaching. We propose a genetically encoded quantum voltage sensor that reports the membrane potential as a spin resonance frequency instead. The sensing element is the photoexcited triplet of a fluorescent protein, recently shown to work as an optically addressable spin qubit (Feder et al., Nature 645, 73, 2025). The transmembrane field shifts the zero-field splitting of this triplet through the Stark effect, and optically detected magnetic resonance reads the shift out. Exact diagonalization shows that the first-order response is odd under inversion of the molecular frame, so it vanishes for any ensemble without polar order, however well aligned. A sum-over-states estimate places the Stark coefficient between 0.03 and 0.5 MHz per V/um, consistent with a bound from the measured linewidth. A Poisson-Boltzmann calculation shows that a docked barrel admits several times more field than one-",
+      "signals": {
+        "cross_lists": 3,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.75,
+      "score_components": {
+        "cross_lists": 0.75
+      }
+    },
+    {
+      "arxiv_id": "2612.50557",
+      "version": "1",
+      "title": "Two-length Active Dumbbell diPole model for swimming bacteria in viscous and strongly confined fluids",
+      "authors": [
+        "François de Tournemire",
+        "Ruairí P. Phelan",
+        "Alexander Morozov",
+        "Kristian Thijssen",
+        "Gavin Melaugh",
+        "Tyler N. Shendruk"
+      ],
+      "published": "2026-12-31T14:15:34Z",
+      "updated": "2026-12-31T14:15:34Z",
+      "primary_category": "cond-mat.soft",
+      "categories": [
+        "cond-mat.soft",
+        "physics.bio-ph",
+        "q-bio.CB"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.50557",
+      "comment": "22 pages, 20 figures",
+      "abstract": "Bacterial swimming is a motility strategy that allows efficient dispersion of cells in bulk fluids and along immersed surfaces. Idealized models can fail to reproduce essential features since they neglect significant physical complications, such as differences between cell body and flagella interactions or confinement-induced dissipative effects due to nearby boundaries. We propose the Two-length Active Dumbbell diPole (TADPole) as a numerical model that coarse-grains each bacteria while retaining the essential complications of having one length scale associated with the cellular body and another length scale for the much longer flagella. Using a particle-based hydrodynamic solver, this model includes thermal noise, hydrodynamic interactions and the effects of strong confinement to the immediate vicinity of no-slip surfaces through a modification to the multi-particle collision dynamics algorithm to account for hydrodynamic screening through a wall-induced effective friction. We show that the TADPole model allows precise control of the size of the induced hydrodynamic flows on the surrounding fluid and the ability to place the hydrodynamic centre outside of the steric exclusion vol",
+      "signals": {
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.5,
+      "score_components": {
+        "cross_lists": 0.5
       }
     },
     {
@@ -105,7 +269,11 @@
       "comment": "9 pages, 5 figures, with supplementary material. This work has been submitted to the IEEE for possible publication",
       "abstract": "Verifying the location of the focus is critical for safe and effective transcranial focused ultrasound (tFUS), yet it still relies largely on MRI. We investigate whether the parametric array effect offers a simpler means. When the therapeutic beam is transmitted at two nearby frequencies near 1 MHz, nonlinear mixing generates a 100 kHz difference-frequency field whose 15 mm wavelength crosses the skull with tenfold less phase aberration and can be recorded outside the head. We develop the heterogeneous angular spectrum parametric array model (HASPA), which predicts both fields through the skull in minutes on a laptop, and its inverse (iHASPA), and evaluate them against nonlinear full-wave simulations through a micro-CT human skull model. The external field is detected (1.1 kPa, 33 dB below the primaries, for 2 MPa per tone in focus) and scales with the square of the transmitted pressure, confirming its nonlinear origin. HASPA reproduces the full-wave reference (external field correlation 0.98, focus within 1.5 mm). In HASPA, the external wavefront tilts in proportion to the lateral displacement of the focus (9.5 mrad/mm) while remaining nearly insensitive to focal depth. Using this",
       "signals": {
-        "cross_lists": 2
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.5,
       "score_components": {
@@ -140,7 +308,11 @@
       "comment": "project page: https://github.com/Zehong-Wang/CellExam",
       "abstract": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. We draw four takeaways. (1) The best LLMs exceed random selection in all five tasks, but a linear model is ahead of every LLM in 9 of the 13 subtasks. (2) The knowledge of an LLM is worth hundreds of labeled examples in cell annotation, cell-cell interaction, and identifying a perturbation from its response, but only about two in predicting which genes a perturbation changes. (3) LLMs answer mainly from the gene names, not from the expression va",
       "signals": {
-        "cross_lists": 2
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.5,
       "score_components": {
@@ -171,7 +343,11 @@
       "comment": "",
       "abstract": "Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences knowledge provided by lineage barcodes. Conversely, OT-based methods that exploit such knowledge are largely static, leaving principled continuous time reconstruction underexplored. To bridge this gap, we introduce Coupled OT Flow Matching (COT-FM), a framework that encodes partial correspondence knowledge through a shared deformation field to guide both transport couplings and continuous time dynamics. Theoretically, we develop a dynamic formulation of COT and establish its static-dynamic equivalence. Algorithmically, we derive an efficient, simulation-free flow matching method for learning dynamic COT flows. Experiments demonstrate that COT-FM effectively incorporates lineage knowledge into dynamics inference and generalizes to unseen clonal lineages.",
       "signals": {
-        "cross_lists": 2
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.5,
       "score_components": {
@@ -204,7 +380,11 @@
       "comment": "",
       "abstract": "Positron annihilation lifetime spectroscopy could complement PET imaging within the same acquisition by providing information on tissue oxygenation and molecular-scale structure relevant to cancer characterization, but is challenging on clinical scanners because counts are scarce and acquisition protocols are fixed. We approach the problem through continuous density estimation to avoid binning. Our statistical model captures both the physics of positron annihilation and the effects of hardware and post-processing in acquisition systems. This includes a correction for censoring, which otherwise shortens the longer lifescales. We formulate lifetime reconstruction as a likelihood estimation problem over the model's inverse Laplace transform (ILT) to leverage linearity and computational efficiency, while mitigating grid limitations by jointly pruning excess timescales with a sparsity prior. We validate the approach on simulated and clinical PET data, demonstrating the feasibility of recovering lifetime distributions across different anatomical regions in acquisitions with an unmodified standard-FOV commercial scanner. Code will be available at https://github.com/AleixBP/PASTIS and gene",
       "signals": {
-        "cross_lists": 2
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.5,
       "score_components": {
@@ -236,7 +416,11 @@
       "comment": "25 figures",
       "abstract": "The study of cellular nanodomains has emerged at the interface of live cell nanoscale measurements, signal processing, and biophysical modeling. Within confined cellular compartments, local ionic and molecular variations can initiate signaling. Local voltage dynamics play a central role in synaptic transmission, neuronal spike integration, mitochondrial energy production, and sensory transduction. The small dimensions of nanodomains limit experimental access, with trade-offs between spatial and temporal resolution and signal-to-noise ratio. Theoretical challenges arise from the coexistence of multiple ionic species and the nonlinear coupling between ionic concentrations and the electric field under geometric confinement. We review recent progress in local voltage measurements, signal denoising and reconstruction, diffusion and electrodiffusion, and biophysical modeling of ionic transport and voltage regulation. We examine nanopipette electrophysiology and voltage-sensitive fluorescent indicators, which provide access to local voltage time series with complementary spatial and temporal resolution. We then discuss computational approaches and asymptotic analysis based on the Poisson-",
       "signals": {
-        "cross_lists": 2
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.5,
       "score_components": {
@@ -263,11 +447,111 @@
       "comment": "",
       "abstract": "Molecular chaperones are proteins that bind to client proteins to stabilise them or modify their properties in order to facilitate their proper function. The mobility of the resulting complex depends on the relative sizes of the chaperone and its client protein, which can vary considerably across biological systems. Mean first-passage-time theory for chaperone-mediated protein delivery to target sites in cellular environments is developed by modelling the complex as a dimer consisting of two particles, a protein $P$ and a molecular chaperone $C$, connected by a harmonic spring. The effectiveness of chaperone-assisted transport is investigated as a function of (i) the size of the chaperone $C$, (ii)~the strength of the bond between $P$ and $C$, and (iii) the affinity of the chaperone $C$ for the target site. In one dimension, we find numerically that a chaperone with no affinity for the target slows delivery, and for sufficiently small chaperones the delivery time is maximised at an intermediate bond strength. Binding of the chaperone to the target accelerates delivery compared with a non-binding chaperone, with an optimal bond strength unless the chaperone is much larger than the p",
       "signals": {
-        "cross_lists": 2
+        "cross_lists": 2,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.5,
       "score_components": {
         "cross_lists": 0.5
+      }
+    },
+    {
+      "arxiv_id": "2612.51173",
+      "version": "1",
+      "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "authors": [
+        "Zibing Wang",
+        "Mojtaba Safari",
+        "Shansong Wang",
+        "Mingzhe Hu",
+        "Xiaofeng Yang"
+      ],
+      "published": "2026-12-31T18:55:33Z",
+      "updated": "2026-12-31T18:55:33Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph",
+        "cs.CV"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.51173",
+      "comment": "19 pages, 4 figures, 2 tables",
+      "abstract": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diffusion bridge for recovering full-count whole-body PET images: sampling starts from the low-count image itself, and the injected noise is scaled by the pixel-wise residual between the low-count and full-count images, a heuristic proxy for spatially varying degradation. Approach: ReSPET learns the conditional distribution of the full-count image given the low-count image, and sampling starts from the low-count image. We used whole-body $^{18}$F-FDG PET scans of 961 patients from the Ultra-low Dose PET (UDPET) challenge, acquired on two total-body scanners (Quadra and uExplorer). Low-count images (five levels, 1%-25% of full count) were generated from the same acquisition. We trained one 2D coronal model per count level, with patient-level splitting and 177 test patients. ReSPET was compared with U-Net, SwinIR, CycleGAN and the generalized Ornstein-Uhlenbeck bridge (GOUB) using patient-leve",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.50359",
+      "version": "1",
+      "title": "A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction",
+      "authors": [
+        "Hao Wu",
+        "Hongtai Jing",
+        "Tao Shen",
+        "Sheng Xu",
+        "Yu Cheng",
+        "Siqi Sun"
+      ],
+      "published": "2026-12-31T12:20:32Z",
+      "updated": "2026-12-31T12:20:32Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.50359",
+      "comment": "15 pages, 6 figures, 5 tables. Code available at https://github.com/ASIWU/SSR-LM",
+      "abstract": "Accurate prediction of RNA secondary structure is a fundamental yet challenging task in computational biology, crucial for deciphering RNA's functional capabilities. While recent deep learning methods show promise, they are often limited by their failure to explicitly integrate structural information during pre-training and by the scale of their models and datasets. Here, we introduce the Secondary Structure-Aware RNA Language Model (SSR-LM), a 650M-parameter language model pre-trained on 1.1 billion RNA sequences. Our Secondary Structure-Aware Span Masking (SSM) pre-training task explicitly integrates structural motifs into the model. To address the lack of a comprehensive benchmark for evaluating model performance on real structures, we construct a new, large-scale PDB-derived RNA secondary structure dataset, three times larger than existing ones. Comprehensive evaluation demonstrates that SSR-LM achieves state-of-the-art performance, attaining an F1 score of 0.754 on our new PDB benchmark and 0.635 on the CASP16 blind test set, showcasing its robust performance.",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
+      }
+    },
+    {
+      "arxiv_id": "2612.50318",
+      "version": "1",
+      "title": "Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions",
+      "authors": [
+        "Gennadi Glinsky"
+      ],
+      "published": "2026-12-31T11:57:44Z",
+      "updated": "2026-12-31T11:57:44Z",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "q-bio.MN"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.50318",
+      "comment": "35 pages; 11 tables",
+      "abstract": "Gene expression markers of adult brain regions were examined for region to region identity among 1122 HAP constituents. During the human embryo developmental sequence from 1 cell embryo through multilineage-marker-expressing cells, embryonic stem cells and neural stem cells, 72%, 90% and 95% of HAP constituents, respectively, were retained in the next embryonic development state. Transcriptomic identity profiles of hNSC and hESC shared 99% of HAP constituents. In an atlas of hNSC non-coding regulatory elements linked to down-stream target-genes, 85.2% expressed HAP constituents were identified, compared with 58.1% linked genes overall. Cerebral cortex-expressed HAP constituents showed high identity overlaps with individual six cortical lobes (95% identity in the cortex-referenced comparison), while overall identity patterns appear arranged in descending neuroanatomy-aligned order toward the caudal brain regions. Telencephalic nuclei occupied intermediate positions in this alignment with claustrum aligned more closely to cortical regions. These observations revealed a structured continuous anterior-posterior neuroaxis of HAP constituents molecular identity consisting of 2 brain hubs",
+      "signals": {
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0.25,
+      "score_components": {
+        "cross_lists": 0.25
       }
     },
     {
@@ -290,7 +574,11 @@
       "comment": "",
       "abstract": "Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar, an LLM-driven tool that synthesizes gene knowledge from publicly available literature for biomedical research. GeneScholar prioritizes gene-relevant articles and uses three instances of the same general-purpose LLM to extract, verify, and aggregate gene knowledge without task-specific fine-tuning. It produces coherent summaries in which each statement is linked to supporting sources, and these summaries can be embedded for diverse gene-related research tasks. Applied to 19,323 human genes, GeneScholar built a large-scale gene knowledge resource. Compared with expert-curated gene summaries from the authoritative databases NCBI Gene and UniProt, GeneScholar-generated summaries received highe",
       "signals": {
-        "cross_lists": 1
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.25,
       "score_components": {
@@ -318,12 +606,42 @@
       "comment": "29 pages, 4 figures, 2 tables; supplementary material with 3 tables and 3 figures included",
       "abstract": "Structural variants (SVs) are biologically important, yet their imputation from genotyping arrays remains less developed than that of single-nucleotide polymorphisms. Standard imputation tools are hidden Markov models that need the individual-level genotypes of the reference panel at every run. We formulate SV imputation as supervised learning from the surrounding short variants and implement it in SNP2SV. We trained one convolutional neural network (CNN) per chromosome and, as a simpler alternative, one LightGBM model per SV. Once trained, the models impute a new cohort without access to the reference panel. We compared both with Beagle 5.4, Minimac4 4.1.6, STICI 1.1 and a best-tag-SNP baseline by cross-validation on an 888-sample multi-ancestry long-read SV panel. For common SVs (minor allele frequency of 5% or more), both trained models were more accurate than Beagle 5.4 and Minimac4 4.1.6. Per-SV LightGBM with hyperparameter tuning had the highest mean r^2 (0.612 and 0.617 on chromosomes 1 and 2), followed by the CNN (0.600 and 0.603), compared with 0.577 and 0.579 for Beagle 5.4 and 0.537 and 0.539 for Minimac4 4.1.6. Tuned LightGBM was more accurate than Beagle 5.4 for 82% an",
       "signals": {
-        "cross_lists": 1
+        "cross_lists": 1,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0.25,
       "score_components": {
         "cross_lists": 0.25
       }
+    },
+    {
+      "arxiv_id": "2612.50832",
+      "version": "1",
+      "title": "Shear storage, heating and reverberation in the skull: an energy-conserving fluid model for transcranial ultrasound",
+      "authors": [
+        "Gianmarco Pinton"
+      ],
+      "published": "2026-12-31T16:31:46Z",
+      "updated": "2026-12-31T16:31:46Z",
+      "primary_category": "physics.med-ph",
+      "categories": [
+        "physics.med-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.50832",
+      "comment": "",
+      "abstract": "Transcranial ultrasound is used to ablate brain tissue, open the blood-brain barrier and image the brain. Its planning often relies on simulations that model the skull as a fluid, but bone is a solid. Near 1 MHz the trabecular structure of the skull is comparable in size to the wavelength and converts compressional waves into shear waves even at normal incidence. A fluid cannot support shear, so a fluid that matches the transmission either turns the converted energy into heat immediately or omits part of it. Here we add to the fluid a second, slower wave field that stores this energy. The compressional wave transfers energy to the store at the rate at which the bone converts it to shear. The store keeps the energy in the bone, as multiple scattering keeps the shear waves, while absorption turns most of it into heat and the rest leaks out as sound. Heat and reverberation are thus two outputs of one conserved energy. The speed and damping of the store follow from the equipartition of elastic waves and the absorption of bone, with no additional fitted constant. In elastic simulations on micro-CT of 65 vault sites the stored energy decays with a median time constant of 37 us. On 50 hel",
+      "signals": {
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
+      },
+      "score": 0,
+      "score_components": {}
     },
     {
       "arxiv_id": "2612.49822",
@@ -344,7 +662,11 @@
       "comment": "17 pages, 5 figures. Supplementary Information (15 pages) is available as an ancillary file",
       "abstract": "Predicting how a ligand binds to a protein requires locating the binding site and accommodating conformational changes in both molecules. Here we introduce Rifit, a generative model of protein-ligand induced fit that predicts the bound complex from the structures of the individual partners without prior knowledge of the binding site. Rifit learns interactions between ligand atoms and residues across the protein and reuses them as a Riemannian diffusion bridge adjusts both molecules. We trained the model on diverse starting conformations generated by perturbing unbound receptors with RieProDy, our structure-preserving unbound protein data augmentation algorithm. On two retrospective benchmarks, the top-ranked pose preserved ligand chemical identity and fell within 2 angstroms of the experimental pose for 53.6% of complexes in PoseBusters and 50.5% of complexes in our single-chain, single-ligand subset of Runs N' Poses, averaged across repeats. On the 53 single-chain PoseBusters complexes, joint success rates were similar for Rifit (71.7%) and AlphaFold 3 (69.8%). Reducing refinement from 20 to eight steps lowered mean GPU time per PoseBusters target from 1.68 to 1.03 s in batches, w",
       "signals": {
-        "cross_lists": 0
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0,
       "score_components": {}
@@ -375,7 +697,11 @@
       "comment": "35 pages, 6 figures, 7 tables, 4 supplementary figures",
       "abstract": "Objective: To develop and dosimetrically characterize a photon minibeam radiation therapy (MBRT) system using an accessory tray-mounted multi-slit collimator (MSC) on an Elekta Versa C-arm linac. Approach: The MSC had 17 parallel slits, each 2 mm wide with 6 mm center-to-center spacing. EBT-XD film was the primary high-resolution dosimeter. EBT4 provided an independent low-dose comparison, and Sphinx Compact and MyQA SRS provided array comparisons. Central-axis percentage depth dose (PDD) was measured for $2\\times2$ to $20\\times20$ cm$^2$ fields and two orthogonal MSC orientations. Planar profiles covered 6 MV and 6 FFF beams, $4\\times4$ and $10\\times10$ cm$^2$ fields, depths of 2, 5 and 10 cm, air gaps of 50-300 mm and multiple collimator-angle combinations. Main results: At 6 MV, $10\\times10$ cm$^2$ and a 243-mm air gap, 11 central peaks were resolved. From 2 to 10 cm depth, mean peak spacing increased from 9.35 to 10.09 mm and mean FWHM from 4.28 to 5.20 mm. Mean PVDR fell from 4.051 at 2 cm to 3.608 at 5 cm and 3.058 at 10 cm, reflecting beamlet broadening and increased relative valley dose. Normalized PDD differed by at most 2.18 percentage points between orientations. At matc",
       "signals": {
-        "cross_lists": 0
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0,
       "score_components": {}
@@ -403,7 +729,11 @@
       "comment": "",
       "abstract": "Intensity-modulated proton therapy (IMPT) may reduce normal tissue dose compared with volumetric-modulated arc therapy (VMAT) for lattice therapy, but range and setup uncertainties can compromise vertex coverage and the peak-to-valley dose ratio (PVDR). Conventional robust optimization protects fixed anatomical regions and tends to broaden vertices and increase the valley dose, whereas existing alternatives restrict which field may treat each vertex. We introduce translation-invariant optimization functions, defined such that the lattice regions of interest (ROIs) remain fixed in treatment room coordinates under simulated patient translations. Two patients previously treated with single-fraction abdominal VMAT lattice therapy were replanned with five-field IMPT using translation-invariant, conventional robust, and non-robust optimization (21 scenarios: $\\pm5$ mm setup, $\\pm3$% density). All plans, including the clinical VMAT plans, were robustly evaluated over the same scenarios. Translation-invariant IMPT kept the mean vertex D95 at or above prescription in all evaluation scenarios (worst case 101.8% and 103.9% for patients 1 and 2), compared with 95.1%/94.9% for conventional robu",
       "signals": {
-        "cross_lists": 0
+        "cross_lists": 0,
+        "s2": {
+          "citations": 0,
+          "influential_citations": 0
+        }
       },
       "score": 0,
       "score_components": {}
